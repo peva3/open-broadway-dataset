@@ -107,6 +107,7 @@ compiled dataset does not have.
 - [x] Separate Playbill's main cast list from "Other Cast Replacements"
 - [ ] Replacement cast dates: Playbill notes carry dates, but they are not normalised yet
 - [ ] Orchestra rosters from Playbill music credits and pit reports
+- [ ] Evaluate pre-1950 newspaper review leads (NTTCR 1940–1957, NYPL/Eagle 1927–1939) as a targeted pilot; see `research/newspaper-microfilm-leads.md`
 - [x] Crew and department credits beyond the Playbill production team (*A Connecticut Yankee* 1943, from its printed programme)
 - [x] Flag every production where depth is still missing
 

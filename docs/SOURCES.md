@@ -536,6 +536,25 @@ carries one open licence.
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
 | `natyncaldas/broadway-grosses-dataset` | BroadwayWorld lifetime totals, one row per title. Only 48 of 1,005 title matches agreed with the seed's performance counts (e.g. *A Chorus Line* 2,456 vs 6,137), so a lifetime gross would attach to the wrong production. |
 
+## Open leads — not yet ingested
+
+These are not part of the build. They are recorded because they are the
+strongest remaining leads that plausibly move the pre-1950 cast and producer
+gaps. Details, access terms and a pilot plan are in
+[research/newspaper-microfilm-leads.md](../research/newspaper-microfilm-leads.md).
+
+| Lead | What it is | Access | Best fit |
+| --- | --- | --- | --- |
+| New York Theatre Critics' Reviews (Internet Archive) | 460 weekly issues, 1940-05-27 to 1957-12-31, reprinting opening reviews from nine New York papers. The 1949 issue examined prints a dotted cast table plus producer, director and theatre. | Free; collection `pub_national-theatre-critics-reviews`; about 49% of weeks in the run. | 73 missing casts and 73 missing producers in 1940–1957. |
+| NYPL ProQuest Historical Newspapers | *New York Times* 1851–2013, *Tribune*/*Herald Tribune* 1841–1962, *Evening Post* 1921–1948, *Amsterdam News* 1922–1993, *Daily News* via Northeast Regional. | NYPL card; some titles remote; no bulk export. | 106 missing casts and 67 missing producers in 1927–1939; venues. |
+| NYPL Billy Rose clipping scrapbooks | 47 microfilm reels of clipped reviews, 1917/18–1972/73, arranged by production with an onsite card index. | Onsite or Scan & Deliver; call number `*ZAN-*T282`, record b16850897. | Exact reviews for 1927–1950. |
+| Brooklyn Newsstand / Brooklyn Daily Eagle | 44 titles, 2.4 million pages; *Eagle* 1841–1963 and *Brooklyn Life* 1890–1931. | Free; Newspapers.com portal; no bulk API. | Reviews and “Amusements” ads, 1927–1950. |
+| Variety re-OCR | 3,114 issues, 1905–1961, already partly cached; the strict regex pass found only 4 shows / 5 names on 187 cast-gap productions. | Existing cache; needs a layout-aware or vision parser. | A method retry, not a new source. |
+
+Chronicling America is not on this list: its New York dailies stop at 1922,
+so it cannot cover 1927+. None of these leads is reflected in the coverage
+tables below; the counts stay unchanged until a pilot is run.
+
 ## Coverage ceiling
 
 Measured on all 7,360 rendered productions after the Playbill award build.
