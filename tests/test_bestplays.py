@@ -190,3 +190,59 @@ def test_title_key_ignores_a_leading_article():
     assert bestplays.title_key("The Streets of Paris") == bestplays.title_key(
         "Streets of Paris"
     )
+
+
+def test_choose_prefers_the_same_house_when_two_productions_share_a_title():
+    # Hamlet opened at the Broadhurst on 5 Nov 1931 and at the Royale on the
+    # 16th. The yearbook entry names the Broadhurst; date proximity alone let
+    # the Royale production claim it, which then suppressed its Variety cast.
+    entry = bestplays.Entry(
+        title="Hamlet",
+        opening=date(1931, 11, 5),
+        venue="Broadhurst Theatre",
+    )
+    entries = [entry]
+
+    assert bestplays.choose(entries, date(1931, 11, 16), "Royale Theatre") is None
+
+    picked = bestplays.choose(entries, date(1931, 11, 5), "Broadhurst Theatre")
+    assert (picked.opening, picked.venue) == (date(1931, 11, 5), "Broadhurst Theatre")
+    # Without a house to compare against, the printed date still decides.
+    assert bestplays.choose(entries, date(1931, 11, 16)).opening == date(1931, 11, 5)
+
+
+def test_choose_accepts_an_entry_whose_venue_line_did_not_survive_ocr():
+    # The 1931 Topaze entry prints the right opening date but no house; the
+    # only entry naming a house is the 1930 Barrymore production, a namesake.
+    entry = bestplays.Entry(title="Topaze", opening=date(1931, 2, 16), venue=None)
+    namesake = bestplays.Entry(
+        title="Topaze", opening=date(1930, 8, 18), venue="Barrymore Theatre"
+    )
+
+    picked = bestplays.choose([namesake, entry], date(1931, 2, 16), "49th Street Theatre")
+
+    assert picked.opening == date(1931, 2, 16)
+
+
+def test_choose_merges_credits_from_scans_of_the_same_opening():
+    # One scan kept the cast column, another the director line; both are the
+    # same opening, so the director must not be lost to scan order.
+    cast_scan = bestplays.Entry(
+        title="Sam Abramovitch",
+        opening=date(1927, 1, 18),
+        venue="National Theatre",
+        cast=(("Ruth", "Adele Ronson"),),
+    )
+    credit_scan = bestplays.Entry(
+        title="Sam Abramovitch",
+        opening=date(1927, 1, 18),
+        venue="National Theatre",
+        credits=(("Director", "Clifford Brooke"),),
+    )
+
+    picked = bestplays.choose(
+        [cast_scan, credit_scan], date(1927, 1, 18), "National Theatre"
+    )
+
+    assert picked.director == "Clifford Brooke"
+    assert picked.cast == (("Ruth", "Adele Ronson"),)

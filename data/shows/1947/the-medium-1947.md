@@ -30,14 +30,21 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
+    - character: "Lucy"
+      performer: "Marilyn Cotlow"
+      person_id: "73823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monica"
       performer: "Evelyn Keller"
       person_id: "32916"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Madame Flora (Baba)"
       performer: "Marie Powers"
       person_id: "73659"
       billing: null
@@ -52,7 +59,10 @@ people:
       role: "bookwriter"
       name: "Gian Carlo Menotti"
       person_id: "40410"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
   crew: []
   orchestra: []
   replacements: []
@@ -148,8 +158,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Unnamed role | Evelyn Keller |
-| Unnamed role | Marie Powers |
+| Lucy | Marilyn Cotlow |
+| Madame Flora (Baba) | Marie Powers |
+| Monica | Evelyn Keller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -179,7 +190,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Chandler Cowles |
 
 ## Stage Crew
 
@@ -230,3 +243,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Medium](https://en.wikipedia.org/wiki/The_Medium) (CC BY-SA).
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysyearboo1946unse_q7u2): cast, production credit or director from the season's play list.

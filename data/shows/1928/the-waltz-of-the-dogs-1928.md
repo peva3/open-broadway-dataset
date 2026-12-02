@@ -287,4 +287,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192710000burn): cast, production credit or director from the season's play list.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-waltz-of-the-dogs-10634): opening-night credits, orchestra and understudies.

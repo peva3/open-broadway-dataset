@@ -1,10 +1,13 @@
 """Download the Burns Mantle *Best Plays* yearbooks the parser reads.
 
-Only the 1926–27 to 1929–30 volumes are both free (no lending restriction) and
-complete enough to hold the "Plays Produced in New York" section. Later
-volumes are either restricted or scanned without that section, so they are not
-listed. The text files are cached under `data/cache/bestplays/` and are not
-committed.
+The free (non-lending) scans run from 1926-27 to 1946-47. Everything from
+1947-48 on is restricted, so it cannot be read here, and the 1932-33 and
+1933-34 volumes have no accessible scan at all. Several seasons are held twice
+or three times under different identifiers; one scan per season is listed and
+the duplicates already in the cache are left in place because `load_volumes`
+reads every `*.txt` file and more scans means more surviving credits.
+
+The text files are cached under `data/cache/bestplays/` and are not committed.
 """
 
 from __future__ import annotations
@@ -18,6 +21,21 @@ VOLUMES = {
     "bestplaysof192710000burn": "1927-28",
     "bwb_T4-AQP-683": "1928-29",
     "bestplaysof192930000burn": "1929-30",
+    "bestplaysof1930100mant": "1930-31",
+    "bestplaysof1931300mant": "1931-32",
+    "bestplaysyearboo1934unse": "1934-35",
+    "bestplaysyearboo1935unse": "1935-36",
+    "bestplaysyearboo1936unse": "1936-37",
+    "bestplaysyearboo1937unse": "1937-38",
+    "bestplaysyearboo1938unse": "1938-39",
+    "bestplaysyearboo1939unse": "1939-40",
+    "bestplaysyearboo1940unse_w0u7": "1940-41",
+    "bestplaysyearboo1941unse_g6n9": "1941-42",
+    "bestplaysyearboo1942unse_z1z8": "1942-43",
+    "bestplaysyearboo1943unse_v4e3": "1943-44",
+    "bestplaysyearboo1944unse_a5t0": "1944-45",
+    "bestplaysyearboo1945unse_p2f1": "1945-46",
+    "bestplaysyearboo1946unse_q7u2": "1946-47",
 }
 CACHE = Path("data/cache/bestplays")
 URL = "https://archive.org/download/{identifier}/{identifier}_djvu.txt"

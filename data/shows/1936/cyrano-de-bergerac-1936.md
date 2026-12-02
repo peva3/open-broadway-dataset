@@ -543,7 +543,10 @@ people:
       role: "Scenic Design"
       name: "Claude Bragdon"
       person_id: "18754"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "Walter Hampden"
+      person_id: "109095"
   crew:
     - role: "stage manager"
       name: "Edwin Cushman"
@@ -761,7 +764,9 @@ No direction and choreography credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Hampden |
 
 ## Stage Crew
 
@@ -817,3 +822,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-new-amsterdam-theatre-vault-0000008733): production synopsis.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysyearboo1935unse): cast, production credit or director from the season's play list.

@@ -358,4 +358,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stepping Out (play)](https://en.wikipedia.org/wiki/Stepping_Out_%28play%29) (CC BY-SA).
-- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bwb_T4-AQP-683): director from the season's play list.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192810000unse): cast, production credit or director from the season's play list.

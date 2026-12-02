@@ -467,4 +467,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Five Star Final (play)](https://en.wikipedia.org/wiki/Five_Star_Final_%28play%29) (CC BY-SA).
-- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof1930100mant): director from the season's play list.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof1930100mant): cast, production credit or director from the season's play list.

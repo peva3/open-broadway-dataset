@@ -324,9 +324,19 @@ carries one open licence.
   The 1944-45 scan carries only the ten best plays, and 1932-34, 1935-37 and
   1942-43 have no accessible season list at all.
 - **Use here:** cast, producers and directors. An entry is matched by
-  normalized, article-less title and a printed opening date within 120 days;
-  when several scans describe the same opening, the one whose credits survived
-  OCR wins. Cast rows are accepted only when the actor's first token is a known
+  normalized, article-less title, a printed opening date within 120 days **and
+  the house**. The house matters more than it looks: the seed carries two
+  *Hamlet* productions eleven days apart (Royale 1931-11-16 and Broadhurst
+  1931-11-05), and matching on date alone let the Royale run claim the
+  Broadhurst entry, which then suppressed its Variety cast because the cast
+  fallback only fires when a production has no cast at all. Venue-less entries
+  stay eligible because the house line often did not survive OCR, but if every
+  near entry names a different house the title is a namesake and nothing is
+  matched. When several scans describe the same opening their `credits` and
+  `producers` are unioned, while the cast is taken whole from one scan — merging
+  two noisy readings of a cast column invents spellings, and one 1927-28 scan
+  prints the role column first and the actor column after, so a merged read
+  turns character names into performers. Cast rows are accepted only when the actor's first token is a known
   given name and the row is a dotted `Role ... Name` line or a leading-dot name
   under a paired role column; producer names use the same validation. Scans that
   weld two credits together (`Lew Fields Seymour Felix`) are rejected. Cast is
@@ -336,20 +346,43 @@ carries one open licence.
   an uppercase section heading. After Playbill, four producer candidates were
   found; *The Waltz of the Dogs* already had its producer from another source,
   so **three new producer rows** were written (*The White Eagle*, *The Second
-  Little Show*, *The Phantom Lover*). The one cast candidate (*Hamlet*, 1931)
-  and all ten director candidates were already present in the corpus. The 12
-  directors from the earlier director-only pass remain unchanged.
+  Little Show*, *The Phantom Lover*). The 12 directors from the earlier
+  director-only pass remain unchanged. The house-aware match plus scan merge
+  adds **6 credit lines** (450,174 → 450,180) and takes the producer gap from 239
+  to 237 productions. *The Medium* 1947 gains a producer (Chandler Cowles) and a
+  cast row it never had (Marilyn Cotlow as Lucy) while two `Unnamed role` rows
+  acquire their characters (*Monica*, *Madame Flora (Baba)*); *Cyrano de
+  Bergerac* and *A Point of Honor* gain one row each. *Hamlet* at the Royale
+  loses the director it had wrongly been given — Norman Bel Geddes staged the
+  Broadhurst run eleven days earlier, and that file still carries him — so the
+  fix removes a wrong attribution rather than data. 27 files differ in all, most
+  only in the `best-plays` source line.
 - **Precision:** agreement with credits already in the corpus is **0.775** for
   director (1,163/1,501), 0.89 settings, 0.78 choreographer, 0.50 costumes and
   0.21 for `Music by` (the corpus records composers under other roles), all
   below the 0.9 bar. That is why only productions with a completely empty
   creative list are filled; the 12 are on those shows.
+- **Cast precision (measured against the corpus):** 1,240 productions that
+  already carry a cast also resolve to a yearbook entry. Of 12,112 yearbook cast
+  names, **11,090 (0.92)** match a corpus cast name after normalisation; 608
+  productions match on every name. The residual is OCR spelling and billing
+  variants, so the printed lists are trustworthy wherever the yearbook lists the
+  production.
+- **Cast pilot on the gaps:** of the 244 published productions with no cast, 127
+  opened inside the yearbook window (1926–45). 80 have no yearbook entry for the
+  title at all, 45 have none at the printed date and venue, 26 resolve only to a
+  different production with the same title, 2 have an entry whose cast column did
+  not survive OCR, and **0 gain a cast**. The remaining in-window gaps are Civic
+  Repertory bills (six Shakespeare titles opened on one date at the Shubert),
+  Federal Theatre Project units at the Adelphi/Majestic/Lafayette,
+  foreign-language and children's bills, and pre-Broadway tryouts — all outside
+  the yearbook's plays-produced listing. The cast path is exhausted at 0.92
+  precision with nothing left for it to add.
 - **Limits:** the yearbook prints no crew, understudies or orchestra (0
   `Settings by` on the early volumes, 0 `Costumes by`, 1–5 `Stage manager` per
   volume). Cast columns are noisy: dotted rows and paired role/actor columns are
-  usable, but interleaved columns are rejected. Most productions still missing a
-  cast are dance, opera, foreign-language, revue or Off-Broadway titles that the
-  yearbook does not list, so the post-Playbill cast gain is one row.
+  usable, but interleaved columns are rejected. Free scans stop at 1946-47; every
+  later volume is lending-restricted and 1932-34 has no accessible scan.
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 

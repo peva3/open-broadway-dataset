@@ -294,7 +294,7 @@ awards:
     result: "won"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "100351"
+    person_id: "57551"
     productions:
       - "No Man's Land"
     production_ids:
@@ -399,7 +399,7 @@ awards:
     result: "won"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "100351"
+    person_id: "57551"
     productions:
       - "No Man's Land"
     production_ids:

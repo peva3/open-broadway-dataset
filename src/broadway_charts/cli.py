@@ -394,7 +394,16 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 dataset.people.update({person.id: person for person in new_people})
                 scan_sources[show.id] = identifier
         matches = yearbook.get(bp_key(show.title), [])
-        entry = choose_bestplays([row[0] for row in matches], show.opening_date) if matches else None
+        # Pass the house: a title alone is not decisive when two productions of
+        # it opened days apart (Hamlet at the Royale and the Broadhurst, 1931),
+        # and claiming the wrong one suppresses the cast fallback below.
+        entry = (
+            choose_bestplays(
+                [row[0] for row in matches], show.opening_date, show.theatre_name
+            )
+            if matches
+            else None
+        )
         if entry is not None:
             new_credits, new_people = fill_bestplays(
                 show, entry, dataset.people, person_by_name
@@ -402,9 +411,18 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
             if new_credits:
                 show.credits = show.credits + tuple(new_credits)
                 dataset.people.update({person.id: person for person in new_people})
-                bestplays_sources[show.id] = next(
-                    identifier for row, identifier in matches if row is entry
+                # choose() may merge scans of one opening, so the entry it
+                # returns is not always the object held in `matches`.
+                source = next(
+                    (
+                        identifier
+                        for row, identifier in matches
+                        if row.opening == entry.opening and row.venue == entry.venue
+                    ),
+                    next((identifier for row, identifier in matches if row is entry), None),
                 )
+                if source:
+                    bestplays_sources[show.id] = source
         page = ibdb_pages.get(show.id)
         if page is not None:
             new_credits, new_people = fill_ibdb(show, page, dataset.people, person_by_name)

@@ -375,8 +375,47 @@ def index(volumes: list[Volume]) -> dict[str, list[tuple[Entry, str]]]:
     return by_title
 
 
+def _merge(entries: list[Entry], cast_from: Entry) -> Entry:
+    """Combine scans of one opening without mixing their cast lists.
+
+    OCR damage is uneven: one scan keeps the cast column, another the director
+    line. Credits and producers are unioned; the cast list is taken whole from
+    one scan, because merging two noisy readings of the same column invents
+    spellings, and pairing a role column with the wrong actor column (the
+    1927-28 White Eagle scan lists all roles, then all actors) produces
+    character names as performers.
+    """
+    first = entries[0]
+    credits: list[tuple[str, str]] = []
+    producers: list[str] = []
+    for entry in entries:
+        for row in entry.credits:
+            if row not in credits:
+                credits.append(row)
+        for name in entry.producers:
+            if name not in producers:
+                producers.append(name)
+    cast = cast_from.cast
+    venue = next((entry.venue for entry in entries if entry.venue), None)
+    return Entry(
+        title=first.title,
+        opening=first.opening,
+        credits=tuple(credits),
+        venue=venue,
+        cast=cast,
+        producers=tuple(producers),
+    )
+
+
 def choose(entries: list[Entry], opening: date | None, venue: str | None = None) -> Entry | None:
-    """Pick the entry whose printed opening date is closest to the corpus date."""
+    """Pick the entry whose printed opening date and house match the corpus.
+
+    A title alone is not decisive: Hamlet opened at the Broadhurst on 5 Nov
+    1931 and at the Royale on the 16th, so an entry that names a different
+    house is a namesake, not this production. An entry that prints no house at
+    all is still usable — the line often did not survive OCR. When several
+    scans describe the same opening, their surviving credits are merged.
+    """
     if not entries or opening is None:
         return None
     dated = [entry for entry in entries if entry.opening is not None]
@@ -388,22 +427,32 @@ def choose(entries: list[Entry], opening: date | None, venue: str | None = None)
         same = [
             entry
             for entry in dated
-            if entry.venue and (set(norm(entry.venue).split()) - {"theatre", "theater", "playhouse"}) & wanted
+            if entry.venue
+            and (set(norm(entry.venue).split()) - {"theatre", "theater", "playhouse"})
+            & wanted
         ]
         if same:
             dated = same
-        elif any(entry.venue for entry in dated):
-            return None
-    # Several scans of one season may describe the same opening; when their
-    # dates tie, prefer the entry whose credits survived OCR.
-    best = min(
-        dated,
+        else:
+            near = [entry for entry in dated if abs((entry.opening - opening).days) <= 120]
+            if near and all(entry.venue for entry in near):
+                return None
+            unsigned = [entry for entry in dated if not entry.venue]
+            if unsigned:
+                dated = unsigned
+    gap = min(abs((entry.opening - opening).days) for entry in dated)
+    if gap > 120:
+        return None
+    tied = [entry for entry in dated if abs((entry.opening - opening).days) == gap]
+    # The scan that would have been chosen before merging still supplies the
+    # cast; the merge only recovers credits the other scans happened to keep.
+    primary = min(
+        tied,
         key=lambda entry: (
-            abs((entry.opening - opening).days),
             0 if entry.credits or entry.cast or entry.producers else 1,
         ),
     )
-    return best if abs((best.opening - opening).days) <= 120 else None
+    return _merge(tied, primary)
 
 
 def fill(show, entry: Entry, people, by_name=None):

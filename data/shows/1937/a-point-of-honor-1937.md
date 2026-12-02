@@ -137,6 +137,10 @@ people:
       role: "Writer"
       name: "Stephen Van Gluck"
       person_id: "101425"
+    - department: "direction"
+      role: "Director"
+      name: "Luther Greene"
+      person_id: "70249"
   producers:
     - role: "producer"
       name: "Luther Greene"
@@ -265,7 +269,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Luther Greene |
 
 ## Design
 
@@ -324,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysyearboo1936unse): cast, production credit or director from the season's play list.

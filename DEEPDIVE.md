@@ -83,6 +83,25 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-02 — A title is not an identity: the two Hamlets of 1931
+
+The Best Plays yearbook was matched to the corpus on title plus a printed opening
+date within 120 days. That is almost right, and the exception cost real data.
+The seed carries two *Hamlet* productions in November 1931 — the Royale run
+opening on the 16th and the Broadhurst run opening on the 5th — and the yearbook
+lists only the Broadhurst one. Date proximity alone let the Royale file claim it,
+which added a director (Norman Bel Geddes) who staged the other production and
+then **suppressed the Variety cast fallback**, because that fallback runs only
+when a production has no cast at all. One wrong row cost twelve right ones.
+
+Matching now requires the house as well as the date, with two deliberate
+loosening rules: an entry whose venue line did not survive OCR stays eligible,
+and when several scans describe one opening their credits are unioned. The cast
+is *not* unioned — two noisy readings of a cast column invent spellings, and one
+1927-28 scan prints the entire role column before the actor column, so a merged
+read turns `Lieut. Henry George` into a performer. Cast comes whole from a single
+scan; producers and credits merge.
+
 ### 2026-12-02 — Archived IBDB pages are the modern-era credit spine
 
 The seed export thins out badly after the 1980s: Playbill's person-list endpoint
