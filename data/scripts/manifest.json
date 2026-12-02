@@ -1,0 +1,32 @@
+[
+  {
+    "show_id": "bway-314212",
+    "title": "The Plough and the Stars",
+    "slug": "the-plough-and-the-stars-1927",
+    "opening_year": 1927,
+    "identifier": "ploughstars0000sean",
+    "edition_year": 1930,
+    "kind": "markdown",
+    "note": "Sean O'Casey, four-act tragedy; Faber edition"
+  },
+  {
+    "show_id": "bway-317001",
+    "title": "The Front Page",
+    "opening_year": 1928,
+    "slug": "the-front-page-1928",
+    "identifier": "frontpage0000char",
+    "edition_year": 1928,
+    "kind": "markdown",
+    "note": "Charles MacArthur and Ben Hecht, three acts"
+  },
+  {
+    "show_id": "bway-2476",
+    "title": "The Desert Song",
+    "opening_year": 1926,
+    "slug": "the-desert-song-1926",
+    "identifier": "desertsongmusica00romb",
+    "edition_year": 1927,
+    "kind": "markdown",
+    "note": "Romberg, Harbach and Hammerstein, musical play in two acts"
+  }
+]

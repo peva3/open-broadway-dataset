@@ -30,7 +30,10 @@ PYTHONPATH=src python3 -m broadway_charts export-web  # static JSON export of th
 ```
 
 The generated data lives in `data/shows/<year>/<slug>.md`, one file per
-production. `data/raw/` is fetched, checksum-pinned and never committed.
+production.
+Public-domain scripts are kept separately in
+`data/scripts/<year>/<slug>.md` (see `docs/SCRIPTS.md`), so a full play never
+inflates the production record. `data/raw/` is fetched, checksum-pinned and never committed.
 Enrichment caches live in `data/cache/` and are also gitignored, so a rerun is
 cheap.
 
