@@ -232,8 +232,13 @@ carries one open licence.
   `scripts/fetch_variety_grosses.py` and cached one gzip JSON file per issue
   under `data/cache/variety_grosses/`.
 - **Use here:** the only free source for box office before Playbill's 1985
-  table. **730 issues enumerated, 703 stored (27 dark), 641 with parsed rows,
-  5,152 gross rows.**
+  table. The collection holds exactly **730 issues in 1948–1961** (`year:[1948
+  TO 1961]` = 730, `year:[1962 TO 1970]` = 0), and all **730 are stored**:
+  metadata lists a `_djvu.txt` for every one, but the plain
+  `/download/<id>/<id>_djvu.txt` path 404s for 27 of them, so the fetcher falls
+  back to the item's own node (`server` + `dir` from `/metadata/<id>`). That
+  recovered the last 27 and took the parse from 5,152 to **7,094 gross rows**;
+  94 issues carry no parseable row at all.
 - **Identity:** the same heading also introduces road-city lists, and OCR
   breaks every phrase across lines, so no block detection is used. A row counts
   only when its title, its printed week number (which implies an opening date)
@@ -361,6 +366,19 @@ carries one open licence.
   Theatre) from `Playbill194300000`, nine rows — general manager, general stage
   manager, master carpenter, master of properties, master electrician,
   superintendent, associate press representative, advertising representative.
+- **Orchestra and understudies measured, not assumed:** the same 616 OCR texts
+  were searched for pit rosters and cover notes. 83 are Broadway-labelled
+  Playbills; 19 mention six or more instrument names and 10 mention
+  understudy/standby/swing, but almost all of that is advertising copy or prose.
+  Only **9 of the 83** carry a credit-shaped mark. Each resolves elsewhere: a
+  Kennedy Center programme (not Broadway), the 1995 *Show Boat* Playbill (that
+  production already lists 33 understudy rows), a *Camelot* Playbill whose 34
+  "understudy" mentions are an editorial "Waiting in the Wings" article, and a
+  1978 touring *Once Upon a Mattress* programme that prints a full `MUSICIANS`
+  roster for a Salisbury, Maryland company. A strict test (three or more lines
+  that are exactly an instrument name) fires on **2 of 616** texts, and the one
+  that matches a corpus production is a false regional title hit. Yield from
+  this avenue: **0 orchestra rows, 0 understudy rows**.
   Every name is read from its own printed line, and the production had no crew
   credit at all before this.
 - **Why only one:** of 616 readable scans, 70 parse, and nearly all are
@@ -387,6 +405,10 @@ carries one open licence.
 | UNC `dc.lib.unc.edu` | Reachable, but its collections are North Carolina imprints with no Broadway credit lists. |
 | UMD `digital.lib.umd.edu` | 400 on the bare path; no working search API found. |
 | Internet Archive Midwest program boxes (`midwest_ms_theater_programs_os_box_156…163`) | 8 boxes tested; 3–8 staff-term hits each, but the programs are regional/university houses (Minnesota, Wisconsin) rather than Broadway theatres, so no corpus production can be sourced from them. |
+| NYS Historic Newspapers (Open ONI) | Returns **HTTP 403** with a Cloudflare "Just a moment..." interstitial from both `nyshistoricnewspapers.org` and its `www.` host, with a plain UA and a Chrome UA. Respect the block like IBDB; not circumvented. |
+| Elephind newspaper search | Same Cloudflare interstitial and **403** on `elephind.com` and `www.elephind.com`. No results were read. |
+| Google News Archive | `news.google.com/newspapers` serves a browse-only index (paper and date via `nid=` links); there is no keyword search endpoint, so a page mentioning a given production cannot be located without already knowing the date and paper. `google.com/search?tbm=nws` returns a JS shell. |
+| Scanned programmes as an orchestra or understudy source | Of 999 enumerated items, 616 have OCR text and 83 are Broadway-labelled Playbills. Only 9 of the 83 carry `(Understudy)`, `(Standby)`, `(Swing)`, an `UNDERSTUDIES` heading or a standalone instrument header; those resolve to a Kennedy Center programme, the 1995 *Show Boat* Playbill (whose production already has 33 understudy rows), an editorial "Waiting in the Wings" article, and a 1978 touring *Once Upon a Mattress* pit roster. A strict roster test (≥3 lines that are exactly an instrument name) fires on 2 of 616 texts, and its only corpus match is a false regional title hit. Yield: **0 orchestra rows, 0 understudy rows**. |
 | IBDB direct scrape | Cloudflare returns 403 for `ibdb.com` and `m.ibdb.com`, with or without a browser UA. Respect the block; do not work around it. |
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
@@ -426,12 +448,12 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | creative | 7,012 | 348 | 12 of the 348 were filled with a director from the Best Plays yearbooks; most remaining gaps are 1920s–40s productions whose programs printed no writing or design credits, plus concert and dance bills with no book or designers. |
 | producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
 | crew | 3,889 | 3,471 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
-| understudies | 2,422 | 4,938 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page. |
-| orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. |
+| understudies | 2,422 | 4,938 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page. The 999 scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
+| orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. A strict instrument-roster test over the 999 scanned programmes fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. |
 | people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
-| weekly box office | 1,672 | 5,688 | 247 productions gained a series from Variety's printed 1948–1961 reports (2,431 weeks). Playbill's table begins in 1985 and covers 1,636 later productions; 1962–1984 and most pre-1948 runs exist only in paywalled trade press and print. |
+| weekly box office | 1,674 | 5,686 | 247 productions gained a series from Variety's printed 1948–1961 reports (2,525 weeks). Playbill's table begins in 1985 and covers 1,636 later productions; 1962–1984 and most pre-1948 runs exist only in paywalled trade press and print. |
 
 `scripts`-free reproduction: the audit that produced this table walks every
 markdown file, treats an empty list or null as missing, and buckets by opening

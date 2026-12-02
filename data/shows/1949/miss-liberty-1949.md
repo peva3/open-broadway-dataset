@@ -896,9 +896,9 @@ people:
 box_office:
   source: "variety-weekly"
   first_week: "1949-07-16"
-  last_week: "1950-03-25"
-  weeks: 32
-  total_gross: 1104100
+  last_week: "1950-04-08"
+  weeks: 33
+  total_gross: 1125900
   total_attendance: null
   total_performances: null
   average_ticket: null
@@ -1064,6 +1064,11 @@ box_office:
       performances: null
     - week: "1950-03-25"
       gross: 8500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-08"
+      gross: 21800
       attendance: null
       capacity_pct: null
       performances: null
@@ -1364,10 +1369,10 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 32 |
+| Reported weeks | 33 |
 | First report | 1949-07-16 |
-| Last report | 1950-03-25 |
-| Total gross | $1,104,100 |
+| Last report | 1950-04-08 |
+| Total gross | $1,125,900 |
 | Paid attendance | unknown |
 | Reported performances | unknown |
 | Average ticket | unknown |

@@ -233,14 +233,14 @@ box_office:
   source: "variety-weekly"
   first_week: "1952-05-03"
   last_week: "1953-01-31"
-  weeks: 31
-  total_gross: 576106
+  weeks: 32
+  total_gross: 615306
   total_attendance: null
   total_performances: null
   average_ticket: null
   average_capacity_pct: null
-  best_week: "1952-12-20"
-  best_week_gross: 39000
+  best_week: "1952-12-13"
+  best_week_gross: 39200
   coverage_end: "2026-11-22"
   weekly:
     - week: "1952-05-03"
@@ -370,6 +370,11 @@ box_office:
       performances: null
     - week: "1952-12-06"
       gross: 17300
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1952-12-13"
+      gross: 39200
       attendance: null
       capacity_pct: null
       performances: null
@@ -570,15 +575,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 31 |
+| Reported weeks | 32 |
 | First report | 1952-05-03 |
 | Last report | 1953-01-31 |
-| Total gross | $576,106 |
+| Total gross | $615,306 |
 | Paid attendance | unknown |
 | Reported performances | unknown |
 | Average ticket | unknown |
 | Average capacity | unknown |
-| Best week | 1952-12-20 · $39,000 |
+| Best week | 1952-12-13 · $39,200 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.

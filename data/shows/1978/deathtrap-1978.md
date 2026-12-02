@@ -376,7 +376,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "82765"
+    person_id: "58856"
     productions:
       - "Deathtrap"
     production_ids:
@@ -409,10 +409,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

@@ -68,15 +68,25 @@ def issues(session: requests.Session, start: int, end: int) -> list[tuple[str, d
 
 
 def text_url(session: requests.Session, identifier: str) -> str | None:
-    """The OCR text file of an issue, which the item does not always name."""
+    """The OCR text file of an issue, which the item does not always name.
+
+    A handful of issues answer 404 on the shared /download/ path even though the
+    metadata lists a text file; their own node still serves it, so ask the
+    metadata for the node address before giving up.
+    """
     direct = f"{DOWNLOAD}/{identifier}/{identifier}_djvu.txt"
-    head = session.head(direct, headers=HEADERS, timeout=60, allow_redirects=True)
-    if head.status_code == 200:
+    if session.head(direct, headers=HEADERS, timeout=60, allow_redirects=True).status_code == 200:
         return direct
     body = session.get(f"{METADATA}/{identifier}", headers=HEADERS, timeout=60)
     if body.status_code != 200:
         return None
-    for entry in body.json().get("files", []):
+    payload = body.json()
+    server, directory = payload.get("server"), payload.get("dir")
+    if server and directory:
+        node = f"https://{server}{directory}/{identifier}_djvu.txt"
+        if session.head(node, headers=HEADERS, timeout=60).status_code == 200:
+            return node
+    for entry in payload.get("files", []):
         if entry.get("name", "").endswith("_djvu.txt"):
             return f"{DOWNLOAD}/{identifier}/{entry['name']}"
     return None

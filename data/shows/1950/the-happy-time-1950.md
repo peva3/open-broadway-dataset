@@ -188,9 +188,9 @@ people:
 box_office:
   source: "variety-weekly"
   first_week: "1950-01-21"
-  last_week: "1951-06-02"
-  weeks: 45
-  total_gross: 1070765
+  last_week: "1951-06-23"
+  weeks: 46
+  total_gross: 1122482
   total_attendance: null
   total_performances: null
   average_ticket: null
@@ -424,6 +424,11 @@ box_office:
       attendance: null
       capacity_pct: null
       performances: null
+    - week: "1951-06-23"
+      gross: 51717
+      attendance: null
+      capacity_pct: null
+      performances: null
 wikipedia:
   title: "The Happy Time"
   url: "https://en.wikipedia.org/wiki/The_Happy_Time"
@@ -596,10 +601,10 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 45 |
+| Reported weeks | 46 |
 | First report | 1950-01-21 |
-| Last report | 1951-06-02 |
-| Total gross | $1,070,765 |
+| Last report | 1951-06-23 |
+| Total gross | $1,122,482 |
 | Paid attendance | unknown |
 | Reported performances | unknown |
 | Average ticket | unknown |

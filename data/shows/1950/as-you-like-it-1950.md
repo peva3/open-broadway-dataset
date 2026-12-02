@@ -351,8 +351,8 @@ box_office:
   source: "variety-weekly"
   first_week: "1950-01-28"
   last_week: "1950-06-03"
-  weeks: 12
-  total_gross: 211300
+  weeks: 13
+  total_gross: 235600
   total_attendance: null
   total_performances: null
   average_ticket: null
@@ -393,6 +393,11 @@ box_office:
       performances: null
     - week: "1950-03-25"
       gross: 24500
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-04-08"
+      gross: 24300
       attendance: null
       capacity_pct: null
       performances: null
@@ -606,10 +611,10 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 12 |
+| Reported weeks | 13 |
 | First report | 1950-01-28 |
 | Last report | 1950-06-03 |
-| Total gross | $211,300 |
+| Total gross | $235,600 |
 | Paid attendance | unknown |
 | Reported performances | unknown |
 | Average ticket | unknown |

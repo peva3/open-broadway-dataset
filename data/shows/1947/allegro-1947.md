@@ -1041,8 +1041,8 @@ box_office:
   source: "variety-weekly"
   first_week: "1948-01-10"
   last_week: "1948-07-10"
-  weeks: 15
-  total_gross: 458900
+  weeks: 16
+  total_gross: 488900
   total_attendance: null
   total_performances: null
   average_ticket: null
@@ -1098,6 +1098,11 @@ box_office:
       performances: null
     - week: "1948-05-08"
       gross: 32000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1948-05-15"
+      gross: 30000
       attendance: null
       capacity_pct: null
       performances: null
@@ -1434,10 +1439,10 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 15 |
+| Reported weeks | 16 |
 | First report | 1948-01-10 |
 | Last report | 1948-07-10 |
-| Total gross | $458,900 |
+| Total gross | $488,900 |
 | Paid attendance | unknown |
 | Reported performances | unknown |
 | Average ticket | unknown |

@@ -82,7 +82,7 @@ compiled dataset does not have.
 - [x] Match grosses rows to production ids (title + run window; revivals separated)
 - [x] Compute lifetime gross, average ticket, capacity, attendance per production
 - [x] Mark pre-1990 productions as "no reported grosses" rather than zero
-- [x] Ingest Variety's printed weekly Broadway grosses 1948–1961 (730 issues, 703 stored, 5,152 rows; 247 productions added)
+- [x] Ingest Variety's printed weekly Broadway grosses 1948–1961 (all 730 collection issues stored, 7,094 rows; 247 productions added) — the last 27 came from the item node URL after `/download/` returned 404
 - [ ] Import potential gross, average and top ticket per week into the weekly series
 - [x] Add 2021–2026 productions discovered in the weekly reports to the index (188 runs)
 
@@ -130,7 +130,7 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 
 | Milestone | Phase | Deliverable | Gate |
 | --- | --- | --- | --- |
-| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,086 people, 341,780 credits, 15,843 award lines, 55,336 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
+| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,086 people, 341,780 credits, 15,843 award lines, 55,430 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
 | M2 Entity resolution | 8 | ✅ 538 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 91,086, credits 341,780 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
 | M3 Read API and search | 8 | ✅ Folded `search_key` + `LIKE` search ranked by prefix match, Pydantic response models, generated `web/lib/api-types.ts`, and `export-web` JSON dump (7,360 productions, 91,066 people, 223 venues) | Contract tests pass; pagination, filters and 404 behaviour covered; `test_client_types` fails if the client is stale |
 | M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |

@@ -193,6 +193,19 @@ all, and production-team lines only when the person/role pair is missing. Its
 old-show coverage is thin — 88 of 624 gap pages had data — so it is a supplement,
 never a primary source, and it never overwrites a Playbill credit.
 
+### 2026-12-02 — Twenty-seven Varieties were never dark, just not at the download path
+
+The first grosses run stored 703 of 730 issues and reported 27 as missing. They
+are not dark: their metadata lists a `_djvu.txt` and sets neither `is_dark` nor
+`access-restricted-item`. The Archive serves those files from the item's own node
+(`https://<server><dir>/<id>_djvu.txt`, both fields in `/metadata/<id>`) while the
+conventional `/download/<id>/<id>_djvu.txt` path returns 404, which is what the
+fetcher was reading as "gone". Trying the download path first, then the node,
+then any `_djvu.txt` entry in the file list took storage to 730 of 730 and the
+parse from 5,152 to 7,094 rows. Ninety-four issues still yield no row because
+their gross list is set in columns OCR cannot reassemble, not because the issue
+is absent.
+
 ### 2026-12-02 — Variety's printed grosses are trusted by week count, not by layout
 
 Box office was the largest chart-relevant gap: Playbill's weekly table starts in

@@ -1707,7 +1707,7 @@ awards:
     result: "won"
     recipient: "Michael Curry"
     recipient_type: "person"
-    person_id: "78568"
+    person_id: "78569"
     productions:
       - "Frozen"
     production_ids:
@@ -1921,10 +1921,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

@@ -268,8 +268,8 @@ box_office:
   source: "variety-weekly"
   first_week: "1949-02-19"
   last_week: "1950-11-11"
-  weeks: 41
-  total_gross: 819900
+  weeks: 43
+  total_gross: 851300
   total_attendance: null
   total_performances: null
   average_ticket: null
@@ -403,6 +403,11 @@ box_office:
       attendance: null
       capacity_pct: null
       performances: null
+    - week: "1950-04-08"
+      gross: 20500
+      attendance: null
+      capacity_pct: null
+      performances: null
     - week: "1950-04-15"
       gross: 19500
       attendance: null
@@ -435,6 +440,11 @@ box_office:
       performances: null
     - week: "1950-07-01"
       gross: 11000
+      attendance: null
+      capacity_pct: null
+      performances: null
+    - week: "1950-07-08"
+      gross: 10900
       attendance: null
       capacity_pct: null
       performances: null
@@ -667,10 +677,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -818,10 +828,10 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 41 |
+| Reported weeks | 43 |
 | First report | 1949-02-19 |
 | Last report | 1950-11-11 |
-| Total gross | $819,900 |
+| Total gross | $851,300 |
 | Paid attendance | unknown |
 | Reported performances | unknown |
 | Average ticket | unknown |
