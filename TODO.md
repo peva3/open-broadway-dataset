@@ -71,6 +71,7 @@ compiled dataset does not have.
 - [x] Playbill production synopsis as a plot fallback (schema v4 `synopsis` field, 1,693 pages)
 - [x] Variety opening-review cast as a last-resort cast source for 1927–1961 gaps (strict mode, 4 shows / 5 rows, per-file issue provenance)
 - [x] Best Plays yearbook directors for 1926–30 seasons (5 productions; cast rejected at 0.864 measured precision)
+- [x] Playbill Vault via the Wayback Machine measured (294 archived pages; date+cast-overlap matching; 0 fillable cast/understudy/crew rows)
 - [ ] Optional: import production-history prose and dated facts (pauses, transfers)
 
 ## Phase 5 — Box office and attendance 🔄

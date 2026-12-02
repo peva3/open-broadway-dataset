@@ -27,6 +27,11 @@ from .obd import Dataset, Show
 from .playbill import fetch_range
 from .playbill_synopsis import fetch_many as fetch_synopses
 from .playbill_synopsis import cached as cached_synopsis
+from .playbill_vault import fill as fill_vault
+from .playbill_vault import key as vault_key
+from .playbill_vault import load as load_vault_page
+from .playbill_vault import matches as vault_matches
+from .playbill_vault import overlap as vault_overlap
 from .roles import department
 from .variety import cached as cached_variety
 from .variety import fill as fill_variety
@@ -104,6 +109,10 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--variety", type=Path, default=Path("data/cache/variety"),
         help="Variety review cache written by the variety command",
+    )
+    gen.add_argument(
+        "--vault-wayback", type=Path, default=Path("data/cache/playbill_vault"),
+        help="archived Playbill Vault cast pages fetched from the Wayback Machine",
     )
     gen.add_argument(
         "--bestplays", type=Path, default=Path("data/cache/bestplays"),
@@ -279,6 +288,15 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     synopsis_ids: dict[str, str] = {}
     variety_sources: dict[str, tuple[str, str]] = {}
     bestplays_sources: dict[str, str] = {}
+    vault_sources: dict[str, str] = {}
+    vault_index: dict[tuple[str, str], list] = {}
+    if args.vault_wayback.is_dir():
+        for path in sorted(args.vault_wayback.glob("*.json.gz")):
+            try:
+                page = load_vault_page(path)
+            except (OSError, ValueError, KeyError):
+                continue
+            vault_index.setdefault((vault_key(page.title), vault_key(page.theatre)), []).append(page)
     given = {
         person.name.split()[0].lower()
         for person in dataset.people.values()
@@ -306,6 +324,26 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 new_credits, new_people = fill_playbill(show, credits, dataset.people, person_by_name)
                 show.credits = show.credits + tuple(new_credits)
                 dataset.people.update({person.id: person for person in new_people})
+        for page in vault_index.get(
+            (vault_key(show.title), vault_key(show.theatre_name or "")), []
+        ):
+            if not vault_matches(show, page):
+                continue
+            if page.cast:
+                # Revivals share a title and a theatre, so agreeing cast is the
+                # check that the archived page is this production.
+                if vault_overlap(show, page, dataset.people) < 0.5:
+                    continue
+            elif not (page.opening and show.opening_date):
+                continue
+            new_credits, new_people = fill_vault(
+                show, page, dataset.people, person_by_name
+            )
+            if new_credits:
+                show.credits = show.credits + tuple(new_credits)
+                dataset.people.update({person.id: person for person in new_people})
+                vault_sources[show.id] = page.url
+                break
         matches = yearbook.get(bp_norm(show.title), [])
         entry = choose_bestplays([row[0] for row in matches], show.opening_date) if matches else None
         if entry is not None:
@@ -360,6 +398,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     matched_wiki = matched_box = matched_awards = matched_synopsis = 0
     matched_variety = 0
     matched_bestplays = 0
+    matched_vault = 0
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
@@ -375,6 +414,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         matched_variety += bool(variety)
         bestplays = bestplays_sources.get(show.id)
         matched_bestplays += bool(bestplays)
+        vault = vault_sources.get(show.id)
+        matched_vault += bool(vault)
         directory = args.out / _folder(show, box_office)
         slug = file_slug(show)
         if (str(directory), slug) in used:
@@ -392,6 +433,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 synopsis=synopsis,
                 variety=variety,
                 bestplays=bestplays,
+                vault=vault,
             ),
             encoding="utf-8",
         )
@@ -400,7 +442,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         f"wrote {written} files under {args.out} "
         f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards}, "
         f"synopsis {matched_synopsis}, variety {matched_variety}, "
-        f"bestplays {matched_bestplays})"
+        f"bestplays {matched_bestplays}, vault {matched_vault})"
     )
     return 0
 

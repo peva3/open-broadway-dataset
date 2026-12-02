@@ -209,6 +209,19 @@ generate step looks up both forms; before that fix the counter read `variety 0`
 even though the cache was populated. Each filled production gets a `variety`
 Sources line pointing at the scanned issue.
 
+### 2026-12-02 — The archived Vault is a mirror, not a rescue
+
+Playbill's retired Vault is archived with the same credit sections the live site
+serves, so it looked like a way around the person-list endpoint that old
+productions lack. It is not. Title and theatre are not enough to identify a
+production — revivals reuse both, and 46% of first-pass cast rows belonged to a
+different production of the same title at the same house. Matching needs the
+`Opening Date` printed on the archived production page (within 120 days) and a
+cast-name overlap of at least half, which cut every wrong pairing but left 294
+usable pages whose productions already carry cast, understudies and crew.
+The archive therefore cannot close the historical gaps: what it holds is the
+same modern, fully credited slice the live site already gives us.
+
 ### 2026-12-02 — Best Plays supplies directors, not crew
 
 The Mantle yearbooks are the only free source that lists an entire Broadway

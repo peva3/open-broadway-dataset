@@ -266,6 +266,33 @@ carries one open licence.
   0.864 precision on Playbill-covered shows and would have added **zero** cast
   credits to the gap productions, so cast is not ingested.
 
+### Playbill Vault via the Wayback Machine — measured, no gap gain
+
+- **What:** the retired Playbill Vault mirrored the same credit model as the live
+  site (opening-night cast, replacements, understudies, music and production
+  credits) as plain HTML, and the Wayback Machine archived a slice of it.
+- **Where:** CDX for `playbillvault.com/Show/Detail/Cast/*` (3 pages,
+  1,850 rows, **1,680 unique show ids**, 1,381 distinct titles), plus the
+  production page `/Show/Detail/<id>/<Title>` which prints
+  `Opening Date: <date>`. Pages are fetched as
+  `https://web.archive.org/web/<timestamp>id_/<exact original>`; the archived
+  URL keeps its `:80`, and reconstructing it without that port returns an error
+  page instead of the snapshot.
+- **Matching:** a page belongs to a production only when the title and the
+  theatre in its URL both agree, the printed opening date is within 120 days of
+  the local opening date (when the page carries one), and at least half of the
+  page's cast rows match names the production already credits. Revivals share
+  titles and theatres, so title+theatre alone silently matched 1964 *The
+  Seagull* to its 2008 revival; the date and cast-overlap checks removed every
+  such mismatch.
+- **Result:** 331 candidate pages reached by CDX (all shows with an uncredited
+  cast, understudy or crew bucket); **294 fetched and parsed**, all matching
+  exactly one corpus production. Fillable rows: **cast 0, understudies 0,
+  crew 0**. The productions with archived Vault pages are the same ones Playbill
+  already covers, and the older pages that do exist (1933 *Double Door*, 1934
+  *Small Miracle*) print a couple of production credits, not a crew block. The
+  surviving pages add nothing the corpus does not already have.
+
 ## Evaluated and rejected
 
 | Source | Why not |
