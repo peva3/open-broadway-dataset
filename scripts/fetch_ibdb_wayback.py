@@ -104,13 +104,18 @@ def calibration(cache: Path) -> list[tuple[int, int]]:
     """(ibdb id, opening year) pairs read from pages already cached."""
     pairs: list[tuple[int, int]] = []
     for path in cache.glob("*.html.gz"):
+        # Fallback snapshots are cached as <id>-<stamp>.html.gz, so only the
+        # default-stamp files carry a bare numeric name.
+        head = path.name.split(".")[0]
+        if not head.isdigit():
+            continue
         try:
             body = gzip.decompress(path.read_bytes()).decode("utf-8", "replace")
         except OSError:
             continue
         opening = ibdb.page_opening(body)
         if opening and 1850 <= opening.year <= 2026:
-            pairs.append((int(path.name.split(".")[0]), opening.year))
+            pairs.append((int(head), opening.year))
     pairs.sort()
     return pairs
 

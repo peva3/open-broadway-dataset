@@ -540,23 +540,23 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 
 ### Proven ceilings — where a page exists it prints nothing
 
-Every show with an empty bucket was crossed against the 2,469 archived IBDB pages
-already saved. For each bucket, the second number is how many of the missing
+Every show with an empty bucket was crossed against the archived IBDB pages
+already saved (2,469 at audit time). For each bucket, the second number is how many of the missing
 shows have a page on disk, and the third how many of those pages carry a row in
 that bucket:
 
 | Bucket | Missing | Page on disk | Page lists a row there |
 | --- | ---: | ---: | ---: |
-| cast | 282 | 30 | **0** |
-| understudies | 4,862 | 674 | **0** |
-| orchestra | 6,397 | 1,886 | **0** |
-| crew | 3,321 | 105 | **0** |
-| producers | 253 | 19 | **0** |
-| creative | 139 | 30 | **0** |
+| cast | 285 | 30 | **0** |
+| understudies | 4,876 | 674 | **0** |
+| orchestra | 6,497 | 1,889 | **0** |
+| crew | 3,322 | 105 | **0** |
+| producers | 255 | 19 | **0** |
+| creative | 140 | 30 | **0** |
 
 The zero column is the point: wherever the production page was fetched, it prints
 nothing in the empty bucket, so the gap is a fact about the source rather than a
-miss in the pipeline. Orchestra is the clearest case — 1,886 of the 6,397 shows
+miss in the pipeline. Orchestra is the clearest case — 1,889 of the 6,497 shows
 without a pit roster have a fetched IBDB page, and it names no players because
 the production had no orchestra (plays, solo bills, dance) or never printed one.
 
