@@ -83,6 +83,32 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-02 — The critics' reviews were reviewed, and they do not cover our gaps
+
+The National Theatre Critics' Reviews collection looked like the answer for the
+1940s–50s cast gaps: 460 weekly issues, free, and a reviewed play is printed with
+a dotted `character .... actor` table. The first pilot found a table in one of
+sixteen sampled shows, which read like a hit rate worth building a parser for.
+
+Measuring the whole pool killed it. All 69 cast-gap productions were paired with
+every issue from a week before to four weeks after opening — 210 show-issue
+pairs, 144 unique issues — and only six pairs contain the title at all. None
+carries a cast table for that production. Two earlier numbers were artefacts:
+"549 dotted rows" counted the annual index (`Title ............ 378`, page
+numbers), and "6 titles found" was single-token matching where *Martha* matched
+*Martha Graham*. The collection is also missing whole weeks (no 1956-01-02 or
+1956-01-09) and reviews only the openings a paper bothered to cover; our residual
+gaps are dance bills, opera nights, Federal Theatre units and revues.
+
+The three remaining newspaper leads were probed for reachability rather than
+assumed. ProQuest answers 302 into a cookie redirect loop and needs the NYPL card
+subscription. The Billy Rose scrapbooks sit behind an Incapsula challenge on
+Digital Collections and the v1 API returns 410. Brooklyn Newsstand serves 200 and
+allows reference use, but its search API returns 500 to anonymous callers and the
+pages are viewed one at a time through a Newspapers.com portal. All three are
+user decisions, not engineering tasks.
+
+
 ### 2026-12-02 — A title is not an identity: the two Hamlets of 1931
 
 The Best Plays yearbook was matched to the corpus on title plus a printed opening
