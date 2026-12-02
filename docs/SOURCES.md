@@ -294,6 +294,46 @@ carries one open licence.
   *Small Miracle*) print a couple of production credits, not a crew block. The
   surviving pages add nothing the corpus does not already have.
 
+### Playbill scans on Internet Archive — staff blocks exist, Broadway yield is nil
+
+- **What:** individual scanned Broadway Playbills on the Internet Archive carry a
+  front-of-house staff block the live Playbill pages never expose: company
+  manager, stage manager, assistant stage manager, press representative,
+  casting director, master carpenter, master of properties, wardrobe mistress
+  and orchestra personnel manager, each with a name.
+- **Proof:** `south-pacific-playbill-19540111` (55,228-byte `_djvu.txt`, file
+  name contains spaces and must be URL-quoted) prints the full block — Rube
+  Bernstein (company manager), Philip Mathias (stage manager), Jean Barrére
+  (general stage manager), Eddie Rissien (assistant stage manager), Michel Mok
+  and "Beggy" Phillips (press), John Fearnley (casting), Noel Hill (master
+  carpenter), Fred Walters (properties), Phoebe Lee (wardrobe mistress), Sol
+  Gusikoff (orchestra personnel manager).
+- **How measured:** `/tmp/probe_ia_playbills.py` over
+  `subject:("playbill") AND mediatype:texts` (492 items) — 32 texts downloaded,
+  2 with a staff block, both regional (`depottheatre-2026-tick-tick-boom-program`,
+  `001.70.1990.01-the-spiders`). `/tmp/probe_ia_playbills2.py` over the
+  Broadway-targeted queries (`title:("playbill") … (broadway OR "new york")` and
+  `subject:("theater programs") … (broadway OR "new york")`, 62 + 46 items) —
+  **76 texts tested, 33 with a staff block**, of which ~12 are real Broadway
+  Playbills (*Porgy and Bess* 1953, *Show Boat*, *Carnival* 1961, *Candide*
+  1957, *A Raisin in the Sun* 1960, *Sail Away* 1961, *Pacific Overtures* 1976,
+  *Waitress* 2018, *Camelot* 1982, *Diamond Lil* 1949, *The Entertainer* 1958,
+  a 1943 Martin Beck *A Connecticut Yankee*) and the rest are the Midwest
+  university program boxes and a 2026 regional *tick, tick… BOOM!*.
+- **Parser test:** `/tmp/proto_scan.py` splits dot-leader rows and keeps a pair
+  only when one cell is a staff role and the other is a 2–3 word capitalised
+  name. *Sail Away* 1961 yields six clean rows (Morton Gottlieb, Richard Seader,
+  Billy Matthews, Warren Crane, Al Johnson, Eli Randall); *Candide* 1957 yields
+  none because its block is set without usable leaders.
+- **Why nothing is ingested:** every Broadway scan above maps to a corpus
+  production that already carries crew credits (*Sail Away* 1961, *Candide*
+  1956, *Porgy and Bess* 1953, *A Raisin in the Sun* 1959, *Pacific Overtures*
+  1976, *Waitress* 2016, *Camelot* 1981, *Diamond Lil* 1949, *The Entertainer*
+  1958, *Show Boat* 1946/1994) except a 1943 *A Connecticut Yankee*, which would
+  add a single show's staff block. The Internet Archive simply holds too few
+  Broadway Playbill scans, and the ones it holds cluster in the years Playbill's
+  live data already covers.
+
 ## Evaluated and rejected
 
 | Source | Why not |
@@ -302,6 +342,13 @@ carries one open licence.
 | Broadway.com show pages | `broadway.com/shows/<slug>/` answers 200 with a 3 KB Cloudflare `Just a moment...` interstitial; no content without solving the challenge. |
 | StageAgent | `stageagent.com/shows/...` and `/search` both return 403 (Cloudflare). |
 | TheaterMania show pages | The sitemap index lists `shows-sitemap.xml` plus `shows-sitemap2..18.xml`; parsing them gives **33,240 show URLs (14,866 unique slugs)**. Against the 5,046 plot gaps, 420 slugs match by title and 189 survive the New York market filter. All 189 fetched: 172 carry a description of 200+ characters, but only **57** have a printed run year within one year of the local opening, and the copy is marketing text with venue prefixes (`Nederlander Theatre||`, `John W. Engeman Theater at Northport||`) rather than a synopsis. Title-only matching pulled an Ember choral concert for *Cabaret* and the 2024 *Death Becomes Her* for a different production, so attribution cannot be trusted without the year check, and the surviving text is not a plot summary. |
+| UT Austin `collections.lib.utexas.edu` | 200 on the catalogue shell, but its search API serves an Anubis bot-check page ("Making sure you're not a bot!"), so no records are reachable programmatically. |
+| University of Illinois `digital.library.illinois.edu` | 403 on every search and item path. |
+| Library of Congress `loc.gov/collections/...?fo=json` | 522/503 on the Federal Theatre Project and general search routes; only Chronicling America's page JSON worked, and it holds no Broadway credits. |
+| Villanova `digital.library.villanova.edu` | VuFind catalogue of books and scans, no theatre-program corpus. |
+| UNC `dc.lib.unc.edu` | Reachable, but its collections are North Carolina imprints with no Broadway credit lists. |
+| UMD `digital.lib.umd.edu` | 400 on the bare path; no working search API found. |
+| Internet Archive Midwest program boxes (`midwest_ms_theater_programs_os_box_156…163`) | 8 boxes tested; 3–8 staff-term hits each, but the programs are regional/university houses (Minnesota, Wisconsin) rather than Broadway theatres, so no corpus production can be sourced from them. |
 | IBDB direct scrape | Cloudflare returns 403 for `ibdb.com` and `m.ibdb.com`, with or without a browser UA. Respect the block; do not work around it. |
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |

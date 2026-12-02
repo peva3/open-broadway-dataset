@@ -72,6 +72,7 @@ compiled dataset does not have.
 - [x] Variety opening-review cast as a last-resort cast source for 1927–1961 gaps (strict mode, 4 shows / 5 rows, per-file issue provenance)
 - [x] Best Plays yearbook directors for 1926–30 seasons (5 productions; cast rejected at 0.864 measured precision)
 - [x] Playbill Vault via the Wayback Machine ingested (328 archived pages; date+cast-overlap matching; 5 understudy rows on *Streamers*)
+- [x] Internet Archive Playbill scans measured (76 texts, 33 staff blocks, ~12 Broadway; all but one already credited, so nothing ingested)
 - [x] Google Books snippets, Broadway.com, StageAgent and TheaterMania show pages probed; all rejected with measured hit rates (57 year-verified blurbs, marketing copy)
 - [ ] Optional: import production-history prose and dated facts (pauses, transfers)
 
