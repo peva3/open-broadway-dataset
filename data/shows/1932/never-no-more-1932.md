@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Knox Millen"
+      person_id: "51760"
+    - department: "writing"
+      role: "Writer"
+      name: "James Knox Millen"
+      person_id: "51760"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Knox Millen |
-| playwright | James Knox Millen |
+No other credits credits recorded.
 
 ## Box Office
 

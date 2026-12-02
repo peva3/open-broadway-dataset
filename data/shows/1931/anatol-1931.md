@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Schnitzler"
+      person_id: "7288"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Schnitzler"
+      person_id: "7288"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Harley Granville Barker"
+      person_id: "43183"
     - department: "direction"
       role: "director"
       name: "Gabriel Beer Hoffman"
@@ -269,11 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Harley Granville Barker |
-| Writer | Arthur Schnitzler |
-| playwright | Arthur Schnitzler |
+No other credits credits recorded.
 
 ## Box Office
 

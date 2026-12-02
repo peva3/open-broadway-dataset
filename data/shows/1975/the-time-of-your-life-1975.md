@@ -281,6 +281,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Writer"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -591,8 +599,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Voice Consultant | Elizabeth Smith |
-| Writer | William Saroyan |
-| playwright | William Saroyan |
 | theatre owner / operator | Rebekah Harkness |
 
 ## Box Office

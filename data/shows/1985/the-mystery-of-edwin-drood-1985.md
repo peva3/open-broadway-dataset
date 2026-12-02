@@ -569,6 +569,10 @@ people:
       role: "Orchestrations"
       name: "Rupert Holmes"
       person_id: "96883"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -1813,10 +1817,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2073,7 +2077,6 @@ No guest appearances recorded.
 | dialect coach | Cindia Huppeler |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope |
-| source material (based on novel) | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Marge Rivingston |
 

@@ -283,6 +283,10 @@ people:
       role: "Vocal Arrangements"
       name: "Patrick Jude"
       person_id: "87206"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Rost"
+      person_id: "66137"
     - department: "direction"
       role: "director"
       name: "Don Price"
@@ -653,7 +657,6 @@ No orchestra credits recorded.
 | Production Supervisor | Tony Conforti |
 | Technical Consultant | Mitch Acker |
 | Vocal Consultant | David Sorin Collyer |
-| bookwriter | Leo Rost |
 | dance captain | Kathy Jennings |
 | production associate | Leon Gast |
 | production photographer | Reed Jenkins |

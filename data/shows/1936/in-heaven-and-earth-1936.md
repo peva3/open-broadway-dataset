@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Washington Pezet"
+      person_id: "109565"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Goodman"
+      person_id: "7021"
+    - department: "writing"
+      role: "Writer"
+      name: "Washington Pezet"
+      person_id: "109565"
     - department: "direction"
       role: "director (staging)"
       name: "J J White"
@@ -288,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Goodman, Washington Pezet |
-| playwright | Washington Pezet |
+No other credits credits recorded.
 
 ## Box Office
 

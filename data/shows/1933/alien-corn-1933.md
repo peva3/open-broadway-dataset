@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -318,8 +326,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Manager | Gertrude Macy |
-| Writer | Sidney Howard |
-| playwright | Sidney Howard |
 
 ## Box Office
 

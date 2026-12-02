@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack De+Leon"
+      person_id: "50185"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Celestin"
+      person_id: "pbp-jackcelestin"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack De+Leon"
+      person_id: "50185"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -318,10 +330,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jack Celestin, Jack De+Leon |
-| playwright | Jack De+Leon |
+No other credits credits recorded.
 
 ## Box Office
 

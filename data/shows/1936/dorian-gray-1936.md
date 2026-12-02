@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jeron Criswell"
+      person_id: "54864"
+    - department: "writing"
+      role: "Writer"
+      name: "Jeron Criswell"
+      person_id: "54864"
+    - department: "writing"
+      role: "Source Material"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director (staging)"
       name: "Edwin O'Hanlon"
@@ -254,11 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Oscar Wilde |
-| Writer | Jeron Criswell |
-| playwright | Jeron Criswell |
+No other credits credits recorded.
 
 ## Box Office
 

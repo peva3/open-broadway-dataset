@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Bromfield"
+      person_id: "69006"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Bromfield"
+      person_id: "69006"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -236,9 +244,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Louis Bromfield |
 | from "The Green Bay Tree" | Louis Bromfield |
-| playwright | Louis Bromfield |
 
 ## Box Office
 

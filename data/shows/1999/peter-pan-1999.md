@@ -388,6 +388,10 @@ people:
       role: "Musical Director"
       name: "Craig Barna"
       person_id: "19951"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director"
       name: "Glenn Casale"
@@ -717,10 +721,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -910,7 +914,6 @@ No orchestra credits recorded.
 | Lyrics | Carolyn Leigh |
 | Special Effects | ZFX, Inc. |
 | Technical Supervisor | David Benken |
-| bookwriter | James M Barrie |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

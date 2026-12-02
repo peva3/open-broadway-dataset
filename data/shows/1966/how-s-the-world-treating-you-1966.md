@@ -161,6 +161,14 @@ people:
       role: "Incidental Music"
       name: "Ian Kellam"
       person_id: "47928"
+    - department: "writing"
+      role: "playwright"
+      name: "Roger Milner"
+      person_id: "95427"
+    - department: "writing"
+      role: "Writer"
+      name: "Roger Milner"
+      person_id: "95427"
     - department: "direction"
       role: "director"
       name: "Philip Grout"
@@ -389,10 +397,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roger Milner |
-| playwright | Roger Milner |
+No other credits credits recorded.
 
 ## Box Office
 

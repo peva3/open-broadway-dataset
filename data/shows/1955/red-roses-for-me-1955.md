@@ -273,6 +273,14 @@ people:
       role: "Incidental Music"
       name: "Edwin Finckel"
       person_id: "28473"
+    - department: "writing"
+      role: "playwright"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -546,10 +554,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sean O'Casey |
-| playwright | Sean O'Casey |
+No other credits credits recorded.
 
 ## Box Office
 

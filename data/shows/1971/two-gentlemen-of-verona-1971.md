@@ -477,6 +477,18 @@ people:
       role: "Musical Supervisor"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "bookwriter (adaptation)"
+      name: "Mel Shapiro"
+      person_id: "78024"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Dennis Nahat"
@@ -1144,10 +1156,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1391,7 +1403,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play | William Shakespeare |
-| Book Adaptation | John Guare |
 | Book Adaptor | Mel Shapiro |
 | Chorus Captain | Kenneth Lowry |
 | Conga | David Earl Johnson, Norman Pride |
@@ -1402,10 +1413,8 @@ No guest appearances recorded.
 | Music Publisher | Chappell &amp; Co. Inc. |
 | Orchestra Manager | Herbert Harris |
 | assistant to theoni v. aldredge | Nancy Adzima |
-| bookwriter (adaptation) | Mel Shapiro |
 | dance captain | Edward Henkel |
 | orchestra manager | Herb Harris |
-| source material (based on play) | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

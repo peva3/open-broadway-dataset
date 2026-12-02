@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth Perkins"
+      person_id: "63417"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Perkins"
+      person_id: "63417"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -561,10 +569,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenneth Perkins |
-| playwright | Kenneth Perkins |
+No other credits credits recorded.
 
 ## Box Office
 

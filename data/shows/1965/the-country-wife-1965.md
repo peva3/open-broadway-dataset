@@ -523,6 +523,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "William Wycherley"
+      person_id: "111733"
+    - department: "writing"
+      role: "Writer"
+      name: "William Wycherley"
+      person_id: "111733"
     - department: "direction"
       role: "choreographer"
       name: "David Sullivan"
@@ -842,9 +850,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Howard Collins, Jeffrey Levine, Martha Gerhart, Richard Fitz |
-| Writer | William Wycherley |
 | musician | Jeffrey Levine |
-| playwright | William Wycherley |
 
 ## Box Office
 

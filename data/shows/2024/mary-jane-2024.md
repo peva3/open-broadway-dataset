@@ -94,6 +94,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Amy Herzog"
+      person_id: "pbp-amyherzog"
     - department: "direction"
       role: "Director"
       name: "Anne Kauffman"
@@ -505,10 +509,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -631,7 +635,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
-| Playwright | Amy Herzog |
 | Production Photography | Matthew Murphy |
 | Set Design | Lee Jellinek |
 | Vocal Coach | Kate Wilson |

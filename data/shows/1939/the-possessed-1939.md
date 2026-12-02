@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Shdanoff"
+      person_id: "39394"
+    - department: "writing"
+      role: "Writer"
+      name: "George Shdanoff"
+      person_id: "39394"
+    - department: "writing"
+      role: "Source Material"
+      name: "Fyodor Mikhaylovitch Dostoyevsky"
+      person_id: "37249"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Chekhov"
@@ -427,10 +439,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material | Fyodor Mikhaylovitch Dostoyevsky |
 | Translation | Elizabeth Reynolds Hapgood |
-| Writer | George Shdanoff |
-| playwright | George Shdanoff |
 
 ## Box Office
 

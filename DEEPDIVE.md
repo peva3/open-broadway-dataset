@@ -210,6 +210,25 @@ productions are not blocked by OCR, they are blocked by what Variety chose to
 print that week and by the collection ending in 1961. A column-aware parser
 would find nothing, so none was written.
 
+### 2026-12-02 — Two buckets were stored but never rendered
+
+The corpus stores every credit row the seed and Playbill report, but the renderer
+decides which ones reach the front matter. Two of its filters hid real data
+rather than protecting it. `_producers` walked the `production` department and
+kept a row only when the role contained "producer", so general managers, company
+managers, press representatives, casting directors and advertising staff were
+parsed, stored and then dropped — 34,870 rows. `_creative` walked only music,
+direction and design, so playwrights, bookwriters, librettists and adapters were
+dropped too, even though "playwright" (4,470) and "bookwriter" (1,004) are among
+the most common seed roles.
+
+House and business staff now classify as `crew`, which the renderer writes in
+full, and a `writing` department sits between music and direction, with Playbill's
+`Book`/`Libretto`/`Adaptation` labels canonicalised into it. That exposed 34,870
+staff rows and 13,335 writing rows. The lesson is that a bucket count only moves
+when a show has *no* rows in the bucket, so the real test is the credit-line
+count (341,780 → 389,985), not the number of shows with an empty list.
+
 ### 2026-12-02 — Twenty-seven Varieties were never dark, just not at the download path
 
 The first grosses run stored 703 of 730 issues and reported 27 as missing. They

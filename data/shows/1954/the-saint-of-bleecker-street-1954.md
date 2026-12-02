@@ -507,6 +507,10 @@ people:
       role: "Conductor"
       name: "Samuel Krachmalnick"
       person_id: "98367"
+    - department: "writing"
+      role: "Libretto"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "direction"
       role: "assistant director"
       name: "Bill Butler"
@@ -669,10 +673,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -850,7 +854,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Gian Carlo Menotti |
 | Lyrics | Gian Carlo Menotti |
 | Music | Gian Carlo Menotti |
 | Musical Contractor | Bernard Eichenbaum |

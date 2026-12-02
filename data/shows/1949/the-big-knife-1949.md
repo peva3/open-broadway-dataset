@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "Lee Strasberg"
@@ -421,10 +429,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Clifford Odets |
 | Production Supervisor | Forrest C Haring |
 | assistant to mr. wiman | Lina Abarbanell |
-| playwright | Clifford Odets |
 | production supervisor | Forrest C Haring |
 
 ## Box Office

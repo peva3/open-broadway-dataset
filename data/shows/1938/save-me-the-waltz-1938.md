@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Katharine Dayton"
+      person_id: "62158"
+    - department: "writing"
+      role: "Writer"
+      name: "Katharine Dayton"
+      person_id: "62158"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -378,8 +386,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Sam H Harris |
-| Writer | Katharine Dayton |
-| playwright | Katharine Dayton |
 
 ## Box Office
 

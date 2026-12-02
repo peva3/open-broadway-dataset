@@ -159,6 +159,10 @@ people:
       role: "Original Music & Music Supervisor"
       name: "Steve Bargonetti"
       person_id: "101475"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "Director"
       name: "Debbie Allen"
@@ -777,7 +781,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Dawn-Elin Fraser |
 | General Management | 101 Productions, Ltd. |
-| Playwright | August Wilson |
 | Production Management | Hudson Theatrical Associates |
 | Production Photography | Julieta Cervantes |
 

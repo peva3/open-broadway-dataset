@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ethel Taylor"
+      person_id: "32209"
+    - department: "writing"
+      role: "Writer"
+      name: "George Ford"
+      person_id: "38735"
+    - department: "writing"
+      role: "Writer"
+      name: "Ethel Taylor"
+      person_id: "32209"
     - department: "direction"
       role: "director (staging)"
       name: "Ethel Taylor"
@@ -358,10 +370,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ethel Taylor, George Ford |
-| playwright | Ethel Taylor |
+No other credits credits recorded.
 
 ## Box Office
 

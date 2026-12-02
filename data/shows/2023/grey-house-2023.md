@@ -147,6 +147,10 @@ people:
       role: "A Capella Arranger"
       name: "Or Matias"
       person_id: "86095"
+    - department: "writing"
+      role: "Playwright"
+      name: "Levi Holloway"
+      person_id: "pbp-leviholloway"
     - department: "direction"
       role: "Director"
       name: "Joe Mantello"
@@ -601,10 +605,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -736,7 +740,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Foresight Theatrical |
 | Movement Consultant | Ellenore Scott |
-| Playwright | Levi Holloway |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
 | Social Media | SpotCo |

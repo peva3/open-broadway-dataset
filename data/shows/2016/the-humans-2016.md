@@ -120,6 +120,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Stephen Karam"
+      person_id: "101307"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -982,10 +986,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1136,7 +1140,6 @@ No music credits recorded.
 | --- | --- |
 | Costume Associate | Michelle Ridley |
 | General Management | Joey+Parnes+Productions |
-| Playwright | Stephen Karam |
 | Production Photographer | Brigitte Lacombe |
 
 ## Box Office

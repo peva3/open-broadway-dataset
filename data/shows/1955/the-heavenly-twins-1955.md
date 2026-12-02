@@ -103,6 +103,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Husson"
+      person_id: "2114"
     - department: "direction"
       role: "director"
       name: "Cyril Ritchard"
@@ -322,7 +326,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted from the French comedy "Les Pavés du Ciel" by | Albert Husson |
 | assistant to mr. elder | Pat Campbell |
-| playwright | Albert Husson |
 
 ## Box Office
 

@@ -357,6 +357,10 @@ people:
       role: "Music Orchestrations"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nagle Jackson"
+      person_id: "83324"
     - department: "direction"
       role: "director"
       name: "Nagle Jackson"
@@ -704,7 +708,6 @@ No orchestra credits recorded.
 | Music | Clark Gesner |
 | Musical Numbers and Dances Staged | Buddy Schwab |
 | Produced in Association with | Marc Howard |
-| bookwriter | Nagle Jackson |
 | dialect coach | Joan White |
 | theatre owner / operator | The Messrs Nederlander |
 

@@ -178,6 +178,14 @@ people:
       role: "Original Music Director & Arranger"
       name: "Len Rhodes"
       person_id: "65930"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Randy Johnson"
+      person_id: "91374"
+    - department: "writing"
+      role: "Writer"
+      name: "Randy Johnson"
+      person_id: "91374"
     - department: "direction"
       role: "choreographer"
       name: "Patricia Wilcox"
@@ -717,10 +725,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -917,8 +925,6 @@ No guest appearances recorded.
 | Production Management | Hudson Theatrical Associates |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Deborah Hecht |
-| Writer | Randy Johnson |
-| bookwriter | Randy Johnson |
 | creative consultant | Jack Viertel |
 | dance captain | Taprena Michelle Augustine |
 | digital outreach/website/video | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

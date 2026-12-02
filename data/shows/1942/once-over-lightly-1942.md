@@ -164,6 +164,18 @@ people:
       role: "composer"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "writing"
+      role: "sketches"
+      name: "Ira Wallach"
+      person_id: "48376"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Louis Garden"
+      person_id: "69086"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Laszlo Halasz"
+      person_id: "64841"
     - department: "direction"
       role: "choreographer"
       name: "George Mead"
@@ -360,11 +372,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "The Barber of Seville" | Pierre Augustin Beaumarchais |
 | Book | Louis Garden, Robert Pierpont Forshaw |
-| Book Adaptation | Laszlo Halasz |
 | Lyrics | Ira Wallach, Marshall Barer, William Engvick |
 | Music | Alec Wilder, Dean Fuller, Gioacchino Rossini, Ralph Strain, Samuel Mathovsky |
-| bookwriter | Louis Garden |
-| sketches | Ira Wallach |
 
 ## Box Office
 

@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Shelagh Delaney"
+      person_id: "99667"
+    - department: "writing"
+      role: "Writer"
+      name: "Shelagh Delaney"
+      person_id: "99667"
     - department: "direction"
       role: "director"
       name: "Tony Tanner"
@@ -294,10 +302,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -412,9 +420,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Supervisor | Marshall S Spiller |
-| Writer | Shelagh Delaney |
 | lighting supervisor | Marshall S Spiller |
-| playwright | Shelagh Delaney |
 
 ## Box Office
 

@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Jourdan Rapp"
+      person_id: "110969"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonardo Bercovici"
+      person_id: "66475"
+    - department: "writing"
+      role: "Writer"
+      name: "William Jourdan Rapp"
+      person_id: "110969"
     - department: "direction"
       role: "director (staging)"
       name: "William H. Harris Jr."
@@ -245,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leonardo Bercovici, William Jourdan Rapp |
-| playwright | William Jourdan Rapp |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -188,6 +188,18 @@ people:
       role: "Orchestration"
       name: "Paul Hill"
       person_id: "pbp-paulhill"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Osterman"
+      person_id: "50548"
+    - department: "writing"
+      role: "Writer, \"Life Begins at Four\""
+      name: "Jack Osterman"
+      person_id: "50548"
+    - department: "writing"
+      role: "Sketches"
+      name: "Edward J Lambert"
+      person_id: "28002"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -397,9 +409,6 @@ No orchestra credits recorded.
 | Lyrics for "Is This The End?" | Grace Lambert |
 | Music | Edward J Lambert, Gerald Dolin |
 | Music for "Is This The End?" | Grace Lambert |
-| Sketches | Edward J Lambert |
-| Writer, "Life Begins at Four" | Jack Osterman |
-| bookwriter | Jack Osterman |
 
 ## Box Office
 

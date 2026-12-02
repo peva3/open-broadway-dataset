@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lester Lonergan"
+      person_id: "66844"
+    - department: "writing"
+      role: "Writer"
+      name: "Len D Hollister"
+      person_id: "65921"
+    - department: "writing"
+      role: "Writer"
+      name: "Lester Lonergan"
+      person_id: "66844"
     - department: "direction"
       role: "director"
       name: "J Bernard Steele"
@@ -278,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Len D Hollister, Lester Lonergan |
-| playwright | Lester Lonergan |
+No other credits credits recorded.
 
 ## Box Office
 

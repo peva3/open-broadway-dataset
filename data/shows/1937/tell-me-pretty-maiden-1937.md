@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Day Wendell"
+      person_id: "24998"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Day Wendell"
+      person_id: "24998"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -420,10 +428,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Day Wendell |
-| playwright | Dorothy Day Wendell |
+No other credits credits recorded.
 
 ## Box Office
 

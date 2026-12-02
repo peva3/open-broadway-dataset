@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Friel"
+      person_id: "12854"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director"
       name: "Howard Davies"
@@ -519,9 +527,7 @@ No orchestra credits recorded.
 | Production Supervisor | Fred Gallo Jr., John Wolf |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Harris Production Services |
-| Writer | Brian Friel |
 | dialect coach | Brendan Gunn |
-| playwright | Brian Friel |
 | production supervisor | John Wolf |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

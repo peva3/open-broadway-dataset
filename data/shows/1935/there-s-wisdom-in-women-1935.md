@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph O Kesselring"
+      person_id: "59893"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph O Kesselring"
+      person_id: "59893"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph O Kesselring |
-| playwright | Joseph O Kesselring |
+No other credits credits recorded.
 
 ## Box Office
 

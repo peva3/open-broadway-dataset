@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Bolitho"
+      person_id: "110273"
+    - department: "writing"
+      role: "Writer"
+      name: "William Bolitho"
+      person_id: "110273"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -440,8 +448,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Bolitho |
-| playwright | William Bolitho |
 | theatre owner / operator | L Lawrence Weber |
 
 ## Box Office

@@ -63,6 +63,14 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Kilty"
+      person_id: "54815"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Kilty"
+      person_id: "54815"
     - department: "direction"
       role: "director"
       name: "Jerome Kilty"
@@ -279,8 +287,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted From the Letters of | George Bernard Shaw, Mrs. Patrick Campbell |
-| Writer | Jerome Kilty |
-| playwright | Jerome Kilty |
 
 ## Box Office
 

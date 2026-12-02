@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Phil Kanter"
+      person_id: "89585"
+    - department: "writing"
+      role: "Writer"
+      name: "Phil Kanter"
+      person_id: "89585"
     - department: "direction"
       role: "director (staging)"
       name: "Addison Pitt"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Phil Kanter |
-| playwright | Phil Kanter |
+No other credits credits recorded.
 
 ## Box Office
 

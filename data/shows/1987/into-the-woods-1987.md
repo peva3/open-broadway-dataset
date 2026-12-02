@@ -479,6 +479,10 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -1792,10 +1796,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2041,7 +2045,6 @@ No guest appearances recorded.
 | Production Supervisor | Pete Feller |
 | Synthesizers | Jeffrey Saver |
 | Vocal Coach | Kristin Linklater |
-| bookwriter | James Lapine |
 | music preparation supervisor | Mathilde Pincus |
 | production photographer | Martha Swope |
 | production supervisor | Peter Feller Sr. |

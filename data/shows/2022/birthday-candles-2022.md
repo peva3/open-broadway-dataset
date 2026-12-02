@@ -141,6 +141,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noah Haidle"
+      person_id: "85056"
+    - department: "writing"
+      role: "Playwright"
+      name: "Noah Haidle"
+      person_id: "85056"
     - department: "direction"
       role: "director"
       name: "Vivienne Benesch"
@@ -606,12 +614,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Original Music | Kate Hopgood |
-| Playwright | Noah Haidle |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Kate Wilson |
 | original music | Kate Hopgood |
-| playwright | Noah Haidle |
 | set design | Christine Jones |
 
 ## Box Office

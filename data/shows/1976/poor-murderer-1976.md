@@ -212,6 +212,14 @@ people:
       role: "Musical Director"
       name: "Stanley Wietrzychowski"
       person_id: "100979"
+    - department: "writing"
+      role: "playwright"
+      name: "Pavel Kohout"
+      person_id: "88333"
+    - department: "writing"
+      role: "Writer"
+      name: "Pavel Kohout"
+      person_id: "88333"
     - department: "direction"
       role: "director"
       name: "Herbert Berghof"
@@ -543,9 +551,7 @@ No orchestra credits recorded.
 | Produced in Association with | Don Mark Enterprises |
 | Production Associate | Dona D Vaughn |
 | Translated from Kohout's Czech play and the German version of G. and A. Baumrucker | Herbert Berghof, Laurence Luckinbill |
-| Writer | Pavel Kohout |
 | musician | Stanley Wietrzychowski |
-| playwright | Pavel Kohout |
 | production associate | Dona D Vaughn |
 | production photographer | Frederick Ohringer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Percy G Mandley"
+      person_id: "88852"
+    - department: "writing"
+      role: "Writer"
+      name: "Percy G Mandley"
+      person_id: "88852"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Gregory"
@@ -345,10 +353,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Percy G Mandley |
-| playwright | Percy G Mandley |
+No other credits credits recorded.
 
 ## Box Office
 

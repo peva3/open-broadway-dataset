@@ -288,6 +288,10 @@ people:
       role: "Orchestrator"
       name: "Buryl Red"
       person_id: "13588"
+    - department: "writing"
+      role: "bookwriter"
+      name: "[uncredited]"
+      person_id: "112663"
     - department: "direction"
       role: "director/choreographer"
       name: "Albert Marre"
@@ -589,7 +593,6 @@ No orchestra credits recorded.
 | Music | Mitch Leigh |
 | Musical Coordinator | Earl Shendell |
 | assistant to mitch leigh | Sy Mann |
-| bookwriter | [uncredited] |
 | musical coordinator | Earl Shendell |
 | theatre owner / operator | The Messrs Nederlander |
 

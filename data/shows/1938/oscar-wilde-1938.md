@@ -168,6 +168,18 @@ people:
       role: "Conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Leslie Stokes"
+      person_id: "66775"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Stokes"
+      person_id: "66775"
+    - department: "writing"
+      role: "Writer"
+      name: "Sewell Stokes"
+      person_id: "pbp-sewellstokes"
     - department: "direction"
       role: "director"
       name: "Norman Marshall"
@@ -394,9 +406,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Alexander Haas |
-| Writer | Leslie Stokes, Sewell Stokes |
 | assistant to raymond sovey | Jean Tait |
-| playwright | Leslie Stokes |
 | theatre owner / operator | Sam H Grisman |
 
 ## Box Office

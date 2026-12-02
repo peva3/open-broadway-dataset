@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frances Lynch"
+      person_id: "34729"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kallesser"
+      person_id: "78829"
+    - department: "writing"
+      role: "Writer"
+      name: "Frances Lynch"
+      person_id: "34729"
     - department: "direction"
       role: "director"
       name: "Frank G Bond"
@@ -230,10 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frances Lynch, Michael Kallesser |
-| playwright | Frances Lynch |
+No other credits credits recorded.
 
 ## Box Office
 

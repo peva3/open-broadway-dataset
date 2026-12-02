@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
+    - department: "writing"
+      role: "Writer"
+      name: "Emlyn Williams"
+      person_id: "30817"
     - department: "direction"
       role: "director"
       name: "Allan Davis"
@@ -342,8 +350,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Clifford Hayman |
-| Writer | Emlyn Williams |
-| playwright | Emlyn Williams |
 
 ## Box Office
 

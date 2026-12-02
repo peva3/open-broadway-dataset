@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Freedman"
+      person_id: "21742"
+    - department: "writing"
+      role: "Writer"
+      name: "David Freedman"
+      person_id: "21742"
     - department: "direction"
       role: "technical director"
       name: "George Holtrey"
@@ -344,8 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Technical Staff | George Holtrey |
-| Writer | David Freedman |
-| playwright | David Freedman |
 
 ## Box Office
 

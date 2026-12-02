@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marjorie Bartholomew Paradis"
+      person_id: "74317"
+    - department: "writing"
+      role: "Writer"
+      name: "Marjorie Bartholomew Paradis"
+      person_id: "74317"
     - department: "direction"
       role: "director"
       name: "Milton Smith"
@@ -303,8 +311,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Marjorie Bartholomew Paradis |
-| playwright | Marjorie Bartholomew Paradis |
 
 ## Box Office
 

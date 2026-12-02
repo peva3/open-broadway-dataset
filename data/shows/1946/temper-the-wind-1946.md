@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard Mins"
+      person_id: "66419"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Mabley"
+      person_id: "28102"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard Mins"
+      person_id: "66419"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -310,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Mabley, Leonard Mins |
-| playwright | Leonard Mins |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Walden"
+      person_id: "111666"
+    - department: "writing"
+      role: "Writer"
+      name: "William Walden"
+      person_id: "111666"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -347,10 +355,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Walden |
-| playwright | William Walden |
+No other credits credits recorded.
 
 ## Box Office
 

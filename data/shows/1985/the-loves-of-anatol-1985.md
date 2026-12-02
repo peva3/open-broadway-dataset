@@ -218,6 +218,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Schnitzler"
+      person_id: "7288"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Schnitzler"
+      person_id: "7288"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Ellis Rabb"
+      person_id: "30110"
     - department: "direction"
       role: "circle in the square director of marketing"
       name: "Ann E Conable"
@@ -542,10 +554,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Ellis Rabb |
 | Book Adaptor | Nicholas Martin |
-| Writer | Arthur Schnitzler |
-| playwright | Arthur Schnitzler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

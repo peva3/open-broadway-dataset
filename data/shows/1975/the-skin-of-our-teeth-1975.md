@@ -360,6 +360,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
+    - department: "writing"
+      role: "Writer"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -690,8 +698,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Manager | James Mennen |
 | Produced in Association with | The Kennedy Center Xerox American Bicentennial Theatre |
-| Writer | Thornton Wilder |
-| playwright | Thornton Wilder |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

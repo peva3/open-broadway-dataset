@@ -180,6 +180,10 @@ people:
       role: "Musical Supervisor"
       name: "Milton Setzer"
       person_id: "80137"
+    - department: "writing"
+      role: "source material (based on magic)"
+      name: "Harry Blackstone"
+      person_id: "43766"
     - department: "direction"
       role: "assistant to the director"
       name: "Betty Brawley"
@@ -489,7 +493,6 @@ No orchestra credits recorded.
 | magic (direction) | Charles Reynolds |
 | production photographer | Ken Howard |
 | production supervisor | Jackie Schrock |
-| source material (based on magic) | Harry Blackstone |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

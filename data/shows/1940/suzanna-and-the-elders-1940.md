@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - department: "writing"
+      role: "Writer"
+      name: "Armina Marshall"
+      person_id: "6666"
     - department: "direction"
       role: "director"
       name: "Worthington Miner"
@@ -390,9 +398,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Armina Marshall, Lawrence Langner |
+No other credits credits recorded.
 
 ## Box Office
 

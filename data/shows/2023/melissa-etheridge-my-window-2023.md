@@ -54,6 +54,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Co-Playwright"
+      name: "Melissa Etheridge"
+      person_id: "pbp-melissaetheridge"
+    - department: "writing"
+      role: "Co-Playwright"
+      name: "Linda Wallem Etheridge"
+      person_id: "pbp-lindawallemetheridge"
     - department: "direction"
       role: "Director"
       name: "Amy Tinkham"
@@ -416,7 +424,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Co-Playwright | Linda Wallem Etheridge, Melissa Etheridge |
 | Creative Consultant | Wayne Wilson |
 | General Management | Alchemy Production Group LLC |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |

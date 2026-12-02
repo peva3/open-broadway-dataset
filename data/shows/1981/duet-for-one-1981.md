@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Kempinski"
+      person_id: "105466"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Kempinski"
+      person_id: "105466"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -362,8 +370,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Produced by Ray Cooney, Ian Albery & J.F.H. Jay at | Bush Theatre |
-| Writer | Tom Kempinski |
-| playwright | Tom Kempinski |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

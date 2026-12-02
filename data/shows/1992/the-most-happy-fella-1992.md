@@ -458,6 +458,10 @@ people:
       role: "Conductor"
       name: "Tim Stella"
       person_id: "105001"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -987,10 +991,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1186,7 +1190,6 @@ No guest appearances recorded.
 | Music | Frank Loesser |
 | Pianist | Michael Rafter |
 | production associate | Sue Frost |
-| source material (based on film) | Sidney Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

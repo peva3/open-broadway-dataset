@@ -199,6 +199,14 @@ people:
       role: "composer"
       name: "Katina Paxinou"
       person_id: "62779"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "choreographer"
       name: "Agapi Evangelidou"
@@ -410,8 +418,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Katina Paxinou |
 | Translator | Photos Politis |
-| Writer | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

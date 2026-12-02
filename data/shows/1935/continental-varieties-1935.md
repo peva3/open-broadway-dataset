@@ -116,6 +116,10 @@ people:
       role: "lyricist"
       name: "Jean Tranchant"
       person_id: "53779"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Irving Caesar"
+      person_id: "48728"
   producers:
     - role: "producer"
       name: "Henry Carson"
@@ -274,7 +278,6 @@ No orchestra credits recorded.
 | Musical Arrangements | Georges Tabet |
 | Pianist for Helen Gray, Paal and Leif Rocky and George-Andre Martin | Walter Kayaloff |
 | Pianist for King Lan Chew | Louise Marleau |
-| bookwriter | Irving Caesar |
 
 ## Box Office
 

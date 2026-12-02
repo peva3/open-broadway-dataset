@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "J C Nugent"
+      person_id: "49307"
+    - department: "writing"
+      role: "Writer"
+      name: "J C Nugent"
+      person_id: "49307"
     - department: "direction"
       role: "director (staging)"
       name: "Julius Evans"
@@ -292,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J C Nugent |
-| playwright | J C Nugent |
+No other credits credits recorded.
 
 ## Box Office
 

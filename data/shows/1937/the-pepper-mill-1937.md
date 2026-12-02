@@ -94,6 +94,18 @@ people:
       role: "composer"
       name: "Herbert Murril"
       person_id: "46680"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ernst Toller"
+      person_id: "31669"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Edwin Denby"
+      person_id: "pbp-edwindenby"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "John Latouche"
+      person_id: "57953"
     - department: "direction"
       role: "director"
       name: "Therese Giehse"
@@ -275,9 +287,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Erica Mann, Erich Muhsam, Ernst Toller, Klaus Mann, W H Auden |
-| Book Adaptation | Edwin Denby, John Latouche |
 | Music | Aaron Copland, Herbert Murril, Magnus Henning, Peter Kreuder, Werner Kruse |
-| bookwriter | Ernst Toller |
 
 ## Box Office
 

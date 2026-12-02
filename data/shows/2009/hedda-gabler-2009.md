@@ -111,6 +111,18 @@ people:
       role: "composer (original music)"
       name: "PJ Harvey"
       person_id: "86524"
+    - department: "writing"
+      role: "adaptation"
+      name: "Christopher Shinn"
+      person_id: "18149"
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -588,11 +600,8 @@ No orchestra credits recorded.
 | Literal Translation | Anne Charlotte Hanes Harvey |
 | Original Music | PJ Harvey |
 | Photographer | Joan Marcus |
-| Playwright | Henrik Ibsen |
 | Roundabout Technical Supervisor | Steve Beers |
 | Vocal Coach | Deborah Hecht |
-| adaptation | Christopher Shinn |
-| playwright | Henrik Ibsen |
 | roundabout technical supervisor | Steve Beers |
 | translation (literal) | Anne Charlotte Hanes Harvey |
 | vocal coach | Deborah Hecht |

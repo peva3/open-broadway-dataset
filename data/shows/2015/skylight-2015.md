@@ -84,6 +84,14 @@ people:
       role: "Composer"
       name: "Paul Englishby"
       person_id: "87587"
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "Stephen Daldry"
@@ -559,10 +567,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -684,10 +692,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Playwright | David Hare |
 | Vocal Coach | Kate Wilson |
 | original music | Paul Englishby |
-| playwright | David Hare |
 
 ## Box Office
 

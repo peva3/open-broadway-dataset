@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allen C Miller"
+      person_id: "3746"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Warren Comstock"
+      person_id: "47559"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen C Miller"
+      person_id: "3746"
     - department: "direction"
       role: "director"
       name: "Josephine Victor"
@@ -297,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allen C Miller, Howard Warren Comstock |
-| playwright | Allen C Miller |
+No other credits credits recorded.
 
 ## Box Office
 

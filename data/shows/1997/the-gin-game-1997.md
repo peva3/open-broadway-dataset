@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "DL Coburn"
+      person_id: "20397"
+    - department: "writing"
+      role: "Playwright"
+      name: "DL Coburn"
+      person_id: "20397"
     - department: "direction"
       role: "director"
       name: "Charles Nelson Reilly"
@@ -472,10 +480,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -597,9 +605,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialogue Coach | Sandy Pace |
-| Playwright | DL Coburn |
 | Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
-| playwright | DL Coburn |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

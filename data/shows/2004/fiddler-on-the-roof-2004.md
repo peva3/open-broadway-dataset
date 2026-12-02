@@ -706,6 +706,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Sholom Aleichem"
+      person_id: "99985"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -2067,10 +2075,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2396,7 +2404,6 @@ No guest appearances recorded.
 | assistant to mr. macdevitt | Jennifer Schriever |
 | assistant to mr. pye | Joanie Schlafer |
 | assistant to ms. mortimer | Lynette Mauro |
-| bookwriter | Joseph Stein |
 | concert master | Martin Agee |
 | dance captain | Thomas Titone |
 | dialect coach | Kate Wilson |
@@ -2405,7 +2412,6 @@ No guest appearances recorded.
 | musical coordinator | Michael Keller |
 | production assistant | James Valletti |
 | production photographer | Carol Rosegg |
-| source material (based on stories) | Sholom Aleichem |
 | theatre owner / operator | James M Nederlander |
 
 ## Box Office

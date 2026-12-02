@@ -370,6 +370,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Marc Blitzstein"
+      person_id: "71981"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Blitzstein"
@@ -602,7 +606,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Marc Blitzstein |
-| bookwriter | Marc Blitzstein |
 
 ## Box Office
 

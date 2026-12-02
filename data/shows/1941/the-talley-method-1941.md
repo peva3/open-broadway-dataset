@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "director"
       name: "Elmer Rice"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | SN Behrman |
-| playwright | SN Behrman |
+No other credits credits recorded.
 
 ## Box Office
 

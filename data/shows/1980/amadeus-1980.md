@@ -481,6 +481,14 @@ people:
       role: "Musical Director"
       name: "Harrison Birtwistle"
       person_id: "43668"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Shaffer"
+      person_id: "89429"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Shaffer"
+      person_id: "89429"
     - department: "direction"
       role: "director"
       name: "Peter Hall"
@@ -1022,10 +1030,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1240,8 +1248,6 @@ No orchestra credits recorded.
 | Special Effects | Chic Silber |
 | Speech Consultant | Tim Monich |
 | World Premiere | National Theatre |
-| Writer | Peter Shaffer |
-| playwright | Peter Shaffer |
 | production coordinator | Brent Peek |
 | production photographer | Zoë Dominic |
 | speech consultant | Timothy Monich |

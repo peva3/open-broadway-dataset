@@ -154,6 +154,14 @@ people:
       role: "Incidental Music"
       name: "William Fisher"
       person_id: "110612"
+    - department: "writing"
+      role: "playwright"
+      name: "Lonnie Coleman"
+      person_id: "68486"
+    - department: "writing"
+      role: "Writer"
+      name: "Lonnie Coleman"
+      person_id: "68486"
     - department: "direction"
       role: "director"
       name: "Ronny Graham"
@@ -368,10 +376,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lonnie Coleman |
-| playwright | Lonnie Coleman |
+No other credits credits recorded.
 
 ## Box Office
 

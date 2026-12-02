@@ -67,6 +67,14 @@ people:
       role: "Composer"
       name: "Jerry Stevens"
       person_id: "55030"
+    - department: "writing"
+      role: "playwright"
+      name: "\"iii\" Leslie Stevens"
+      person_id: "66773"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Stevens"
+      person_id: "66771"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
@@ -267,8 +275,6 @@ No orchestra credits recorded.
 | Music Arrangements | Frank Beery |
 | Orchestra Supervisor | Jack Eaton |
 | Production Design | Charles Elson |
-| Writer | Leslie Stevens |
-| playwright | "iii" Leslie Stevens |
 | production assistant | Jane Romano |
 
 ## Box Office

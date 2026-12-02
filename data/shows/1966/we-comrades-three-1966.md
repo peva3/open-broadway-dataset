@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Baldridge"
+      person_id: "92488"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Baldridge"
+      person_id: "92488"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -372,8 +380,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From works by | Walt Whitman |
-| Writer | Richard Baldridge |
-| playwright | Richard Baldridge |
 
 ## Box Office
 

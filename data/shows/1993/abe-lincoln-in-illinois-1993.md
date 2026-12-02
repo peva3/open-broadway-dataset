@@ -597,6 +597,10 @@ people:
       role: "Incidental Music"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -942,10 +946,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1158,7 +1162,6 @@ No orchestra credits recorded.
 | Dances | Gemze de Lappe |
 | LCT Dramaturg | Anne Cattaneo |
 | Special Effects | Gregory Meeh |
-| Writer | Robert E Sherwood |
 | lct dramaturg | Anne Cattaneo |
 | music | George Fischoff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

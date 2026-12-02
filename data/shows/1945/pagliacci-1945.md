@@ -99,6 +99,10 @@ people:
       role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "writing"
+      role: "Libretto"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
@@ -262,7 +266,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Ruggiero Leoncavallo |
 | Music | Ruggiero Leoncavallo |
 
 ## Box Office

@@ -166,6 +166,14 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -588,10 +596,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -750,12 +758,10 @@ No orchestra credits recorded.
 | Dialect Coach | Deborah Hecht |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | W Somerset Maugham |
 | Set Design | Allen Moyer |
 | Technical Supervisor | Steve Beers |
 | assistant to mr. krass | Jonathan Solari |
 | dialect coach | Deborah Hecht |
-| playwright | W Somerset Maugham |
 | production assistant | Joshua Pilote |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |

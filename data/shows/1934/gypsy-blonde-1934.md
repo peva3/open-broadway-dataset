@@ -316,6 +316,10 @@ people:
       role: "Musical Director"
       name: "Fred Hoff"
       person_id: "36452"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Kenneth Johns"
+      person_id: "63366"
     - department: "direction"
       role: "director (staging)"
       name: "Dmitri Ostrov"
@@ -537,7 +541,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Rida Johnson Young |
 | Lyrics | Frank Gabrielson |
 | Music | Michael Balfe |
-| bookwriter | Kenneth Johns |
 
 ## Box Office
 

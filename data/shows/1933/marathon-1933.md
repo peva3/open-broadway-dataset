@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Boyce De Gaw"
+      person_id: "12532"
+    - department: "writing"
+      role: "Writer"
+      name: "Isabel Dawn"
+      person_id: "48887"
+    - department: "writing"
+      role: "Writer"
+      name: "Boyce De Gaw"
+      person_id: "12532"
     - department: "direction"
       role: "director (staging)"
       name: "Clyde North"
@@ -409,10 +421,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Boyce De Gaw, Isabel Dawn |
-| playwright | Boyce De Gaw |
+No other credits credits recorded.
 
 ## Box Office
 

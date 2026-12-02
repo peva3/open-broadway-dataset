@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Murray Schisgal"
+      person_id: "83061"
+    - department: "writing"
+      role: "Writer"
+      name: "Murray Schisgal"
+      person_id: "83061"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -342,11 +350,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Associate | EJ Oshins |
-| Writer | Murray Schisgal |
 | assistant to mr. freedman | Bolen High |
 | assistant to mr. schmidt | John Beatty |
 | associate to mr. aronstein | Lawrence Metzler |
-| playwright | Murray Schisgal |
 | production assistant | Vincent Sorrentino |
 | production assistant for mr. schmidt | Maxine Klein |
 | production associate | EJ Oshins |

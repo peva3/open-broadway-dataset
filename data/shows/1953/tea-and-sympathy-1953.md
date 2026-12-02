@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Anderson"
+      person_id: "93693"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Anderson"
+      person_id: "93693"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -310,10 +318,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -436,8 +444,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Mary K Frank |
-| Writer | Robert Anderson |
-| playwright | Robert Anderson |
 | production assistant | Malcolm Wells |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |

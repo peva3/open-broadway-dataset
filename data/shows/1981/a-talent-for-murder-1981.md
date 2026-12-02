@@ -111,6 +111,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Panama"
+      person_id: "85468"
     - department: "direction"
       role: "director"
       name: "Paul Aaron"
@@ -316,7 +320,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Norman Panama |
 | production photographer | Peter Cunningham |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

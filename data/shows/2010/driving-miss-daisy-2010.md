@@ -109,6 +109,14 @@ people:
       role: "Associate Composer"
       name: "Matthew Henning"
       person_id: "76705"
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "writing"
+      role: "Playwright"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "director"
       name: "David Esbjornson"
@@ -671,11 +679,9 @@ No orchestra credits recorded.
 | First Produced off-Broadway in 1987 | Playwrights Horizons |
 | Music | Mark Bennett |
 | Photographer | Carol Rosegg |
-| Playwright | Alfred Uhry |
 | Produced in Association with | Michael Filerman |
 | Technical Supervisor | Larry Morley |
 | dialect coach | Kate Wilson |
-| playwright | Alfred Uhry |
 | production photographer | Carol Rosegg |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

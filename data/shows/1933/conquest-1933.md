@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -357,10 +365,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Hopkins |
-| playwright | Arthur Hopkins |
+No other credits credits recorded.
 
 ## Box Office
 

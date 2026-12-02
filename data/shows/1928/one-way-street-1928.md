@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Beulah Poynter"
+      person_id: "10905"
+    - department: "writing"
+      role: "Writer"
+      name: "Beulah Poynter"
+      person_id: "10905"
     - department: "direction"
       role: "director (staging)"
       name: "Hamilton MacFadden"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Beulah Poynter |
-| playwright | Beulah Poynter |
+No other credits credits recorded.
 
 ## Box Office
 

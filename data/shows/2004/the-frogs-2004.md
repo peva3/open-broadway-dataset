@@ -474,6 +474,14 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Burt Shevelove"
+      person_id: "13562"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -1234,7 +1242,6 @@ No guest appearances recorded.
 | assistant to kenneth posner | Paul Hackenmueller |
 | assistant to william ivey long | Donald Sanders |
 | automated lighting programmer | Timothy F Rogers |
-| bookwriter | Burt Shevelove |
 | concertmistress | Marilyn Reynolds |
 | dance captain | Joanne Manning |
 | dialect coach | Stephen Gabis |
@@ -1242,7 +1249,6 @@ No guest appearances recorded.
 | plaza frogs soundscape | Aural Fixation |
 | production assistant | Rachel Wolff |
 | production photographer | Paul Kolnik |
-| source material (based on play) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | special effects associate | Patrick M Boyd |
 
 ## Box Office

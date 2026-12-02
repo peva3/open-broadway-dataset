@@ -395,6 +395,14 @@ people:
       role: "composer"
       name: "Morton Subotnick"
       person_id: "81951"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director"
       name: "Jules Irving"
@@ -642,8 +650,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Morton Subotnick |
 | Music | Morton Subotnick |
-| Writer | Bertolt Brecht |
-| playwright | Bertolt Brecht |
 
 ## Box Office
 

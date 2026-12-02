@@ -555,6 +555,10 @@ people:
       role: "Assistant Conductor"
       name: "John Bell"
       person_id: "pbp-johnbell"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -1603,10 +1607,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1855,7 +1859,6 @@ No guest appearances recorded.
 | Puppet Design | Matt Acheson |
 | book and lyrics | Adolph Green |
 | music | Leonard Bernstein |
-| source material (based on idea) | Jerome Robbins |
 
 ## Box Office
 

@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblock"
+      person_id: "28045"
+    - department: "writing"
+      role: "Writer"
+      name: "George Rosener"
+      person_id: "39329"
     - department: "direction"
       role: "Director"
       name: "Myron C Fagan"
@@ -281,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Knoblock, George Rosener |
-| playwright | George Rosener |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -449,6 +449,10 @@ people:
       role: "Incidental Music"
       name: "Arthur Rubinstein"
       person_id: "pbp-arthurrubinstein"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sidney Michaels"
+      person_id: "100134"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -816,10 +820,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1005,7 +1009,6 @@ No orchestra credits recorded.
 | Produced in association with | Robert Victor, Stone Widney |
 | assistant to mr. ter-artunian | Joel Cook |
 | assistant to willa kim | David Toser |
-| bookwriter | Sidney Michaels |
 | music preparation | Mathilde Pincus |
 | theatre owner / operator | The Nederlander Organization |
 

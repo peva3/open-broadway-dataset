@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "writing"
+      role: "Writer"
+      name: "Lewis Galantiere"
+      person_id: "pbp-lewisgalantiere"
+    - department: "writing"
+      role: "Writer"
+      name: "John Houseman"
+      person_id: "57753"
     - department: "direction"
       role: "director (staging)"
       name: "Maurice Colbourne"
@@ -284,10 +296,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Houseman, Lewis Galantiere |
-| playwright | John Houseman |
+No other credits credits recorded.
 
 ## Box Office
 

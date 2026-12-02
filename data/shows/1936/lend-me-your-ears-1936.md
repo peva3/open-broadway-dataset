@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Wood"
+      person_id: "89875"
+    - department: "writing"
+      role: "Writer"
+      name: "Stewart Beach"
+      person_id: "pbp-stewartbeach"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Wood"
+      person_id: "89875"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -335,10 +347,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Philip Wood, Stewart Beach |
-| playwright | Philip Wood |
+No other credits credits recorded.
 
 ## Box Office
 

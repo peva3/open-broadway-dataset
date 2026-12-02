@@ -67,6 +67,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
+    - department: "writing"
+      role: "Playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra Waxman Pilla"
@@ -421,10 +429,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -571,9 +579,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Obadiah Eaves |
 | Photographer | Joan Marcus |
-| Playwright | Donald Margulies |
 | Video Design | Rocco DiSanti |
-| playwright | Donald Margulies |
 | production photographer | Joan Marcus |
 
 ## Box Office

@@ -161,6 +161,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JJ Coyle"
+      person_id: "49928"
+    - department: "writing"
+      role: "Writer"
+      name: "JJ Coyle"
+      person_id: "49928"
     - department: "direction"
       role: "Director"
       name: "Philip Rose"
@@ -406,10 +414,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | JJ Coyle |
-| playwright | JJ Coyle |
+No other credits credits recorded.
 
 ## Box Office
 

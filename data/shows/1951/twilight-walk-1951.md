@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A B Sheffrin"
+      person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A B Sheffrin"
+      person_id: "122"
     - department: "direction"
       role: "director"
       name: "Paul Stewart"
@@ -459,9 +467,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Morrison | Richard Burns |
-| Writer | A B Sheffrin |
 | assistant to mr. morrison | Richard Burns |
-| playwright | A B Sheffrin |
 
 ## Box Office
 

@@ -796,6 +796,22 @@ people:
       role: "Choral Director"
       name: "William Ellfeldt"
       person_id: "110564"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Lederer"
+      person_id: "16635"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Edward Knoblock"
+      person_id: "28045"
+    - department: "writing"
+      role: "Musical Adaptation"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "writing"
+      role: "Musical Adaptation"
+      name: "George Forrest"
+      person_id: "38737"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -1142,10 +1158,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1402,13 +1418,10 @@ No orchestra credits recorded.
 | From the play | Edward Knoblock |
 | Lyrics | George Forrest, Robert Wright |
 | Music | Aleksandr Borodin |
-| Musical Adaptation | George Forrest, Robert Wright |
 | Orchestra Manager | Morris Stonzek |
 | Scenic Artist | Phil Raiguel |
 | assistant to mr. ayers | Frank Thompson |
-| bookwriter | Charles Lederer |
 | orchestra manager | Morris Stonzek |
-| source material (based on play) | Edward Knoblock |
 
 ## Box Office
 

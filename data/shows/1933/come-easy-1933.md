@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Felicia Metcalfe"
+      person_id: "33583"
+    - department: "writing"
+      role: "Writer"
+      name: "Felicia Metcalfe"
+      person_id: "33583"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Roberts"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Felicia Metcalfe |
-| playwright | Felicia Metcalfe |
+No other credits credits recorded.
 
 ## Box Office
 

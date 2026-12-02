@@ -102,6 +102,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "Michael Engler"
@@ -396,10 +404,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -522,8 +530,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Gerry Goodstein |
-| Writer | Richard Greenberg |
-| playwright | Richard Greenberg |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

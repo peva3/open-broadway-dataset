@@ -69,6 +69,14 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "Shimon Wincelberg"
+      person_id: "99864"
+    - department: "writing"
+      role: "Writer"
+      name: "Shimon Wincelberg"
+      person_id: "99864"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Schneider"
@@ -316,10 +324,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Shimon Wincelberg |
-| playwright | Shimon Wincelberg |
+No other credits credits recorded.
 
 ## Box Office
 

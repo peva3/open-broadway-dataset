@@ -192,6 +192,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "Director"
       name: "Sam Gold"
@@ -592,10 +596,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -743,7 +747,6 @@ No music credits recorded.
 | Movement | Sam Pinkleton |
 | Music Coordinator | Jill Dell'Abate |
 | Original Music | Gaelynn Lea |
-| Playwright | William Shakespeare |
 | Production Management | Aurora Productions |
 | Production Photographer | Charlie Gray, Joan Marcus |
 | Special Effects Design | Jeremy Chernick |

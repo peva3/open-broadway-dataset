@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonora Thuna"
+      person_id: "66537"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonora Thuna"
+      person_id: "66537"
     - department: "direction"
       role: "director"
       name: "Martin Fried"
@@ -384,8 +392,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Susan Slade |
-| Writer | Leonora Thuna |
-| playwright | Leonora Thuna |
 
 ## Box Office
 

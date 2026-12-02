@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -410,9 +418,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Elizabeth Smith |
 | Fight Direction | David S Leong |
-| Writer | Harold Pinter |
 | dialect coach | Elizabeth Smith |
-| playwright | Harold Pinter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

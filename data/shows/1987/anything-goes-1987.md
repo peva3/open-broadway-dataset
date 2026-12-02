@@ -634,6 +634,18 @@ people:
       role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "writing"
+      role: "bookwriter (revised book)"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "bookwriter (revised book (1987))"
+      name: "John Weidman"
+      person_id: "58806"
+    - department: "writing"
+      role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "lct director of development"
       name: "Barbara M Groves"
@@ -1734,10 +1746,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1969,9 +1981,6 @@ No orchestra credits recorded.
 | New Book | John Weidman, Timothy Crouse |
 | Original Book | Guy Bolton, Howard Lindsay, P G Wodehouse, Russel Crouse |
 | book revisions | John Weidman |
-| bookwriter | P G Wodehouse |
-| bookwriter (revised book (1987)) | John Weidman |
-| bookwriter (revised book) | Howard Lindsay |
 | dance captain | Alice Ann Oakes |
 
 ## Box Office

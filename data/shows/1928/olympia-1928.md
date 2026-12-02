@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -237,8 +245,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Sidney Howard |
-| Writer | Ferenc Molnár |
-| playwright | Ferenc Molnár |
 
 ## Box Office
 

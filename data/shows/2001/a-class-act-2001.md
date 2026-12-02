@@ -185,6 +185,10 @@ people:
       role: "Incidental Music"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lonny Price"
+      person_id: "68495"
     - department: "direction"
       role: "assistant to the director"
       name: "Ben Rimalower"
@@ -741,10 +745,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -932,7 +936,6 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Previously Developed | Musical Theatre Works, Inc. |
-| bookwriter | Lonny Price |
 | musical coordinator | John Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

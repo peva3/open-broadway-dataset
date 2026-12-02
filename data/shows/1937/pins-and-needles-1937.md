@@ -592,6 +592,10 @@ people:
       role: "lyricist"
       name: "Harold J Rome"
       person_id: "43326"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Schrank"
+      person_id: "60001"
     - department: "direction"
       role: "director"
       name: "Robert H Gordon"
@@ -880,7 +884,6 @@ No orchestra credits recorded.
 | Music Arrangements | Baldwin Bergersen, George Davis |
 | Pianist | Baldwin Bergersen, George Davis |
 | Presenter | International Ladies' Garment Workers' Union |
-| bookwriter | Joseph Schrank |
 | music arrangements | George Davis |
 | theatre owner / operator | Labor Stage Inc |
 

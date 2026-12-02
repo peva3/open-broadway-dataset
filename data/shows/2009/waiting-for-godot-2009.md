@@ -116,6 +116,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
+    - department: "writing"
+      role: "Playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
     - department: "direction"
       role: "director"
       name: "Anthony Page"
@@ -620,10 +628,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -777,11 +785,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literary Manager | Jill Rafson |
-| Playwright | Samuel Beckett |
 | Produced by Special Arrangement with | Elizabeth I McCann |
 | Production Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
-| playwright | Samuel Beckett |
 | production photographer | Nigel Parry |
 | roundabout technical supervisor | Steve Beers |
 

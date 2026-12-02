@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Schnee"
+      person_id: "16956"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Schnee"
+      person_id: "16956"
     - department: "direction"
       role: "director"
       name: "Lee Strasberg"
@@ -349,10 +357,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Schnee |
-| playwright | Charles Schnee |
+No other credits credits recorded.
 
 ## Box Office
 

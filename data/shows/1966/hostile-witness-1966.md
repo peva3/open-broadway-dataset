@@ -262,6 +262,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Roffey"
+      person_id: "50610"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Roffey"
+      person_id: "50610"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -550,8 +558,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Peter Saunders |
-| Writer | Jack Roffey |
-| playwright | Jack Roffey |
 
 ## Box Office
 

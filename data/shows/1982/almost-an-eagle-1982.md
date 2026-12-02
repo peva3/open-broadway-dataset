@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Kimberley"
+      person_id: "78850"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kimberley"
+      person_id: "78850"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
@@ -411,8 +419,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Developed by | American Stage Festival |
 | Photographer | Martha Swope |
-| Writer | Michael Kimberley |
-| playwright | Michael Kimberley |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -111,6 +111,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Hornblow Jr."
+      person_id: "7074"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Hornblow Jr."
+      person_id: "7074"
+    - department: "writing"
+      role: "Source Material"
+      name: "André Picard"
+      person_id: "4846"
+    - department: "writing"
+      role: "Source Material"
+      name: "H M Harwood"
+      person_id: "42658"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Atwill"
@@ -279,11 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | André Picard, H M Harwood |
-| Writer | Arthur Hornblow Jr. |
-| playwright | Arthur Hornblow Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

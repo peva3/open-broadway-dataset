@@ -228,6 +228,14 @@ people:
       role: "Musical Director"
       name: "Robert Hood Bowers"
       person_id: "94257"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Francis DeWill"
+      person_id: "34987"
+    - department: "writing"
+      role: "Source Material (from \"The Importance of Being Ernest\")"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ralph Riggs"
@@ -442,8 +450,6 @@ No orchestra credits recorded.
 | Book | Francis DeWill |
 | Lyrics | Francis DeWill |
 | Music | Robert Hood Bowers |
-| Source Material (from "The Importance of Being Ernest") | Oscar Wilde |
-| bookwriter | Francis DeWill |
 
 ## Box Office
 

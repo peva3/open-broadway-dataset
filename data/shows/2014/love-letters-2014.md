@@ -75,6 +75,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "AR Gurney"
+      person_id: "429"
+    - department: "writing"
+      role: "Playwright"
+      name: "AR Gurney"
+      person_id: "429"
     - department: "direction"
       role: "director"
       name: "Gregory Mosher"
@@ -509,11 +517,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | AR Gurney |
 | Production Photography | Carol Rosegg |
 | Special Promotions | Jeffrey Solis |
 | Technical Supervisor | Hudson Theatrical Associates |
-| playwright | AR Gurney |
 | technical supervisor | Hudson Theatrical Associates |
 
 ## Box Office

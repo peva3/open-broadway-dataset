@@ -170,6 +170,14 @@ people:
       role: "Music Orchestrations"
       name: "Dick Lieb"
       person_id: "23497"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Larry J Pontillo"
+      person_id: "64727"
+    - department: "writing"
+      role: "Based On An Original Story Concept"
+      name: "Larry J Pontillo"
+      person_id: "64727"
     - department: "direction"
       role: "choreographer"
       name: "Rudy Tronto"
@@ -480,7 +488,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Based On An Original Story Concept | Larry J Pontillo |
 | Blue Suit | Tom Breslin |
 | Book | Barry Berg, Ken Donnelly, Tom Savage |
 | Brad | Randall Easterbrook |
@@ -503,7 +510,6 @@ No orchestra credits recorded.
 | Tuxedo | Rick Emery |
 | Valerie Brooks | Lee Meredith |
 | production photographer | Peter Cunningham |
-| source material (based on story) | Larry J Pontillo |
 | theatre operator | Inc. Loubern Broadway |
 
 ## Box Office

@@ -108,6 +108,10 @@ people:
       role: "Vocal Arrangements"
       name: "Larry Pressgrove"
       person_id: "64775"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hunter Bell"
+      person_id: "47801"
     - department: "direction"
       role: "choreographer"
       name: "Michael Berresse"
@@ -570,7 +574,6 @@ No guest appearances recorded.
 | Production Supervisor | Brian Lynch, Theatretech, Inc. |
 | Promotions | HHC Marketing |
 | Technical Supervisor | Brian Lynch |
-| bookwriter | Hunter Bell |
 | dance captain | Benjamin Howes |
 | technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

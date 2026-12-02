@@ -286,6 +286,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Finch"
+      person_id: "57451"
+    - department: "writing"
+      role: "Writer"
+      name: "John Finch"
+      person_id: "57451"
     - department: "direction"
       role: "director"
       name: "Brett Warren"
@@ -510,8 +518,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | A Production Under the Sponsorship of | The American National Theatre and Academy |
-| Writer | John Finch |
-| playwright | John Finch |
 
 ## Box Office
 

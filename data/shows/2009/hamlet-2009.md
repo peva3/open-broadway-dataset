@@ -290,6 +290,10 @@ people:
       role: "Composer"
       name: "Adam Cork"
       person_id: "766"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -635,10 +639,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -812,7 +816,6 @@ No orchestra credits recorded.
 | The company of <i>Hamlet</i> appeared with the permission of | Actors' Equity Association |
 | U.K. Technical Supervisor | Patrick Molony |
 | U.S. Technical Supervisor | Aurora Productions |
-| playwright | William Shakespeare |
 | production photographer | Joan Marcus |
 | technical supervisor (u.k.) | Patrick Molony |
 | technical supervisor (u.s.) | Aurora Productions |

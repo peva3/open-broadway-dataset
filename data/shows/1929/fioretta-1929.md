@@ -859,6 +859,10 @@ people:
       role: "Orchestration"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Earl Carroll"
+      person_id: "26358"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar J MacGregor"
@@ -1171,7 +1175,6 @@ No orchestra credits recorded.
 | Lyrics | G Romilli, George Babgy |
 | Music | G Romilli, George Babgy |
 | Production Supervisor | Earl Carroll |
-| bookwriter | Earl Carroll |
 | production supervisor | Earl Carroll |
 
 ## Box Office

@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Steinbeck"
+      person_id: "58604"
+    - department: "writing"
+      role: "Writer"
+      name: "John Steinbeck"
+      person_id: "58604"
     - department: "direction"
       role: "director"
       name: "Chester Erskin"
@@ -377,10 +385,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Steinbeck |
-| playwright | John Steinbeck |
+No other credits credits recorded.
 
 ## Box Office
 

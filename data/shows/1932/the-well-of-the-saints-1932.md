@@ -110,7 +110,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Millington Synge"
+      person_id: "58168"
+    - department: "writing"
+      role: "Writer"
+      name: "John Millington Synge"
+      person_id: "58168"
   producers:
     - role: "producer"
       name: "Inc. Irish Theatre"
@@ -267,10 +275,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Millington Synge |
-| playwright | John Millington Synge |
+No other credits credits recorded.
 
 ## Box Office
 

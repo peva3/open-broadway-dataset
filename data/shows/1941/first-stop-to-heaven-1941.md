@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Rosten"
+      person_id: "85487"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Rosten"
+      person_id: "85487"
     - department: "direction"
       role: "director"
       name: "Robert Henderson"
@@ -329,10 +337,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norman Rosten |
-| playwright | Norman Rosten |
+No other credits credits recorded.
 
 ## Box Office
 

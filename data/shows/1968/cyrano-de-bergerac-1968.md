@@ -588,6 +588,14 @@ people:
       role: "Incidental Music"
       name: "William Balcom"
       person_id: "110217"
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -857,8 +865,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | James Forsyth |
 | Swordplay | Albert Cavens |
-| Writer | Edmond Rostand |
-| playwright | Edmond Rostand |
 
 ## Box Office
 

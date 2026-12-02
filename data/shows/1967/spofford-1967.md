@@ -221,6 +221,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "writing"
+      role: "Writer"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "direction"
       role: "director"
       name: "Herman Shumlin"
@@ -545,8 +553,6 @@ No orchestra credits recorded.
 | ANTA Theatre Manager | Sherman Gross |
 | Based on the novel "Reuben, Reuben" by | Peter DeVries |
 | Produced in association with | James Riley |
-| Writer | Herman Shumlin |
-| playwright | Herman Shumlin |
 
 ## Box Office
 

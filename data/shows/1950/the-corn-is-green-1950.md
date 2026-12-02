@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
+    - department: "writing"
+      role: "Writer"
+      name: "Emlyn Williams"
+      person_id: "30817"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -458,8 +466,6 @@ No orchestra credits recorded.
 | Production Executive | George Schaefer |
 | Volunteer Consultant On Direction | Herman Shumlin |
 | Welsh Singing and Dialect Direction | Gwilym Williams |
-| Writer | Emlyn Williams |
-| playwright | Emlyn Williams |
 
 ## Box Office
 

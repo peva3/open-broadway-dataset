@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sholom Aleichem"
+      person_id: "99985"
+    - department: "writing"
+      role: "Writer"
+      name: "Sholom Aleichem"
+      person_id: "99985"
     - department: "direction"
       role: "director (staging)"
       name: "Maurice Schwartz"
@@ -393,10 +401,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sholom Aleichem |
-| playwright | Sholom Aleichem |
+No other credits credits recorded.
 
 ## Box Office
 

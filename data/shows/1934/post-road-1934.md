@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wilbur Daniel Steele"
+      person_id: "109832"
+    - department: "writing"
+      role: "Writer"
+      name: "Wilbur Daniel Steele"
+      person_id: "109832"
+    - department: "writing"
+      role: "Writer"
+      name: "Norma Mitchell"
+      person_id: "85322"
     - department: "direction"
       role: "director (staging)"
       name: "H C Potter"
@@ -381,10 +393,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norma Mitchell, Wilbur Daniel Steele |
-| playwright | Wilbur Daniel Steele |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -120,6 +120,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Jonathan Spector"
+      person_id: "pbp-jonathanspector"
     - department: "direction"
       role: "Director"
       name: "Anna D Shapiro"
@@ -459,10 +463,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -591,7 +595,6 @@ No orchestra credits recorded.
 | Chief Strategy and Communications Officer, Manhattan Theatre Club | Amy Gilkes Loe |
 | Dramaturg | Sarah Rose Leonard |
 | Intimacy & Sensitivity Coordinator | Ann James |
-| Playwright | Jonathan Spector |
 | Produced by special arrangement with | Seaview, Sonia Friedman Productions, Wagner Johnson Productions |
 | Production Photography | Jeremy Daniel |
 | Vocal Coach | Gigi Buffington |

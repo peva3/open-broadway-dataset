@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ellison Harvey"
+      person_id: "pbp-ellisonharvey"
+    - department: "writing"
+      role: "Source Material"
+      name: "Anatole France"
+      person_id: "4488"
     - department: "direction"
       role: "director (staging)"
       name: "Dorothy Deer Horn"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Ellison Harvey |
-| Source Material | Anatole France |
+No other credits credits recorded.
 
 ## Box Office
 

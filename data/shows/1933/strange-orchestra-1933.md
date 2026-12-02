@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rodney Ackland"
+      person_id: "95303"
+    - department: "writing"
+      role: "Writer"
+      name: "Rodney Ackland"
+      person_id: "95303"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Hopkins"
@@ -284,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rodney Ackland |
-| playwright | Rodney Ackland |
+No other credits credits recorded.
 
 ## Box Office
 

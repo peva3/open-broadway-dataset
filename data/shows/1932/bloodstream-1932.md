@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Schlick"
+      person_id: "37043"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Schlick"
+      person_id: "37043"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Salkow"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Schlick |
-| playwright | Frederick Schlick |
+No other credits credits recorded.
 
 ## Box Office
 

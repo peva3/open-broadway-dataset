@@ -374,6 +374,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "writing"
+      role: "Writer"
+      name: "Emily Mann"
+      person_id: "30739"
     - department: "direction"
       role: "director"
       name: "Emily Mann"
@@ -782,9 +790,7 @@ No orchestra credits recorded.
 | Produced in association with | Norton &amp; Stark, Inc. |
 | Professional premiere | Actors Theatre of Louisville |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Emily Mann |
 | dramaturg | Mark Bly |
-| playwright | Emily Mann |
 | production photographer | Gerry Goodstein |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

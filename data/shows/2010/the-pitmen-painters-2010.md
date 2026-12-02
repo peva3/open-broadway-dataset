@@ -136,6 +136,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lee Hall"
+      person_id: "65624"
+    - department: "writing"
+      role: "source material (inspired by book)"
+      name: "William Feaver"
+      person_id: "110602"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lee Hall"
+      person_id: "65624"
     - department: "direction"
       role: "assistant director"
       name: "David F Chapman"
@@ -613,12 +625,9 @@ No orchestra credits recorded.
 | Inspired by a Book by | William Feaver |
 | MTC Literary Manager | Annie MacRae |
 | Photographer | Joan Marcus |
-| Playwright | Lee Hall |
 | Produced by Special Arrangement with | Bob Boyett |
 | dialect consultant | Kate Wilson |
-| playwright | Lee Hall |
 | production photographer | Joan Marcus |
-| source material (inspired by book) | William Feaver |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -342,6 +342,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -653,8 +665,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | George S Kaufman, Moss Hart |
-| playwright | George S Kaufman |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -148,6 +148,18 @@ people:
       role: "Incidental Music"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Jansen"
+      person_id: "84133"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Jansen"
+      person_id: "84133"
+    - department: "writing"
+      role: "Writer"
+      name: "John Haase"
+      person_id: "pbp-johnhaase"
     - department: "direction"
       role: "director"
       name: "Andreas Voutsinas"
@@ -365,8 +377,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted from the novel by | John Haase |
 | Produced in Association with | Andre Goulston, Eldon Elder |
-| Writer | John Haase, Neil Jansen |
-| playwright | Neil Jansen |
 
 ## Box Office
 

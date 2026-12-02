@@ -118,6 +118,10 @@ people:
       role: "musical director"
       name: "William Goldenberg"
       person_id: "110690"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ray Bradbury"
+      person_id: "91477"
   producers: []
   crew: []
   orchestra: []
@@ -267,9 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Ray Bradbury |
+No other credits credits recorded.
 
 ## Box Office
 

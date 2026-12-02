@@ -62,6 +62,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Tarloff"
+      person_id: "36007"
     - department: "direction"
       role: "director (staging)"
       name: "Larry Arrick"
@@ -224,9 +228,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Frank Tarloff |
+No other credits credits recorded.
 
 ## Box Office
 

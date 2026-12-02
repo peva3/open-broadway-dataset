@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A W Pezet"
+      person_id: "371"
+    - department: "writing"
+      role: "Writer"
+      name: "Carman Barnes"
+      person_id: "pbp-carmanbarnes"
+    - department: "writing"
+      role: "Writer"
+      name: "A W Pezet"
+      person_id: "371"
     - department: "direction"
       role: "director"
       name: "A W Pezet"
@@ -326,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A W Pezet, Carman Barnes |
-| playwright | A W Pezet |
+No other credits credits recorded.
 
 ## Box Office
 

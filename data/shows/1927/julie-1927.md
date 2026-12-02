@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Corning White"
+      person_id: "19838"
+    - department: "writing"
+      role: "Writer"
+      name: "Corning White"
+      person_id: "19838"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hurley"
@@ -243,10 +251,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Corning White |
-| playwright | Corning White |
+No other credits credits recorded.
 
 ## Box Office
 

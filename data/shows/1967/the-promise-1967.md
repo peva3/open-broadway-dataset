@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aleksei Arbuzov"
+      person_id: "2429"
+    - department: "writing"
+      role: "Writer"
+      name: "Aleksei Arbuzov"
+      person_id: "2429"
     - department: "direction"
       role: "director"
       name: "Frank Hauser"
@@ -311,8 +319,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Ariadne Nicolaeff |
-| Writer | Aleksei Arbuzov |
-| playwright | Aleksei Arbuzov |
 
 ## Box Office
 

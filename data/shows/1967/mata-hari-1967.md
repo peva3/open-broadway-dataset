@@ -113,6 +113,10 @@ people:
       role: "lyricist"
       name: "Martin Charnin"
       person_id: "75230"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Coopersmith"
+      person_id: "54789"
     - department: "direction"
       role: "choreographer"
       name: "Jack Cole"
@@ -285,9 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Jerome Coopersmith |
+No other credits credits recorded.
 
 ## Box Office
 

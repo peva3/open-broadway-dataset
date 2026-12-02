@@ -160,6 +160,22 @@ people:
       role: "composer"
       name: "\"n\" Mel Dee"
       person_id: "77997"
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar Rosenberg"
+      person_id: "26946"
+    - department: "writing"
+      role: "Writer"
+      name: "Lester Colodny"
+      person_id: "pbp-lestercolodny"
+    - department: "writing"
+      role: "Writer"
+      name: "Joan Rivers"
+      person_id: "56011"
+    - department: "writing"
+      role: "Writer"
+      name: "Edgar Rosenberg"
+      person_id: "26946"
     - department: "direction"
       role: "director"
       name: "Jerry Adler"
@@ -399,8 +415,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Mel 'n' Dee |
 | Production Associate | Hildy Parks |
-| Writer | Edgar Rosenberg, Joan Rivers, Lester Colodny |
-| playwright | Edgar Rosenberg |
 | production associate | Hildy Parks |
 
 ## Box Office

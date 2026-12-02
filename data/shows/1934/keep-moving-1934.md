@@ -557,6 +557,26 @@ people:
       role: "Musical Director"
       name: "Dell Lampe"
       person_id: "22848"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Scholl"
+      person_id: "50637"
+    - department: "writing"
+      role: "Sketches"
+      name: "Tom Howard"
+      person_id: "105447"
+    - department: "writing"
+      role: "Sketches"
+      name: "Newman Levy"
+      person_id: "pbp-newmanlevy"
+    - department: "writing"
+      role: "Sketches"
+      name: "Jack Scholl"
+      person_id: "50637"
+    - department: "writing"
+      role: "Sketches"
+      name: "George Rosener"
+      person_id: "39329"
     - department: "direction"
       role: "Dialogue Staging"
       name: "George Rosener"
@@ -824,8 +844,6 @@ No orchestra credits recorded.
 | Music | Max Rich |
 | Music for "A Page from Jonathan Swift" and "Command to Love" | Henry Sullivan |
 | Music for "Lovely, Lovely Day" | Billy Taylor |
-| Sketches | George Rosener, Jack Scholl, Newman Levy, Tom Howard |
-| bookwriter | Jack Scholl |
 
 ## Box Office
 

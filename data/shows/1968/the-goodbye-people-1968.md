@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "director"
       name: "Herb Gardner"
@@ -344,8 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Porter Van Zandt |
-| Writer | Herb Gardner |
-| playwright | Herb Gardner |
 | production supervisor | Porter Van Zandt |
 
 ## Box Office

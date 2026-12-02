@@ -344,7 +344,7 @@ def _creative(
     other: dict[str, list[tuple[str, str]]], people: dict[str, Person]
 ) -> list[dict]:
     result = []
-    for key in ("music", "direction", "design"):
+    for key in ("music", "writing", "direction", "design"):
         for role, person_id in other.get(key, []):
             result.append(
                 {

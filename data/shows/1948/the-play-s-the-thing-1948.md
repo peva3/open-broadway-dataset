@@ -101,6 +101,18 @@ people:
       role: "music arranger"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director"
       name: "Gilbert Miller"
@@ -402,11 +414,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | P G Wodehouse |
 | Music Arrangements | Alexander Haas |
 | Produced In Association with | James Russo, Michael Ellis |
-| Writer | Ferenc Molnár |
-| playwright | Ferenc Molnár |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sid Schwartz"
+      person_id: "100043"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry J. Essex"
+      person_id: "pbp-harryjessex"
+    - department: "writing"
+      role: "Writer"
+      name: "Sid Schwartz"
+      person_id: "100043"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -265,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry J. Essex, Sid Schwartz |
-| playwright | Sid Schwartz |
+No other credits credits recorded.
 
 ## Box Office
 

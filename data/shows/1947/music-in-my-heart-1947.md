@@ -534,6 +534,14 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Patsy Ruth Miller"
+      person_id: "87321"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Franz Steininger"
+      person_id: "36256"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Charles L Grasse"
@@ -895,7 +903,6 @@ No orchestra credits recorded.
 | Messenger of the Tsar | Edward White |
 | Mischa | George Lambrose |
 | Music | Peter Ilyich Tchaikovsky |
-| Music Adaptation | Franz Steininger |
 | Natuscha | Dorothy Etheridge |
 | Olga | Pauline Goddard |
 | Peter Ilych Tchaikovsky | Robert Carroll |
@@ -908,7 +915,6 @@ No orchestra credits recorded.
 | Tatiana Kerskaya | Vivienne Segal |
 | Vera Remisova | Olga Suarez |
 | Vocal Ensemble | Allan Lowell, Anne Marie Biggs, Audrey Dearden, Barbara Weaver, Bernie Koveler, Dorthea Berthelsen, Eleanor Burrow, Frank Whitmore, Harold Norman, Jack Cassidy, Jane Flynn, Joan Kibrig, John Vanderhoof, Joyce Homire, Kathleen Zaranova, Martha Flynn, Maryde Buscher, Michael Risk, Peter Hagen, Robert Rippy |
-| bookwriter | Patsy Ruth Miller |
 
 ## Box Office
 

@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "Staging"
       name: "Elia Kazan"
@@ -422,10 +430,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -557,10 +565,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Lucinda Ballard | Florence Klotz |
-| Writer | Tennessee Williams |
 | assistant (to mr. kazan) | Jean Stein |
 | assistant to lucinda ballard | Florence Klotz |
-| playwright | Tennessee Williams |
 | production assistant | Malcolm Wells |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

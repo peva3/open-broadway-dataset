@@ -149,6 +149,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "circle in the square director of marketing"
       name: "Ann E Conable"
@@ -430,7 +434,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Clifford Odets |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

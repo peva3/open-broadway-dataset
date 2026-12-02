@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Middlemass"
+      person_id: "94541"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Middlemass"
+      person_id: "94541"
     - department: "direction"
       role: "director (staging)"
       name: "Hugh Ford"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Middlemass |
-| playwright | Robert Middlemass |
+No other credits credits recorded.
 
 ## Box Office
 

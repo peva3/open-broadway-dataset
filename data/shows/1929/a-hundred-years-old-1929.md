@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joaquín Alvarez Quintero"
+      person_id: "56154"
+    - department: "writing"
+      role: "Writer"
+      name: "Serafin Alvarez Quintero"
+      person_id: "pbp-serafinalvarezquintero"
+    - department: "writing"
+      role: "Writer"
+      name: "Joaquín Alvarez Quintero"
+      person_id: "56154"
     - department: "direction"
       role: "director (staging)"
       name: "James Whale"
@@ -281,8 +293,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Harley Granville Barker, Helen Granville-Barker |
-| Writer | Joaquín Alvarez Quintero, Serafin Alvarez Quintero |
-| playwright | Joaquín Alvarez Quintero |
 
 ## Box Office
 

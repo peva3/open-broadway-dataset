@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Thompson"
+      person_id: "31595"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Thompson"
+      person_id: "31595"
     - department: "direction"
       role: "director"
       name: "Craig Anderson"
@@ -380,10 +388,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -510,8 +518,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Coordinator | Louis D Pietig |
-| Writer | Ernest Thompson |
-| playwright | Ernest Thompson |
 | production coordinator | Louis D Pietig |
 
 ## Box Office

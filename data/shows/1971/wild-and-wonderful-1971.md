@@ -184,6 +184,14 @@ people:
       role: "Vocal Arrangements"
       name: "Thom Janusz"
       person_id: "104308"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phil Phillips"
+      person_id: "89610"
+    - department: "writing"
+      role: "Writer"
+      name: "Phil Phillips"
+      person_id: "89610"
     - department: "direction"
       role: "director"
       name: "Burry Fredrik"
@@ -454,8 +462,6 @@ No orchestra credits recorded.
 | Lyrics | Bob Goodman |
 | Music | Bob Goodman |
 | Produced in association with | Raymonde Weil |
-| Writer | Phil Phillips |
-| bookwriter | Phil Phillips |
 
 ## Box Office
 

@@ -293,6 +293,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Orson Welles"
@@ -509,8 +517,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangement in Three Acts and Eight Scenes | Orson Welles |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

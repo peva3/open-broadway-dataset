@@ -128,6 +128,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -402,10 +406,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -522,7 +526,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Assistant | Jessica Barrios |
-| Writer | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

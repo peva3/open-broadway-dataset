@@ -328,6 +328,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Josef Capek"
+      person_id: "59341"
+    - department: "writing"
+      role: "Writer"
+      name: "Josef Capek"
+      person_id: "59341"
+    - department: "writing"
+      role: "Writer"
+      name: "Karel Capek"
+      person_id: "61746"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Owen Davis"
+      person_id: "86400"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -549,11 +565,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Owen Davis |
-| Writer | Josef Capek, Karel Capek |
-| playwright | Josef Capek |
+No other credits credits recorded.
 
 ## Box Office
 

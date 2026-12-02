@@ -98,6 +98,10 @@ people:
       role: "lyricist"
       name: "Richard Maltby Jr."
       person_id: "92949"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Christian Hamilton"
+      person_id: "17821"
     - department: "direction"
       role: "choreographer"
       name: "Danny Daniels"
@@ -255,9 +259,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Christian Hamilton |
+No other credits credits recorded.
 
 ## Box Office
 

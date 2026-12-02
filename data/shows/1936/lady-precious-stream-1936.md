@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "S I Hsiung"
+      person_id: "97618"
+    - department: "writing"
+      role: "Writer"
+      name: "S I Hsiung"
+      person_id: "97618"
     - department: "direction"
       role: "director (staging)"
       name: "Hsiung"
@@ -401,10 +409,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | S I Hsiung |
-| playwright | S I Hsiung |
+No other credits credits recorded.
 
 ## Box Office
 

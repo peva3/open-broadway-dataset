@@ -427,6 +427,10 @@ people:
       role: "Musical Supervisor"
       name: "Jason Howland"
       person_id: "53134"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Wildhorn"
+      person_id: "36091"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -1170,10 +1174,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1427,7 +1431,6 @@ No guest appearances recorded.
 | Special Effects | Chic Silber |
 | Synthesizer Programmer | Brett Alan Sommer |
 | Technical Supervision | Tech Production Services, Inc. |
-| bookwriter | Frank Wildhorn |
 | dance captain | Anthony Galde |
 | fight captain | Matt Bogart |
 | musical coordinator | John Miller |

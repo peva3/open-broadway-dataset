@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roland Pertwee"
+      person_id: "95512"
+    - department: "writing"
+      role: "Writer"
+      name: "Roland Pertwee"
+      person_id: "95512"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Dearden"
+      person_id: "pbp-harolddearden"
     - department: "direction"
       role: "director"
       name: "Campbell Gullan"
@@ -310,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold Dearden, Roland Pertwee |
-| playwright | Roland Pertwee |
+No other credits credits recorded.
 
 ## Box Office
 

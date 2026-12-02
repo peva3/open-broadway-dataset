@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jessica Ball"
+      person_id: "55147"
+    - department: "writing"
+      role: "Writer"
+      name: "Jessica Ball"
+      person_id: "55147"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jessica Ball |
-| playwright | Jessica Ball |
+No other credits credits recorded.
 
 ## Box Office
 

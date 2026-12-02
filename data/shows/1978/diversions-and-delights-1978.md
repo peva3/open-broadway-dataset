@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Gay"
+      person_id: "57539"
+    - department: "writing"
+      role: "Writer"
+      name: "John Gay"
+      person_id: "57539"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -292,8 +300,6 @@ No orchestra credits recorded.
 | Lighting Executed | Barry Arnold |
 | Originally Presented | American Conservatory Theatre |
 | Photographer | Martha Swope |
-| Writer | John Gay |
-| playwright | John Gay |
 | production photographer | Martha Swope |
 | theatre owner / operator | Inc. Nancy Enterprises |
 

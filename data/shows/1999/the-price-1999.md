@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "James Naughton"
@@ -458,10 +466,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -590,10 +598,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | First Presenter | The Williamstown Theatre Festival |
-| Playwright | Arthur Miller |
 | Production Photographer | Richard Feldman |
 | Technical Supervisor | Gene O'Donovan |
-| playwright | Arthur Miller |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

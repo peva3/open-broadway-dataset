@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Golden"
+      person_id: "57569"
+    - department: "writing"
+      role: "Writer"
+      name: "Vicki Baum"
+      person_id: "107087"
+    - department: "writing"
+      role: "Writer"
+      name: "John Golden"
+      person_id: "57569"
     - department: "direction"
       role: "director (staging)"
       name: "John Golden"
@@ -293,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Golden, Vicki Baum |
-| playwright | John Golden |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Steven Gethers"
+      person_id: "101650"
+    - department: "writing"
+      role: "Writer"
+      name: "Steven Gethers"
+      person_id: "101650"
     - department: "direction"
       role: "director"
       name: "Fielder Cook"
@@ -487,8 +495,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music and Dance Coach | Leo Morrell |
 | Photographer | Friedman-Abeles |
-| Writer | Steven Gethers |
-| playwright | Steven Gethers |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

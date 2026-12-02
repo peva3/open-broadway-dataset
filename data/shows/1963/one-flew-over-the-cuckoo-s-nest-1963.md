@@ -240,6 +240,14 @@ people:
       role: "Incidental Music"
       name: "Teiji Ito"
       person_id: "103375"
+    - department: "writing"
+      role: "playwright"
+      name: "Dale Wasserman"
+      person_id: "20547"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "director"
       name: "Alex Segal"
@@ -496,8 +504,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On The Novel | Ken Kesey |
 | Produced in Association with | Eric Prods, Seven Arts Corp |
-| Writer | Dale Wasserman |
-| playwright | Dale Wasserman |
 
 ## Box Office
 

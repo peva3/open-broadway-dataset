@@ -247,6 +247,10 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -475,7 +479,6 @@ No orchestra credits recorded.
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
 | Production Supervisor | Bobby Connolly |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

@@ -259,6 +259,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
     - department: "direction"
       role: "lct director of development"
       name: "Barbara M Groves"
@@ -548,10 +560,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -707,9 +719,7 @@ No orchestra credits recorded.
 | Production Supervisor | Joseph Busheme |
 | Set Decoration | Vaughan Edwards |
 | Special Effects | Zeller International, Ltd. |
-| Writer | Ben Hecht, Charles MacArthur |
 | assistant to ms. kim | Allison Todd |
-| playwright | Charles MacArthur |
 | production supervisor | Joseph Busheme |
 
 ## Box Office

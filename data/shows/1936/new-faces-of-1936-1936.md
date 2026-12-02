@@ -300,6 +300,22 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Everett Marcy"
+      person_id: "33068"
+    - department: "writing"
+      role: "Sketches"
+      name: "Edwin Gilbert"
+      person_id: "28487"
+    - department: "writing"
+      role: "Sketches"
+      name: "Mindret Lord"
+      person_id: "pbp-mindretlord"
+    - department: "writing"
+      role: "Sketches"
+      name: "Everett Marcy"
+      person_id: "33068"
     - department: "direction"
       role: "director (staging)"
       name: "Leonard Sillman"
@@ -551,10 +567,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Bickley Reichner, Edward Heyman, Edwin Gilbert, June Carroll |
 | Music | Alexander Fogarty, Irvin Graham, Joseph Meyer |
-| Sketches | Edwin Gilbert, Everett Marcy, Mindret Lord |
 | Technical Staff | Nina Belmonte |
 | assistant to mr. sillman | June Sillman |
-| bookwriter | Everett Marcy |
 | technical advisor | Nina Belmonte |
 
 ## Box Office

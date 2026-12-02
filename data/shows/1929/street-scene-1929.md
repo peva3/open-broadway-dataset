@@ -460,6 +460,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "direction"
       role: "director (staging)"
       name: "Elmer Rice"
@@ -735,8 +743,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Elmer Rice |
-| playwright | Elmer Rice |
 | theatre owner / operator | Inc. Brady Enterprises |
 
 ## Box Office

@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Seyril Schocken"
+      person_id: "99395"
     - department: "direction"
       role: "director (staging)"
       name: "Lloyd Richards"
@@ -268,9 +272,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Seyril Schocken |
+No other credits credits recorded.
 
 ## Box Office
 

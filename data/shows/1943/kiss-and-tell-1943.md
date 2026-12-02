@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "F Hugh Herbert"
+      person_id: "33206"
+    - department: "writing"
+      role: "Writer"
+      name: "F Hugh Herbert"
+      person_id: "33206"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -448,8 +456,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | Judith Abbott |
-| Writer | F Hugh Herbert |
-| playwright | F Hugh Herbert |
 | production assistant | Judith Abbott |
 | theatre owner / operator | Bernard Klawans |
 

@@ -336,6 +336,18 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Camus"
+      person_id: "2038"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Camus"
+      person_id: "2038"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Justin O'Brien"
+      person_id: "pbp-justinobrien"
     - department: "direction"
       role: "director"
       name: "Sidney Lumet"
@@ -615,11 +627,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Justin O'Brien |
-| Writer | Albert Camus |
-| playwright | Albert Camus |
+No other credits credits recorded.
 
 ## Box Office
 

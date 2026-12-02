@@ -146,6 +146,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rene Wachthausen"
+      person_id: "92167"
+    - department: "writing"
+      role: "Writer"
+      name: "Rene Wachthausen"
+      person_id: "92167"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Barre Dunbar"
+      person_id: "pbp-barredunbar"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ralph Roeder"
+      person_id: "91167"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -311,11 +327,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Barre Dunbar, Ralph Roeder |
-| Writer | Rene Wachthausen |
-| playwright | Rene Wachthausen |
+No other credits credits recorded.
 
 ## Box Office
 

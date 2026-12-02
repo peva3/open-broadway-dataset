@@ -232,6 +232,14 @@ people:
       role: "Music Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Rosa Guy"
+      person_id: "95915"
+    - department: "writing"
+      role: "Musical Theatre Program Director for Playwrights Horizons"
+      name: "Ira Weitzman"
+      person_id: "48377"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -252,10 +260,6 @@ people:
       role: "Associate Choreographer"
       name: "Willie Rosario"
       person_id: "111775"
-    - department: "direction"
-      role: "Musical Theatre Program Director for Playwrights Horizons"
-      name: "Ira Weitzman"
-      person_id: "48377"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -898,10 +902,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1000,7 +1004,6 @@ No guest appearances recorded.
 | Associate Choreographer | Willie Rosario |
 | Choreographer | Graciela Daniele |
 | Director | Graciela Daniele |
-| Musical Theatre Program Director for Playwrights Horizons | Ira Weitzman |
 | associate choreographer | Willie Rosario |
 | choreographer | Graciela Daniele |
 
@@ -1066,7 +1069,6 @@ No guest appearances recorded.
 | music copyist | Emily Grishman |
 | musical coordinator | "Red" Seymour Press |
 | settings | Loy Arcenas |
-| source material (based on novel) | Rosa Guy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -37,6 +37,14 @@ people:
       role: "lyricist"
       name: "Jim Steinman"
       person_id: "55565"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Bryan Forbes"
+      person_id: "13296"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Mary Hayley Bell"
+      person_id: "75851"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -179,10 +187,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on film) | Bryan Forbes |
-| source material (based on novel) | Mary Hayley Bell |
+No other credits credits recorded.
 
 ## Box Office
 

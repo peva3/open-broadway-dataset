@@ -163,6 +163,14 @@ people:
       role: "composer (incidental music)"
       name: "J S Bach"
       person_id: "49746"
+    - department: "writing"
+      role: "playwright"
+      name: "Pam Gems"
+      person_id: "86595"
+    - department: "writing"
+      role: "Writer"
+      name: "Pam Gems"
+      person_id: "86595"
     - department: "direction"
       role: "director"
       name: "John Caird"
@@ -551,10 +559,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -705,8 +713,6 @@ No guest appearances recorded.
 | Photographer | Brigitte Lacombe, Joan Marcus |
 | Production Supervisor | Gene O'Donovan |
 | Production Supervisor - UK | Jason Barnes |
-| Writer | Pam Gems |
-| playwright | Pam Gems |
 | production coordinator | Claudia Park Cruz |
 | production photographer | Brigitte Lacombe |
 | production supervisor | Gene O'Donovan |

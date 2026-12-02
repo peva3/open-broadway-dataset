@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Seaman Lewis"
+      person_id: "99107"
+    - department: "writing"
+      role: "Writer"
+      name: "Seaman Lewis"
+      person_id: "99107"
+    - department: "writing"
+      role: "Source Material (\"Babies a la Carte\")"
+      name: "Seaman Lewis"
+      person_id: "99107"
     - department: "direction"
       role: "director"
       name: "E J Blunkall"
@@ -238,11 +250,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("Babies a la Carte") | Seaman Lewis |
-| Writer | Seaman Lewis |
-| playwright | Seaman Lewis |
+No other credits credits recorded.
 
 ## Box Office
 

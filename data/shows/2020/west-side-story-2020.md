@@ -731,6 +731,14 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "choreography"
       name: "Anne Teresa De Keersmaeker"
@@ -1565,8 +1573,6 @@ No guest appearances recorded.
 | Special Effects Consultant | Jeremy Chernick |
 | Video Design | Luke Halls |
 | Vocal Coach | Aimée Steele |
-| bookwriter | Arthur Laurents |
-| source material (based on concept) | Jerome Robbins |
 | video design | Luke Halls |
 
 ## Box Office

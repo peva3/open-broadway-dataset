@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Helene Hanff"
+      person_id: "45798"
+    - department: "writing"
+      role: "Writer"
+      name: "Helene Hanff"
+      person_id: "45798"
     - department: "direction"
       role: "director"
       name: "James Roose Evans"
@@ -437,8 +445,6 @@ No orchestra credits recorded.
 | Presented in Association with | Michael Redington |
 | Public Relations | Merle Debuskey Associates |
 | Technical Coordinator | Arthur P Siccardi |
-| Writer | Helene Hanff |
-| playwright | Helene Hanff |
 | production associate | Seymour Herscher |
 | public relations | Merle Debuskey Associates |
 | technical coordinator | Arthur Siccardi |

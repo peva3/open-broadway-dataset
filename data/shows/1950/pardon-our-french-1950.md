@@ -532,6 +532,14 @@ people:
       role: "Musical Director"
       name: "Harry Sukman"
       person_id: "44433"
+    - department: "writing"
+      role: "sketches"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - department: "writing"
+      role: "Sketches"
+      name: "Olsen &amp; Johnson"
+      person_id: "pbp-olsenampjohnson"
     - department: "direction"
       role: "choreographer"
       name: "Ernest Matray"
@@ -881,8 +889,6 @@ No orchestra credits recorded.
 | Book | Chic Johnson, Ole Olsen |
 | Lyrics | Edward Heyman |
 | Music | Victor Young |
-| Sketches | Olsen &amp; Johnson |
-| sketches | Ole Olsen |
 
 ## Box Office
 

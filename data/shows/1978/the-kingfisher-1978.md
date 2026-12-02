@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Douglas Home"
+      person_id: "110514"
+    - department: "writing"
+      role: "Writer"
+      name: "William Douglas Home"
+      person_id: "110514"
     - department: "direction"
       role: "director"
       name: "Lindsay Anderson"
@@ -384,8 +392,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | John Gale |
-| Writer | William Douglas Home |
-| playwright | William Douglas Home |
 | theatre owner / operator | David J Cogan |
 
 ## Box Office

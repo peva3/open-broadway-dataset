@@ -606,6 +606,10 @@ people:
       role: "Musical Director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Mendelsohn"
+      person_id: "90511"
     - department: "direction"
       role: "Director"
       name: "Ezra Stone"
@@ -871,7 +875,6 @@ No orchestra credits recorded.
 | Military Formations | Chester O'Brien |
 | Music | Irving Berlin |
 | Music Arrangements for Dances | Pvt. Melvin Pahl |
-| bookwriter | Jack Mendelsohn |
 
 ## Box Office
 

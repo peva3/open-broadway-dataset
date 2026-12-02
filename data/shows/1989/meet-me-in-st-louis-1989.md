@@ -564,6 +564,10 @@ people:
       role: "Vocal Arrangements"
       name: "Bruce Pomahac"
       person_id: "13234"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "associate choreographer"
       name: "Herman Jay Muller"
@@ -1238,10 +1242,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1502,7 +1506,6 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Hugh Wheeler |
-| bookwriter | Hugh Wheeler |
 | dance captain | Carol Schuberg |
 | drummer | John Redsucker |
 | film sequences | Ashley Lazarus |

@@ -38,6 +38,10 @@ people:
       role: "lyricist"
       name: "Lee Adams"
       person_id: "65547"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
   producers:
     - role: "producer"
       name: "Manny Kladitis"
@@ -286,9 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Michael Stewart |
+No other credits credits recorded.
 
 ## Box Office
 

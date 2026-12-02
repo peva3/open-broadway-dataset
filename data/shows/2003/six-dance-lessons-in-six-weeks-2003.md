@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Alfieri"
+      person_id: "92465"
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Alfieri"
+      person_id: "92465"
     - department: "direction"
       role: "director"
       name: "Arthur Allan Seidelman"
@@ -482,9 +490,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Carol Rosegg |
-| Playwright | Richard Alfieri |
 | Technical Supervisor | Larry Morley |
-| playwright | Richard Alfieri |
 | production assistant | Ryan Mekenian |
 | production photographer | Joan Marcus |
 | technical supervisor | Larry Morley |

@@ -175,6 +175,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Bein"
+      person_id: "2017"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Bein"
+      person_id: "2017"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Lewis"
@@ -356,10 +364,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Bein |
-| playwright | Albert Bein |
+No other credits credits recorded.
 
 ## Box Office
 

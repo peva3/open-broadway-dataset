@@ -315,6 +315,14 @@ people:
       role: "Incidental Music"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Playwright"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -729,10 +737,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -913,12 +921,10 @@ No orchestra credits recorded.
 | Fight Captain | Erik Steele |
 | Original Music | Mark Bennett |
 | Photographer | Joan Marcus |
-| Playwright | Molière |
 | Technical Supervisor | Steve Beers |
 | Translator | Richard Wilbur |
 | dialect coach | Elizabeth Smith |
 | fight captain | Erik Steele |
-| playwright | Molière |
 | production photographer | Joan Marcus |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

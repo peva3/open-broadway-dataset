@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irwin Shaw"
+      person_id: "48841"
+    - department: "writing"
+      role: "Writer"
+      name: "Irwin Shaw"
+      person_id: "48841"
     - department: "direction"
       role: "Staging"
       name: "Martin Gabel"
@@ -439,8 +447,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Alfred Bloomingdale |
-| Writer | Irwin Shaw |
-| playwright | Irwin Shaw |
 
 ## Box Office
 

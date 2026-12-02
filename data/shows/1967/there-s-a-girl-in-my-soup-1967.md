@@ -156,6 +156,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Frisby"
+      person_id: "103419"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Frisby"
+      person_id: "103419"
     - department: "direction"
       role: "director"
       name: "Robert Chetwyn"
@@ -434,9 +442,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Columbia Pictures |
-| Writer | Terence Frisby |
 | assistant to mr. burlingame | Fred Allison |
-| playwright | Terence Frisby |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

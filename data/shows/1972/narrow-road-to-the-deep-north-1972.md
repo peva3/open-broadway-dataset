@@ -302,6 +302,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Bond"
+      person_id: "27712"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Bond"
+      person_id: "27712"
     - department: "direction"
       role: "director"
       name: "Dan Sullivan"
@@ -542,10 +550,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Bond |
-| playwright | Edward Bond |
+No other credits credits recorded.
 
 ## Box Office
 

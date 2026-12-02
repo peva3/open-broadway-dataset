@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Telfer"
+      person_id: "95818"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Telfer"
+      person_id: "95818"
+    - department: "writing"
+      role: "Writer"
+      name: "Pauline Jamerson"
+      person_id: "pbp-paulinejamerson"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Ellerbe"
@@ -257,10 +269,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Pauline Jamerson, Ronald Telfer |
-| playwright | Ronald Telfer |
+No other credits credits recorded.
 
 ## Box Office
 

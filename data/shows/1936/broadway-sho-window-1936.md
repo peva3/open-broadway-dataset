@@ -366,6 +366,14 @@ people:
       role: "Orchestration"
       name: "Arthur Gutman"
       person_id: "7037"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Eugene Conrad"
+      person_id: "32331"
+    - department: "writing"
+      role: "Sketches"
+      name: "Eugene Conrad"
+      person_id: "32331"
     - department: "direction"
       role: "choreographer"
       name: "Bill Powers"
@@ -597,8 +605,6 @@ No orchestra credits recorded.
 | Additional Music | Leo Edwards, Richard Lewine |
 | Lyrics | Eugene Conrad |
 | Music | Gus Edwards |
-| Sketches | Eugene Conrad |
-| bookwriter | Eugene Conrad |
 
 ## Box Office
 

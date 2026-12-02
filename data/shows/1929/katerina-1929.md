@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonid Andreyev"
+      person_id: "66496"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonid Andreyev"
+      person_id: "66496"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -321,8 +329,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Herman Bernstein |
-| Writer | Leonid Andreyev |
-| playwright | Leonid Andreyev |
 
 ## Box Office
 

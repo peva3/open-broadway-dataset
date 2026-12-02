@@ -170,6 +170,10 @@ people:
       role: "Musical Director"
       name: "D'Vaughn Pershing"
       person_id: "20300"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard O'Brien"
+      person_id: "93015"
     - department: "direction"
       role: "director"
       name: "Jim Sharman"
@@ -390,10 +394,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -532,7 +536,6 @@ No orchestra credits recorded.
 | Music | Richard O'Brien |
 | Music Arrangements | Richard Hartley |
 | Scenic Supervisor | Peter Harvey |
-| bookwriter | Richard O'Brien |
 | costume supervisor | Pearl Somner |
 | scenic supervisor | Peter Harvey |
 

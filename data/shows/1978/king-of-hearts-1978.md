@@ -395,6 +395,14 @@ people:
       role: "Music Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Philippe De Broca"
+      person_id: "89885"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Steve Tesich"
+      person_id: "101603"
     - department: "direction"
       role: "assistant to the director"
       name: "John Calvert"
@@ -656,10 +664,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -849,10 +857,8 @@ No orchestra credits recorded.
 | Produced in Association With | Jerome Minskoff |
 | Production Associate | Nan Pearlman |
 | assistant to wilbur | Howard Mammano |
-| bookwriter | Steve Tesich |
 | dance captain | Spence Ford |
 | production associate | Nan Pearlman |
-| source material (based on screenplay) | Philippe De Broca |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

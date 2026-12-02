@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -362,10 +374,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles MacArthur, Sidney Howard |
-| playwright | Charles MacArthur |
+No other credits credits recorded.
 
 ## Box Office
 

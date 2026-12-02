@@ -205,6 +205,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "choreographer"
       name: "Camille Brown"
@@ -609,10 +617,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -759,13 +767,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Terence Blanchard |
-| Playwright | Tennessee Williams |
 | Presented by Special Arrangement with | The University of the South, Sewanee, Tennessee |
 | Produced in Association with | Theatre Venture Inc. |
 | Production Photographer | Ken Howard |
 | Production Supervision | Jake Bell |
 | Set Design | Eugene Lee |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

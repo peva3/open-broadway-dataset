@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roland Oliver"
+      person_id: "95510"
+    - department: "writing"
+      role: "Writer"
+      name: "Roland Oliver"
+      person_id: "95510"
+    - department: "writing"
+      role: "Source Material (from the story \"El Caudal de los Hijos\")"
+      name: "Jose Lopez Pinillos"
+      person_id: "59312"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Stillman"
@@ -246,11 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the story "El Caudal de los Hijos") | Jose Lopez Pinillos |
-| Writer | Roland Oliver |
-| playwright | Roland Oliver |
+No other credits credits recorded.
 
 ## Box Office
 

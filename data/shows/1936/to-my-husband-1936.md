@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William H Fulham"
+      person_id: "110743"
+    - department: "writing"
+      role: "Writer"
+      name: "William H Fulham"
+      person_id: "110743"
     - department: "direction"
       role: "director (staging)"
       name: "Joe Byron Totten"
@@ -261,10 +269,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William H Fulham |
-| playwright | William H Fulham |
+No other credits credits recorded.
 
 ## Box Office
 

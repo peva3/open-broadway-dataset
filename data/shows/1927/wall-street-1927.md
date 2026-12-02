@@ -272,6 +272,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James N Rosenberg"
+      person_id: "51957"
+    - department: "writing"
+      role: "Writer"
+      name: "James N Rosenberg"
+      person_id: "51957"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Goodman"
@@ -463,10 +471,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James N Rosenberg |
-| playwright | James N Rosenberg |
+No other credits credits recorded.
 
 ## Box Office
 

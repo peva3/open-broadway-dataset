@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kurt Unkelbach"
+      person_id: "64239"
+    - department: "writing"
+      role: "Writer"
+      name: "Kurt Unkelbach"
+      person_id: "64239"
     - department: "direction"
       role: "director (staging)"
       name: "Nat Burns"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kurt Unkelbach |
-| playwright | Kurt Unkelbach |
+No other credits credits recorded.
 
 ## Box Office
 

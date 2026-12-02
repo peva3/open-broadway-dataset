@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Courtenay Savage"
+      person_id: "19892"
+    - department: "writing"
+      role: "Writer"
+      name: "Courtenay Savage"
+      person_id: "19892"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertram Hobbs"
+      person_id: "pbp-bertramhobbs"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hartwig"
@@ -285,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertram Hobbs, Courtenay Savage |
-| playwright | Courtenay Savage |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -69,6 +69,14 @@ people:
       role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "writing"
+      role: "playwright"
+      name: "Mario Cantone"
+      person_id: "73918"
+    - department: "writing"
+      role: "Writer"
+      name: "Mario Cantone"
+      person_id: "73918"
     - department: "direction"
       role: "assistant director"
       name: "Jerry Dixon"
@@ -489,10 +497,8 @@ No guest appearances recorded.
 | Music Arrangements | Jerry Dixon, Tom Kitt |
 | Set Design | Robert Brill |
 | Stylist | Rochelle Joseph |
-| Writer | Mario Cantone |
 | assistant to mr. brill | Dustin O'Neill |
 | assistant to mr. mantello | Jeffery Self |
-| playwright | Mario Cantone |
 | production assistant | Dave Solomon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

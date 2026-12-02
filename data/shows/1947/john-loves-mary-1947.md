@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "direction"
       role: "Director"
       name: "Joshua Logan"
@@ -317,8 +325,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Joshua Logan |
-| Writer | Norman Krasna |
-| playwright | Norman Krasna |
 
 ## Box Office
 

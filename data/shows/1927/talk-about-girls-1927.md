@@ -379,6 +379,10 @@ people:
       role: "Music Orchestrations"
       name: "Stephen Jones"
       person_id: "101302"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Daniel Kusell"
+      person_id: "20975"
     - department: "direction"
       role: "director"
       name: "Daniel Kusell"
@@ -630,7 +634,6 @@ No orchestra credits recorded.
 | Lyrics | Irving Caesar |
 | Music | Harold Orlob, Stephen Jones |
 | Music Arrangements | Stephen Jones |
-| bookwriter | Daniel Kusell |
 
 ## Box Office
 

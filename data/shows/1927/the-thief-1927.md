@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henri Bernstein"
+      person_id: "45894"
+    - department: "writing"
+      role: "Writer"
+      name: "Henri Bernstein"
+      person_id: "45894"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Atwill"
@@ -257,8 +265,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | C Haddon Chambers |
-| Writer | Henri Bernstein |
-| playwright | Henri Bernstein |
 
 ## Box Office
 

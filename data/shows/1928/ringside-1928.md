@@ -258,6 +258,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hyatt Daab"
+      person_id: "47836"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Writer"
+      name: "Hyatt Daab"
+      person_id: "47836"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward E. Paramore, Jr."
+      person_id: "pbp-edwardeparamorejr"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -438,10 +454,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward E. Paramore, Jr., George Abbott, Hyatt Daab |
-| playwright | Hyatt Daab |
+No other credits credits recorded.
 
 ## Box Office
 

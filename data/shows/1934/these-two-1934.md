@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lionel Hale"
+      person_id: "67909"
+    - department: "writing"
+      role: "Writer"
+      name: "Lionel Hale"
+      person_id: "67909"
     - department: "direction"
       role: "director (staging)"
       name: "A E Matthews"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lionel Hale |
-| playwright | Lionel Hale |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sarah B Smith"
+      person_id: "98681"
+    - department: "writing"
+      role: "Writer"
+      name: "Sarah B Smith"
+      person_id: "98681"
+    - department: "writing"
+      role: "Writer"
+      name: "Viola Brothers Shore"
+      person_id: "107532"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brooke"
@@ -280,8 +292,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | DW Lederman |
-| Writer | Sarah B Smith, Viola Brothers Shore |
-| playwright | Sarah B Smith |
 
 ## Box Office
 

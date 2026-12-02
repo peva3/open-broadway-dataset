@@ -307,6 +307,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lynn Riggs"
+      person_id: "70467"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "director"
       name: "Herbert J Biberman"
@@ -515,10 +523,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lynn Riggs |
-| bookwriter | Lynn Riggs |
+No other credits credits recorded.
 
 ## Box Office
 

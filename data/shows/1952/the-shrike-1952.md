@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Kramm"
+      person_id: "59738"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Kramm"
+      person_id: "59738"
     - department: "direction"
       role: "Director"
       name: "José Ferrer"
@@ -486,10 +494,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -624,10 +632,8 @@ No orchestra credits recorded.
 | Assistant to Mr. Bay | Ralph Holmes |
 | Featured Songs | Hubert R. Charles |
 | Produced in Association with | Milton Baron |
-| Writer | Joseph Kramm |
 | assistant to mr. bay | Ralph Holmes |
 | assistant to mr. ferrer | Robinson Stone |
-| playwright | Joseph Kramm |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

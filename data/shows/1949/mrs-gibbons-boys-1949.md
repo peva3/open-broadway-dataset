@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Writer"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -310,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Stein, Will Glickman |
-| playwright | Joseph Stein |
+No other credits credits recorded.
 
 ## Box Office
 

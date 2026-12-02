@@ -790,6 +790,18 @@ people:
       role: "Orchestral and Choral Arrangements"
       name: "Arthur Kay"
       person_id: "7105"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Homer Curran"
+      person_id: "47177"
+    - department: "writing"
+      role: "Musical Adaptation"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "writing"
+      role: "Musical Adaptation"
+      name: "Robert Wright"
+      person_id: "95018"
     - department: "direction"
       role: "director (book direction)"
       name: "Charles K Freeman"
@@ -1229,9 +1241,7 @@ No guest appearances recorded.
 | Book | Milton Lazarus |
 | Book Direction | Charles K Freeman |
 | Lyrics | George Forrest, Robert Wright |
-| Musical Adaptation | George Forrest, Robert Wright |
 | Production Design | Lemuel Ayers |
-| source material (based on play) | Homer Curran |
 
 ## Box Office
 

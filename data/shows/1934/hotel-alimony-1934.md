@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A W Pezet"
+      person_id: "371"
+    - department: "writing"
+      role: "Writer"
+      name: "A W Pezet"
+      person_id: "371"
     - department: "direction"
       role: "director (staging)"
       name: "A W Pezet"
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a Farce by | Adolf Philipp, Max Simon |
-| Writer | A W Pezet |
-| playwright | A W Pezet |
 
 ## Box Office
 

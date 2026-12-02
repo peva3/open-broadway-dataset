@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Gill Jr."
+      person_id: "35487"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Gill Jr."
+      person_id: "35487"
+    - department: "writing"
+      role: "Writer"
+      name: "George Carleton Brown"
+      person_id: "pbp-georgecarletonbrown"
     - department: "direction"
       role: "director"
       name: "Howard Morton"
@@ -334,10 +346,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Gill Jr., George Carleton Brown |
-| playwright | Frank Gill Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

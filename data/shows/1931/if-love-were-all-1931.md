@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Cutler Hatch"
+      person_id: "20154"
+    - department: "writing"
+      role: "Writer"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes Morgan"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Agnes Morgan |
-| playwright | Cutler Hatch |
+No other credits credits recorded.
 
 ## Box Office
 

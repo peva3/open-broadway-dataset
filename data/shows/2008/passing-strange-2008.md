@@ -208,6 +208,10 @@ people:
       role: "Musical Supervisor"
       name: "Heidi Rodewald"
       person_id: "44933"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Stew"
+      person_id: "101740"
     - department: "direction"
       role: "director"
       name: "Annie Dorsen"
@@ -1016,10 +1020,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1207,7 +1211,6 @@ No guest appearances recorded.
 | Transcription and Music Consultant | Matthew Henning |
 | Vocal Coach | Barbara Maier Gustern |
 | additional material ("written in collaboration") | Annie Dorsen |
-| bookwriter | Stew |
 | dance captain | David Ryan Smith |
 | dialect coach | Elizabeth Smith |
 | management associate | Kit Ingui |

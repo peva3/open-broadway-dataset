@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Steve Martin"
+      person_id: "101549"
+    - department: "writing"
+      role: "Playwright"
+      name: "Steve Martin"
+      person_id: "101549"
     - department: "direction"
       role: "producer (artistic director, old globe theatre)"
       name: "Barry Edelstein"
@@ -503,10 +511,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -638,9 +646,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Playwright | Steve Martin |
 | Technical Supervisor | Larry Morley |
-| playwright | Steve Martin |
 
 ## Box Office
 

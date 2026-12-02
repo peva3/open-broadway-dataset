@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Knott"
+      person_id: "36962"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Knott"
+      person_id: "36962"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -395,8 +403,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Frederick Knott |
-| playwright | Frederick Knott |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 

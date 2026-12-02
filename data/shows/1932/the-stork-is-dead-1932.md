@@ -117,7 +117,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hans Kottow"
+      person_id: "43111"
+    - department: "writing"
+      role: "Writer"
+      name: "Hans Kottow"
+      person_id: "43111"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -270,8 +278,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Fanny Hatton, Frederic Hatton |
-| Writer | Hans Kottow |
-| playwright | Hans Kottow |
 
 ## Box Office
 

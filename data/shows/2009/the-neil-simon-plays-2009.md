@@ -28,7 +28,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
   producers: []
   crew: []
   orchestra: []
@@ -158,9 +162,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Neil Simon |
+No other credits credits recorded.
 
 ## Box Office
 

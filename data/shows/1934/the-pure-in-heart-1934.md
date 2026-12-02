@@ -238,6 +238,14 @@ people:
       role: "Incidental Music"
       name: "Richard Myers"
       person_id: "92998"
+    - department: "writing"
+      role: "playwright"
+      name: "John Howard Lawson"
+      person_id: "57756"
+    - department: "writing"
+      role: "Writer"
+      name: "John Howard Lawson"
+      person_id: "57756"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -441,10 +449,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Howard Lawson |
-| playwright | John Howard Lawson |
+No other credits credits recorded.
 
 ## Box Office
 

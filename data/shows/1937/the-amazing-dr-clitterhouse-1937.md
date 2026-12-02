@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Barre Lyndon"
+      person_id: "8486"
+    - department: "writing"
+      role: "Writer"
+      name: "Barre Lyndon"
+      person_id: "8486"
     - department: "direction"
       role: "director (staging)"
       name: "Lewis Allen"
@@ -319,8 +327,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Warner Brothers Theatre Ventures |
-| Writer | Barre Lyndon |
-| playwright | Barre Lyndon |
 
 ## Box Office
 

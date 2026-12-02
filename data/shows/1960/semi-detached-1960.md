@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patricia Joudry"
+      person_id: "87019"
+    - department: "writing"
+      role: "Writer"
+      name: "Patricia Joudry"
+      person_id: "87019"
     - department: "direction"
       role: "director"
       name: "Charles S Dubin"
@@ -361,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Patricia Joudry |
-| playwright | Patricia Joudry |
+No other credits credits recorded.
 
 ## Box Office
 

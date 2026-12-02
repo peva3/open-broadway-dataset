@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Riggs"
+      person_id: "70467"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "art director"
       name: "Howard Bay"
@@ -305,8 +313,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Art Direction | Howard Bay |
 | Produced in association with | Harriett Ames |
-| Writer | Lynn Riggs |
-| playwright | Lynn Riggs |
 
 ## Box Office
 

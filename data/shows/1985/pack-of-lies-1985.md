@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Whitemore"
+      person_id: "47750"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Whitemore"
+      person_id: "47750"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -335,10 +343,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -463,8 +471,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by arrangement with | Michael Redington |
 | Produced in association with | Bernard Sandler, Eddie Kulukundis |
-| Writer | Hugh Whitemore |
-| playwright | Hugh Whitemore |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

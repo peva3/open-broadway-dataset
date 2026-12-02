@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Mabley"
+      person_id: "28102"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Mabley"
+      person_id: "28102"
     - department: "direction"
       role: "director"
       name: "Melvyn Douglas"
@@ -331,10 +339,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Mabley |
-| playwright | Edward Mabley |
+No other credits credits recorded.
 
 ## Box Office
 

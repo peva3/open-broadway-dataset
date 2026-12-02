@@ -2091,6 +2091,22 @@ people:
       role: "Dance Music Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "writing"
+      role: "script adaptation"
+      name: "David Thompson"
+      person_id: "22341"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Maurine Dallas Watkins"
+      person_id: "77264"
+    - department: "writing"
+      role: "Script Adaptation"
+      name: "David Thompson"
+      person_id: "22341"
     - department: "direction"
       role: "choreographer (in the style of bob fosse)"
       name: "Ann Reinking"
@@ -11261,10 +11277,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -11912,17 +11928,13 @@ No guest appearances recorded.
 | Presented in Association with | Broadway+Across+America |
 | Produced in Association with | Clear Channel Entertainment, Evamere Entertainment, Hart Sharp Entertainment, Kardana Productions, PACE Theatrical Group, Inc. |
 | Production Staff | Actors' Equity Association |
-| Script Adaptation | David Thompson |
 | Technical Supervisor | Arthur P Siccardi |
-| bookwriter | Bob Fosse |
 | dance captain | Jeff Shade |
 | management associate | Stephen Spadaro |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | personal assistant (to ken billington) | Jon Kusner |
 | production photographer | Carol Rosegg |
 | promotions | Hugh Hysell Communications |
-| script adaptation | David Thompson |
-| source material (based on play) | Maurine Dallas Watkins |
 | special production arrangement | American Stage Company |
 | technical supervisor | Arthur Siccardi |
 

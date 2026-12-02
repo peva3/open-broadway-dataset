@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John W Rogers"
+      person_id: "58766"
+    - department: "writing"
+      role: "Writer"
+      name: "John W Rogers"
+      person_id: "58766"
     - department: "direction"
       role: "director"
       name: "Gertrude Wainwright"
@@ -225,10 +233,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John W Rogers |
-| playwright | John W Rogers |
+No other credits credits recorded.
 
 ## Box Office
 

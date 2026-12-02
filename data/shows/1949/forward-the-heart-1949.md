@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Reives"
+      person_id: "9675"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Reives"
+      person_id: "9675"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Fry"
@@ -236,10 +244,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard Reives |
-| playwright | Bernard Reives |
+No other credits credits recorded.
 
 ## Box Office
 

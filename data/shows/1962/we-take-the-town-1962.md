@@ -346,6 +346,14 @@ people:
       role: "dance music arranger"
       name: "Mordecai Sheinkman"
       person_id: "81780"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Matt Dubey"
+      person_id: "76573"
     - department: "direction"
       role: "director"
       name: "Alex Segal"
@@ -551,10 +559,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Matt Dubey |
-| source material (based on screenplay) | Ben Hecht |
+No other credits credits recorded.
 
 ## Box Office
 

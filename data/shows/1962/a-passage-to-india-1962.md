@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Santha Rama Rau"
+      person_id: "98586"
+    - department: "writing"
+      role: "Writer"
+      name: "Santha Rama Rau"
+      person_id: "98586"
     - department: "direction"
       role: "director"
       name: "Donald McWhinnie"
@@ -518,8 +526,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on <i>A Passage to India</i> | E. M. Forster |
 | Produced by Arrangement with | Donald Albery, Tennent Productions Ltd |
-| Writer | Santha Rama Rau |
-| playwright | Santha Rama Rau |
 
 ## Box Office
 

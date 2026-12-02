@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "D Frank Marcus"
+      person_id: "20324"
+    - department: "writing"
+      role: "Writer"
+      name: "D Frank Marcus"
+      person_id: "20324"
     - department: "direction"
       role: "director"
       name: "Sam Rose"
@@ -370,10 +378,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | D Frank Marcus |
-| playwright | D Frank Marcus |
+No other credits credits recorded.
 
 ## Box Office
 

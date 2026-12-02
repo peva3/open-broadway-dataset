@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Craven"
+      person_id: "35336"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Craven"
+      person_id: "35336"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -311,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Craven |
-| playwright | Frank Craven |
+No other credits credits recorded.
 
 ## Box Office
 

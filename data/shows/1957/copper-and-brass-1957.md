@@ -592,6 +592,10 @@ people:
       role: "Vocal Arrangements"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ellen Violett"
+      person_id: "30022"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -893,7 +897,6 @@ No orchestra credits recorded.
 | Lyrics | David Craig |
 | Music | David Baker |
 | Produced In Association with | Anderson Lawler |
-| bookwriter | Ellen Violett |
 | settings/lighting | Jean Eckart |
 
 ## Box Office

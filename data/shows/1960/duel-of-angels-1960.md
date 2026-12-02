@@ -238,6 +238,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Christopher Fry"
+      person_id: "18073"
     - department: "direction"
       role: "director"
       name: "Robert Helpmann"
@@ -506,11 +518,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Christopher Fry |
 | Translator | Christopher Fry |
 | Women's costumes designed | Christian Dior |
-| Writer | Jean Giraudoux |
-| playwright | Jean Giraudoux |
 
 ## Box Office
 

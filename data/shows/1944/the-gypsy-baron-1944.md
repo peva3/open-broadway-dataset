@@ -165,6 +165,14 @@ people:
       role: "Musical Director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "writing"
+      role: "Adaptation of Book"
+      name: "George Mead"
+      person_id: "39125"
+    - department: "writing"
+      role: "Original Viennese Libretto to \"Der Ziegeunerbaron\""
+      name: "Ignaz Schnitzer"
+      person_id: "pbp-ignazschnitzer"
     - department: "direction"
       role: "choreographer"
       name: "Helen Playova"
@@ -361,12 +369,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation of Book | George Mead |
 | Based on the Story "Saffi" | Mor Jokai |
 | Direction of Dialogue | Jessie Royce Landis |
 | First American Adapatation | Sydney Rosenfeld |
 | Music | Johann Strauss Jr. |
-| Original Viennese Libretto to "Der Ziegeunerbaron" | Ignaz Schnitzer |
 
 ## Box Office
 

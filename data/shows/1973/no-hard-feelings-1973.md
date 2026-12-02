@@ -133,6 +133,18 @@ people:
       role: "Incidental Music by"
       name: "Irwin Carson"
       person_id: "48822"
+    - department: "writing"
+      role: "playwright"
+      name: "Ron Clark"
+      person_id: "95607"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Bobrick"
+      person_id: "pbp-sambobrick"
+    - department: "writing"
+      role: "Writer"
+      name: "Ron Clark"
+      person_id: "95607"
     - department: "direction"
       role: "director"
       name: "Abe Burrows"
@@ -349,10 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ron Clark, Sam Bobrick |
-| playwright | Ron Clark |
+No other credits credits recorded.
 
 ## Box Office
 

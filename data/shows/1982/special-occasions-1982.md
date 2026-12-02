@@ -68,6 +68,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Slade"
+      person_id: "9687"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Slade"
+      person_id: "9687"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -327,8 +335,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | Thornhill Productions Inc |
 | Production Property Person | Laura Koch |
-| Writer | Bernard Slade |
-| playwright | Bernard Slade |
 | production assistant | Thomas P Santopietro |
 | production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |

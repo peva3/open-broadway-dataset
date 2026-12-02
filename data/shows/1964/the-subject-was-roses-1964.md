@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank D Gilroy"
+      person_id: "35347"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank D Gilroy"
+      person_id: "35347"
     - department: "direction"
       role: "director"
       name: "Ulu Grosbard"
@@ -378,10 +386,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -501,8 +509,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Frank D Gilroy |
-| playwright | Frank D Gilroy |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

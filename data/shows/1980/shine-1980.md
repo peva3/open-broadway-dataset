@@ -37,6 +37,14 @@ people:
       role: "composer"
       name: "\"i\" Roger Anderson"
       person_id: "95346"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Horatio Alger"
+      person_id: "47313"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Seff+"
+      person_id: "93135"
   producers: []
   crew: []
   orchestra: []
@@ -170,10 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Richard Seff+ |
-| source material (based on material) | Horatio Alger |
+No other credits credits recorded.
 
 ## Box Office
 

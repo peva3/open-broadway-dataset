@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Valentine Davies"
+      person_id: "106558"
+    - department: "writing"
+      role: "Writer"
+      name: "Valentine Davies"
+      person_id: "106558"
     - department: "direction"
       role: "director (staging)"
       name: "Sigourney Thayer"
@@ -295,8 +303,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a Novel by | Earl Derr Biggers |
-| Writer | Valentine Davies |
-| playwright | Valentine Davies |
 
 ## Box Office
 

@@ -154,6 +154,14 @@ people:
       role: "Incidental Music"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -397,9 +405,7 @@ No orchestra credits recorded.
 | Show curtains | Raoul Dufy |
 | The Winter Garden setting designed | Georges Wakhevitch |
 | Translator | Christopher Fry |
-| Writer | Jean Anouilh |
 | lighting supervisor | Raymond Sovey |
-| playwright | Jean Anouilh |
 | production assistant | Richard Bender |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

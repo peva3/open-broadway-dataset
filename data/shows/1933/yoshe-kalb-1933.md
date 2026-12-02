@@ -307,6 +307,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Fritz Blocki"
+      person_id: "37190"
     - department: "direction"
       role: "director (staging)"
       name: "Maurice Schwartz"
@@ -509,7 +513,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Book by | I. J. Singer |
 | From a Dramatization by | Maurice Schwartz |
-| Writer | Fritz Blocki |
 
 ## Box Office
 

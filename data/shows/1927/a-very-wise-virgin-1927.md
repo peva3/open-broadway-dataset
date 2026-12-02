@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Janney"
+      person_id: "98117"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Janney"
+      person_id: "98117"
     - department: "direction"
       role: "Director"
       name: "John Craig"
@@ -233,10 +241,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sam Janney |
-| playwright | Sam Janney |
+No other credits credits recorded.
 
 ## Box Office
 

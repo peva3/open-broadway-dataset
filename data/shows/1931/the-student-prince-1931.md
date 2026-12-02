@@ -232,6 +232,18 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "writing"
+      role: "librettist"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Wilhelm Meyer Foerster"
+      person_id: "109899"
+    - department: "writing"
+      role: "Source Material (\"Alt Heidelberg\")"
+      name: "Wilhelm Meyer Foerster"
+      person_id: "109899"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Scanlon"
@@ -425,9 +437,6 @@ No orchestra credits recorded.
 | Book | Dorothy Donnelly |
 | Lyrics | Dorothy Donnelly |
 | Music | Sigmund Romberg |
-| Source Material ("Alt Heidelberg") | Wilhelm Meyer Foerster |
-| librettist | Dorothy Donnelly |
-| source material (based on play) | Wilhelm Meyer Foerster |
 
 ## Box Office
 

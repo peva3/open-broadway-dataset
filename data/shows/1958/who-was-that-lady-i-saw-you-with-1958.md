@@ -196,6 +196,14 @@ people:
       role: "Incidental Music"
       name: "Bernard Green"
       person_id: "9606"
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "direction"
       role: "director"
       name: "Alex Segal"
@@ -343,10 +351,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -466,8 +474,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Soundman | Thomas Fitzgerald |
-| Writer | Norman Krasna |
-| playwright | Norman Krasna |
 
 ## Box Office
 

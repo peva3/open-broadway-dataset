@@ -358,6 +358,10 @@ people:
       role: "Musical Director"
       name: "Carlton Kelsey"
       person_id: "14566"
+    - department: "writing"
+      role: "bookwriter"
+      name: "McElbert Moore"
+      person_id: "77912"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Brooks"
@@ -584,7 +588,6 @@ No orchestra credits recorded.
 | Book | McElbert Moore, Vincent Lawrence |
 | Lyrics | Earle Crooker, McElbert Moore |
 | Music | Frank H Grey |
-| bookwriter | McElbert Moore |
 
 ## Box Office
 

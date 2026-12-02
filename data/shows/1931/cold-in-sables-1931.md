@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Jackson"
+      person_id: "59692"
+    - department: "writing"
+      role: "Writer"
+      name: "Doris Anderson"
+      person_id: "24612"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Jackson"
+      person_id: "59692"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Greville Collins"
@@ -250,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Doris Anderson, Joseph Jackson |
-| playwright | Joseph Jackson |
+No other credits credits recorded.
 
 ## Box Office
 

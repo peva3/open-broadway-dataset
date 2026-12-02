@@ -687,6 +687,14 @@ people:
       role: "Arrangements & Orchestrations"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "source material (based on miramax screenplay)"
+      name: "Tim Firth"
+      person_id: "104944"
     - department: "direction"
       role: "associate director"
       name: "DB Bonds"
@@ -3570,10 +3578,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3924,7 +3932,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervisor | Smitty/Theatersmith, Inc. |
 | assistant dance captain | Paul Canaan |
-| bookwriter | Harvey Fierstein |
 | concert master | Hiroko Taguchi |
 | dance captain | Nathan Peck |
 | dialect coach | Amy Jo Jackson |
@@ -3932,7 +3939,6 @@ No guest appearances recorded.
 | music preparation | Katharine Edmonds Emily Grishman Music Preparation/emily G |
 | musical coordinator | Michael Keller |
 | production photographer | "ii" Matthew Murphy |
-| source material (based on miramax screenplay) | Tim Firth |
 | synthesizer programmer | Randy Cohen |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Jujamcyn Theaters (jordan Roth President; Rocco L Emeri |

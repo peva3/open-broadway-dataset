@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "writing"
+      role: "Writer"
+      name: "George Axelrod"
+      person_id: "38314"
     - department: "direction"
       role: "director"
       name: "George Axelrod"
@@ -432,8 +440,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | George Axelrod |
-| playwright | George Axelrod |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

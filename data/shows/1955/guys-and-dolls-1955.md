@@ -415,6 +415,14 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -760,10 +768,8 @@ No orchestra credits recorded.
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Orchestral Arrangements | George Bassman, Ted Royal |
-| bookwriter | Jo Swerling |
 | costumes (supervision) | Franck Spencer |
 | costumes supervisor | Frank Spencer |
-| source material (based on material) | Damon Runyon |
 
 ## Box Office
 

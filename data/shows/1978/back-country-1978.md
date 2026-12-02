@@ -116,6 +116,10 @@ people:
       role: "musical director"
       name: "Susan Romann"
       person_id: "102173"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "John Millington Synge"
+      person_id: "58168"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
@@ -285,9 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on play) | John Millington Synge |
+No other credits credits recorded.
 
 ## Box Office
 

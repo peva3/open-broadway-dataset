@@ -352,6 +352,14 @@ people:
       role: "Music Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "writing"
+      role: "adaptation"
+      name: "Rob Barron"
+      person_id: "93580"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "Erik Frederickson"
@@ -685,8 +693,6 @@ No guest appearances recorded.
 | Fight Direction | Erik Frederickson, Patrick Crean |
 | Photographer | Martha Swope |
 | Textual Advisor | Diana Maddox |
-| Writer | William Shakespeare |
-| adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

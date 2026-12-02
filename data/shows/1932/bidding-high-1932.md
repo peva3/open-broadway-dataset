@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lois Howell"
+      person_id: "68335"
+    - department: "writing"
+      role: "Writer"
+      name: "Lois Howell"
+      person_id: "68335"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lois Howell |
-| playwright | Lois Howell |
+No other credits credits recorded.
 
 ## Box Office
 

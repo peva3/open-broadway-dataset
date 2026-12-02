@@ -119,6 +119,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "casting director"
       name: "Jim Carnahan"
@@ -610,13 +618,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Marc Shaiman |
-| Playwright | Neil Simon |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Supervisor | Tripp Phillips |
 | Social Media | Super Awesome Friends |
 | music | Marc Shaiman |
-| playwright | Neil Simon |
 | set design | John Lee Beatty |
 
 ## Box Office

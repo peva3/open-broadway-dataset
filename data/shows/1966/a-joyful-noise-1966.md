@@ -477,6 +477,14 @@ people:
       role: "Music Orchestrations"
       name: "Bill Stegmeyer"
       person_id: "11291"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Borden Deal"
+      person_id: "12471"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Edward Padula"
+      person_id: "28192"
     - department: "direction"
       role: "director"
       name: "Edward Padula"
@@ -823,10 +831,8 @@ No orchestra credits recorded.
 | Lyrics | Oscar Brand, Paul Nassau |
 | Music | Oscar Brand, Paul Nassau |
 | Production Supervisor | Jeb Schary |
-| bookwriter | Edward Padula |
 | production supervisor | Jeb Schary |
 | settings/lighting | Peter Wexler |
-| source material (based on novel) | Borden Deal |
 
 ## Box Office
 

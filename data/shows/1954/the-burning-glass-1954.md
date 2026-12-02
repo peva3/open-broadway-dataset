@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Morgan"
+      person_id: "16761"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Morgan"
+      person_id: "16761"
     - department: "direction"
       role: "director (staging)"
       name: "Luther Kennett"
@@ -353,8 +361,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Charles Morgan |
-| playwright | Charles Morgan |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

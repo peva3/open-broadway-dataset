@@ -224,6 +224,10 @@ people:
       role: "Incidental Music"
       name: "Nick Bicât"
       person_id: "84644"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "David Hare"
@@ -462,10 +466,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -612,7 +616,6 @@ No orchestra credits recorded.
 | NYSF Production Supervisor | Jason Steven Cohen |
 | Photographer | Martha Swope, Susan Cook |
 | Sound Consultant | Bill Dreisbach |
-| Writer | David Hare |
 | music | Nick Bicat |
 | nysf production supervisor | Jason Steven Cohen |
 | production photographer | Martha Swope |

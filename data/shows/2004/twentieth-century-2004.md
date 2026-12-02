@@ -196,6 +196,30 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Charles B Milholland"
+      person_id: "15931"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "New Adaptation"
+      name: "Ken Ludwig"
+      person_id: "63187"
+    - department: "writing"
+      role: "Source Material"
+      name: "Charles Bruce Millholland"
+      person_id: "pbp-charlesbrucemillholland"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -573,10 +597,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -734,17 +758,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Eric Renschler |
-| New Adaptation | Ken Ludwig |
 | Photographer | Joan Marcus |
-| Playwright | Ben Hecht, Charles MacArthur |
 | Set Design | John Lee Beatty |
-| Source Material | Charles Bruce Millholland |
 | Technical Supervisor | Larry Morley |
 | logo artwork | Frank Verlizzo |
 | moving light programmer | Josh Weitzman |
-| playwright | Charles MacArthur |
 | production photographer | Joan Marcus |
-| source material (based on play) | Charles B Milholland |
 | technical supervisor | Larry Morley |
 
 ## Box Office

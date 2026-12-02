@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anita Philips"
+      person_id: "5149"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonora Kaghan"
+      person_id: "pbp-leonorakaghan"
+    - department: "writing"
+      role: "Writer"
+      name: "Anita Philips"
+      person_id: "5149"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Craven"
@@ -321,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anita Philips, Leonora Kaghan |
-| playwright | Anita Philips |
+No other credits credits recorded.
 
 ## Box Office
 

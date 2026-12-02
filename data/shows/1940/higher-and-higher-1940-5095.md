@@ -620,6 +620,14 @@ people:
       role: "Music Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Irvin Pincus"
+      person_id: "48710"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -899,8 +907,6 @@ No orchestra credits recorded.
 | Book | Gladys Hurlbut, Joshua Logan |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| bookwriter | Joshua Logan |
-| source material (based on idea) | Irvin Pincus |
 
 ## Box Office
 

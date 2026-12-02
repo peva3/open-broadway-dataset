@@ -110,6 +110,14 @@ people:
       role: "Music Supervisor/Composer"
       name: "Matthew Scott"
       person_id: "76768"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "fight director"
       name: "Alison De Burgh"
@@ -484,10 +492,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Jill McCulloch |
 | General Management | Alan Wasser, Allan Williams, Mark Shacket |
-| Playwright | Noel Coward |
 | Produced by Duncan C. Weldon and Paul Elliott for | Triumph Entertainment Ltd. |
 | Technical Supervisor | Juniper Street Productions |
-| playwright | Noel Coward |
 
 ## Box Office
 

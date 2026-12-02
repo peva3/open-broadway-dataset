@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director (staging)"
       name: "Lillian Hellman"
@@ -389,8 +397,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted From The French By | Emmanuel Robles |
-| Writer | Lillian Hellman |
-| playwright | Lillian Hellman |
 
 ## Box Office
 

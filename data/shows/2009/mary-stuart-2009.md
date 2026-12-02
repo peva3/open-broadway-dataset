@@ -210,6 +210,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Schiller"
+      person_id: "37182"
+    - department: "writing"
+      role: "adaptation"
+      name: "Peter Oswald"
+      person_id: "89368"
+    - department: "writing"
+      role: "Playwright"
+      name: "Friedrich Schiller"
+      person_id: "37182"
     - department: "direction"
       role: "director of marketing"
       name: "Eric Schnall"
@@ -791,10 +803,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -947,12 +959,9 @@ No orchestra credits recorded.
 | Adaptor | Peter Oswald |
 | Dialect Coach | Kate Wilson |
 | Originating Theatre | The Donmar Warehouse |
-| Playwright | Friedrich Schiller |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Aurora Productions |
-| adaptation | Peter Oswald |
 | dialect coach | Kate Wilson |
-| playwright | Friedrich Schiller |
 | production photographer | Joan Marcus |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

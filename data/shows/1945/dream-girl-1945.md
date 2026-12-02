@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "direction"
       role: "director"
       name: "Elmer Rice"
@@ -487,9 +495,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | Joan Stanton |
-| Writer | Elmer Rice |
 | assistant to mr. mielziner | Walter Jagemann |
-| playwright | Elmer Rice |
 | production assistant | Joan Stanton |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward F Gardner"
+      person_id: "27859"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward F Gardner"
+      person_id: "27859"
     - department: "direction"
       role: "director"
       name: "Edward F Gardner"
@@ -297,8 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Book by | Dorothy Parker |
-| Writer | Edward F Gardner |
-| playwright | Edward F Gardner |
 
 ## Box Office
 

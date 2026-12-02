@@ -788,6 +788,18 @@ people:
       role: "Assistant Choral Director"
       name: "Evelyn Burwell"
       person_id: "pbp-evelynburwell"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Suggested by Southern Sketches \"Ol' Man Adam an' His Chillun\""
+      name: "Roark Bradford"
+      person_id: "93576"
     - department: "direction"
       role: "technical director"
       name: "Edward Gardiner"
@@ -1149,9 +1161,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Robert Edmond Jones |
-| Suggested by Southern Sketches "Ol' Man Adam an' His Chillun" | Roark Bradford |
-| Writer | Marc Connelly |
-| bookwriter | Marc Connelly |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

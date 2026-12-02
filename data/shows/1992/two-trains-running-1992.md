@@ -109,6 +109,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -571,10 +579,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -700,8 +708,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Huntington Theatre Company, Seattle Repertory Theatre, The Old Globe Theatre |
 | Production Supervisor | Neil A Mazzella |
-| Writer | August Wilson |
-| playwright | August Wilson |
 | production supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

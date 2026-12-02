@@ -416,6 +416,14 @@ people:
       role: "Dance Music Arranger"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Billy Wilder"
+      person_id: "11635"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "associate director"
       name: "Christopher Bailey"
@@ -1328,10 +1336,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1592,13 +1600,11 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Synthesizer Programmer | Bruce Samuels |
 | assistant dance captain | Matt Wall |
-| bookwriter | Neil Simon |
 | concert master | Rick Dolan |
 | dance captain | Sarah O'Gleby |
 | music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
 | musical coordinator | Howard Joines |
 | production photographer | Joan Marcus |
-| source material (based on screenplay) | Billy Wilder |
 | synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

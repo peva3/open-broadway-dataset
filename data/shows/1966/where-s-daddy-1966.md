@@ -119,6 +119,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Inge"
+      person_id: "110894"
+    - department: "writing"
+      role: "Writer"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -347,8 +355,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Robert Whitehead |
-| Writer | William Inge |
-| playwright | William Inge |
 
 ## Box Office
 

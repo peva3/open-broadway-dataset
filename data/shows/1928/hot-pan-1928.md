@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Swift"
+      person_id: "79220"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Swift"
+      person_id: "79220"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -382,10 +390,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Swift |
-| playwright | Michael Swift |
+No other credits credits recorded.
 
 ## Box Office
 

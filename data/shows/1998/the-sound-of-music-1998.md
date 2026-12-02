@@ -486,6 +486,14 @@ people:
       role: "Original Choral arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Maria Augusta Trapp"
+      person_id: "73053"
     - department: "direction"
       role: "associate choreographer"
       name: "Joe Bowerman"
@@ -1391,10 +1399,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1684,12 +1692,10 @@ No guest appearances recorded.
 | The Mother Abbess | Patti Cohenour |
 | The Trio of the Saengerbund of Herwegan | Ann Brown, Gina Ferrall, Joan Susswein Barber |
 | Ursula | Lynn C Pinto |
-| bookwriter | Howard Lindsay |
 | dialect coach | Deborah Hecht |
 | musical coordinator | John Miller |
 | production supervisor | Beverley Randolph |
 | promotions | Scott Walton |
-| source material (based on novel) | Maria Augusta Trapp |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

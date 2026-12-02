@@ -237,6 +237,10 @@ people:
       role: "Orchestration"
       name: "Charles L Cooke"
       person_id: "16590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Carl Rickman"
+      person_id: "14366"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Charles Davis"
@@ -477,7 +481,6 @@ No orchestra credits recorded.
 | Book | Carl Rickman |
 | Lyrics | Millard Thomas |
 | Music | Joe Jordan |
-| bookwriter | Carl Rickman |
 
 ## Box Office
 

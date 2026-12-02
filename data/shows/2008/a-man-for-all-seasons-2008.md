@@ -250,6 +250,10 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "Playwright"
+      name: "Robert Bolt"
+      person_id: "93785"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -717,7 +721,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | Robert Bolt |
 | Roundabout Technical Supervisor | Steve Beers |
 
 ## Box Office

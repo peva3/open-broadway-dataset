@@ -69,6 +69,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director"
       name: "John Huston"
@@ -266,11 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Paul Bowles |
-| Writer | Jean Paul Sartre |
-| playwright | Jean Paul Sartre |
+No other credits credits recorded.
 
 ## Box Office
 

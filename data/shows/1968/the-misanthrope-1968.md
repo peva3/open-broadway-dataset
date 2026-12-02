@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
@@ -341,8 +349,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Richard Wilbur |
-| Writer | Molière |
-| playwright | Molière |
 
 ## Box Office
 

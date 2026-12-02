@@ -196,6 +196,14 @@ people:
       role: "Incidental Music"
       name: "Stephen Flaherty"
       person_id: "101263"
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -601,10 +609,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Eric Renschler, Shelley Barclay |
 | Photographer | Carol Rosegg |
-| Playwright | Neil Simon |
 | Set Design | John Lee Beatty |
 | Technical Supervision | Unitech II, Corp |
-| playwright | Neil Simon |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

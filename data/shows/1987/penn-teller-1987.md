@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Penn  Teller"
+      person_id: "88763"
+    - department: "writing"
+      role: "Writer"
+      name: "Penn &amp; Teller"
+      person_id: "pbp-pennampteller"
     - department: "direction"
       role: "director"
       name: "Art Wolff"
@@ -383,8 +391,6 @@ No orchestra credits recorded.
 | MOFO's Psychic Slides | Emmett Martin |
 | Photographer | Gerry Goodstein |
 | Sound Consultant | Kramer |
-| Writer | Penn &amp; Teller |
-| playwright | Penn  Teller |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

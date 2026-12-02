@@ -109,6 +109,14 @@ people:
       role: "Incidental Music"
       name: "Michael Smith"
       person_id: "79188"
+    - department: "writing"
+      role: "playwright"
+      name: "Mark Medoff"
+      person_id: "74728"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Medoff"
+      person_id: "74728"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -483,11 +491,9 @@ No orchestra credits recorded.
 | Photographer | Paul Kolnik |
 | Primate Behavioral Specialist | Garon Michael |
 | Tattoo Artist | Randy Houston Mercer |
-| Writer | Mark Medoff |
 | asl master | Phyllis Frelich |
 | interpreter | Robert Steinberg |
 | logo art | Frank Verlizzo |
-| playwright | Mark Medoff |
 | primate behavioral specialist | Garon Michael |
 | production photographer | Paul Kolnik |
 | tattoo artist | Randy Mercer |

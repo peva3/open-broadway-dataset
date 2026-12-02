@@ -431,6 +431,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "assistant director"
       name: "Dave Solomon"
@@ -1747,10 +1751,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2029,7 +2033,6 @@ No guest appearances recorded.
 | Set Design | Anna Louizos |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | assistant dance captain | Ashley Amber |
-| bookwriter | Rupert Holmes |
 | conceiver | Peter Stone |
 | creative associate to mr. holmes | Teressa Esposito |
 | dance captain | David Eggers |

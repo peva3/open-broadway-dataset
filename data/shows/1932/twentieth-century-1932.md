@@ -202,6 +202,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Charles B Milholland"
+      person_id: "15931"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Source Material"
+      name: "Charles Bruce Millholland"
+      person_id: "pbp-charlesbrucemillholland"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -438,10 +458,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material | Charles Bruce Millholland |
-| Writer | Ben Hecht, Charles MacArthur |
-| playwright | Charles MacArthur |
-| source material (based on play) | Charles B Milholland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

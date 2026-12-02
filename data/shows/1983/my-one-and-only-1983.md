@@ -438,6 +438,10 @@ people:
       role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "associate choreographer"
       name: "Baayork Lee"
@@ -1027,10 +1031,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1264,7 +1268,6 @@ No orchestra credits recorded.
 | The score includes music from <i>Funny Face</i> with lyrics by | Ira Gershwin |
 | The score includes music from <i>Funny Face</i> with music by | George Gershwin |
 | assistant dance captain | Patti D'Beck |
-| bookwriter | Peter Stone |
 | dance arrangements (additional) | Peter Howard |
 | dance captain | Niki Harris |
 | dance/incidental arrangements | Wally Harper |

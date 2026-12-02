@@ -183,6 +183,14 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "fight director"
       name: "David S Leong"
@@ -578,10 +586,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -749,10 +757,8 @@ No orchestra credits recorded.
 | Featuring "Ma Rainey's Black Bottom" and "See See Rider" | Ma Rainey |
 | Featuring "Trust No Man" | Lillian Hardeway Henderson |
 | Photographer | Joan Marcus |
-| Playwright | August Wilson |
 | Promotions | TMG - The Marketing Group |
 | Technical Supervisor | Tech Production Services, Inc. |
-| playwright | August Wilson |
 | production photographer | Joan Marcus |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

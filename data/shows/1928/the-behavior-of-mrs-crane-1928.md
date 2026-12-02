@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Segall"
+      person_id: "44381"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Segall"
+      person_id: "44381"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Segall |
-| playwright | Harry Segall |
+No other credits credits recorded.
 
 ## Box Office
 

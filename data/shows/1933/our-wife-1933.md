@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lyon Mearson"
+      person_id: "70529"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Day"
+      person_id: "67335"
+    - department: "writing"
+      role: "Writer"
+      name: "Lyon Mearson"
+      person_id: "70529"
     - department: "direction"
       role: "director (staging)"
       name: "Edward C Lilley"
@@ -249,10 +261,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lillian Day, Lyon Mearson |
-| playwright | Lyon Mearson |
+No other credits credits recorded.
 
 ## Box Office
 

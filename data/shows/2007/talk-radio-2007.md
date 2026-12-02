@@ -228,6 +228,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Bogosian"
+      person_id: "31116"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eric Bogosian"
+      person_id: "31116"
     - department: "direction"
       role: "assistant director"
       name: "Jose Zayas"
@@ -710,10 +718,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -870,13 +878,11 @@ No orchestra credits recorded.
 | Co-Creator | Eric Bogosian, Tad Savinar |
 | Dialect Coach | Kate Wilson |
 | Original New York Production by | New York Shakespeare Festival |
-| Playwright | Eric Bogosian |
 | Presented in Association with | Atlantic Theater Company |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Neil A Mazzella |
 | creator | Tad Savinar |
 | dialect coach | Kate Maré |
-| playwright | Eric Bogosian |
 | production assistant | Ben West |
 | production photographer | Joan Marcus |
 | technical supervisor | Neil A Mazzella |

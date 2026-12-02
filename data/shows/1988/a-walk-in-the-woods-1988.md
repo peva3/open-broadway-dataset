@@ -82,6 +82,18 @@ people:
       role: "Incidental Music"
       name: "Michael S Roth"
       person_id: "79140"
+    - department: "writing"
+      role: "playwright"
+      name: "Lee Blessing"
+      person_id: "65569"
+    - department: "writing"
+      role: "Writer"
+      name: "Lee Blessing"
+      person_id: "65569"
+    - department: "writing"
+      role: "First presented as a staged reading during the 1986 National Playwrights Conference"
+      name: "The Eugene O'Neill Memorial Theatre Center"
+      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
     - department: "direction"
       role: "assistant director"
       name: "Beverly Smith Dawson"
@@ -408,10 +420,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -535,15 +547,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramaturg | Walter Bilderback |
-| First presented as a staged reading during the 1986 National Playwrights Conference | The Eugene O'Neill Memorial Theatre Center |
 | Photographer | Peter Cunningham |
 | Produced in Association with | Yale Repertory Theatre |
 | Produced in association with | American Playhouse Theatre Productions |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Lee Blessing |
 | dialect consultant | Tim Monich |
 | dramaturg | Walter Bilderback |
-| playwright | Lee Blessing |
 | production photographer | Peter Cunningham |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

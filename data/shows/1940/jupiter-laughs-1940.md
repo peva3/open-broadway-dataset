@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A.j. Cronin"
+      person_id: "25789"
+    - department: "writing"
+      role: "Writer"
+      name: "Dr. A.J. Cronin"
+      person_id: "pbp-drajcronin"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -280,8 +288,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced under the Management of | Bernard Klawans |
 | Production Design | Raymond Sovey |
-| Writer | Dr. A.J. Cronin |
-| playwright | A.j. Cronin |
 
 ## Box Office
 

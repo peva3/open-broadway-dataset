@@ -366,6 +366,10 @@ people:
       role: "Vocal Arrangements"
       name: "Ronald Winans"
       person_id: "95824"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ron Milner"
+      person_id: "95655"
     - department: "direction"
       role: "director (additional staging)"
       name: "Conni Marie Brazelton"
@@ -716,7 +720,6 @@ No orchestra credits recorded.
 | Music Contractor | John Monaco |
 | Story and Idea Development | Barry Hankerson, Ron Milner |
 | artistic consultant | Woodie King Jr. |
-| bookwriter | Ron Milner |
 | music contractor | John Monaco |
 | production associate | Alan N Lichtenstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

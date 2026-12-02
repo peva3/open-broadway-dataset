@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
+    - department: "writing"
+      role: "Writer"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -561,9 +569,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Consultant | Gwen Verdon |
 | Religion Advisor | Rabbi Michael Berger, Sonny Sklar |
-| Writer | Paddy Chayefsky |
 | lct dramaturg | Steven C Callahan |
-| playwright | Paddy Chayefsky |
 
 ## Box Office
 

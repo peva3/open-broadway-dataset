@@ -53,6 +53,14 @@ people:
       role: "Musical Director"
       name: "Kurt Adler"
       person_id: "pbp-kurtadler"
+    - department: "writing"
+      role: "playwright"
+      name: "Irene Hawthorne"
+      person_id: "48462"
+    - department: "writing"
+      role: "Writer"
+      name: "Irene Hawthorne"
+      person_id: "48462"
     - department: "direction"
       role: "choreographer"
       name: "Irene Hawthorne"
@@ -252,8 +260,6 @@ No guest appearances recorded.
 | Music | Dorothea Freitag |
 | Music Arrangements | Dorothea Freitag |
 | Pianist | Dorothea Freitag, Kurt Adler, Lucy Brown |
-| Writer | Irene Hawthorne |
-| playwright | Irene Hawthorne |
 
 ## Box Office
 

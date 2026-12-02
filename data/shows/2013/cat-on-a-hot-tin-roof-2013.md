@@ -263,6 +263,14 @@ people:
       role: "Composer and Sound Design"
       name: "Adam Cork"
       person_id: "766"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Rob Ashford"
@@ -716,11 +724,9 @@ No guest appearances recorded.
 | Dialect & Vocal Coach | Deborah Hecht |
 | Fight Captain | Will Cobbs |
 | General Management | Patrick Gracey, Stuart Thompson Productions |
-| Playwright | Tennessee Williams |
 | Presented by special arrangement with | The University of the South, Sewanee, Tennessee |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

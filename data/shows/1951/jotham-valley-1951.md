@@ -476,6 +476,10 @@ people:
       role: "composer"
       name: "Will Reed"
       person_id: "110038"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Cecil Broadhurst"
+      person_id: "15569"
     - department: "direction"
       role: "director"
       name: "Howard Reynolds"
@@ -726,7 +730,6 @@ No orchestra credits recorded.
 | Lyrics | Cecil Broadhurst |
 | Music | Cecil Broadhurst, Frances Hadden, Will Reed |
 | Produced in association with | Lena Ashwell |
-| bookwriter | Cecil Broadhurst |
 
 ## Box Office
 

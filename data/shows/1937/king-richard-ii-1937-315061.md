@@ -466,6 +466,14 @@ people:
       role: "Incidental Music"
       name: "Rupert Graves"
       person_id: "96876"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Margaret Webster"
@@ -726,10 +734,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
+No other credits credits recorded.
 
 ## Box Office
 

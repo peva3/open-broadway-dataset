@@ -318,6 +318,18 @@ people:
       role: "music arranger"
       name: "Michael Lankester"
       person_id: "78878"
+    - department: "writing"
+      role: "playwright"
+      name: "William Gillette"
+      person_id: "110682"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Conan Doyle"
+      person_id: "6923"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gillette"
+      person_id: "110682"
     - department: "direction"
       role: "director"
       name: "Frank Dunlop"
@@ -782,10 +794,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -979,8 +991,6 @@ No guest appearances recorded.
 | Music Arrangements | Michael Lankester |
 | Produced by arrangement with the Governors of the The Royal Shakespeare Theatre | The Royal Shakespeare Company |
 | Scenery and Costumes Supervised | Mason Arvold |
-| Writer | Arthur Conan Doyle, William Gillette |
-| playwright | William Gillette |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

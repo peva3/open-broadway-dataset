@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Mooney"
+      person_id: "75324"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Mooney"
+      person_id: "75324"
     - department: "direction"
       role: "director (staging)"
       name: "Jo Graham"
@@ -319,10 +327,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martin Mooney |
-| playwright | Martin Mooney |
+No other credits credits recorded.
 
 ## Box Office
 

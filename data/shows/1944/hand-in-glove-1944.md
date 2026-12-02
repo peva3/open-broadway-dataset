@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gerald Savory"
+      person_id: "39939"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles K Freeman"
+      person_id: "16543"
+    - department: "writing"
+      role: "Writer"
+      name: "Gerald Savory"
+      person_id: "39939"
     - department: "direction"
       role: "director"
       name: "James Whale"
@@ -318,8 +330,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel "Hughie Roddis" | Gerald Savory |
-| Writer | Charles K Freeman, Gerald Savory |
-| playwright | Gerald Savory |
 
 ## Box Office
 

@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leo Lieberman"
+      person_id: "66105"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Lieberman"
+      person_id: "66105"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -416,8 +424,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | John Gerstad |
-| Writer | Leo Lieberman |
-| playwright | Leo Lieberman |
 
 ## Box Office
 

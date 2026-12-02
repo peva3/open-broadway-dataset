@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Reginald Lawrence"
+      person_id: "92049"
+    - department: "writing"
+      role: "Writer"
+      name: "Pauline Jamerson"
+      person_id: "pbp-paulinejamerson"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Lawrence"
+      person_id: "92049"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -314,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Pauline Jamerson, Reginald Lawrence |
-| playwright | Reginald Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

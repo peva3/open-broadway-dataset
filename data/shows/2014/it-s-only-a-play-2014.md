@@ -164,6 +164,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -700,10 +708,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -843,13 +851,11 @@ No orchestra credits recorded.
 | Animal Trainer | Lydia DesRoche |
 | Author's Assistant | Logan Reed |
 | Originally produced in 1985 by | Manhattan+Theatre+Club |
-| Playwright | Terrence McNally |
 | Production Photographer | Joan Marcus |
 | Rupert Grint is appearing with the permission of | Actors' Equity Association |
 | Subsequently produced by | Center Theatre Group |
 | Technical Supervisor | Hudson Theatrical Associates |
 | plawright | Terrence McNally |
-| playwright | Terrence McNally |
 
 ## Box Office
 

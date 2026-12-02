@@ -66,6 +66,14 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "Sam Mendes"
@@ -472,9 +480,7 @@ No orchestra credits recorded.
 | Original Music | Paddy Cunneen |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | Vocal Coach | Patsy Rodenburg |
-| Writer | David Hare |
 | dialect coach | Penny Dyer |
-| playwright | David Hare |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Shyre"
+      person_id: "87987"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Shyre"
+      person_id: "87987"
     - department: "direction"
       role: "director"
       name: "Paul Shyre"
@@ -237,8 +245,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the works of | Will Rogers |
 | Produced in association with | Lester Osterman Productions |
-| Writer | Paul Shyre |
-| playwright | Paul Shyre |
 
 ## Box Office
 

@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank S Merlin"
+      person_id: "35925"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Marlow"
+      person_id: "12906"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank S Merlin"
+      person_id: "35925"
     - department: "direction"
       role: "director (staging)"
       name: "Louis M Simon"
@@ -321,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Brian Marlow, Frank S Merlin |
-| playwright | Frank S Merlin |
+No other credits credits recorded.
 
 ## Box Office
 

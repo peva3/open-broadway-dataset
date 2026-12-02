@@ -127,6 +127,14 @@ people:
       role: "Musical Director"
       name: "Bob Stillman"
       person_id: "12160"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Claudia Shear"
+      person_id: "18861"
+    - department: "writing"
+      role: "Playwright"
+      name: "Claudia Shear"
+      person_id: "18861"
     - department: "direction"
       role: "associate director"
       name: "Gareth Hendee"
@@ -760,10 +768,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -923,11 +931,9 @@ No guest appearances recorded.
 | Featured Song ["Perfect Love"] | Garret Frerichs, Oezlem Cetin |
 | Music Arrangements | Bob Stillman |
 | Original Song ["Dirty Blonde"] | Bob Stillman |
-| Playwright | Claudia Shear |
 | Produced In Association with | New York Theatre Workshop |
 | Technical Supervisor | Gene O'Donovan |
 | Vocal Coach | Deborah Hecht |
-| bookwriter | Claudia Shear |
 | settings | Douglas Stein |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Donald Tick |

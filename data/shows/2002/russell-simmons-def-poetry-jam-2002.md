@@ -111,6 +111,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mayda del Valle"
+      person_id: "77846"
     - department: "direction"
       role: "Director"
       name: "Stan Lathan"
@@ -613,7 +617,6 @@ No orchestra credits recorded.
 | Poetry | Beau Sia, Georgia Me, Mayda del Valle, Staceyann Chin, Steve Colman, Suheir Hammad |
 | Poetry Captain | Suheir Hammad |
 | Production Supervision | Christopher C Smith |
-| playwright | Mayda del Valle |
 | poet | Beau Sia |
 | production photographer | Carol Rosegg |
 | production supervisor | Christopher C Smith |

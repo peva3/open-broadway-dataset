@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Pascal"
+      person_id: "31554"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Pascal"
+      person_id: "31554"
     - department: "direction"
       role: "director"
       name: "Ernest Pascal"
@@ -238,10 +246,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ernest Pascal |
-| playwright | Ernest Pascal |
+No other credits credits recorded.
 
 ## Box Office
 

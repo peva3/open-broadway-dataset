@@ -44,6 +44,10 @@ people:
       role: "composer"
       name: "Tom Baird"
       person_id: "105286"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Inge"
+      person_id: "110894"
   producers: []
   crew: []
   orchestra: []
@@ -179,9 +183,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on play) | William Inge |
+No other credits credits recorded.
 
 ## Box Office
 

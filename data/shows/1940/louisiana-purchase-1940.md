@@ -617,6 +617,10 @@ people:
       role: "Additional Orchestrations"
       name: "N. Lang Van Cleve"
       person_id: "pbp-nlangvancleve"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "B G DeSylva"
+      person_id: "7917"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Carl Randall"
@@ -944,7 +948,6 @@ No orchestra credits recorded.
 | Music | Irving Berlin |
 | Technical Advisor for Production | Albert A Ostrander |
 | assistant to tom lee | Anna Hill Johnstone |
-| source material (based on story) | B G DeSylva |
 | theatre owner / operator | Imperial Theatre Corporation |
 
 ## Box Office

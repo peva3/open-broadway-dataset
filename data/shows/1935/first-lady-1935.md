@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Katharine Dayton"
+      person_id: "62158"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -533,8 +545,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Supervisor | John Hambleton |
 | Technical assistant to Mr. Oenslager | Isaac Benesch |
-| Writer | George S Kaufman, Katharine Dayton |
-| playwright | George S Kaufman |
 
 ## Box Office
 

@@ -419,6 +419,10 @@ people:
       role: "Associate Conductor"
       name: "James Burton III"
       person_id: "51271"
+    - department: "writing"
+      role: "bookwriter (selected text by)"
+      name: "Langston Hughes"
+      person_id: "64592"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jason Sparks"
@@ -1440,10 +1444,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1688,7 +1692,6 @@ No guest appearances recorded.
 | Selected text by | Langston Hughes |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | assistant dance captain | Bahiyah Hibah |
-| bookwriter (selected text by) | Langston Hughes |
 | conceiver | Jack Viertel |
 | dance captain | Justin Prescott |
 | music contractor | "Red" Seymour Press |

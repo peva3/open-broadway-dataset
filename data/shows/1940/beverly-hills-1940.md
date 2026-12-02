@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Starling"
+      person_id: "70474"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Starling"
+      person_id: "70474"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard J. Green"
+      person_id: "pbp-howardjgreen"
     - department: "direction"
       role: "director"
       name: "Otto Preminger"
@@ -316,10 +328,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard J. Green, Lynn Starling |
-| playwright | Lynn Starling |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -181,6 +181,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Francis"
+      person_id: "110627"
     - department: "direction"
       role: "director"
       name: "Val May"
@@ -449,7 +453,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Ballad selection and arrangement | Charles Chilton, William Francis |
 | Edited and arranged as a play | William Francis |
-| playwright | William Francis |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

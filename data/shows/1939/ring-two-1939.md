@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gladys Hurlbut"
+      person_id: "40810"
+    - department: "writing"
+      role: "Writer"
+      name: "Gladys Hurlbut"
+      person_id: "40810"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -317,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gladys Hurlbut |
-| playwright | Gladys Hurlbut |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -916,6 +916,10 @@ people:
       role: "Choral Arrangements"
       name: "William Parson"
       person_id: "111296"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -1331,7 +1335,6 @@ No orchestra credits recorded.
 | assistant to mr. jenkins | Peggy Clark |
 | assistant to mr. short | William Strahlman |
 | assistant to mr. todd | Harry Bloomfield |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

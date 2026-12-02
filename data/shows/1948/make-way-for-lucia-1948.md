@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director (staging)"
       name: "John Van+Druten"
@@ -319,8 +327,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | E F Benson |
-| Writer | John Van+Druten |
-| playwright | John Van+Druten |
 
 ## Box Office
 

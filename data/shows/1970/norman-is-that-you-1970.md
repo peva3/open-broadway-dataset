@@ -81,6 +81,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ron Clark"
+      person_id: "95607"
+    - department: "writing"
+      role: "Writer"
+      name: "Ron Clark"
+      person_id: "95607"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Bobrick"
+      person_id: "pbp-sambobrick"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -289,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ron Clark, Sam Bobrick |
-| playwright | Ron Clark |
+No other credits credits recorded.
 
 ## Box Office
 

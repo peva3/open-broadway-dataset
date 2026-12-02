@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Mitchell"
+      person_id: "104661"
+    - department: "writing"
+      role: "Writer"
+      name: "Floyd Dell"
+      person_id: "pbp-floyddell"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Mitchell"
+      person_id: "104661"
     - department: "direction"
       role: "director"
       name: "Arthur Hurley"
@@ -363,10 +375,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Floyd Dell, Thomas Mitchell |
-| playwright | Thomas Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sally Benson"
+      person_id: "97890"
+    - department: "writing"
+      role: "Writer"
+      name: "Sally Benson"
+      person_id: "97890"
     - department: "direction"
       role: "director"
       name: "Marshall Jamison"
@@ -343,8 +351,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on Stories By | F Scott Fitzgerald |
 | Produced In Association With | Lawrence Baker Jr. |
-| Writer | Sally Benson |
-| playwright | Sally Benson |
 
 ## Box Office
 

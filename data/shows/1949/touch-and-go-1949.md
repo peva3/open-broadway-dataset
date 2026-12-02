@@ -474,6 +474,18 @@ people:
       role: "Vocal Arrangements"
       name: "Antonio Morelli"
       person_id: "pbp-antoniomorelli"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "writing"
+      role: "Sketches"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Sketches"
+      name: "Walter Kerr"
+      person_id: "109151"
     - department: "direction"
       role: "Director"
       name: "Walter Kerr"
@@ -637,10 +649,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -793,8 +805,6 @@ No orchestra credits recorded.
 | Music | Jay Gorney |
 | Presenter | George Abbott |
 | Production Design | John Robert Lloyd |
-| Sketches | Jean Kerr, Walter Kerr |
-| bookwriter | Walter Kerr |
 
 ## Box Office
 

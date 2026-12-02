@@ -33,7 +33,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Spitzer"
+      person_id: "94832"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Spitzer"
+      person_id: "94832"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Geraldy"
+      person_id: "87632"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -170,10 +182,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Geraldy, Robert Spitzer |
-| playwright | Robert Spitzer |
+No other credits credits recorded.
 
 ## Box Office
 

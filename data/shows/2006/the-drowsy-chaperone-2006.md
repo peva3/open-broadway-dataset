@@ -368,6 +368,10 @@ people:
       role: "Vocal Arrangements"
       name: "Phil Reno"
       person_id: "89615"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Don McKellar"
+      person_id: "24044"
     - department: "direction"
       role: "assistant director"
       name: "Casey Hushion"
@@ -1938,10 +1942,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2186,7 +2190,6 @@ No guest appearances recorded.
 | Production Supervisor | Brian Lynch, Chris Kluth |
 | Synthesizer Programmer | Jim Abbott |
 | assistant dance captain | Jay Douglas |
-| bookwriter | Don McKellar |
 | dance captain | Angela Pupello |
 | moving light programmer | Hillary Knox |
 | music preparation | Ltd. Hotstave |

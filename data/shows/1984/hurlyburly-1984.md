@@ -226,6 +226,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Rabe"
+      person_id: "22174"
+    - department: "writing"
+      role: "Writer"
+      name: "David Rabe"
+      person_id: "22174"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -476,10 +484,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -625,8 +633,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope and Associates |
 | Produced in association with | Estrin Rose Berman Productions, Ivan Bloch |
-| Writer | David Rabe |
-| playwright | David Rabe |
 | production associate | Georgianne Walken |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Bennett"
+      person_id: "1761"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Bennett"
+      person_id: "1761"
     - department: "direction"
       role: "director"
       name: "Frank Dunlop"
@@ -385,10 +393,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -526,10 +534,8 @@ No orchestra credits recorded.
 | Music Arrangements | Dorothea Freitag |
 | Music Contractor | Seymour Red Press |
 | Musician | Dorothea Freitag, Judith Martin, Roberta Hankin |
-| Writer | Alan Bennett |
 | music contractor | Seymour Press |
 | musician | Judith Martin |
-| playwright | Alan Bennett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

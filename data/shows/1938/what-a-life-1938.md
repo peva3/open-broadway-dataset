@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Goldsmith"
+      person_id: "19078"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Goldsmith"
+      person_id: "19078"
     - department: "direction"
       role: "Director"
       name: "George Abbott"
@@ -432,8 +440,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Clifford Goldsmith |
-| playwright | Clifford Goldsmith |
 | production assistant | Ezra Stone |
 | theatre owner / operator | Bernard Klawans |
 

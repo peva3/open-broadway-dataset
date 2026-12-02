@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ivor Novello"
+      person_id: "49163"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivor Novello"
+      person_id: "49163"
     - department: "direction"
       role: "Staging"
       name: "Anthony John"
@@ -455,10 +463,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ivor Novello |
-| playwright | Ivor Novello |
+No other credits credits recorded.
 
 ## Box Office
 

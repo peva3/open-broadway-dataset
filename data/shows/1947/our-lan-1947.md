@@ -305,6 +305,14 @@ people:
       role: "Vocal Arrangements"
       name: "Joshua Lee"
       person_id: "60362"
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore Ward"
+      person_id: "104212"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore Ward"
+      person_id: "104212"
     - department: "direction"
       role: "director (staging)"
       name: "Edward R Mitchell"
@@ -517,10 +525,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Theodore Ward |
-| playwright | Theodore Ward |
+No other credits credits recorded.
 
 ## Box Office
 

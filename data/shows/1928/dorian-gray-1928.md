@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Thorne"
+      person_id: "22344"
+    - department: "writing"
+      role: "Writer"
+      name: "David Thorne"
+      person_id: "22344"
+    - department: "writing"
+      role: "Source Material"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director"
       name: "Augustus Thorne"
@@ -294,11 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Oscar Wilde |
-| Writer | David Thorne |
-| playwright | David Thorne |
+No other credits credits recorded.
 
 ## Box Office
 

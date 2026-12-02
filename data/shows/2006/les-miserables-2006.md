@@ -729,6 +729,30 @@ people:
       role: "Musical Supervisor"
       name: "Stephen Brooker"
       person_id: "101213"
+    - department: "writing"
+      role: "bookwriter (original french text)"
+      name: "Jean Marc Natel"
+      person_id: "53834"
+    - department: "writing"
+      role: "orchestral adaptation"
+      name: "Stephen Brooker"
+      person_id: "101213"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Victor Hugo"
+      person_id: "107179"
+    - department: "writing"
+      role: "Adaptation"
+      name: "John Caird"
+      person_id: "57058"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "writing"
+      role: "Orchestral Adaptation"
+      name: "Stephen Brooker"
+      person_id: "101213"
     - department: "direction"
       role: "associate casting director"
       name: "Dunja Vitolic"
@@ -1941,7 +1965,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | John Caird, Trevor Nunn |
 | Additional Material | James Fenton |
 | Based on the Novel by | Victor Hugo |
 | Book | Alain Boublil, Claude Michel Schönberg |
@@ -1953,7 +1976,6 @@ No guest appearances recorded.
 | Music Coordinator | John Miller |
 | Music Copyist (UK) | Dakota Music Service |
 | Music Copyist (US) | Emily Grishman Music Preparation |
-| Orchestral Adaptation | Stephen Brooker |
 | Original French Lyrics | Alain Boublil |
 | Original French Text | Jean Marc Natel |
 | Original London Production | Cameron Mackintosh, The Royal Shakespeare Company |
@@ -1963,15 +1985,12 @@ No guest appearances recorded.
 | Rehearsal Pianist | Andy Grobengieser, Annbritt duChateau, Paul Raiman |
 | Synthesizer Programmer | Stuart Andrews |
 | additional material | James Fenton |
-| bookwriter (original french text) | Jean Marc Natel |
 | conception, book and original french lyrics | Alain Boublil |
 | dance captain | Matt Clemens |
 | movement consultant | Kate Flatt |
 | moving lights programmer | Robert Halliday |
-| orchestral adaptation | Stephen Brooker |
 | original text | Jean Marc Natel |
 | production photographer | Michael Le Poer |
-| source material (based on novel) | Victor Hugo |
 | synthesizer programmer | Stuart Andrews |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

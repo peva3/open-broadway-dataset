@@ -490,6 +490,10 @@ people:
       role: "Orchestrator"
       name: "Raymond Scott"
       person_id: "pbp-raymondscott"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - department: "direction"
       role: "Director"
       name: "John Houseman"
@@ -830,7 +834,6 @@ No orchestra credits recorded.
 | Lyrics | Bernard Hanighen |
 | Music | Raymond Scott |
 | costumes (additional) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on play) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Arthur Hopkins |
 | theatre owner | The Shubert Organization |
 

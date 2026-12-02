@@ -472,6 +472,10 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Donna Dunmire"
@@ -970,10 +974,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1205,7 +1209,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Dan Lipton |
 | Synthesizer Programmer | Bruce Samuels |
 | Vocal Coach | Deborah Hecht |
-| bookwriter | Michael John LaChiusa |
 | music copyist | Emily Grishman Music Preparation |
 | production assistant | Stephen R Gruse |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

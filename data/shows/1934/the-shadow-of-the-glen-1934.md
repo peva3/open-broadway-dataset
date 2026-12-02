@@ -61,7 +61,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Millington Synge"
+      person_id: "58168"
+    - department: "writing"
+      role: "Writer"
+      name: "John Millington Synge"
+      person_id: "58168"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -206,8 +214,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Elbert A Wickes |
-| Writer | John Millington Synge |
-| playwright | John Millington Synge |
 | presenter | Elbert A Wickes |
 
 ## Box Office

@@ -69,6 +69,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard J McOwen"
+      person_id: "9620"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard J McOwen"
+      person_id: "9620"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert F. Adkins"
+      person_id: "pbp-robertfadkins"
     - department: "direction"
       role: "director (staging)"
       name: "GT Clarke"
@@ -234,10 +246,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard J McOwen, Robert F. Adkins |
-| playwright | Bernard J McOwen |
+No other credits credits recorded.
 
 ## Box Office
 

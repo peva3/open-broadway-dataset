@@ -183,6 +183,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Drayton"
+      person_id: "75712"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Drayton"
+      person_id: "75712"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -416,8 +424,6 @@ No orchestra credits recorded.
 | Produced in association with | David Karr, Max Youngstein |
 | Production Supervisor | Bill Ross |
 | Songs | George Goehring, Linda Lauri, Mary Drayton |
-| Writer | Mary Drayton |
-| playwright | Mary Drayton |
 
 ## Box Office
 

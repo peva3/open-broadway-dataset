@@ -546,6 +546,10 @@ people:
       role: "Vocal Arrangements"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Baroness Orczy"
+      person_id: "8484"
     - department: "direction"
       role: "Director"
       name: "Peter Hunt"
@@ -1905,7 +1909,6 @@ No guest appearances recorded.
 | Production Supervisor | Steven Beckler |
 | Special Effects | Jim Steinmeyer |
 | Technical Supervisor | Tech Production Services, Inc. |
-| source material (based on novel) | Baroness Orczy |
 
 ## Box Office
 

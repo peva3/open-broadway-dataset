@@ -249,6 +249,10 @@ people:
       role: "composer"
       name: "\"i\" Roger Anderson"
       person_id: "95346"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ernest Kinoy"
+      person_id: "31524"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -430,7 +434,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Ernest Kinoy |
 | settings/costumes | Tony Walton |
 
 ## Box Office

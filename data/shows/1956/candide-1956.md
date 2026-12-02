@@ -583,6 +583,14 @@ people:
       role: "Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -1006,9 +1014,7 @@ No orchestra credits recorded.
 | Book | Lillian Hellman |
 | Lyrics | Dorothy Parker, John Latouche, Richard Wilbur |
 | Music | Leonard Bernstein |
-| bookwriter | Lillian Hellman |
 | production associate | Thomas Hammond |
-| source material (based on novel) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

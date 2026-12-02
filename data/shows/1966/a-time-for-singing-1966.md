@@ -470,6 +470,10 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Richard Llewellyn"
+      person_id: "92925"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -775,7 +779,6 @@ No orchestra credits recorded.
 | Production Supervisor | Jerry Adler |
 | production associate | Hildy Parks |
 | production supervisor | Jerry Adler |
-| source material (based on novel) | Richard Llewellyn |
 
 ## Box Office
 

@@ -565,6 +565,18 @@ people:
       role: "Composer"
       name: "Felix Mendelssohn"
       person_id: "33627"
+    - department: "writing"
+      role: "adaptation"
+      name: "Caca Rosset"
+      person_id: "13957"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -894,13 +906,10 @@ No orchestra credits recorded.
 | Ballet Mistress | Barbara Fewster |
 | Music Arrangements | Gordon Jacob |
 | Orchestra Manager | George Koukly |
-| Playwright | William Shakespeare |
 | Presenter | S Hurok |
 | Produced By Arrangement With | Arts Council of Great Britain, Old Vic Trust, Ltd. |
-| adaptation | Caca Rosset |
 | music | Michael Philip Ward |
 | orchestra manager | George Koukly |
-| playwright | William Shakespeare |
 | presenter | S Hurok |
 
 ## Box Office

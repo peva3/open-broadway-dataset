@@ -695,6 +695,14 @@ people:
       role: "Co-Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -1234,10 +1242,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1520,10 +1528,8 @@ No orchestra credits recorded.
 | Produced by Arrangement With | Roger L Stevens |
 | assistant to miss rosenthal | Mickey Kinsella |
 | assistant to oliver smith | Robert O'Hearn |
-| bookwriter | Arthur Laurents |
 | copyist supervisor | Arnold Arnstein |
 | production associate | Sylvia Drulie |
-| source material (based on concept) | Jerome Robbins |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

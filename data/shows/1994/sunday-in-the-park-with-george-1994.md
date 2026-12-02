@@ -264,6 +264,14 @@ people:
       role: "Music Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "source material (suggested by painting)"
+      name: "Georges Seurat"
+      person_id: "39667"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -483,9 +491,7 @@ No orchestra credits recorded.
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Presenter | Friends in Deed |
-| bookwriter | James Lapine |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (suggested by painting) | Georges Seurat |
 
 ## Box Office
 

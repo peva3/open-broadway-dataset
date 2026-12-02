@@ -143,6 +143,14 @@ people:
       role: "composer"
       name: "Charles Strouse"
       person_id: "17016"
+    - department: "writing"
+      role: "playwright"
+      name: "Scott Michel"
+      person_id: "99026"
+    - department: "writing"
+      role: "Writer"
+      name: "Scott Michel"
+      person_id: "99026"
     - department: "direction"
       role: "director"
       name: "John Holden"
@@ -360,8 +368,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Charles Strouse |
 | Women's Clothes | Paul Parnes, Susan Thomas |
-| Writer | Scott Michel |
-| playwright | Scott Michel |
 
 ## Box Office
 

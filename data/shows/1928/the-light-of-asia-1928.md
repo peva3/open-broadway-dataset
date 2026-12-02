@@ -391,6 +391,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Georgina Jones Walton"
+      person_id: "39822"
+    - department: "writing"
+      role: "Writer"
+      name: "Georgina Jones Walton"
+      person_id: "39822"
     - department: "direction"
       role: "choreographer"
       name: "Ruth St Denis"
@@ -596,10 +604,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Georgina Jones Walton |
-| playwright | Georgina Jones Walton |
+No other credits credits recorded.
 
 ## Box Office
 

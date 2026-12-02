@@ -122,6 +122,10 @@ people:
       role: "Incidental Music"
       name: "Stephen Endelman"
       person_id: "101256"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -342,10 +346,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -470,7 +474,6 @@ No orchestra credits recorded.
 | An early version was performed at | Riverside Studios |
 | Technical Supervisor | Theatrical Services, Inc. |
 | This production originated at | American Repertory Theater |
-| Writer | Eugene O'Neill |
 | logo design | Frank Verlizzo |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

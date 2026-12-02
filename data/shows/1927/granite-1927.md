@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clemence Dane"
+      person_id: "18957"
+    - department: "writing"
+      role: "Writer"
+      name: "Clemence Dane"
+      person_id: "18957"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Boleslavsky"
@@ -235,10 +243,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clemence Dane |
-| playwright | Clemence Dane |
+No other credits credits recorded.
 
 ## Box Office
 

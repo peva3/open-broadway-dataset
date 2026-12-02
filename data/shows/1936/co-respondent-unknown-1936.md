@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mildred Harris"
+      person_id: "79772"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Goldman"
+      person_id: "pbp-haroldgoldman"
+    - department: "writing"
+      role: "Writer"
+      name: "Mildred Harris"
+      person_id: "79772"
     - department: "direction"
       role: "director"
       name: "Kenneth MacKenna"
@@ -309,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold Goldman, Mildred Harris |
-| playwright | Mildred Harris |
+No other credits credits recorded.
 
 ## Box Office
 

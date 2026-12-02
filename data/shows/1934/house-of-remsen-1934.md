@@ -153,6 +153,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nicholas Soussanin"
+      person_id: "84617"
+    - department: "writing"
+      role: "Writer"
+      name: "Nicholas Soussanin"
+      person_id: "84617"
+    - department: "writing"
+      role: "Writer"
+      name: "William J Perlman"
+      person_id: "110934"
+    - department: "writing"
+      role: "Writer"
+      name: "Marie Baumer"
+      person_id: "73337"
     - department: "direction"
       role: "director (staging)"
       name: "Nicholas Soussanin"
@@ -325,10 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Marie Baumer, Nicholas Soussanin, William J Perlman |
-| playwright | Nicholas Soussanin |
+No other credits credits recorded.
 
 ## Box Office
 

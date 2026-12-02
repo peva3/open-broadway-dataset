@@ -237,6 +237,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laurence Gross"
+      person_id: "65118"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
+    - department: "writing"
+      role: "Writer"
+      name: "Laurence Gross"
+      person_id: "65118"
     - department: "direction"
       role: "director"
       name: "Frank Craven"
@@ -438,10 +450,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Childs Carpenter, Laurence Gross |
-| playwright | Laurence Gross |
+No other credits credits recorded.
 
 ## Box Office
 

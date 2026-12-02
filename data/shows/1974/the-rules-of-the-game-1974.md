@@ -175,6 +175,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "William Murray"
+      person_id: "111218"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
@@ -474,10 +486,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Luigi Pirandello, William Murray |
 | assistant to miss potts | Patricia Schwartz |
 | assistant to mr. billington | Judith Binus |
-| playwright | Luigi Pirandello |
 
 ## Box Office
 

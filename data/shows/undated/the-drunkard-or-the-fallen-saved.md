@@ -29,7 +29,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H S Smith"
+      person_id: "42720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William H Smith"
+      person_id: "110774"
   producers: []
   crew: []
   orchestra: []
@@ -163,10 +171,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | William H Smith |
-| playwright | H S Smith |
+No other credits credits recorded.
 
 ## Box Office
 

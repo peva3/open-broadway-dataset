@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Elsner"
+      person_id: "27846"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Elsner"
+      person_id: "27846"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -250,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Elsner |
-| playwright | Edward Elsner |
+No other credits credits recorded.
 
 ## Box Office
 

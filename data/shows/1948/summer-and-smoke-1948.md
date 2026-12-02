@@ -161,6 +161,14 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director (staging)"
       name: "Margo Jones"
@@ -338,10 +346,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -461,9 +469,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Mielziner | John Harvey |
-| Writer | Tennessee Williams |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Tennessee Williams |
 | production assistant | Ethel Winant |
 
 ## Box Office

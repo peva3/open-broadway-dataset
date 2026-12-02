@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright (chinese coffee)"
+      name: "Ira Lewis"
+      person_id: "48364"
+    - department: "writing"
+      role: "playwright (salome)"
+      name: "Oscar Wilde"
+      person_id: "86278"
   producers: []
   crew: []
   orchestra: []
@@ -161,10 +169,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright (chinese coffee) | Ira Lewis |
-| playwright (salome) | Oscar Wilde |
+No other credits credits recorded.
 
 ## Box Office
 

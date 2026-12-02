@@ -186,6 +186,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -469,10 +477,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -599,9 +607,7 @@ No orchestra credits recorded.
 | Assistant to Mr. Schneider | Joy Small |
 | Photographer | Alix Jeffry |
 | Production Design | William Ritman |
-| Writer | Edward Albee |
 | assistant to the manager | Michael Kasdan |
-| playwright | Edward Albee |
 | production photographer | Alix Jeffry |
 
 ## Box Office

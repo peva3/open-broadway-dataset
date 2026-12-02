@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Toler"
+      person_id: "100185"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Toler"
+      person_id: "100185"
+    - department: "writing"
+      role: "Writer"
+      name: "Viva Tattersall"
+      person_id: "108107"
     - department: "direction"
       role: "director"
       name: "Sidney Toler"
@@ -254,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sidney Toler, Viva Tattersall |
-| playwright | Sidney Toler |
+No other credits credits recorded.
 
 ## Box Office
 

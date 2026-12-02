@@ -54,7 +54,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hudson Strode"
+      person_id: "47628"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Hornthal"
+      person_id: "pbp-larryhornthal"
+    - department: "writing"
+      role: "Writer"
+      name: "Hudson Strode"
+      person_id: "47628"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -198,10 +210,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hudson Strode, Larry Hornthal |
-| playwright | Hudson Strode |
+No other credits credits recorded.
 
 ## Box Office
 

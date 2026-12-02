@@ -471,6 +471,14 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Armina Marshall"
+      person_id: "6666"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -789,8 +797,6 @@ No orchestra credits recorded.
 | Music | Morton Gould |
 | Produced In Association with | Anthony B Farrell |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| bookwriter | Rouben Mamoulian |
-| source material (based on play) | Armina Marshall |
 
 ## Box Office
 

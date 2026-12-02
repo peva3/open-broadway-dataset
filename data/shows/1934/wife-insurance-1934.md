@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Jackson"
+      person_id: "36948"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Jackson"
+      person_id: "36948"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur J Beckhard"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Jackson |
-| playwright | Frederick Jackson |
+No other credits credits recorded.
 
 ## Box Office
 

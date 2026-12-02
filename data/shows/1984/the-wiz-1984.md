@@ -492,6 +492,14 @@ people:
       role: "Vocal Arrangements"
       name: "Charles H Coleman"
       person_id: "16392"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "L Frank Baum"
+      person_id: "64339"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William F Brown"
+      person_id: "110576"
     - department: "direction"
       role: "director"
       name: "Geoffrey Holder"
@@ -867,12 +875,10 @@ No orchestra credits recorded.
 | Music | Charlie Smalls |
 | Music Contractor | Jack Jeffers |
 | Photographer | Kenn Duncan |
-| bookwriter | William F Brown |
 | dance captain | Sharon Brooks |
 | dog training and handling | Inc. Dawn Animal Agency |
 | music contractor | Jack Jeffers |
 | production photographer | Kenn Duncan |
-| source material (based on novel) | L Frank Baum |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -241,6 +241,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Ivo van Hove"
@@ -805,10 +809,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -966,7 +970,6 @@ No orchestra credits recorded.
 | General Management | Joey+Parnes+Productions |
 | Movement | Steven Hoggett |
 | Original Score | Philip Glass |
-| Playwright | Arthur Miller |
 | Production Photographer | Jan Versweyveld |
 | Video Design | Tal Yarden |
 | Vocal Coach | Kate Wilson |

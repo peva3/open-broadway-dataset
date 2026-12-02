@@ -274,6 +274,10 @@ people:
       role: "Musical Director"
       name: "John L McManus"
       person_id: "57928"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
@@ -489,7 +493,6 @@ No orchestra credits recorded.
 | Dances | Bobby Connolly |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard A Whiting |
-| bookwriter | Laurence Schwab |
 
 ## Box Office
 

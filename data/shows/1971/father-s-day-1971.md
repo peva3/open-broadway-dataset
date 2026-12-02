@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Oliver Hailey"
+      person_id: "85970"
+    - department: "writing"
+      role: "Writer"
+      name: "Oliver Hailey"
+      person_id: "85970"
     - department: "direction"
       role: "director"
       name: "Donald Moffat"
@@ -329,10 +337,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -451,8 +459,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Oliver Hailey |
-| playwright | Oliver Hailey |
 | production associate | Phyllis Dukore |
 
 ## Box Office

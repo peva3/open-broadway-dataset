@@ -441,6 +441,10 @@ people:
       role: "Associate Conductor"
       name: "Milton Granger"
       person_id: "80078"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "T H White"
+      person_id: "102789"
     - department: "direction"
       role: "director"
       name: "Norbert Joerder"
@@ -1083,7 +1087,6 @@ No guest appearances recorded.
 | dance captain | Lisa Guignard |
 | fight captain | Steve Asciolla |
 | musical coordinator | John Monaco |
-| source material (based on novel) | T H White |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

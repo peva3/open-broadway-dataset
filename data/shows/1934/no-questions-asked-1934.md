@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anne Morrison Chapin"
+      person_id: "5886"
+    - department: "writing"
+      role: "Writer"
+      name: "Anne Morrison Chapin"
+      person_id: "5886"
     - department: "direction"
       role: "director (staging)"
       name: "Edward T Goodman"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anne Morrison Chapin |
-| playwright | Anne Morrison Chapin |
+No other credits credits recorded.
 
 ## Box Office
 

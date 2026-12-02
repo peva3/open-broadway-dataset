@@ -361,6 +361,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "direction"
       role: "director"
       name: "Harold J Kennedy"
@@ -717,8 +729,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Roland Mattson |
-| Writer | Ben Hecht, Charles MacArthur |
-| playwright | Charles MacArthur |
 
 ## Box Office
 

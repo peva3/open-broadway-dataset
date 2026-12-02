@@ -577,6 +577,10 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -842,7 +846,6 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Music | Jerome Kern |
 | settings | Howard Bay |
-| source material (based on novel) | Edna Ferber |
 
 ## Box Office
 

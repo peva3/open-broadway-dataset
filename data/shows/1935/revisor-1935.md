@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
+    - department: "writing"
+      role: "Writer"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Chekhov"
@@ -396,10 +404,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nikolai Vassilievitch Gogol |
-| playwright | Nikolai Vassilievitch Gogol |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -161,6 +161,22 @@ people:
       role: "composer"
       name: "Will Irwin"
       person_id: "109984"
+    - department: "writing"
+      role: "sketches"
+      name: "Norman Zeno"
+      person_id: "85531"
+    - department: "writing"
+      role: "Sketches"
+      name: "Norman Zeno"
+      person_id: "85531"
+    - department: "writing"
+      role: "Sketches"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "writing"
+      role: "Sketches"
+      name: "Viola Brothers Shore"
+      person_id: "107532"
     - department: "direction"
       role: "choreographer"
       name: "Edwin Strawbridge"
@@ -380,8 +396,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | June Carroll, Norman Zeno |
 | Music | Bascom Little Jr., Richard Lewine, Warburton Guilbert, Will Irwin |
-| Sketches | June Carroll, Norman Zeno, Viola Brothers Shore |
-| sketches | Norman Zeno |
 
 ## Box Office
 

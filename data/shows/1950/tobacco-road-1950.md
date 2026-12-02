@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Kirkland"
+      person_id: "50385"
     - department: "direction"
       role: "director"
       name: "Evelyn Ellis"
@@ -283,8 +291,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Novel By | Erskine Caldwell |
-| Writer | Jack Kirkland |
-| playwright | Jack Kirkland |
 
 ## Box Office
 

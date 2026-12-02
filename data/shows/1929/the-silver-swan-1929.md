@@ -169,6 +169,10 @@ people:
       role: "Musical Director"
       name: "Augustus Barratt"
       person_id: "7727"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alonzo Price"
+      person_id: "4020"
     - department: "direction"
       role: "director"
       name: "Alonzo Price"
@@ -379,7 +383,6 @@ No orchestra credits recorded.
 | Book | Alonzo Price, William S Brady |
 | Lyrics | William S Brady |
 | Music | H Maurice Jacquet |
-| bookwriter | Alonzo Price |
 
 ## Box Office
 

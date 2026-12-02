@@ -258,6 +258,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laura Perelman"
+      person_id: "64991"
+    - department: "writing"
+      role: "Writer"
+      name: "Laura Perelman"
+      person_id: "64991"
+    - department: "writing"
+      role: "Writer"
+      name: "SJ Perelman"
+      person_id: "97701"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -450,10 +462,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Laura Perelman, SJ Perelman |
-| playwright | Laura Perelman |
+No other credits credits recorded.
 
 ## Box Office
 

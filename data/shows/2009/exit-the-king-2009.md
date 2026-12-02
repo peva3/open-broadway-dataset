@@ -137,6 +137,18 @@ people:
       role: "Composer"
       name: "John Rodgers"
       person_id: "58450"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
+    - department: "writing"
+      role: "adaptation"
+      name: "Geoffrey Rush"
+      person_id: "38219"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
     - department: "direction"
       role: "director"
       name: "Neil Armfield"
@@ -652,10 +664,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -794,10 +806,7 @@ No guest appearances recorded.
 | --- | --- |
 | Adaptor | Geoffrey Rush, Neil Armfield |
 | Originating Theatre | Company B, Malthouse Melbourne |
-| Playwright | Eugene Ionesco |
 | Production Photographer | Joan Marcus |
-| adaptation | Geoffrey Rush |
-| playwright | Eugene Ionesco |
 | production photographer | Joan Marcus |
 
 ## Box Office

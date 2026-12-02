@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "David Saint"
@@ -485,9 +493,7 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein |
 | Production Supervisor | Frank Marino |
 | Video Design | Ben Rubin |
-| Writer | Molière |
 | dialect coach | KC Ligon |
-| playwright | Molière |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

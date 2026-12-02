@@ -88,6 +88,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jaston Williams"
+      person_id: "53219"
+    - department: "writing"
+      role: "Writer"
+      name: "Jaston Williams"
+      person_id: "53219"
+    - department: "writing"
+      role: "Writer"
+      name: "Joe Sears"
+      person_id: "56505"
+    - department: "writing"
+      role: "Writer"
+      name: "Ed Howard"
+      person_id: "26581"
     - department: "direction"
       role: "director"
       name: "Ed Howard"
@@ -398,8 +414,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Ed Howard, Jaston Williams, Joe Sears |
-| playwright | Jaston Williams |
 | production associate | Shyrl Ponder |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

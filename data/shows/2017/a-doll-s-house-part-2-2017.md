@@ -163,6 +163,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lucas Hnath"
+      person_id: "69739"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lucas Hnath"
+      person_id: "69739"
     - department: "direction"
       role: "director"
       name: "Sam Gold"
@@ -767,10 +775,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -901,9 +909,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Playwright | Lucas Hnath |
 | Production Photographer | Brigitte Lacombe |
-| playwright | Lucas Hnath |
 
 ## Box Office
 

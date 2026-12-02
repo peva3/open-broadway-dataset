@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Virgil Geddes"
+      person_id: "107766"
+    - department: "writing"
+      role: "Writer"
+      name: "Virgil Geddes"
+      person_id: "107766"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Virgil Geddes |
-| playwright | Virgil Geddes |
+No other credits credits recorded.
 
 ## Box Office
 

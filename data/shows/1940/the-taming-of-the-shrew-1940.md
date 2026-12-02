@@ -349,6 +349,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -581,8 +589,6 @@ No orchestra credits recorded.
 | Conception | Alfred Lunt, Lynn Fontanne |
 | Produced in Association with | John C Wilson |
 | Production Design | Cagett Wilson |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

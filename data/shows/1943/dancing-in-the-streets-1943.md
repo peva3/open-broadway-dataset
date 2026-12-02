@@ -37,6 +37,10 @@ people:
       role: "composer"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Matt Taylor"
+      person_id: "76634"
   producers: []
   crew: []
   orchestra: []
@@ -169,9 +173,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Matt Taylor |
+No other credits credits recorded.
 
 ## Box Office
 

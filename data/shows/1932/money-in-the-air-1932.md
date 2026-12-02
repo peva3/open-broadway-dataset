@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thetta Quay Franks"
+      person_id: "104295"
+    - department: "writing"
+      role: "Writer"
+      name: "Thetta Quay Franks"
+      person_id: "104295"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Thetta Quay Franks |
-| playwright | Thetta Quay Franks |
+No other credits credits recorded.
 
 ## Box Office
 

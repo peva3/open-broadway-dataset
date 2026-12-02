@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank B Elser"
+      person_id: "35187"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank B Elser"
+      person_id: "35187"
+    - department: "writing"
+      role: "Source Material"
+      name: "Liam O'Flaherty"
+      person_id: "pbp-liamoflaherty"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -314,11 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Liam O'Flaherty |
-| Writer | Frank B Elser |
-| playwright | Frank B Elser |
+No other credits credits recorded.
 
 ## Box Office
 

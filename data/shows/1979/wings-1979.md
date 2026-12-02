@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Kopit"
+      person_id: "7119"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Kopit"
+      person_id: "7119"
     - department: "direction"
       role: "director"
       name: "John Madden"
@@ -403,10 +411,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -540,8 +548,6 @@ No orchestra credits recorded.
 | Originally produced on the stage | Yale Repertory Theatre |
 | Produced for the Kennedy Center | Roger L Stevens |
 | Produced in Association with | Claus Von Bulow |
-| Writer | Arthur Kopit |
-| playwright | Arthur Kopit |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

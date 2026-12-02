@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dawn Powell"
+      person_id: "22491"
+    - department: "writing"
+      role: "Writer"
+      name: "Dawn Powell"
+      person_id: "22491"
     - department: "direction"
       role: "director (staging)"
       name: "Cheryl Crawford"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dawn Powell |
-| playwright | Dawn Powell |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Daniel N Rubin"
+      person_id: "21018"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel N Rubin"
+      person_id: "21018"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Craven"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Daniel N Rubin |
-| playwright | Daniel N Rubin |
+No other credits credits recorded.
 
 ## Box Office
 

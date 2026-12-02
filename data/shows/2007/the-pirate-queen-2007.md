@@ -466,6 +466,10 @@ people:
       role: "Vocal Arrangements"
       name: "Julian Kelly"
       person_id: "61082"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Morgan Llywelyn"
+      person_id: "81802"
     - department: "direction"
       role: "choreographer (irish dance choreography)"
       name: "Carol Leavy Joyce"
@@ -1352,7 +1356,6 @@ No guest appearances recorded.
 | music copying and preparation | Ltd. Hotstave |
 | musical coordinator | Sam Lutfiyya |
 | production photographer | Joan Marcus |
-| source material (based on novel) | Morgan Llywelyn |
 | uilleann pipes/whistles | Kieran O'Hare |
 
 ## Box Office

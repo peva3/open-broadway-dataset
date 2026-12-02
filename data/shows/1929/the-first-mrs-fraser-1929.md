@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "St John Ervine"
+      person_id: "100727"
+    - department: "writing"
+      role: "Writer"
+      name: "St John Ervine"
+      person_id: "100727"
     - department: "direction"
       role: "director"
       name: "Grace George"
@@ -295,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | St John Ervine |
-| playwright | St John Ervine |
+No other credits credits recorded.
 
 ## Box Office
 

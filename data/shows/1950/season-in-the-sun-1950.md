@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wolcott Gibbs"
+      person_id: "112071"
+    - department: "writing"
+      role: "Writer"
+      name: "Wolcott Gibbs"
+      person_id: "112071"
     - department: "direction"
       role: "director (staging)"
       name: "Meredith"
@@ -532,8 +540,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Wolcott Gibbs |
-| playwright | Wolcott Gibbs |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 

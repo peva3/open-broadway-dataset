@@ -1177,6 +1177,10 @@ people:
       role: "Associate Music Supervisor"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Catherine Johnson"
+      person_id: "15397"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -5897,10 +5901,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -6361,7 +6365,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Nick Gilpin |
 | additional material | Martin Koch |
 | additional material (additional songs) | Stig Anderson |
-| bookwriter | Catherine Johnson |
 | creative consultant | McCabes |
 | dance captain | Janet Rothermel |
 | general management | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

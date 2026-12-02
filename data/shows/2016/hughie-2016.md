@@ -69,6 +69,14 @@ people:
       role: "Composer & Sound Design"
       name: "Adam Cork"
       person_id: "766"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -343,10 +351,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -466,11 +474,9 @@ No guest appearances recorded.
 | --- | --- |
 | General Management | 101 Productions, Ltd. |
 | Movement Consultant | Taaj Jaharah |
-| Playwright | Eugene O'Neill |
 | Production Management | Aurora Productions |
 | Production Photographer | Marc Brenner |
 | Voice Coach for Mr. Whitaker | Kate Wilson |
-| playwright | Eugene O'Neill |
 
 ## Box Office
 

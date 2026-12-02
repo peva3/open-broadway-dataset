@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "WD Bristol"
+      person_id: "108662"
+    - department: "writing"
+      role: "Writer"
+      name: "WD Bristol"
+      person_id: "108662"
     - department: "direction"
       role: "director (staging)"
       name: "George Somnes"
@@ -225,10 +233,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | WD Bristol |
-| playwright | WD Bristol |
+No other credits credits recorded.
 
 ## Box Office
 

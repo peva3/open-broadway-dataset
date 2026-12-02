@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Mercier"
+      person_id: "76108"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Mercier"
+      person_id: "76108"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary Mercier |
-| playwright | Mary Mercier |
+No other credits credits recorded.
 
 ## Box Office
 

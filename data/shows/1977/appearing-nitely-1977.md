@@ -54,6 +54,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Wagner"
+      person_id: "52792"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Wagner"
+      person_id: "52792"
+    - department: "writing"
+      role: "Writer"
+      name: "Lily Tomlin"
+      person_id: "67671"
     - department: "direction"
       role: "choreographer"
       name: "George Boyd"
@@ -254,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jane Wagner, Lily Tomlin |
-| playwright | Jane Wagner |
+No other credits credits recorded.
 
 ## Box Office
 

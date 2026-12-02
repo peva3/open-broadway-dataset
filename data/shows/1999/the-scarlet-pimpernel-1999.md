@@ -226,6 +226,10 @@ people:
       role: "associate musical director"
       name: "Wendy Bobbitt Cavett"
       person_id: "109685"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Baroness Orczy"
+      person_id: "8484"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -521,9 +525,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on novel) | Baroness Orczy |
+No other credits credits recorded.
 
 ## Box Office
 

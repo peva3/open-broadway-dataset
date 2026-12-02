@@ -804,11 +804,39 @@ people:
       role: "Music Orchestrations"
       name: "Conrad Salinger"
       person_id: "19510"
-    - department: "direction"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Sketches"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "writing"
       role: "Director of Dialogue and Sketches"
       name: "Lew Brown"
       person_id: "66922"
-    - department: "direction"
+    - department: "writing"
+      role: "Sketches"
+      name: "A. Dorian Otvos"
+      person_id: "pbp-adorianotvos"
+    - department: "writing"
+      role: "Sketches"
+      name: "Alan Baxter"
+      person_id: "90485"
+    - department: "writing"
+      role: "Writer"
+      name: "Home Fickett"
+      person_id: "pbp-homefickett"
+    - department: "writing"
+      role: "Sketches"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Writer"
+      name: "H.I. Philips"
+      person_id: "pbp-hiphilips"
+    - department: "writing"
       role: "Director of Dialogue and Sketches"
       name: "Thomas Mitchell"
       person_id: "104661"
@@ -1090,7 +1118,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director of Dances and Ensembles | Maurice L. Kussel |
-| Director of Dialogue and Sketches | Lew Brown, Thomas Mitchell |
 | Director of Strauss Dances | Sara Mildred Strauss |
 
 ## Design
@@ -1128,9 +1155,6 @@ No stage crew credits recorded.
 | Lyrics | Lew Brown |
 | Music | Harry Akst |
 | Production Supervisor | Lew Brown |
-| Sketches | A. Dorian Otvos, Alan Baxter, Lew Brown, William K Wells |
-| Writer | H.I. Philips, Home Fickett |
-| bookwriter | William K Wells |
 
 ## Box Office
 

@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kurt Vonnegut Jr."
+      person_id: "64240"
+    - department: "writing"
+      role: "Writer"
+      name: "Kurt Vonnegut Jr."
+      person_id: "64240"
     - department: "direction"
       role: "director"
       name: "Michael J Kane"
@@ -423,10 +431,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kurt Vonnegut Jr. |
-| playwright | Kurt Vonnegut Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

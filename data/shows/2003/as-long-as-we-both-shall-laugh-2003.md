@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Yakov Smirnoff"
+      person_id: "112212"
+    - department: "writing"
+      role: "Creator and Writer"
+      name: "Yakov Smirnoff"
+      person_id: "112212"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -417,11 +425,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Acting Coach | Ivana Chubbuck |
 | Creative Consultant | Buzz Nutley, Jeffrey Sweet, Jimmy Brogan |
-| Creator and Writer | Yakov Smirnoff |
 | Production Consultant | BT McNicholl |
 | Scenic Consultant | Eric Renschler |
 | creative consultant | Jeffrey Sweet |
-| playwright | Yakov Smirnoff |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production consultant | BT McNicholl |
 | scenic consultant | Eric Renschler |

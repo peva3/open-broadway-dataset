@@ -156,6 +156,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Levin"
+      person_id: "48363"
     - department: "direction"
       role: "director"
       name: "Charles Nelson Reilly"
@@ -447,8 +455,6 @@ No orchestra credits recorded.
 | Produced in Association with | Arthur Mogull, Jerold H Rubenstein |
 | Production Associate | Claire Nichtern |
 | Technical Coordinator | Arthur P Siccardi |
-| Writer | Ira Levin |
-| playwright | Ira Levin |
 | production associate | Claire Nichtern |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |

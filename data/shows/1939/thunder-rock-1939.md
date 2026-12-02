@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Ardrey"
+      person_id: "93700"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Ardrey"
+      person_id: "93700"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Ardrey |
-| playwright | Robert Ardrey |
+No other credits credits recorded.
 
 ## Box Office
 

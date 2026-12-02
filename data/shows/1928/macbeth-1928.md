@@ -518,6 +518,14 @@ people:
       role: "Musical Director"
       name: "Evelyn Ross"
       person_id: "32994"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Douglas Ross"
@@ -779,8 +787,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Designment | Gordon Craig |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

@@ -169,6 +169,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Erich Maria Remarque"
+      person_id: "31323"
+    - department: "writing"
+      role: "Writer"
+      name: "Erich Maria Remarque"
+      person_id: "31323"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "director"
       name: "Otto Preminger"
@@ -400,11 +412,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Peter Stone |
-| Writer | Erich Maria Remarque |
-| playwright | Erich Maria Remarque |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -47,7 +47,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
   producers: []
   crew: []
   orchestra: []
@@ -187,9 +191,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Gian Carlo Menotti |
+No other credits credits recorded.
 
 ## Box Office
 

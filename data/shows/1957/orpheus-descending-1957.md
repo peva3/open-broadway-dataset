@@ -190,6 +190,10 @@ people:
       role: "Incidental Music Arrangements"
       name: "John Mehegan"
       person_id: "pbp-johnmehegan"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -367,10 +371,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -498,7 +502,6 @@ No orchestra credits recorded.
 | Assistant to Ms. Ballard | Florence Klotz |
 | Lyrics ("Heavenly Grass") | Tennessee Williams |
 | Music for "Heavenly Grass" | Paul Bowles |
-| Writer | Tennessee Williams |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to ms. ballard | Florence Klotz |
 

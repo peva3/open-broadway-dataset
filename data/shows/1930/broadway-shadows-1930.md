@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willard Earl Simmons"
+      person_id: "110090"
+    - department: "writing"
+      role: "Writer"
+      name: "Willard Earl Simmons"
+      person_id: "110090"
     - department: "direction"
       role: "director"
       name: "Willard Earl Simmons"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Willard Earl Simmons |
-| playwright | Willard Earl Simmons |
+No other credits credits recorded.
 
 ## Box Office
 

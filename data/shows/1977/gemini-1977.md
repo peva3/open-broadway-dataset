@@ -191,6 +191,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Innaurato"
+      person_id: "2119"
+    - department: "writing"
+      role: "Playwright"
+      name: "Albert Innaurato"
+      person_id: "2119"
     - department: "direction"
       role: "director"
       name: "Peter Mark Schifter"
@@ -548,10 +556,8 @@ No orchestra credits recorded.
 | Broadway Production Supervisor | Marshall W Mason |
 | First Performed in a Workshop Production at | Playwrights Horizons |
 | Photographer | Ken Howard |
-| Playwright | Albert Innaurato |
 | Production Assistant | Bonnie Sue Schloss, James M Arnemann |
 | Production Supervisor | Fred Reinglas |
-| playwright | Albert Innaurato |
 | production assistant | Bonnie Sue Schloss |
 | production photographer | Ken Howard |
 | production supervisor | Fred Reinglas |

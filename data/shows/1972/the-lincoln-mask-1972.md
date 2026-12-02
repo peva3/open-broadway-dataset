@@ -206,6 +206,14 @@ people:
       role: "Incidental Music by"
       name: "Ezra Laderman"
       person_id: "33120"
+    - department: "writing"
+      role: "playwright"
+      name: "V J Longhi"
+      person_id: "106497"
+    - department: "writing"
+      role: "Writer"
+      name: "V J Longhi"
+      person_id: "106497"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -445,8 +453,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Audio | Jack Shearing |
-| Writer | V J Longhi |
-| playwright | V J Longhi |
 
 ## Box Office
 

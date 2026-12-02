@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Horace Jackson"
+      person_id: "47284"
+    - department: "writing"
+      role: "Writer"
+      name: "Horace Jackson"
+      person_id: "47284"
     - department: "direction"
       role: "director (staging)"
       name: "John Cromwell"
@@ -337,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Horace Jackson |
-| playwright | Horace Jackson |
+No other credits credits recorded.
 
 ## Box Office
 

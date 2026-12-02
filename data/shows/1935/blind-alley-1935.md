@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Warwick"
+      person_id: "52277"
+    - department: "writing"
+      role: "Writer"
+      name: "James Warwick"
+      person_id: "52277"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Warwick |
-| playwright | James Warwick |
+No other credits credits recorded.
 
 ## Box Office
 

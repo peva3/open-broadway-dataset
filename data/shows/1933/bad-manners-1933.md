@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William B Jutte"
+      person_id: "110204"
+    - department: "writing"
+      role: "Writer"
+      name: "Dana Burnet"
+      person_id: "20779"
+    - department: "writing"
+      role: "Writer"
+      name: "William B Jutte"
+      person_id: "110204"
     - department: "direction"
       role: "Staging"
       name: "William A Brady"
@@ -245,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dana Burnet, William B Jutte |
-| playwright | William B Jutte |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -38,6 +38,10 @@ people:
       role: "composer/lyricist"
       name: "Arthur Schwartz"
       person_id: "7290"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Dietz"
+      person_id: "47391"
   producers: []
   crew: []
   orchestra: []
@@ -180,9 +184,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Howard Dietz |
+No other credits credits recorded.
 
 ## Box Office
 

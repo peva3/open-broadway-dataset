@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Denker"
+      person_id: "46084"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Denker"
+      person_id: "46084"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -392,8 +400,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in Association With | Alan Silverman, Bernard Schwartz |
-| Writer | Henry Denker |
-| playwright | Henry Denker |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -103,6 +103,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar Lee Masters"
+      person_id: "26922"
     - department: "direction"
       role: "director"
       name: "Charles Aidman"
@@ -340,7 +344,6 @@ No orchestra credits recorded.
 | Presented | Cates Brothers |
 | Production Supervisor | Robert Weiner |
 | music | Naomi Caryl Hirshhorn |
-| playwright | Edgar Lee Masters |
 | presenter | Cates Brothers |
 | production supervisor | Robert Weiner |
 

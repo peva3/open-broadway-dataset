@@ -743,6 +743,18 @@ people:
       role: "Choral Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "sketches"
+      name: "Arnold Auerbach"
+      person_id: "6695"
+    - department: "writing"
+      role: "Sketches"
+      name: "Arnold M. Auerbach"
+      person_id: "pbp-arnoldmauerbach"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
     - department: "direction"
       role: "choreographer"
       name: "John Wray"
@@ -1132,17 +1144,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Sketches | Arnold B Horwitt |
 | Assistant Music Arrangements | Charles Huffine, Julian Work |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
 | Music Arrangements | Ben Ludlow |
 | Music Contractor | Morris Stonzek |
-| Sketches | Arnold M. Auerbach |
 | additional material | Arnold B Horwitt |
 | music arrangements | Ben Ludlow |
 | music contractor | Morris Stonzek |
-| sketches | Arnold Auerbach |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -624,6 +624,10 @@ people:
       role: "Vocal Arrangements"
       name: "Cleavant Derricks"
       person_id: "18944"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom Eyen"
+      person_id: "105381"
     - department: "direction"
       role: "assistant to the choreographers"
       name: "Geneva Burke"
@@ -1349,10 +1353,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1614,7 +1618,6 @@ No guest appearances recorded.
 | assistant to mr. munderloh | Cynthia J Hawkins |
 | assistant to mr. wagner | Linda Hacker |
 | assistant to ms. musser | Gregg Marriner |
-| bookwriter | Tom Eyen |
 | dance captain | Brenda Braxton |
 | management associate | Joey Parnes |
 | music contractor | "Red" Seymour Press |

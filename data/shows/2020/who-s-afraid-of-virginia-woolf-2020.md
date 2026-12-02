@@ -93,6 +93,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -408,7 +412,6 @@ No orchestra credits recorded.
 | Movement Consultant | Lisa Leguillou |
 | Production Management | Juniper Street Productions |
 | costumes | Ann Roth |
-| playwright | Edward Albee |
 
 ## Box Office
 

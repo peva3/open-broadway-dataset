@@ -54,7 +54,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Arrangements and adaptations"
+      name: "Frederick Woodhouse"
+      person_id: "37100"
+    - department: "writing"
+      role: "Arrangements and adaptations"
+      name: "Geoffrey Dunn"
+      person_id: "38191"
+    - department: "writing"
+      role: "Arrangements and adaptations"
+      name: "Gwenn Knight"
+      person_id: "pbp-gwennknight"
   producers:
     - role: "producer"
       name: "Wendell Phillips Dodge"
@@ -199,9 +211,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Arrangements and adaptations | Frederick Woodhouse, Geoffrey Dunn, Gwenn Knight |
+No other credits credits recorded.
 
 ## Box Office
 

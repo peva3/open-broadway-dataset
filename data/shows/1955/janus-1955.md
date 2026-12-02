@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carolyn Green"
+      person_id: "15013"
+    - department: "writing"
+      role: "Writer"
+      name: "Carolyn Green"
+      person_id: "15013"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -309,9 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Carolyn Green |
 | assistant to mr. oenslager | Klaus Holm |
-| playwright | Carolyn Green |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 

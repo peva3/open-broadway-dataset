@@ -137,6 +137,10 @@ people:
       role: "Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -658,10 +662,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -832,7 +836,6 @@ No guest appearances recorded.
 | Sound | Dan Moses Schreier |
 | Synthesizer Programmer | Randy Cohen Keyboards, Taylor Williams |
 | Technical Supervision | Patrick Merryman, William Nagle |
-| bookwriter | James Lapine |
 
 ## Box Office
 

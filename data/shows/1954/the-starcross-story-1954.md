@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Diana Morgan"
+      person_id: "23305"
+    - department: "writing"
+      role: "Writer"
+      name: "Diana Morgan"
+      person_id: "23305"
     - department: "direction"
       role: "director (staging)"
       name: "John C Wilson"
@@ -299,10 +307,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Diana Morgan |
-| playwright | Diana Morgan |
+No other credits credits recorded.
 
 ## Box Office
 

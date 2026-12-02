@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harriett Weaver"
+      person_id: "43624"
+    - department: "writing"
+      role: "Writer"
+      name: "John Weaver"
+      person_id: "58800"
+    - department: "writing"
+      role: "Writer"
+      name: "Harriett Weaver"
+      person_id: "43624"
     - department: "direction"
       role: "director"
       name: "Gerald Savory"
@@ -310,8 +322,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | A Production Under the Sponsorship of | The American National Theatre and Academy |
-| Writer | Harriett Weaver, John Weaver |
-| playwright | Harriett Weaver |
 
 ## Box Office
 

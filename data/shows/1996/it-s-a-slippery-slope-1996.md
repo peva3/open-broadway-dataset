@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Spalding Gray"
+      person_id: "100658"
+    - department: "writing"
+      role: "Writer"
+      name: "Spalding Gray"
+      person_id: "100658"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -321,9 +329,7 @@ No orchestra credits recorded.
 | Creative Consultant | Paul Spencer |
 | First performed as a work in progress at | Vineyard Playhouse |
 | Photographer | Joan Marcus |
-| Writer | Spalding Gray |
 | creative consultant | Paul Spencer |
-| playwright | Spalding Gray |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

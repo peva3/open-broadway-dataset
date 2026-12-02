@@ -78,6 +78,14 @@ people:
       role: "composer (original music)"
       name: "Branford Marsalis"
       person_id: "12688"
+    - department: "writing"
+      role: "playwright"
+      name: "Katori Hall"
+      person_id: "62783"
+    - department: "writing"
+      role: "Playwright"
+      name: "Katori Hall"
+      person_id: "62783"
     - department: "direction"
       role: "assistant director"
       name: "Kamilah Forbes"
@@ -633,14 +641,12 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | Original Music | Branford Marsalis |
 | Photographer | Joan Marcus |
-| Playwright | Katori Hall |
 | Produced in Association with | Scott M. Delman |
 | Production Management | Aurora Productions |
 | Set Design | David Gallo |
 | Special Effects | Jeremy Chernick |
 | animation | Steve Channon |
 | dialect coach | Kate Wilson |
-| playwright | Katori Hall |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

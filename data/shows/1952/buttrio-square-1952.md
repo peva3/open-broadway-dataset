@@ -559,6 +559,18 @@ people:
       role: "Choral Arrangements and Direction"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Billy Gilbert"
+      person_id: "11521"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Hal Cranton"
+      person_id: "42872"
+    - department: "writing"
+      role: "Based On An Original Story By"
+      name: "Gen Genovese"
+      person_id: "pbp-gengenovese"
     - department: "direction"
       role: "director"
       name: "Eugene Loring"
@@ -818,13 +830,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Based On An Original Story By | Gen Genovese |
 | Based On The Play By | Hal Cranton |
 | Book | Billy Gilbert, Gen Genovese |
 | Lyrics | Gen Genovese |
 | Music | Arthur Jones, Fred Stamer |
-| bookwriter | Billy Gilbert |
-| source material (based on play) | Hal Cranton |
 
 ## Box Office
 

@@ -80,6 +80,14 @@ people:
       role: "composer (incidental music)"
       name: "David Lawrence"
       person_id: "21966"
+    - department: "writing"
+      role: "playwright"
+      name: "Trish Vradenburg"
+      person_id: "106190"
+    - department: "writing"
+      role: "Playwright"
+      name: "Trish Vradenburg"
+      person_id: "106190"
     - department: "direction"
       role: "director"
       name: "Leonard Nimoy"
@@ -390,9 +398,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | David Lawrence |
 | Photographer | Joan Marcus |
-| Playwright | Trish Vradenburg |
 | Technical Supervision | Theatrical Services, Inc. |
-| playwright | Trish Vradenburg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

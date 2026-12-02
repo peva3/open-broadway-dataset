@@ -281,6 +281,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
+    - department: "writing"
+      role: "source material"
+      name: "Truman Capote"
+      person_id: "106272"
+    - department: "writing"
+      role: "Stage Adaptation"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "associate director"
       name: "Scott Faris"
@@ -771,12 +783,9 @@ No orchestra credits recorded.
 | General Management | Bespoke Theatricals |
 | Original Novella | Truman Capote |
 | Set Assistant | Nicholas Richardson |
-| Stage Adaptation | Richard Greenberg |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | animal trainers | Inc. Dawn Animal Agency |
 | dialect coach | Kate Scelsa |
-| playwright | Richard Greenberg |
-| source material | Truman Capote |
 | technical supervisor | Neil A. Mazzella/hudson Theatrical Associates |
 
 ## Box Office

@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Matthew Lombardo"
+      person_id: "76730"
+    - department: "writing"
+      role: "Playwright"
+      name: "Matthew Lombardo"
+      person_id: "76730"
     - department: "direction"
       role: "assistant director"
       name: "Nick Eilerman"
@@ -504,10 +512,8 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Leonard Soloway |
 | Photographer | Carol Rosegg |
-| Playwright | Matthew Lombardo |
 | Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | World Premiere Produced at | Pasadena Playhouse |
-| playwright | Matthew Lombardo |
 | production photographer | Carol Rosegg |
 | production supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

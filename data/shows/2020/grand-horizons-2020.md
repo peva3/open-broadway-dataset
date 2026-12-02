@@ -107,6 +107,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bess Wohl"
+      person_id: "10156"
+    - department: "writing"
+      role: "Playwright"
+      name: "Bess Wohl"
+      person_id: "10156"
     - department: "direction"
       role: "director"
       name: "Leigh Silverman"
@@ -415,10 +423,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -541,10 +549,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Developed In Association With | The Williamstown Theatre Festival |
 | Dramaturg | Sarah Lunnie |
-| Playwright | Bess Wohl |
 | Production Photographer | Joan Marcus |
 | Production Staff | Casey Reitz |
-| playwright | Bess Wohl |
 | set design | Clint Ramos |
 
 ## Box Office

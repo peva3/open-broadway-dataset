@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gus Weill"
+      person_id: "42228"
+    - department: "writing"
+      role: "Writer"
+      name: "Gus Weill"
+      person_id: "42228"
     - department: "direction"
       role: "director"
       name: "Arthur Sherman"
@@ -366,8 +374,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Bert Andrews |
-| Writer | Gus Weill |
-| playwright | Gus Weill |
 | production photographer | Bert Andrews |
 
 ## Box Office

@@ -136,6 +136,14 @@ people:
       role: "composer"
       name: "John Hotchkis"
       person_id: "57752"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -372,9 +380,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Lucienne Hill |
-| Writer | Jean Anouilh |
 | assistant to ben edwards | Richard Burns |
-| playwright | Jean Anouilh |
 
 ## Box Office
 

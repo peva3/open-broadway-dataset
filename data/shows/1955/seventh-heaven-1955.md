@@ -574,6 +574,10 @@ people:
       role: "Choral director"
       name: "Crane Calder"
       person_id: "20015"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Austin Strong"
+      person_id: "7801"
     - department: "direction"
       role: "assistant to the director"
       name: "Edward Padula"
@@ -916,7 +920,6 @@ No orchestra credits recorded.
 | Uncredited show doctoring | Jerome Robbins |
 | orchestra contractor | Morris Stonzek |
 | settings/costumes | Marcel Vertés |
-| source material (based on play) | Austin Strong |
 
 ## Box Office
 

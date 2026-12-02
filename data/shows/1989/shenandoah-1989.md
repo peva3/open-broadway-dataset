@@ -398,6 +398,10 @@ people:
       role: "Assistant Conductor"
       name: "Charles Homewood"
       person_id: "16483"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "James Lee Barrett"
+      person_id: "51798"
     - department: "direction"
       role: "technical director"
       name: "Jeremiah Harris Associates"
@@ -785,7 +789,6 @@ No guest appearances recorded.
 | dance captain | Mark Ferguson |
 | musical coordinator | "Red" Seymour Press |
 | settings | Kert Lundell |
-| source material (based on screenplay) | James Lee Barrett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Denker"
+      person_id: "46084"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Denker"
+      person_id: "46084"
     - department: "direction"
       role: "director"
       name: "Robert H Livingston"
@@ -433,8 +441,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Henry Denker |
-| playwright | Henry Denker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -602,6 +602,14 @@ people:
       role: "Vocal Arrangements"
       name: "Charles H Coleman"
       person_id: "16392"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "L Frank Baum"
+      person_id: "64339"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William F Brown"
+      person_id: "110576"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -1218,10 +1226,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1483,11 +1491,9 @@ No orchestra credits recorded.
 | Poster Design | Milton Glazer |
 | Production Photographer | Martha Swope |
 | Special Effects | Ronald Vitelli |
-| bookwriter | William F Brown |
 | manager | Jose Véga |
 | musical coordinator | Earl Shendell |
 | production photographer | Martha Swope |
-| source material (based on novel) | L Frank Baum |
 
 ## Box Office
 

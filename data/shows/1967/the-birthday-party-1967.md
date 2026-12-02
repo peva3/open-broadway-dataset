@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -419,8 +427,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Harold Pinter |
-| playwright | Harold Pinter |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

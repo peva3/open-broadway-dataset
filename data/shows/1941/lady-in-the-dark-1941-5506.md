@@ -527,6 +527,10 @@ people:
       role: "Vocal Arrangements"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Agnes Roy"
@@ -973,7 +977,6 @@ No guest appearances recorded.
 | Lyrics | Ira Gershwin |
 | Music | Kurt Weill |
 | Production Design | Hassard Short |
-| bookwriter | Moss Hart |
 
 ## Box Office
 

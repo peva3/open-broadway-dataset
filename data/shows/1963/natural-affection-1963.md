@@ -129,6 +129,14 @@ people:
       role: "Incidental Music"
       name: "John Lewis"
       person_id: "57984"
+    - department: "writing"
+      role: "playwright"
+      name: "William Inge"
+      person_id: "110894"
+    - department: "writing"
+      role: "Writer"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "director (staging)"
       name: "Tony Richardson"
@@ -340,8 +348,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Manuel Seff |
-| Writer | William Inge |
-| playwright | William Inge |
 
 ## Box Office
 

@@ -232,6 +232,10 @@ people:
       role: "Musical Director"
       name: "Bert Shefter"
       person_id: "9914"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ken Murray"
+      person_id: "63202"
     - department: "direction"
       role: "director"
       name: "Ken Murray"
@@ -428,7 +432,6 @@ No orchestra credits recorded.
 | Music Arrangements | AM Courage |
 | Presenter | David W Siegel |
 | Special Dialogue And Comedy Material | Royal Foster |
-| bookwriter | Ken Murray |
 | presenter | David W Siegel |
 
 ## Box Office

@@ -317,6 +317,14 @@ people:
       role: "Additional Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "Adaptation (\"The Happy Alienist\")"
+      name: "Wallace Smith"
+      person_id: "108853"
+    - department: "writing"
+      role: "Adaptation (\"The Happy Alienist\")"
+      name: "Eric Von Stroheim"
+      person_id: "pbp-ericvonstroheim"
     - department: "direction"
       role: "director (book staging)"
       name: "José Ruben"
@@ -573,7 +581,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation ("The Happy Alienist") | Eric Von Stroheim, Wallace Smith |
 | Book | Frank Mandel |
 | Lyrics | Oscar Hammerstein II |
 | Music | Sigmund Romberg |

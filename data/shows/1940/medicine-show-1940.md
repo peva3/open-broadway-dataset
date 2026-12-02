@@ -266,6 +266,18 @@ people:
       role: "Incidental Music"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Saul"
+      person_id: "86265"
+    - department: "writing"
+      role: "Writer"
+      name: "Oscar Saul"
+      person_id: "86265"
+    - department: "writing"
+      role: "Writer"
+      name: "H. R. Hays"
+      person_id: "pbp-hrhays"
     - department: "direction"
       role: "director (staging)"
       name: "Jules Dassin"
@@ -472,10 +484,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | H. R. Hays, Oscar Saul |
-| playwright | Oscar Saul |
+No other credits credits recorded.
 
 ## Box Office
 

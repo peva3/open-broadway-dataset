@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
@@ -349,10 +357,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted from the Elizabeth Sprigge translation by | AJ Antoon |
 | Production Assistant | Daniel Koetting |
-| Writer | August Strindberg |
 | assistant to miss aldredge | Hilary Rosenfeld |
 | assistant to mr. aronstein | Lawrence Metzler |
-| playwright | August Strindberg |
 | production assistant | Daniel Koetting |
 
 ## Box Office

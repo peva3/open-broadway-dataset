@@ -317,6 +317,14 @@ people:
       role: "Vocal Arrangements"
       name: "William Cox"
       person_id: "110437"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -580,10 +588,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -774,10 +782,8 @@ No guest appearances recorded.
 | Sir Toby Belch | David Sabin |
 | Valentine | William McClary |
 | William Shakespeare | Daniel Ben Zali |
-| bookwriter | George Abbott |
 | dance captain | Mimi B Wallace |
 | production supervisor | Mitch Miller |
-| source material (based on play) | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -161,6 +161,14 @@ people:
       role: "Incidental Music"
       name: "Man Parrish"
       person_id: "71841"
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Michael Bavar"
@@ -413,8 +421,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | James R Cunningham |
-| Writer | Terrence McNally |
-| playwright | Terrence McNally |
 
 ## Box Office
 

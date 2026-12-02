@@ -392,6 +392,14 @@ people:
       role: "Vocal Arrangements"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "writing"
+      role: "adaptation"
+      name: "James Racheff"
+      person_id: "52059"
+    - department: "writing"
+      role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director"
       name: "Dan Siretta"
@@ -842,10 +850,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1073,8 +1081,6 @@ No guest appearances recorded.
 | Reed II | John J Moses |
 | Reed III | Rick Heckman |
 | Reed IV | Eugene Scholtens |
-| adaptation | James Racheff |
-| bookwriter | P G Wodehouse |
 | concert mistress | Suzanne Ornstein |
 | music contractor | Morty Bullman |
 | reed i | Les Scott |

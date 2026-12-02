@@ -102,6 +102,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Keenan Scott II"
+      person_id: "pbp-keenanscottii"
     - department: "direction"
       role: "Director"
       name: "Steve H. Broadnax III"
@@ -598,7 +602,6 @@ No orchestra credits recorded.
 | B-Roll | David Lane |
 | General Management | Foresight Theatrical |
 | Music | Kamauu, Te’La |
-| Playwright | Keenan Scott II |
 | Production Management | Juniper Street Productions |
 | Production Photography | Julieta Cervantes |
 

@@ -548,6 +548,10 @@ people:
       role: "Music Orchestrator"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Santley"
+      person_id: "59992"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -810,7 +814,6 @@ No orchestra credits recorded.
 | From The Work Of | AE Thomas |
 | Lyrics | Leo Robin |
 | Music | Joseph Meyer, Philip Charig |
-| bookwriter | Joseph Santley |
 
 ## Box Office
 

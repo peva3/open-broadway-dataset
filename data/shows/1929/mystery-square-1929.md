@@ -188,6 +188,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bamman"
+      person_id: "38336"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh A. Anderson"
+      person_id: "pbp-hughaanderson"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bamman"
+      person_id: "38336"
+    - department: "writing"
+      role: "Arranging Writer"
+      name: "Constance Collier"
+      person_id: "19539"
+    - department: "writing"
+      role: "Source Material (from \"Suicide Club\" and \"The Rajah Diamond\")"
+      name: "Robert Louis Stevenson"
+      person_id: "94452"
     - department: "direction"
       role: "director (staging)"
       name: "Murray Phillips"
@@ -354,12 +374,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Arranging Writer | Constance Collier |
-| Source Material (from "Suicide Club" and "The Rajah Diamond") | Robert Louis Stevenson |
-| Writer | George Bamman, Hugh A. Anderson |
-| playwright | George Bamman |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -336,6 +336,18 @@ people:
       role: "Incidental Music"
       name: "Leonard Bernstein"
       person_id: "66345"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -717,12 +729,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Lillian Hellman |
 | Dramaturg | Anne Gordon |
-| Writer | Jean Anouilh |
 | assistant to mr. colt | Frank Spencer |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Jean Anouilh |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

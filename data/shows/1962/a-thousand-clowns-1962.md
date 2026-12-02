@@ -116,6 +116,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "Director"
       name: "Fred Coe"
@@ -415,8 +423,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Herb Gardner |
-| playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

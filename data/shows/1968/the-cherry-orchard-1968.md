@@ -196,6 +196,10 @@ people:
       role: "Musical Supervisor"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -438,7 +442,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Eva LeGallienne |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

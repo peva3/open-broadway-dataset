@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Abraham Tetenbaum"
+      person_id: "629"
+    - department: "writing"
+      role: "Writer"
+      name: "Abraham Tetenbaum"
+      person_id: "629"
     - department: "direction"
       role: "director"
       name: "John Ferraro"
@@ -345,8 +353,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced under the auspices of | The Broadway Alliance |
-| Writer | Abraham Tetenbaum |
-| playwright | Abraham Tetenbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -192,6 +192,14 @@ people:
       role: "Incidental Music"
       name: "Jeremy Sams"
       person_id: "54751"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Nelson"
+      person_id: "93005"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -481,10 +489,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -629,9 +637,7 @@ No guest appearances recorded.
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Singer | Michelle Johnson |
 | Sound Consultant | Bill Dreisbach |
-| Writer | Richard Nelson |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Richard Nelson |
 | sound consultant | Bill Dreisbach |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

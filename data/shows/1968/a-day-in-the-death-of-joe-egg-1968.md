@@ -157,6 +157,14 @@ people:
       role: "Incidental Music"
       name: "Andy Park"
       person_id: "pbp-andypark"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Nichols"
+      person_id: "89357"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Nichols"
+      person_id: "89357"
     - department: "direction"
       role: "director"
       name: "Michael Blakemore"
@@ -449,9 +457,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conducted | Billy Dennison |
 | Photographer | Henry Grossman |
-| Writer | Peter Nichols |
 | assistant to mr. burlingame | Fred Allison |
-| playwright | Peter Nichols |
 | production photographer | Henry Grossman |
 | theatre owner / operator | James M Nederlander |
 

@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Crane Wilbur"
+      person_id: "20016"
+    - department: "writing"
+      role: "Writer"
+      name: "Crane Wilbur"
+      person_id: "20016"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCormack"
@@ -276,10 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Crane Wilbur |
-| playwright | Crane Wilbur |
+No other credits credits recorded.
 
 ## Box Office
 

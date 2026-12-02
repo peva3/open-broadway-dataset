@@ -88,6 +88,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Kenneth Lonergan"
+      person_id: "63392"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -464,10 +468,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -592,7 +596,6 @@ No music credits recorded.
 | General Management | Joey Parnes |
 | Original Music | Rostam Batmanglij |
 | Original Production | Steppenwolf Theatre Company |
-| Playwright | Kenneth Lonergan |
 | Portrait and Production Photographer | Brigitte Lacombe |
 | Production Management | Aurora Productions |
 | Vocal Coach | Cecilie O'Reilly |

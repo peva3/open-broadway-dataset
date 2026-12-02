@@ -196,6 +196,14 @@ people:
       role: "Composer"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "writing"
+      role: "playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -758,10 +766,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -922,12 +930,10 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | Dramaturg | Michael Friedman |
 | Photographer | Joan Marcus |
-| Playwright | Lorraine Hansberry |
 | Technical Supervisor | Aurora Productions |
 | Vocal Coach | Kate Wilson |
 | dialect and vocal coach | Kate Wilson |
 | dramaturg | Michael Friedman |
-| playwright | Lorraine Hansberry |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | website and interactive services | Situation Marketing |

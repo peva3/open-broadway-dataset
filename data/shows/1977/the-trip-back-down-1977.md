@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Bishop"
+      person_id: "56911"
+    - department: "writing"
+      role: "Writer"
+      name: "John Bishop"
+      person_id: "56911"
     - department: "direction"
       role: "director"
       name: "Terry Schreiber"
@@ -558,8 +566,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Technical Advisor | Mitch Miller |
-| Writer | John Bishop |
-| playwright | John Bishop |
 | technical advisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

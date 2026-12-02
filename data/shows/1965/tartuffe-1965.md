@@ -225,6 +225,14 @@ people:
       role: "Incidental Music"
       name: "Lee Hoiby"
       person_id: "65629"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "William Ball"
@@ -431,10 +439,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -566,8 +574,6 @@ No orchestra credits recorded.
 | Assistant Manager | James Walsh |
 | Executive Consultant | Harold Clurman |
 | Translated into English verse | Richard Wilbur |
-| Writer | Molière |
-| playwright | Molière |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

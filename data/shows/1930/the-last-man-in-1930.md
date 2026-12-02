@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W B Maxwell"
+      person_id: "108336"
+    - department: "writing"
+      role: "Writer"
+      name: "W B Maxwell"
+      person_id: "108336"
     - department: "direction"
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -261,8 +269,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | W B Maxwell |
-| playwright | W B Maxwell |
 
 ## Box Office
 

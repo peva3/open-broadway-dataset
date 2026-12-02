@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Steve Gordon"
+      person_id: "101519"
+    - department: "writing"
+      role: "Writer"
+      name: "Steve Gordon"
+      person_id: "101519"
     - department: "direction"
       role: "director"
       name: "Carl Reiner"
@@ -348,8 +356,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Jules Love, Roy Rubin |
-| Writer | Steve Gordon |
-| playwright | Steve Gordon |
 
 ## Box Office
 

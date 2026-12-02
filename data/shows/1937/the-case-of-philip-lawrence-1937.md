@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George MacEntee"
+      person_id: "39071"
+    - department: "writing"
+      role: "Writer"
+      name: "George MacEntee"
+      person_id: "39071"
     - department: "direction"
       role: "director (staging)"
       name: "J A Smith"
@@ -468,10 +476,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George MacEntee |
-| playwright | George MacEntee |
+No other credits credits recorded.
 
 ## Box Office
 

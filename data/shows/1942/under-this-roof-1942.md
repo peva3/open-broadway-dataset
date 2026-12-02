@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herbert B Ehrmann"
+      person_id: "46521"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert B Ehrmann"
+      person_id: "46521"
     - department: "direction"
       role: "Director"
       name: "Russell Lewis"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert B Ehrmann |
-| playwright | Herbert B Ehrmann |
+No other credits credits recorded.
 
 ## Box Office
 

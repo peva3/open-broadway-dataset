@@ -466,6 +466,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank McMahon"
+      person_id: "35762"
     - department: "direction"
       role: "director"
       name: "Tomas MacAnna"
@@ -780,10 +784,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -973,7 +977,6 @@ No orchestra credits recorded.
 | Scenic Supervision | Neil Peter Jampolis |
 | Stunt Coordinator | Peter Hock |
 | costume supervisor | Robert Fletcher |
-| playwright | Frank McMahon |
 | stunt coordinator | Peter Hock |
 | theatre owner / operator | The Shubert Organization |
 

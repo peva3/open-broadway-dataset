@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "R C Sherriff"
+      person_id: "90640"
+    - department: "writing"
+      role: "Playwright"
+      name: "R C Sherriff"
+      person_id: "90640"
     - department: "direction"
       role: "director"
       name: "David Grindley"
@@ -672,10 +680,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -811,7 +819,6 @@ No orchestra credits recorded.
 | Dialect Coach | Majella Hurley |
 | Fight Captain | John Behlmann |
 | Originally Produced in London | Background Productions |
-| Playwright | R C Sherriff |
 | Production Photographer | Paul Kolnik |
 | Production Staff | Actors' Equity Association |
 | Technical Supervisor | Larry Morley |
@@ -819,7 +826,6 @@ No orchestra credits recorded.
 | dialect coach | Majella Hurley |
 | fight captain | John Behlmann |
 | logo and artwork design | Frank Verlizzo |
-| playwright | R C Sherriff |
 | production photographer | Paul Kolnik |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

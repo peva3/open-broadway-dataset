@@ -194,6 +194,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Clark"
+      person_id: "12817"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Clark"
+      person_id: "12817"
     - department: "direction"
       role: "director"
       name: "Michael Lindsay Hogg"
@@ -526,8 +534,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Mermaid Theatre Trust |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Brian Clark |
-| playwright | Brian Clark |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

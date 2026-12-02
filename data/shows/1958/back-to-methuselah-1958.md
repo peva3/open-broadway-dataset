@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Margaret Webster"
@@ -372,8 +380,6 @@ No orchestra credits recorded.
 | New Two-act version by | Arnold Moss |
 | Produced in association with | Arnold Moss |
 | Special Effects | Otto Luening |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 
 ## Box Office
 

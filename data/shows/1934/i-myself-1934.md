@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adelyn Bushell"
+      person_id: "1083"
+    - department: "writing"
+      role: "Writer"
+      name: "Adelyn Bushell"
+      person_id: "1083"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Hopkins"
@@ -420,10 +428,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Adelyn Bushell |
-| playwright | Adelyn Bushell |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "assistant director"
       name: "Kim Weild"
@@ -614,10 +622,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Terrence McNally |
 | Production Photographer | Michal Daniel |
 | Technical Supervisor | Aurora Productions |
-| playwright | Terrence McNally |
 | production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
 

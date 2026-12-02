@@ -86,6 +86,14 @@ people:
       role: "Incidental Music"
       name: "Mark Lawrence"
       person_id: "74701"
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Manhoff"
+      person_id: "11200"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Manhoff"
+      person_id: "11200"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -365,8 +373,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Mark L. Enterprises, Norman Paris |
-| Writer | Bill Manhoff |
-| playwright | Bill Manhoff |
 | theatre owner / operator | Inc. Anta |
 
 ## Box Office

@@ -126,6 +126,14 @@ people:
       role: "Musical Director"
       name: "Emanuel Balaban"
       person_id: "30526"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "writing"
+      role: "Libretto"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "design"
       role: "costume designer"
       name: "Horace Armistead"
@@ -332,10 +340,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Gian Carlo Menotti |
 | Music | Gian Carlo Menotti |
 | Produced by Arrangement with | Chandler Cowles, Edith Luytens, Efrem Zimbalist Jr., The Ballet Society |
-| bookwriter | Gian Carlo Menotti |
 
 ## Box Office
 

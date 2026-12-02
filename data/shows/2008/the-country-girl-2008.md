@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -641,9 +649,7 @@ No orchestra credits recorded.
 | Associate Set Design | Ted LeFevre |
 | Material Revisions | Jon Robin Baitz |
 | Photographer | Brigitte Lacombe |
-| Playwright | Clifford Odets |
 | Produced in Association with | Donald Keough, Jamie deRoy, Jon Avnet, Mary Lu Roffe, Max OnStage, Michael Coppel, Michael Filerman, Philip Geier, Ralph Guild |
-| playwright | Clifford Odets |
 
 ## Box Office
 

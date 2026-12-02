@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -380,10 +388,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -508,8 +516,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Mask Design | Carolyn Parker |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 
 ## Box Office
 

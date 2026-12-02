@@ -261,6 +261,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material"
+      name: "Mark Haddon"
+      person_id: "74644"
+    - department: "writing"
+      role: "writer"
+      name: "Simon Stephens"
+      person_id: "100306"
+    - department: "writing"
+      role: "Playwright"
+      name: "Simon Stephens"
+      person_id: "100306"
     - department: "direction"
       role: "director"
       name: "Marianne Elliott"
@@ -1464,10 +1476,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1638,7 +1650,6 @@ No music credits recorded.
 | Music | Adrian Sutton |
 | NT Productions | Ros Brooke-Taylor, Stephen Rebbeck |
 | Original Production | National Theatre |
-| Playwright | Simon Stephens |
 | Production Management | Aurora Productions |
 | Support for the work of the National Theatre in the United States is led by | American Associates of the National Theatre |
 | Video Design | Finn Ross |
@@ -1647,8 +1658,6 @@ No music credits recorded.
 | movement | Steven Hoggett |
 | music | Adrian Sutton |
 | sound | Ian Dickinson |
-| source material | Mark Haddon |
-| writer | Simon Stephens |
 
 ## Box Office
 

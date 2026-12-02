@@ -139,6 +139,14 @@ people:
       role: "composer (incidental music)"
       name: "Gary Yershon"
       person_id: "37789"
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "associate director"
       name: "Annabel Bolton"
@@ -564,13 +572,11 @@ No orchestra credits recorded.
 | Dialect Consultant | Elizabeth Smith |
 | In Association with | Barbara Manocherian, Dan Frishwasser, Jane Dubin, Jennifer Isaacson, Pam Laudenslager, Remmel T. Dickinson, True Love Productions |
 | Music | Gary Yershon |
-| Playwright | Alan Ayckbourn |
 | Production Staff | Actors' Equity Association, Circle in the Square Theatre School |
 | UK General Management | Diane Benjamin |
 | US General Management | Frankel Green Theatrical Management |
 | Video Design | Duncan McLean |
 | dialect consultant | Elizabeth A Smith |
-| playwright | Alan Ayckbourn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

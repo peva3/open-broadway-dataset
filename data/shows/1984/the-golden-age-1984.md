@@ -94,6 +94,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "AR Gurney"
+      person_id: "429"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -403,7 +407,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Suggested by <i>The Aspern Papers</i> | Henry James |
-| Writer | AR Gurney |
 | production associate | Scott Green |
 | theatre owner / operator | Jack Lawrence |
 

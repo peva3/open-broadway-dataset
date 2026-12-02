@@ -390,6 +390,14 @@ people:
       role: "Music Orchestrations"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Eddie Buzzell"
+      person_id: "26700"
+    - department: "writing"
+      role: "Source Material (from the comedy \"Easy Come, Easy Go\")"
+      name: "Owen Davis"
+      person_id: "86400"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar J MacGregor"
@@ -630,8 +638,6 @@ No orchestra credits recorded.
 | Lyrics | Edward Eliscu |
 | Music | Joseph Meyer |
 | Production Supervisor | Lew Levenson |
-| Source Material (from the comedy "Easy Come, Easy Go") | Owen Davis |
-| bookwriter | Eddie Buzzell |
 | production supervisor | Lew Levenson |
 
 ## Box Office

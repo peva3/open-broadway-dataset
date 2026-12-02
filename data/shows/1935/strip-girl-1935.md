@@ -249,6 +249,14 @@ people:
       role: "Conductor"
       name: "Sol Bomser"
       person_id: "pbp-solbomser"
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Rosendahl"
+      person_id: "46353"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Rosendahl"
+      person_id: "46353"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -445,8 +453,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Jill Rainsford |
 | Music | Harry Archer |
-| Writer | Henry Rosendahl |
-| playwright | Henry Rosendahl |
 
 ## Box Office
 

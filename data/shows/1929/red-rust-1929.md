@@ -265,6 +265,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander N Ouspensky"
+      person_id: "2677"
+    - department: "writing"
+      role: "Writer"
+      name: "V. Kirchon"
+      person_id: "pbp-vkirchon"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander N Ouspensky"
+      person_id: "2677"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Virginia Vernon"
+      person_id: "pbp-virginiavernon"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Frank Vernon"
+      person_id: "36045"
     - department: "direction"
       role: "director"
       name: "Herbert J Biberman"
@@ -446,11 +466,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Frank Vernon, Virginia Vernon |
-| Writer | Alexander N Ouspensky, V. Kirchon |
-| playwright | Alexander N Ouspensky |
+No other credits credits recorded.
 
 ## Box Office
 

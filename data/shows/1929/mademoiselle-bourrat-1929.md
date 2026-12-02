@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Claude Anet"
+      person_id: "18751"
+    - department: "writing"
+      role: "Writer"
+      name: "Claude Anet"
+      person_id: "18751"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Claude Anet |
-| playwright | Claude Anet |
+No other credits credits recorded.
 
 ## Box Office
 

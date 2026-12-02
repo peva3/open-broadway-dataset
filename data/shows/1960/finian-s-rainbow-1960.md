@@ -523,6 +523,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "adaptation"
+      name: "\"US\" Charlotte Moore"
+      person_id: "17353"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -827,7 +831,6 @@ No orchestra credits recorded.
 | Lyrics | EY Harburg |
 | Music | Burton Lane |
 | Transferred from | City Center |
-| adaptation | "US" Charlotte Moore |
 
 ## Box Office
 

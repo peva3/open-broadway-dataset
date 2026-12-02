@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Arent"
+      person_id: "6824"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Arent"
+      person_id: "6824"
     - department: "direction"
       role: "director"
       name: "Lem Ward"
@@ -422,10 +430,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Arent |
-| playwright | Arthur Arent |
+No other credits credits recorded.
 
 ## Box Office
 

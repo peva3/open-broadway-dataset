@@ -191,6 +191,14 @@ people:
       role: "Incidental Music and Lyrics"
       name: "Melba Moore"
       person_id: "78060"
+    - department: "writing"
+      role: "playwright"
+      name: "A Marcus Hemphill"
+      person_id: "286"
+    - department: "writing"
+      role: "Writer"
+      name: "A Marcus Hemphill"
+      person_id: "286"
     - department: "direction"
       role: "director"
       name: "Mikell Pinkney"
@@ -508,8 +516,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Marcus De Voe |
 | Produced in Association with | Spirit Will Productions, Inc., Zaida Coles Edle |
-| Writer | A Marcus Hemphill |
-| playwright | A Marcus Hemphill |
 | production photographer | Marcus De Voe |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

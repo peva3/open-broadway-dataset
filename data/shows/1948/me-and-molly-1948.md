@@ -185,6 +185,14 @@ people:
       role: "music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Gertrude Berg"
+      person_id: "40171"
+    - department: "writing"
+      role: "Writer"
+      name: "Gertrude Berg"
+      person_id: "40171"
     - department: "direction"
       role: "director (staging)"
       name: "Ezra Stone"
@@ -521,8 +529,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Lehman Engel |
-| Writer | Gertrude Berg |
-| playwright | Gertrude Berg |
 
 ## Box Office
 

@@ -330,6 +330,10 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Duke"
+      person_id: "94012"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -559,7 +563,6 @@ No orchestra credits recorded.
 | Book | June Carroll, Robert Duke |
 | Lyrics | June Carroll |
 | Music | David Raksin |
-| bookwriter | Robert Duke |
 
 ## Box Office
 

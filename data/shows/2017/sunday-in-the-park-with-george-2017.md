@@ -404,6 +404,14 @@ people:
       role: "Associate Music Supervisor Director"
       name: "Mark Mitchell"
       person_id: "74734"
+    - department: "writing"
+      role: "source material (suggested by painting)"
+      name: "Georges Seurat"
+      person_id: "39667"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "musical staging"
       name: "Ann Yee"
@@ -1008,11 +1016,9 @@ No guest appearances recorded.
 | Production Supervisor | Peter Lawrence |
 | Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards, Taylor Williams |
 | Technical Supervisor | Hudson Theatrical Associates |
-| bookwriter | James Lapine |
 | general management | Ltd. 101 Productions |
 | music coordinator | Seymour Red Press |
 | production supervisor | Peter Lawrence |
-| source material (suggested by painting) | Georges Seurat |
 | technical supervisor | Hudson Theatrical Association |
 
 ## Box Office

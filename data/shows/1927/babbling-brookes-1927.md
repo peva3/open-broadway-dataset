@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "E D Thomas"
+      person_id: "26067"
+    - department: "writing"
+      role: "Writer"
+      name: "E D Thomas"
+      person_id: "26067"
     - department: "direction"
       role: "director"
       name: "Edyth Totten"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | E D Thomas |
-| playwright | E D Thomas |
+No other credits credits recorded.
 
 ## Box Office
 

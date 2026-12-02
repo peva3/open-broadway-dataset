@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hatcher Hughes"
+      person_id: "44619"
+    - department: "writing"
+      role: "Writer"
+      name: "Hatcher Hughes"
+      person_id: "44619"
     - department: "direction"
       role: "director (staging)"
       name: "Hatcher Hughes"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hatcher Hughes |
-| playwright | Hatcher Hughes |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -228,6 +228,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Stephen Adly Guirgis"
+      person_id: "101187"
     - department: "direction"
       role: "Director"
       name: "Rupert Goold"
@@ -732,10 +736,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -884,7 +888,6 @@ No orchestra credits recorded.
 | Executive Vice President & Chief Creative Officer, Warner Brothers Theatre Ventures | Mark Kaufman |
 | Fight Captain | Alex J. Gould |
 | Fight Direction | Drew Leary |
-| Playwright | Stephen Adly Guirgis |
 | Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Special Effects | J&amp;M Special Effects, Jeremy Chernick, Lillis Meeh |
 

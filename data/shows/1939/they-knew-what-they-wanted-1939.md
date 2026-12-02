@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -409,9 +417,7 @@ No stage crew credits recorded.
 | Role | Person |
 | --- | --- |
 | Concertina Player | Boris Matusewitch |
-| Writer | Sidney Howard |
 | concertina player | Boris Matusewitch |
-| playwright | Sidney Howard |
 
 ## Box Office
 

@@ -197,6 +197,18 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -401,10 +413,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -557,17 +569,14 @@ No orchestra credits recorded.
 | Production Crew | Rita Chambers |
 | Production Supervisor | Jerome Whyte |
 | Technical Advisor | Mitch Miller |
-| Writer | Peter Stone |
 | assistant to mr. gleason | Spencer Mosse |
 | assistant to mr. hays | Marsha L Eck |
 | assistant to mr. layton | Scott Salmon |
 | assistant to mr. rodgers | Rita Chambers |
 | assistant to mr. voelpel | Ray Simpson |
-| bookwriter | Peter Stone |
 | music preparation | Mathilde Pincus |
 | orchestra personnel manager | Sol Gusikoff |
 | production supervisor | Jerome Whyte |
-| source material (based on play) | Clifford Odets |
 | technical advisor | Mitch Miller |
 
 ## Box Office

@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Virginia Farmer"
+      person_id: "107866"
+    - department: "writing"
+      role: "Writer"
+      name: "Virginia Farmer"
+      person_id: "107866"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
@@ -211,10 +219,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Virginia Farmer |
-| playwright | Virginia Farmer |
+No other credits credits recorded.
 
 ## Box Office
 

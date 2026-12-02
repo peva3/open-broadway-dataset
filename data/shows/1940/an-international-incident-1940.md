@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vincent Sheean"
+      person_id: "107469"
+    - department: "writing"
+      role: "Writer"
+      name: "Vincent Sheean"
+      person_id: "107469"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -341,10 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vincent Sheean |
-| playwright | Vincent Sheean |
+No other credits credits recorded.
 
 ## Box Office
 

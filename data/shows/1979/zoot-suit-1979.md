@@ -359,6 +359,14 @@ people:
       role: "Additional Orchestrations"
       name: "Dan Kuramota"
       person_id: "20679"
+    - department: "writing"
+      role: "playwright"
+      name: "Luis Valdez"
+      person_id: "70147"
+    - department: "writing"
+      role: "Writer"
+      name: "Luis Valdez"
+      person_id: "70147"
     - department: "direction"
       role: "assistant director"
       name: "Jack Bender"
@@ -564,10 +572,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -741,9 +749,7 @@ No orchestra credits recorded.
 | Produced in Association with | Lou Adler |
 | Production Associate | Kenneth S Brecher |
 | Settings and Design Concept | Thomas A Walsh |
-| Writer | Luis Valdez |
 | musical coordinator | Earl Shendell |
-| playwright | Luis Valdez |
 | production associate | Kenneth S Brecher |
 
 ## Box Office

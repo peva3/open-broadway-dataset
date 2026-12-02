@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "managing director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -365,10 +373,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -503,8 +511,6 @@ No orchestra credits recorded.
 | Photographer | Zoë Dominic |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Special Effects | Chic Silber |
-| Writer | Tom Stoppard |
-| playwright | Tom Stoppard |
 | production photographer | Zoë Dominic |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -186,6 +186,10 @@ people:
       role: "Vocal Arrangements"
       name: "Phil Hall"
       person_id: "89579"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jay Broad"
+      person_id: "53251"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Buddy Balou"
@@ -492,7 +496,6 @@ No orchestra credits recorded.
 | Music | Harry Manfredini, John R. Briggs |
 | Musical Coordinator | John Baldon |
 | Photographer | Ken Howard |
-| bookwriter | Jay Broad |
 | dance captain | Reed Jones |
 | musical coordinator | John Baldon |
 | production photographer | Ken Howard |

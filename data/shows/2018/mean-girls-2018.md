@@ -528,6 +528,10 @@ people:
       role: "Vocal Arrangements"
       name: "Natalie Tenenbaum"
       person_id: "pbp-natalietenenbaum"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tina Fey"
+      person_id: "105127"
     - department: "direction"
       role: "director/choreographer"
       name: "Casey Nicholaw"
@@ -2130,10 +2134,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2400,7 +2404,6 @@ No guest appearances recorded.
 | Reed 1 | Steven Kenyon |
 | Reed 2 | Jack Bashkow, Neil Johnson |
 | additional music arrangements | Jeff Richmond |
-| bookwriter | Tina Fey |
 | music coordinator | Howard Joines |
 
 ## Box Office

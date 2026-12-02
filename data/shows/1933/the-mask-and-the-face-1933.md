@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Writer"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Source Material (from the Italian)"
+      name: "Luigi Chiarelli"
+      person_id: "pbp-luigichiarelli"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -297,11 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the Italian) | Luigi Chiarelli |
-| Writer | W Somerset Maugham |
-| playwright | W Somerset Maugham |
+No other credits credits recorded.
 
 ## Box Office
 

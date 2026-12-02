@@ -210,6 +210,14 @@ people:
       role: "Music Orchestrations"
       name: "Bob James"
       person_id: "12039"
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -580,10 +588,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -741,11 +749,9 @@ No orchestra credits recorded.
 | Fight Consultant | Thomas Schall |
 | Original Music | Bob James |
 | Photographer | Joan Marcus |
-| Playwright | Lillian Hellman |
 | Set Design | John Lee Beatty |
 | Vocal Coach | Deborah Hecht |
 | dialect/vocal coach | Deborah Hecht |
-| playwright | Lillian Hellman |
 | production consultant | Joan Houseman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

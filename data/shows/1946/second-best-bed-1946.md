@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Writer"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "director"
       name: "N Richard Nash"
@@ -317,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | N Richard Nash |
-| playwright | N Richard Nash |
+No other credits credits recorded.
 
 ## Box Office
 

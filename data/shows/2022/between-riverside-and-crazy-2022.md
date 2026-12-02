@@ -133,6 +133,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Stephen Adly Guirgis"
+      person_id: "101187"
     - department: "direction"
       role: "Director"
       name: "Austin Pendleton"
@@ -435,10 +439,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -571,7 +575,6 @@ No orchestra credits recorded.
 | Interim Chief Financial Officer, Second Stage Theater | Lynne Pratt |
 | Intimacy Consultant | Crista Marie Jackson |
 | Original Music | Ryan Rumery |
-| Playwright | Stephen Adly Guirgis |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Gigi Buffington |
 

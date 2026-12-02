@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edwin Gilbert"
+      person_id: "28487"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin Gilbert"
+      person_id: "28487"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -277,9 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Edwin Gilbert |
 | assistant to mr. gribble | Fred Harris |
-| playwright | Edwin Gilbert |
 
 ## Box Office
 

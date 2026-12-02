@@ -392,6 +392,10 @@ people:
       role: "Musical Director"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -636,7 +640,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

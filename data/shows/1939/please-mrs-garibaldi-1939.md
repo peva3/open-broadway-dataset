@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary McCarthy"
+      person_id: "76079"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary McCarthy"
+      person_id: "76079"
     - department: "direction"
       role: "director (staging)"
       name: "Hall Shelton"
@@ -258,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary McCarthy |
-| playwright | Mary McCarthy |
+No other credits credits recorded.
 
 ## Box Office
 

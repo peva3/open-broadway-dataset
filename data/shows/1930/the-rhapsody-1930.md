@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis K Anspacher"
+      person_id: "69144"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis K Anspacher"
+      person_id: "69144"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis K Anspacher |
-| playwright | Louis K Anspacher |
+No other credits credits recorded.
 
 ## Box Office
 

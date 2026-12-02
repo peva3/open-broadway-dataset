@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Scott Michel"
+      person_id: "99026"
+    - department: "writing"
+      role: "Writer"
+      name: "Scott Michel"
+      person_id: "99026"
     - department: "direction"
       role: "director"
       name: "Ramsey Burch"
@@ -267,10 +275,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Scott Michel |
-| playwright | Scott Michel |
+No other credits credits recorded.
 
 ## Box Office
 

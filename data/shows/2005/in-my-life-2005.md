@@ -223,6 +223,10 @@ people:
       role: "Orchestrations"
       name: "Kinny Landrum"
       person_id: "63891"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Brooks"
+      person_id: "59443"
     - department: "direction"
       role: "associate director"
       name: "Dan Fields"
@@ -806,7 +810,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Synthesizer Programmer | Andrew Barrett |
 | automated lighting programmer | Victor Seastone |
-| bookwriter | Joseph Brooks |
 | dance captain | Jonathan Groff |
 | musical coordinator | Michael Keller |
 | production photographer | Joan Marcus |

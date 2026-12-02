@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Paul"
+      person_id: "69220"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Paul"
+      person_id: "69220"
     - department: "direction"
       role: "Director"
       name: "Paul Czinner"
@@ -343,10 +351,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Paul |
-| playwright | Louis Paul |
+No other credits credits recorded.
 
 ## Box Office
 

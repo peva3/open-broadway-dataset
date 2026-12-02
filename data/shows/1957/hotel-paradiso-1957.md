@@ -276,6 +276,22 @@ people:
       role: "music arranger"
       name: "Lester Lanin"
       person_id: "66840"
+    - department: "writing"
+      role: "playwright"
+      name: "Maurice Desvallierès"
+      person_id: "77128"
+    - department: "writing"
+      role: "Writer"
+      name: "Georges Feydeau"
+      person_id: "pbp-georgesfeydeau"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice Desvallierès"
+      person_id: "77128"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Peter Glenville"
+      person_id: "89174"
     - department: "direction"
       role: "director"
       name: "Peter Glenville"
@@ -589,11 +605,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Peter Glenville |
 | Music Arrangements | Lester Lanin |
 | Produced arrangement with | H.M. Tennent, Ltd., Hardy Smith |
-| Writer | Georges Feydeau, Maurice Desvallierès |
-| playwright | Maurice Desvallierès |
 
 ## Box Office
 

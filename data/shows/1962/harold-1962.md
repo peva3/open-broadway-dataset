@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herman Raucher"
+      person_id: "46836"
+    - department: "writing"
+      role: "Writer"
+      name: "Herman Raucher"
+      person_id: "46836"
     - department: "direction"
       role: "director"
       name: "Larry Blyden"
@@ -427,9 +435,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Edwards | Robin Wagner |
 | Produced in Association with | Ben Edwards, Wigwam Productions, Inc. |
-| Writer | Herman Raucher |
 | assistant to mr. edwards | Robin Wagner |
-| playwright | Herman Raucher |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

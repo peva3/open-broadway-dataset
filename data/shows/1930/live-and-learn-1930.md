@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lincoln Kalworth"
+      person_id: "67708"
+    - department: "writing"
+      role: "Writer"
+      name: "Lincoln Kalworth"
+      person_id: "67708"
     - department: "direction"
       role: "director"
       name: "Richard Irving"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lincoln Kalworth |
-| playwright | Lincoln Kalworth |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose Franken"
+      person_id: "96105"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "direction"
       role: "director"
       name: "Rose Franken"
@@ -287,10 +295,8 @@ No orchestra credits recorded.
 | Production Associate | Buford Armitage, Peter Davis |
 | Production Crew | Ruth Champlain |
 | Women's Clothes | Hattie Carnegie |
-| Writer | Rose Franken |
 | assistant to mr. sovey | Johnnie Johnstone |
 | costume supervisor | Bianca Stroock |
-| playwright | Rose Franken |
 | production assistant | Ruth Champlain |
 | production associate | Peter Davis |
 | theatre operator | Magoro Operating Corporation |

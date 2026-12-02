@@ -95,6 +95,10 @@ people:
       role: "musical director"
       name: "Thomas Pierson"
       person_id: "104705"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Maxine Klein"
+      person_id: "77490"
     - department: "direction"
       role: "director"
       name: "Maxine Klein"
@@ -252,9 +256,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Maxine Klein |
+No other credits credits recorded.
 
 ## Box Office
 

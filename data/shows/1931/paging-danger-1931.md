@@ -138,7 +138,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leighton Osmun"
+      person_id: "65826"
+    - department: "writing"
+      role: "Writer"
+      name: "Claire Carvalho"
+      person_id: "18334"
+    - department: "writing"
+      role: "Writer"
+      name: "Leighton Osmun"
+      person_id: "65826"
   producers:
     - role: "producer"
       name: "Staton and McKay"
@@ -291,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Claire Carvalho, Leighton Osmun |
-| playwright | Leighton Osmun |
+No other credits credits recorded.
 
 ## Box Office
 

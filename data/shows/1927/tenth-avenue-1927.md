@@ -103,7 +103,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lloyd Griscom"
+      person_id: "68232"
+    - department: "writing"
+      role: "Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - department: "writing"
+      role: "Writer"
+      name: "Lloyd Griscom"
+      person_id: "68232"
   producers:
     - role: "producer"
       name: "Inc. Lexington Productions"
@@ -251,10 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John McGowan, Lloyd Griscom |
-| playwright | Lloyd Griscom |
+No other credits credits recorded.
 
 ## Box Office
 

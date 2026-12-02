@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vina Delmar"
+      person_id: "107372"
+    - department: "writing"
+      role: "Writer"
+      name: "Vina Delmar"
+      person_id: "107372"
     - department: "direction"
       role: "Director"
       name: "Paul Crabtree"
@@ -357,9 +365,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Vina Delmar |
 | assistant to mr. bay | Ralph Holmes |
-| playwright | Vina Delmar |
 | theatre owner / operator | Irving Maidman |
 
 ## Box Office

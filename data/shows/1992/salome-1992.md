@@ -239,6 +239,14 @@ people:
       role: "Incidental Music"
       name: "Hamza el Din"
       person_id: "pbp-hamzaeldin"
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
+    - department: "writing"
+      role: "Writer"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "circle in the square director of development"
       name: "Craig Raia"
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Vocal Coach | Andrea Haring |
-| Writer | Oscar Wilde |
-| playwright | Oscar Wilde |
 
 ## Box Office
 

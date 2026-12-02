@@ -441,6 +441,14 @@ people:
       role: "Vocal Arrangements"
       name: "Julian Stein"
       person_id: "61109"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lore Noto"
+      person_id: "68530"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Marjorie Kinnan Rawlings"
+      person_id: "74425"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -798,8 +806,6 @@ No orchestra credits recorded.
 | Lyrics | Herbert Martin |
 | Music | Michael Leonard |
 | Score Published | Edwin H. Morris &amp; Co. |
-| bookwriter | Lore Noto |
-| source material (based on novel) | Marjorie Kinnan Rawlings |
 | theatre owner | Herman Bernstein |
 
 ## Box Office

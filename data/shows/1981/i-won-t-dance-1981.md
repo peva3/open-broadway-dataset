@@ -59,6 +59,14 @@ people:
       role: "Incidental Music"
       name: "Tom O'Horgan"
       person_id: "105542"
+    - department: "writing"
+      role: "playwright"
+      name: "Oliver Hailey"
+      person_id: "85970"
+    - department: "writing"
+      role: "Writer"
+      name: "Oliver Hailey"
+      person_id: "85970"
     - department: "direction"
       role: "director"
       name: "Tom O'Horgan"
@@ -304,8 +312,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Stage Movement | Wesley Fata |
-| Writer | Oliver Hailey |
-| playwright | Oliver Hailey |
 | theatre operator | Lester Osterman |
 
 ## Box Office

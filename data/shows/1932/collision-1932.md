@@ -174,6 +174,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Anderson"
+      person_id: "56774"
+    - department: "writing"
+      role: "Writer"
+      name: "John Anderson"
+      person_id: "56774"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "Rudolf Lothar"
+      person_id: "96778"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "István Sebesi"
+      person_id: "pbp-istvansebesi"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -343,11 +359,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the German) | István Sebesi, Rudolf Lothar |
-| Writer | John Anderson |
-| playwright | John Anderson |
+No other credits credits recorded.
 
 ## Box Office
 

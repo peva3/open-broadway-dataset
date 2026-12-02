@@ -42,6 +42,14 @@ people:
       role: "bookwriter/lyricist"
       name: "Ronald Millar"
       person_id: "95785"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Fred C Moritt"
+      person_id: "36340"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Rudolph Besier"
+      person_id: "96787"
   producers: []
   crew: []
   orchestra: []
@@ -191,10 +199,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on idea) | Fred C Moritt |
-| source material (based on play) | Rudolph Besier |
+No other credits credits recorded.
 
 ## Box Office
 

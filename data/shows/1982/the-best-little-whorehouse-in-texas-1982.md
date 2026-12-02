@@ -481,6 +481,10 @@ people:
       role: "Musical Supervisor"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
     - department: "direction"
       role: "associate choreographer"
       name: "Thommie Walsh"
@@ -868,7 +872,6 @@ No guest appearances recorded.
 | Produced in Association with | Universal Theatrical Group |
 | Rio Grande Band - The Fiddler | Marty Laster |
 | Set Dressing | Suri Bieler |
-| bookwriter | Peter Masterson |
 | dance captain | Patti D'Beck |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frances Witherspoon"
+      person_id: "34882"
+    - department: "writing"
+      role: "Writer"
+      name: "Frances Witherspoon"
+      person_id: "34882"
     - department: "direction"
       role: "director"
       name: "Miles Heberer"
@@ -217,10 +225,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frances Witherspoon |
-| playwright | Frances Witherspoon |
+No other credits credits recorded.
 
 ## Box Office
 

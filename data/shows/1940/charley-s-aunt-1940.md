@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brandon Thomas"
+      person_id: "12672"
+    - department: "writing"
+      role: "Writer"
+      name: "Brandon Thomas"
+      person_id: "12672"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -355,10 +363,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Logan | Anna Crouse |
 | Orchestra Direction | Morris Stonzek |
-| Writer | Brandon Thomas |
 | assistant to mr. koenig | Mary Percy Schenck |
 | assistant to mr. logan | Anna Erskine |
-| playwright | Brandon Thomas |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

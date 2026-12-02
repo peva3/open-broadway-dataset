@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julia Sweeney"
+      person_id: "61035"
+    - department: "writing"
+      role: "Writer"
+      name: "Julia Sweeney"
+      person_id: "61035"
     - department: "direction"
       role: "director"
       name: "Beth Milles"
@@ -361,8 +369,6 @@ No orchestra credits recorded.
 | Producing Associate | Michelle Leslie, Ralph Sevush, Esq. |
 | Production Supervisor | Theatrical Services, Inc. |
 | Vocal Coach | Ralph Zito |
-| Writer | Julia Sweeney |
-| playwright | Julia Sweeney |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

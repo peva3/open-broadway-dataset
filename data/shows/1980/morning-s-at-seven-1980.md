@@ -219,6 +219,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director"
       name: "Vivian Matalon"
@@ -609,10 +617,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -752,8 +760,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Poster Design | Gilbert Lesser |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
-| Writer | Paul Osborn |
-| playwright | Paul Osborn |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -197,6 +197,14 @@ people:
       role: "associate conductor"
       name: "Paul Raiman"
       person_id: "87927"
+    - department: "writing"
+      role: "source material (based on translation)"
+      name: "Elisabeth Hauptmann"
+      person_id: "29396"
+    - department: "writing"
+      role: "source material (based on operetta)"
+      name: "John Gay"
+      person_id: "57539"
     - department: "direction"
       role: "choreographer"
       name: "Aszure Barton"
@@ -636,8 +644,6 @@ No guest appearances recorded.
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on operetta) | John Gay |
-| source material (based on translation) | Elisabeth Hauptmann |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

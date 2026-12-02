@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fyodor Mikhaylovitch Dostoyevsky"
+      person_id: "37249"
+    - department: "writing"
+      role: "Writer"
+      name: "Rodney Ackland"
+      person_id: "95303"
     - department: "direction"
       role: "director"
       name: "Theodore Komisarjevsky"
@@ -672,8 +680,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Crime and Punishment" | Fyodor Mikhaylovitch Dostoyevsky |
-| Writer | Rodney Ackland |
-| playwright | Fyodor Mikhaylovitch Dostoyevsky |
 | production associate | Virginia Bolen |
 | theatre owner / operator | The Shubert Organization |
 

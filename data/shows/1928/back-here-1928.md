@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Olga Printzlau"
+      person_id: "85791"
+    - department: "writing"
+      role: "Writer"
+      name: "Olga Printzlau"
+      person_id: "85791"
     - department: "direction"
       role: "director (staging)"
       name: "Victor Morley"
@@ -350,10 +358,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Olga Printzlau |
-| playwright | Olga Printzlau |
+No other credits credits recorded.
 
 ## Box Office
 

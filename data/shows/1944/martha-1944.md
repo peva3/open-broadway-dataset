@@ -158,6 +158,22 @@ people:
       role: "Musical Director"
       name: "James Sample"
       person_id: "52124"
+    - department: "writing"
+      role: "librettist"
+      name: "Friedrich Von Flotow"
+      person_id: "37183"
+    - department: "writing"
+      role: "Libretto"
+      name: "Friedrich Von Flotow"
+      person_id: "37183"
+    - department: "writing"
+      role: "Adaptation for American Stage"
+      name: "Vicki Baum"
+      person_id: "107087"
+    - department: "writing"
+      role: "Adaptation for American Stage"
+      name: "Ann Ronell"
+      person_id: "5400"
     - department: "direction"
       role: "director (staging)"
       name: "Hans Wolmut"
@@ -327,11 +343,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation for American Stage | Ann Ronell, Vicki Baum |
 | Book | Friedrich Von Flotow |
-| Libretto | Friedrich Von Flotow |
 | Music | Friedrich Von Flotow |
-| librettist | Friedrich Von Flotow |
 
 ## Box Office
 

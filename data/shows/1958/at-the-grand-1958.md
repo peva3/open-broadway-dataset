@@ -52,6 +52,14 @@ people:
       role: "composer/lyricist"
       name: "Robert Wright"
       person_id: "95018"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Luther Davis"
+      person_id: "70247"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Vicki Baum"
+      person_id: "107087"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -203,10 +211,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Luther Davis |
-| source material (based on play) | Vicki Baum |
+No other credits credits recorded.
 
 ## Box Office
 

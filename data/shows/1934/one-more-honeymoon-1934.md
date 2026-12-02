@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leo F Reardon"
+      person_id: "66067"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo F Reardon"
+      person_id: "66067"
     - department: "direction"
       role: "director (staging)"
       name: "John Nicholson"
@@ -259,10 +267,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leo F Reardon |
-| playwright | Leo F Reardon |
+No other credits credits recorded.
 
 ## Box Office
 

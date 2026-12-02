@@ -147,6 +147,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -618,10 +626,8 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Original Music | Michael Bruce |
 | Original Production | The Old Vic Theatre |
-| Playwright | Terence Rattigan |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| playwright | Terence Rattigan |
 
 ## Box Office
 

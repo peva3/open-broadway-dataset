@@ -179,6 +179,14 @@ people:
       role: "Incidental Music"
       name: "Larry Grossman"
       person_id: "64709"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Kopit"
+      person_id: "7119"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Kopit"
+      person_id: "7119"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -533,8 +541,6 @@ No orchestra credits recorded.
 | Based on an idea initiated by | Leonard Davis |
 | Photographer | Martha Swope |
 | Projected Media Design Consultant | Lisa Podgur |
-| Writer | Arthur Kopit |
-| playwright | Arthur Kopit |
 | production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |
 

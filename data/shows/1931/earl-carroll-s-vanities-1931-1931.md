@@ -755,6 +755,10 @@ people:
       role: "Orchestration"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Eddie Welch"
+      person_id: "26830"
     - department: "direction"
       role: "director"
       name: "Earl Carroll"
@@ -1065,7 +1069,6 @@ No orchestra credits recorded.
 | Featured Songs | Larry Besson |
 | Lyrics | Harold Adamson |
 | Special Effects | Professor Tax Teuber |
-| bookwriter | Eddie Welch |
 
 ## Box Office
 

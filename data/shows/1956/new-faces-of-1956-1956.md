@@ -479,10 +479,46 @@ people:
       role: "Orchestrations"
       name: "Joe Glover"
       person_id: "56331"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
       name: "Paul Lynde"
       person_id: "87795"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Maury"
+      person_id: "92965"
+    - department: "writing"
+      role: "\"Stars in the Rough,\" \"Steady Edna,\" \"Darts\" sketches"
+      name: "Paul Lynde"
+      person_id: "87795"
+    - department: "writing"
+      role: "Sketches Direction"
+      name: "Paul Lynde"
+      person_id: "87795"
+    - department: "writing"
+      role: "\"The Broken Kimona\" sketch"
+      name: "Richard Maury"
+      person_id: "92965"
+    - department: "writing"
+      role: "\"A Canful of Trash\" sketch"
+      name: "Louis Botto"
+      person_id: "pbp-louisbotto"
+    - department: "writing"
+      role: "\"Madame Interpreter\" sketch"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "\"Madame Interpreter\" sketch"
+      name: "Danny Simon"
+      person_id: "21206"
+    - department: "writing"
+      role: "\"Twenty Years in the Blackboard Jungle\" sketch"
+      name: "Terry Ryan"
+      person_id: "pbp-terryryan"
+    - department: "writing"
+      role: "\"Twenty Years in the Blackboard Jungle\" sketch"
+      name: "Barry Blitzer"
+      person_id: "pbp-barryblitzer"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Peter Conlow"
@@ -745,7 +781,6 @@ No guest appearances recorded.
 | --- | --- |
 | Musical Numbers Staging and Direction | David Tihmar |
 | assistant to the choreographer | Peter Conlow |
-| director (sketches director) | Paul Lynde |
 
 ## Design
 
@@ -793,11 +828,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| "A Canful of Trash" sketch | Louis Botto |
-| "Madame Interpreter" sketch | Danny Simon, Neil Simon |
-| "Stars in the Rough," "Steady Edna," "Darts" sketches | Paul Lynde |
-| "The Broken Kimona" sketch | Richard Maury |
-| "Twenty Years in the Blackboard Jungle" sketch | Barry Blitzer, Terry Ryan |
 | Conception | Leonard Sillman |
 | Head Copyist | Mathilde Pincus |
 | Lyrics for "Girls 'n' Girls 'n' Girls" | Irvin Graham |
@@ -823,8 +853,6 @@ No orchestra credits recorded.
 | Orchestra Manager | Meyer Davis |
 | Produced In Association With | Yvette Schumer |
 | Production Supervisor | Leonard Sillman |
-| Sketches Direction | Paul Lynde |
-| bookwriter | Richard Maury |
 | orchestra manager | Meyer Davis |
 | theatre owner / operator | Barrymore Theatre Corporation |
 

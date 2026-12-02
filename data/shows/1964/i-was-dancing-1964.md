@@ -124,6 +124,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edwin O'Conner"
+      person_id: "28557"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin O'Conner"
+      person_id: "28557"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -354,10 +362,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edwin O'Conner |
-| playwright | Edwin O'Conner |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Victor Borge"
+      person_id: "107135"
+    - department: "writing"
+      role: "Writer"
+      name: "Victor Borge"
+      person_id: "107135"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
@@ -269,9 +277,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Contractor | Vincent Rifici |
-| Writer | Victor Borge |
 | music contractor | Vincent Rifici |
-| playwright | Victor Borge |
 | production assistant | Robin Rudd |
 | theatre owner / operator | The Shubert Organization |
 

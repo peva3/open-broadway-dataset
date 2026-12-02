@@ -343,6 +343,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Shaffer"
+      person_id: "89429"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Shaffer"
+      person_id: "89429"
     - department: "direction"
       role: "assistant to the director"
       name: "Gabriel Oshen"
@@ -906,10 +914,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1101,9 +1109,7 @@ No orchestra credits recorded.
 | Mime | Claude Chagrin |
 | Produced in Association with | Frank Milton |
 | Production Assistant | Scott Rudin |
-| Writer | Peter Shaffer |
 | assistant to mr. bloomgarden | John Bloomgarden |
-| playwright | Peter Shaffer |
 | production assistant | Scott Rudin |
 
 ## Box Office

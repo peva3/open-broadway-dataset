@@ -255,6 +255,10 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Muffie Meyer"
+      person_id: "82869"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Jeff Calhoun"
@@ -1029,10 +1033,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1244,7 +1248,6 @@ No guest appearances recorded.
 | automated lights programmer | Josh Weitzman |
 | dialect coach | Deborah Hecht |
 | production photographer | Joan Marcus |
-| source material (based on film) | Muffie Meyer |
 | synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

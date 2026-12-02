@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julie Bovasso"
+      person_id: "61144"
+    - department: "writing"
+      role: "Writer"
+      name: "Julie Bovasso"
+      person_id: "61144"
     - department: "direction"
       role: "choreographer"
       name: "Raymond Bussey"
@@ -477,10 +485,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Julie Bovasso |
-| playwright | Julie Bovasso |
+No other credits credits recorded.
 
 ## Box Office
 

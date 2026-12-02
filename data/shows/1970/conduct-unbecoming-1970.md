@@ -271,6 +271,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Barry England"
+      person_id: "8528"
+    - department: "writing"
+      role: "Writer"
+      name: "Barry England"
+      person_id: "8528"
     - department: "direction"
       role: "technical director"
       name: "Ian B Albery"
@@ -613,9 +621,7 @@ No orchestra credits recorded.
 | Production Crew | Jean Bankier |
 | Production Design | Finlay James |
 | Production Supervisor | Paul Morrison |
-| Writer | Barry England |
 | assistant to mr. stevens | Jean Bankier |
-| playwright | Barry England |
 | production assistant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Paul Morrison |
 | theatre owner / operator | The Shubert Organization |

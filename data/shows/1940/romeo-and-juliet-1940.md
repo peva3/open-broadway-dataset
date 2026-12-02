@@ -386,6 +386,14 @@ people:
       role: "Incidental Music"
       name: "Alexander Steinert"
       person_id: "2707"
+    - department: "writing"
+      role: "adaptation"
+      name: "Rob Barron"
+      person_id: "93580"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ernst Matray"
@@ -692,8 +700,6 @@ No orchestra credits recorded.
 | Duels | Cornel Wilde |
 | Production Design | Laurence Olivier |
 | Technical Scenic Advisor | Norman Rock |
-| Writer | William Shakespeare |
-| adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 
 ## Box Office

@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward E. Paramore, Jr."
+      person_id: "pbp-edwardeparamorejr"
     - department: "direction"
       role: "director"
       name: "Martin Ritt"
@@ -366,8 +374,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel by | Charles Gwens |
-| Writer | Edward E. Paramore, Jr. |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

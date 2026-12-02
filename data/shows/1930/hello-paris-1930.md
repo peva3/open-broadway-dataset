@@ -645,6 +645,14 @@ people:
       role: "Musical Director"
       name: "Tom Jones"
       person_id: "105459"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Edgar Smith"
+      person_id: "26953"
+    - department: "writing"
+      role: "Source Material"
+      name: "Homer Croy"
+      person_id: "47176"
     - department: "direction"
       role: "director"
       name: "Ben Holmes"
@@ -937,8 +945,6 @@ No orchestra credits recorded.
 | Featured Song Lyrics | Henry Dagand |
 | Lyrics | Charles O Locke, Frank Bannister |
 | Music | Maurice Rubens, Russell Tarbox |
-| Source Material | Homer Croy |
-| bookwriter | Edgar Smith |
 
 ## Box Office
 

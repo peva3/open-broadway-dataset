@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -544,11 +552,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Ms. Greenwood | Ilona Somogyi |
 | Dialect Coach | Tim Monich |
-| Playwright | Terence Rattigan |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Sound Effects | Dan Wojnar |
 | dialect coach | Tim Monich |
-| playwright | Terence Rattigan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -488,6 +488,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -1159,10 +1167,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1439,7 +1447,6 @@ No guest appearances recorded.
 | Reed 3 | Mark Thrasher |
 | Technical Supervisor | Don S Gilmore |
 | Video Design | Dustin O'Neill |
-| bookwriter | Jo Swerling |
 | concert master | Cenovia Cummins |
 | dance captain | Marcos Santana |
 | dialect coach | Stephen Gabis |
@@ -1452,7 +1459,6 @@ No guest appearances recorded.
 | reed 2 | Ken Dubisz |
 | reed 3 | Mark Thrasher |
 | sound associate | Stephanie Celustka |
-| source material (based on material) | Damon Runyon |
 | technical supervisor | Don S Gilmore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Levi"
+      person_id: "101325"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Levi"
+      person_id: "101325"
     - department: "direction"
       role: "director"
       name: "Martin Fried"
@@ -340,9 +348,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Ralph O Willis |
-| Writer | Stephen Levi |
 | assistant to mr. mielziner | Leor C Warner |
-| playwright | Stephen Levi |
 | production supervisor | Ralph O Willis |
 
 ## Box Office

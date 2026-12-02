@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Basil Beyea"
+      person_id: "8654"
+    - department: "writing"
+      role: "Writer"
+      name: "Basil Beyea"
+      person_id: "8654"
+    - department: "writing"
+      role: "Source Material"
+      name: "Todd Downing"
+      person_id: "pbp-todddowning"
     - department: "direction"
       role: "director"
       name: "Arthur Pierson"
@@ -299,11 +311,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Todd Downing |
-| Writer | Basil Beyea |
-| playwright | Basil Beyea |
+No other credits credits recorded.
 
 ## Box Office
 

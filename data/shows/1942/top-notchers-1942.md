@@ -314,6 +314,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford C Fischer"
+      person_id: "19062"
     - department: "direction"
       role: "Director"
       name: "Clifford Fischer"
@@ -515,7 +519,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement With | Lee Shubert |
 | Produced by Arrangement with | JJ Shubert |
-| playwright | Clifford C Fischer |
 
 ## Box Office
 

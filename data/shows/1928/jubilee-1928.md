@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hermann Heijermans"
+      person_id: "46862"
+    - department: "writing"
+      role: "Writer"
+      name: "Hermann Heijermans"
+      person_id: "46862"
     - department: "direction"
       role: "director"
       name: "Henry Howard"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hermann Heijermans |
-| playwright | Hermann Heijermans |
+No other credits credits recorded.
 
 ## Box Office
 

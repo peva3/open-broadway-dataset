@@ -286,6 +286,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Judith Kandel"
+      person_id: "60706"
+    - department: "writing"
+      role: "Writer"
+      name: "Judith Kandel"
+      person_id: "60706"
     - department: "direction"
       role: "director (staging)"
       name: "Jo Graham"
@@ -481,10 +489,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Judith Kandel |
-| playwright | Judith Kandel |
+No other credits credits recorded.
 
 ## Box Office
 

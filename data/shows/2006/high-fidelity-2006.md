@@ -333,6 +333,18 @@ people:
       role: "Vocal Arrangements"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Nick Hornsby"
+      person_id: "84671"
+    - department: "writing"
+      role: "source material (based on motion picture)"
+      name: "Touchstone Pictures"
+      person_id: "106030"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -978,14 +990,11 @@ No guest appearances recorded.
 | Production Supervisor | Steven Beckler |
 | Synthesizer Programmer | Jim Abbott |
 | Technical Supervisor | Brian Lynch |
-| bookwriter | David Lindsay Abaire |
 | comapny manager | Brig Berney |
 | dance captain | Paul Castree |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Michael Keller |
 | production photographer | Joan Marcus |
-| source material (based on motion picture) | Touchstone Pictures |
-| source material (based on novel) | Nick Hornsby |
 | synthesizer programmer | Jim Abbott |
 | technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

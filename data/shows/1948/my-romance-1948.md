@@ -352,6 +352,10 @@ people:
       role: "Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "direction"
       role: "choreographer"
       name: "Fredric N Kelly"
@@ -625,7 +629,6 @@ No orchestra credits recorded.
 | From "Romance" | Edward Sheldon |
 | Lyrics | Rowland Leigh |
 | Music | Sigmund Romberg |
-| bookwriter | Rowland Leigh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -307,6 +307,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "George Brewer"
+      person_id: "38423"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -508,9 +512,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Brewer |
+No other credits credits recorded.
 
 ## Box Office
 

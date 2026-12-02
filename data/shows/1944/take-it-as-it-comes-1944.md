@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "E B Morris"
+      person_id: "26039"
+    - department: "writing"
+      role: "Writer"
+      name: "E B Morris"
+      person_id: "26039"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Brown"
@@ -377,10 +385,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | E B Morris |
-| playwright | E B Morris |
+No other credits credits recorded.
 
 ## Box Office
 

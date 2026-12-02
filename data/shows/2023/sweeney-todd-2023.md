@@ -394,6 +394,10 @@ people:
       role: "Music Director"
       name: "Kristen Allen Blodgette"
       person_id: "pbp-kristenallenblodgette"
+    - department: "writing"
+      role: "From an Adaptation by"
+      name: "Christopher Bond"
+      person_id: "18020"
     - department: "direction"
       role: "Director"
       name: "Thomas Kail"
@@ -1462,10 +1466,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1673,7 +1677,6 @@ No guest appearances recorded.
 | Dialect Coach | Deborah Hecht |
 | Diversity, Equity & Inclusion | Harriet Tubman Effect |
 | Fight Captain | Michael Kuhn, Raymond J Lee |
-| From an Adaptation by | Christopher Bond |
 | General Management | Andy Jones, Baseline Theatrical, Nick Lugo |
 | Harmonium | Adam Rothenberg, Fred Lassen |
 | Intimacy Coordinator | Ann James |

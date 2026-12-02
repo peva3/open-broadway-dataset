@@ -116,6 +116,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Abe Einhorn"
+      person_id: "557"
+    - department: "writing"
+      role: "Writer"
+      name: "Abe Einhorn"
+      person_id: "557"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -321,8 +329,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | John Pransky, Tommy Valando |
-| Writer | Abe Einhorn |
-| playwright | Abe Einhorn |
 
 ## Box Office
 

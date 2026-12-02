@@ -470,6 +470,10 @@ people:
       role: "Conductor"
       name: "Antal Dorati"
       person_id: "6109"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Torloff"
+      person_id: "36022"
     - department: "direction"
       role: "director"
       name: "Felix Brentano"
@@ -716,7 +720,6 @@ No orchestra credits recorded.
 | Lyrics | Marion Farquhar |
 | Music | Jacques Offenbach |
 | New English Book | Felix Brentano, Louis Verneuil |
-| bookwriter | Frank Torloff |
 
 ## Box Office
 

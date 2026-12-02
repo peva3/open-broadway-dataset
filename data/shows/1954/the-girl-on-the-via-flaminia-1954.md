@@ -115,6 +115,14 @@ people:
       role: "composer"
       name: "Arnold Black"
       person_id: "6699"
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Hayes"
+      person_id: "2962"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Hayes"
+      person_id: "2962"
     - department: "direction"
       role: "director (staging)"
       name: "José Quintero"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Alfred Hayes |
 | Music | Arnold Black |
-| Writer | Alfred Hayes |
-| playwright | Alfred Hayes |
 
 ## Box Office
 

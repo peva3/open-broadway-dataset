@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allen Vincent"
+      person_id: "3827"
+    - department: "writing"
+      role: "Writer"
+      name: "Fritz Rotter"
+      person_id: "pbp-fritzrotter"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen Vincent"
+      person_id: "3827"
     - department: "direction"
       role: "director"
       name: "John Baird"
@@ -297,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allen Vincent, Fritz Rotter |
-| playwright | Allen Vincent |
+No other credits credits recorded.
 
 ## Box Office
 

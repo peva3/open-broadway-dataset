@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aimee Stuart"
+      person_id: "1499"
+    - department: "writing"
+      role: "Writer"
+      name: "Aimee Stuart"
+      person_id: "1499"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Stuart"
+      person_id: "pbp-philipstuart"
     - department: "direction"
       role: "director (staging)"
       name: "Leo G Carroll"
@@ -264,8 +276,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Milton Shubert |
-| Writer | Aimee Stuart, Philip Stuart |
-| playwright | Aimee Stuart |
 
 ## Box Office
 

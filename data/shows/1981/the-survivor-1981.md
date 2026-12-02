@@ -276,6 +276,14 @@ people:
       role: "Incidental Music"
       name: "Gary William Friedman"
       person_id: "37785"
+    - department: "writing"
+      role: "playwright"
+      name: "Susan Nanus"
+      person_id: "102151"
+    - department: "writing"
+      role: "Writer"
+      name: "Susan Nanus"
+      person_id: "102151"
     - department: "direction"
       role: "assistant director"
       name: "Robert Caprio"
@@ -581,9 +589,7 @@ No orchestra credits recorded.
 | Based on the book by | Jack Eisner |
 | Musical Coordinator | Earl Shendell |
 | Originally Produced in New York City in May 1980 at | St. Clement's Church |
-| Writer | Susan Nanus |
 | musical coordinator | Earl Shendell |
-| playwright | Susan Nanus |
 
 ## Box Office
 

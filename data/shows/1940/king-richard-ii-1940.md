@@ -320,6 +320,14 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -566,8 +574,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Rupert Graves |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 | theatre owner / operator | Maurice Evans Productions |
 
 ## Box Office

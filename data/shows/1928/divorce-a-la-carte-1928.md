@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel R Golding"
+      person_id: "98404"
     - department: "direction"
       role: "director"
       name: "Samuel Ruskin Golding"
@@ -254,9 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Samuel R Golding |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Larry Shue"
+      person_id: "64797"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Shue"
+      person_id: "64797"
     - department: "direction"
       role: "director"
       name: "Charles Nelson Reilly"
@@ -761,8 +769,6 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein |
 | Produced by arrangement with | André Ptaszynski, Bruce Hyman |
 | Produced in association with | F. Harlan Batrus, George A Schapiro, Gina Rogak |
-| Writer | Larry Shue |
-| playwright | Larry Shue |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Donald Tick |
 

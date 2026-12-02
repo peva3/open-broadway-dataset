@@ -172,6 +172,14 @@ people:
       role: "composer (incidental music)"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "writing"
+      role: "playwright"
+      name: "David Hirson"
+      person_id: "21850"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Hirson"
+      person_id: "21850"
     - department: "direction"
       role: "associate director"
       name: "Beatrice Terry"
@@ -560,10 +568,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -720,14 +728,12 @@ No orchestra credits recorded.
 | Mask Work | Roddy Maude-Roxby |
 | Original Music | Claire van+Kampen |
 | Photographer | Joan Marcus |
-| Playwright | David Hirson |
 | Produced in Association with | 1001 Nights Productions, Richard Winkler |
 | Production Management | Aurora Productions |
 | Set Design | Mark Thompson |
 | U.K. General Management | Sonia Friedman Productions |
 | US General Management | RichardsCliman Inc |
 | general management assistant | Cesar Hawas |
-| playwright | David Hirson |
 | production photographer | Joan Marcus |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

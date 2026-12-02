@@ -531,6 +531,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "design"
       role: "Scenic Design"
       name: "Claude Bragdon"
@@ -775,8 +783,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | English Version in Verse | Brian Hooker |
-| Writer | Edmond Rostand |
-| playwright | Edmond Rostand |
 
 ## Box Office
 

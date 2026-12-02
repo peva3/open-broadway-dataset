@@ -119,6 +119,14 @@ people:
       role: "Incidental Music"
       name: "Sylvan Levin"
       person_id: "102596"
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
     - department: "direction"
       role: "director (staging)"
       name: "John Gerstad"
@@ -382,8 +390,6 @@ No orchestra credits recorded.
 | Dramatic Pantomime | Betty Luster |
 | Produced In Association with | Elliott Nugent |
 | Production Supervisor | Elliott Nugent |
-| Writer | Paul Vincent Carroll |
-| playwright | Paul Vincent Carroll |
 | production assistant | Nella Hinton |
 
 ## Box Office

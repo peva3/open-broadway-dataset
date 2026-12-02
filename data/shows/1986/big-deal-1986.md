@@ -397,6 +397,14 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Mario Monicelli"
+      person_id: "73932"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -842,10 +850,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1080,11 +1088,9 @@ No guest appearances recorded.
 | Photographer | Martha Swope and Associates |
 | Produced in association with | Jonathan Farkas |
 | Technical Supervisor | Jeremiah Harris Associates |
-| bookwriter | Bob Fosse |
 | dance captain | Valarie Pettiford |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope Studio |
-| source material (based on film) | Mario Monicelli |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer/Magic Consultant"
+      name: "David Regal"
+      person_id: "pbp-davidregal"
+    - department: "writing"
+      role: "Writer/Magic Consultant"
+      name: "Evan Duffy"
+      person_id: "pbp-evanduffy"
     - department: "direction"
       role: "director"
       name: "Neil Dorward"
@@ -406,7 +414,6 @@ No orchestra credits recorded.
 | New York Technical Coordination | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Video Design | Philippe Dumas |
-| Writer/Magic Consultant | David Regal, Evan Duffy |
 
 ## Box Office
 

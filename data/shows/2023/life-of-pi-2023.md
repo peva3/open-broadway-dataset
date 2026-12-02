@@ -283,6 +283,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Lolita Chakrabarti"
+      person_id: "pbp-lolitachakrabarti"
     - department: "direction"
       role: "Director"
       name: "Max Webster"
@@ -948,10 +952,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1111,7 +1115,6 @@ No orchestra credits recorded.
 | Lift Captain | Andrew Wilson |
 | Novelist | Yann Martel |
 | Original Music | Andrew T. Mackay |
-| Playwright | Lolita Chakrabarti |
 | Production Management | Aurora Productions |
 | Production Photography | Evan Zimmerman, Matthew Murphy |
 | Puppet Captain | Betsy Rosen, Fred Davis |

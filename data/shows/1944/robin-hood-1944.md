@@ -400,6 +400,10 @@ people:
       role: "lyricist"
       name: "Reginald De Koven"
       person_id: "92032"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "RH Burnside"
@@ -630,7 +634,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Reginald De Koven |
 | Music | Reginald De Koven |
-| Writer | Harry B Smith |
 
 ## Box Office
 

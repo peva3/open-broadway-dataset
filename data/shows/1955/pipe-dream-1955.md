@@ -357,6 +357,14 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "John Steinbeck"
+      person_id: "58604"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "Director"
       name: "Harold Clurman"
@@ -929,10 +937,8 @@ No orchestra credits recorded.
 | assistant to mr. hammerstein | Mary Steele |
 | assistant to mr. mielziner | John Harvey |
 | assistant to mr. rodgers | Margot Hopkins |
-| bookwriter | Oscar Hammerstein II |
 | orchestra personnel manager | Sol Gusikoff |
 | production supervisor | Jerome Whyte |
-| source material (based on novel) | John Steinbeck |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

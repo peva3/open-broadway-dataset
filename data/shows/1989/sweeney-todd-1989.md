@@ -274,6 +274,14 @@ people:
       role: "Assistant Conductor"
       name: "Andrew Cooke"
       person_id: "pbp-andrewcooke"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Christopher Bond"
+      person_id: "18020"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "assistant director"
       name: "Frank Lombardi"
@@ -845,10 +853,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1031,8 +1039,6 @@ No guest appearances recorded.
 | Originally Produced on Broadway | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
 | Originally Produced on Broadway in Association with | Dean Manos, Judy Manos |
 | Produced Off-Off Broadway | The York Theatre Company |
-| bookwriter | Hugh Wheeler |
-| source material (based on play) | Christopher Bond |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

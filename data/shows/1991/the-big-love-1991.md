@@ -49,6 +49,18 @@ people:
       role: "Incidental Music"
       name: "Stephen Lawrence"
       person_id: "101321"
+    - department: "writing"
+      role: "playwright"
+      name: "Brooke Allen"
+      person_id: "13065"
+    - department: "writing"
+      role: "Writer"
+      name: "Brooke Allen"
+      person_id: "13065"
+    - department: "writing"
+      role: "Writer"
+      name: "Jay Presson Allen"
+      person_id: "53337"
     - department: "direction"
       role: "director"
       name: "Jay Presson Allen"
@@ -386,8 +398,6 @@ No orchestra credits recorded.
 | Originally Presented | The Coconut Grove Playhouse |
 | Produced in Association with | Home Box Office, Inc. |
 | Technical Supervisor | Gene O'Donovan |
-| Writer | Brooke Allen, Jay Presson Allen |
-| playwright | Brooke Allen |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -132,6 +132,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Valentine Katayev"
+      person_id: "106561"
+    - department: "writing"
+      role: "Writer"
+      name: "Valentine Katayev"
+      person_id: "106561"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
+    - department: "writing"
+      role: "Source Material"
+      name: "Eugene Lyons"
+      person_id: "pbp-eugenelyons"
+    - department: "writing"
+      role: "Source Material"
+      name: "Charles Malamuth"
+      person_id: "pbp-charlesmalamuth"
     - department: "direction"
       role: "director (staging)"
       name: "Dmitri Ostrov"
@@ -298,12 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Dmitri Ostrov |
-| Source Material | Charles Malamuth, Eugene Lyons |
-| Writer | Valentine Katayev |
-| playwright | Valentine Katayev |
+No other credits credits recorded.
 
 ## Box Office
 

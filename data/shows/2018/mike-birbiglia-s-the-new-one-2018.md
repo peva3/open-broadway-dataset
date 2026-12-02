@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "Mike Birbiglia"
+      person_id: "79570"
+    - department: "writing"
+      role: "Playwright"
+      name: "Mike Birbiglia"
+      person_id: "79570"
     - department: "direction"
       role: "director"
       name: "Seth Barrish"
@@ -427,12 +435,10 @@ No orchestra credits recorded.
 | Additional Writing | Jennifer Hope Stein |
 | Consigliere | Mike Berkowitz |
 | Creative Consultant | Jonny Levin, Peter Salomone |
-| Playwright | Mike Birbiglia |
 | Production Consultant | Mike Lavoie |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Hudson Theatrical Associates |
 | production consultant | Mike Lavoie |
-| writer | Mike Birbiglia |
 
 ## Box Office
 

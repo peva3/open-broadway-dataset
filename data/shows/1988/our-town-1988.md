@@ -269,6 +269,14 @@ people:
       role: "Musical Director"
       name: "Michael Barrett"
       person_id: "78447"
+    - department: "writing"
+      role: "playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
+    - department: "writing"
+      role: "Writer"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director"
       name: "Gregory Mosher"
@@ -647,10 +655,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -784,10 +792,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Thornton Wilder |
-| playwright | Thornton Wilder |
+No other credits credits recorded.
 
 ## Box Office
 

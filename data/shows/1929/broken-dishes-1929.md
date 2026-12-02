@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Flavin"
+      person_id: "75251"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Flavin"
+      person_id: "75251"
     - department: "direction"
       role: "director (staging)"
       name: "Marion Gering"
@@ -300,8 +308,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Oscar Serlin |
-| Writer | Martin Flavin |
-| playwright | Martin Flavin |
 
 ## Box Office
 

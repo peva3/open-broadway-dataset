@@ -337,6 +337,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "assistant to the director"
       name: "Arin Arbus"
@@ -849,10 +861,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1033,10 +1045,8 @@ No orchestra credits recorded.
 | LCT Dramaturg | Anne Cattaneo |
 | Original Music | Robert Waldman |
 | Photographer | Joan Marcus |
-| Playwright | Edna Ferber, George S Kaufman |
 | Set Design | John Lee Beatty |
 | lct dramaturg | Anne Cattaneo |
-| playwright | George S Kaufman |
 | production photographer | Joan Marcus |
 
 ## Box Office

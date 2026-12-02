@@ -194,6 +194,14 @@ people:
       role: "composer (incidental music)"
       name: "Philip Glass"
       person_id: "89724"
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Pomerance"
+      person_id: "9668"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Pomerance"
+      person_id: "9668"
     - department: "direction"
       role: "director"
       name: "Sean Mathias"
@@ -566,10 +574,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -731,10 +739,8 @@ No orchestra credits recorded.
 | Original Music | Philip Glass |
 | Photographer | Joan Marcus |
 | Technical Supervisor | Tech Production Services, Inc. |
-| Writer | Bernard Pomerance |
 | assistant to mr. aukin | Kelly McGrath |
 | dialect coach | Elizabeth A Smith |
-| playwright | Bernard Pomerance |
 | production photographer | Joan Marcus |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

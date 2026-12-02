@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Robert Lewis"
@@ -454,11 +466,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Arthur Miller |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
+No other credits credits recorded.
 
 ## Box Office
 

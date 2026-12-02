@@ -285,6 +285,26 @@ people:
       role: "Choral Director"
       name: "Robert Shaw"
       person_id: "94803"
+    - department: "writing"
+      role: "source material (based on opera)"
+      name: "Henri Meilhac"
+      person_id: "45914"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Prosper Merimee"
+      person_id: "90455"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Henri Meilhac"
+      person_id: "45914"
+    - department: "writing"
+      role: "Adaptation from Prosper Merimee's \"Carmen\" by"
+      name: "Ludovic Halévy"
+      person_id: "70083"
+    - department: "writing"
+      role: "Libretto Director"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -297,10 +317,6 @@ people:
       role: "Staging"
       name: "Hassard Short"
       person_id: "44615"
-    - department: "direction"
-      role: "Libretto Director"
-      name: "Charles Friedman"
-      person_id: "16313"
     - department: "direction"
       role: "Choreographer"
       name: "Eugene Loring"
@@ -485,7 +501,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Eugene Loring |
-| Libretto Director | Charles Friedman |
 | Staging | Hassard Short |
 | choreographer | Eugene Loring |
 | director (staging) | Hassard Short |
@@ -517,13 +532,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Henri Meilhac |
-| Adaptation from Prosper Merimee's "Carmen" by | Ludovic Halévy |
 | Based on "Carmen" | Prosper Merimee |
 | Music | Georges Bizet |
 | New Orchestral Arrangements | Robert Russell Bennett |
-| source material (based on novel) | Prosper Merimee |
-| source material (based on opera) | Henri Meilhac |
 
 ## Box Office
 

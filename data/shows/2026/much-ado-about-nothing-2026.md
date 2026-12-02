@@ -142,6 +142,10 @@ people:
       role: "U.S. Music Supervisor"
       name: "Adam Rothenberg"
       person_id: "pbp-adamrothenberg"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "Director"
       name: "Jamie Lloyd"
@@ -527,7 +531,6 @@ No orchestra credits recorded.
 | Dance Captain | Ed White |
 | Fight Captain | Ed White |
 | General Management | 101 Productions, Ltd. |
-| Playwright | William Shakespeare |
 | Production Management | Hudson Theatrical Associates |
 | Production Photographer | Andy Henderson |
 | Public Relations | Aaron Meier, Briana Sanchez, DKC/O&amp;M, Elda Kahssay, Rick Miramontez |

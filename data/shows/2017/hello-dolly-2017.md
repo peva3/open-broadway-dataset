@@ -533,6 +533,14 @@ people:
       role: "Orchestration"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -1971,10 +1979,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2228,8 +2236,6 @@ No guest appearances recorded.
 | Originally produced on the New York stage by | David Merrick |
 | Production Photographer | Julieta Cervantes |
 | Vocal Arranegements | Donald Pippin |
-| bookwriter | Michael Stewart |
-| source material (based on play) | Thornton Wilder |
 
 ## Box Office
 

@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marsha Norman"
+      person_id: "74954"
+    - department: "writing"
+      role: "Writer"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "director"
       name: "Tom Moore"
@@ -359,10 +367,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -483,8 +491,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Richard Feldman |
 | Special Effects | Chic Silber |
-| Writer | Marsha Norman |
-| playwright | Marsha Norman |
 | production photographer | Richard Feldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -252,6 +252,18 @@ people:
       role: "Incidental Music"
       name: "Milton Lusk"
       person_id: "80105"
+    - department: "writing"
+      role: "playwright"
+      name: "Jules Eckert Goodman"
+      person_id: "60851"
+    - department: "writing"
+      role: "Writer"
+      name: "Jules Eckert Goodman"
+      person_id: "60851"
+    - department: "writing"
+      role: "Writer"
+      name: "Eckert Goodman"
+      person_id: "pbp-eckertgoodman"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -444,10 +456,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eckert Goodman, Jules Eckert Goodman |
-| playwright | Jules Eckert Goodman |
+No other credits credits recorded.
 
 ## Box Office
 

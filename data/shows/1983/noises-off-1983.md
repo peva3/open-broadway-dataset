@@ -190,6 +190,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "director"
       name: "Michael Blakemore"
@@ -508,10 +516,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -658,11 +666,9 @@ No orchestra credits recorded.
 | Produced in association with | Jonathan Farkas, MTM Enterprises, Inc. |
 | Stunt Coordinator | BH Barry |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Michael Frayn |
 | assistant to mr. annals | John Dunn |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. blakemore | Elizabeth Cameron |
-| playwright | Michael Frayn |
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | The Messrs Nederlander |
 

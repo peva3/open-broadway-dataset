@@ -264,6 +264,10 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "writing"
+      role: "bookwriter (additional)"
+      name: "Joe Bigelow"
+      person_id: "56236"
     - department: "direction"
       role: "Director"
       name: "Martin Manulis"
@@ -470,7 +474,6 @@ No orchestra credits recorded.
 | Book | Gladys Shelley |
 | Lyrics | Gladys Shelley |
 | Music | Dr. Frank Black |
-| bookwriter (additional) | Joe Bigelow |
 
 ## Box Office
 

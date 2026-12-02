@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roy Hornimann"
+      person_id: "96551"
+    - department: "writing"
+      role: "Writer"
+      name: "Roy Horniman"
+      person_id: "96550"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
@@ -342,10 +350,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roy Horniman |
-| playwright | Roy Hornimann |
+No other credits credits recorded.
 
 ## Box Office
 

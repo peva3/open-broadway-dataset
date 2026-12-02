@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Middleton"
+      person_id: "39132"
+    - department: "writing"
+      role: "Writer"
+      name: "George Middleton"
+      person_id: "39132"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -270,8 +278,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Story By | H. H. Van Loan |
-| Writer | George Middleton |
-| playwright | George Middleton |
 
 ## Box Office
 

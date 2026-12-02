@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "D Hubert Connelly"
+      person_id: "20331"
+    - department: "writing"
+      role: "Writer"
+      name: "D Hubert Connelly"
+      person_id: "20331"
     - department: "direction"
       role: "director (staging)"
       name: "Guy Bragdon"
@@ -401,10 +409,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | D Hubert Connelly |
-| playwright | D Hubert Connelly |
+No other credits credits recorded.
 
 ## Box Office
 

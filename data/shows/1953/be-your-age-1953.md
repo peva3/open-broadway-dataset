@@ -149,6 +149,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Orr"
+      person_id: "76157"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Orr"
+      person_id: "76157"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -398,8 +410,6 @@ No orchestra credits recorded.
 | Orchestra | Roland Haas |
 | Produced In Association With | Morris K Bauer |
 | Production Assistant | Florence Lowe |
-| Writer | Mary Orr, Reginald Denham |
-| playwright | Mary Orr |
 | production assistant | Florence Lowe |
 
 ## Box Office

@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Kaye Davis"
+      person_id: "48767"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Kaye Davis"
+      person_id: "48767"
     - department: "direction"
       role: "Director"
       name: "Hugh Ford"
@@ -368,8 +376,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Hugh Ford |
-| Writer | Irving Kaye Davis |
-| playwright | Irving Kaye Davis |
 
 ## Box Office
 

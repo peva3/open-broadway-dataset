@@ -307,6 +307,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth Webb"
+      person_id: "63474"
+    - department: "writing"
+      role: "Writer"
+      name: "John E Hazzard"
+      person_id: "57347"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Webb"
+      person_id: "63474"
     - department: "direction"
       role: "director"
       name: "Oscar Eagle"
@@ -494,10 +506,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John E Hazzard, Kenneth Webb |
-| playwright | Kenneth Webb |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth Raisbeck"
+      person_id: "63424"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Raisbeck"
+      person_id: "63424"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenneth Raisbeck |
-| playwright | Kenneth Raisbeck |
+No other credits credits recorded.
 
 ## Box Office
 

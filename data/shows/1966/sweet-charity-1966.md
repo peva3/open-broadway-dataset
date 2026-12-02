@@ -461,6 +461,14 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Tullio Pinelli"
+      person_id: "106309"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -842,10 +850,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1048,11 +1056,9 @@ No orchestra credits recorded.
 | Dance Captain | Ray Chabeau |
 | Lyrics | Dorothy Fields |
 | Music | Cy Coleman |
-| bookwriter | Neil Simon |
 | conceiver | Bob Fosse |
 | costumes | Irene Sharaff |
 | dance captain | Ray Chabeau |
-| source material (based on screenplay) | Tullio Pinelli |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

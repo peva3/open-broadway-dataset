@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Francis Dugan"
+      person_id: "110628"
+    - department: "writing"
+      role: "Writer"
+      name: "William Francis Dugan"
+      person_id: "110628"
     - department: "direction"
       role: "director"
       name: "William Francis Dugan"
@@ -238,10 +246,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Francis Dugan |
-| playwright | William Francis Dugan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -442,6 +442,14 @@ people:
       role: "Music Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "source material (suggested by painting)"
+      name: "Georges Seurat"
+      person_id: "39667"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -1304,10 +1312,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1529,9 +1537,7 @@ No guest appearances recorded.
 | Suggested by the painting <i>A Sunday Afternoon on the Island of La Grande Jatte</i> and the life of | Georges Seurat |
 | Synthesizer | Ted Sperling |
 | Technical Supervisor | Theatrical Services, Inc. |
-| bookwriter | James Lapine |
 | concert mistress | Marilyn Reynolds |
-| source material (suggested by painting) | Georges Seurat |
 | speech consultant | Kristin Linklater |
 | synthesizer | Ted Sperling |
 | technical supervisor | Inc. Theatrical Services |

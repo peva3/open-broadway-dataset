@@ -855,6 +855,10 @@ people:
       role: "Incidental Music"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "writing"
+      role: "Writer"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "direction"
       role: "director"
       name: "Frank Merlin"
@@ -1156,9 +1160,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hall Johnson |
+No other credits credits recorded.
 
 ## Box Office
 

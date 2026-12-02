@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Merton Hodge"
+      person_id: "78308"
+    - department: "writing"
+      role: "Writer"
+      name: "Merton Hodge"
+      person_id: "78308"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hart"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Merton Hodge |
-| playwright | Merton Hodge |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -141,6 +141,10 @@ people:
       role: "dance music"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bruce Jay Friedman"
+      person_id: "13192"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -335,7 +339,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Bruce Jay Friedman |
 | settings | Jean Eckart |
 
 ## Box Office

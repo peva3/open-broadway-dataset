@@ -193,6 +193,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
+    - department: "writing"
+      role: "Writer"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director"
       name: "Tyrone Guthrie"
@@ -538,8 +546,6 @@ No orchestra credits recorded.
 | Based on "Einen Jux Will Sich Machen" by | Johann Nestroy |
 | Nestroy's play based on "A Day Well Spent" by | John Oxenford |
 | Production Supervisor | David Merrick |
-| Writer | Thornton Wilder |
-| playwright | Thornton Wilder |
 | production supervisor | David Merrick |
 | theatre owner / operator | Magoro Operating Corporation |
 

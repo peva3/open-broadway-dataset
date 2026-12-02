@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gertrude Tokonogy"
+      person_id: "40380"
+    - department: "writing"
+      role: "Writer"
+      name: "Gertrude Tokonogy"
+      person_id: "40380"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -315,8 +323,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Series of Stories by | John Cheever |
-| Writer | Gertrude Tokonogy |
-| playwright | Gertrude Tokonogy |
 
 ## Box Office
 

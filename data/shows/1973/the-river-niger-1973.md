@@ -192,6 +192,14 @@ people:
       role: "Incidental Music by"
       name: "Dorothy Dinroe"
       person_id: "25022"
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph A Walker"
+      person_id: "59371"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Walker"
+      person_id: "59371"
     - department: "direction"
       role: "director"
       name: "Douglas Turner Ward"
@@ -366,10 +374,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -494,9 +502,7 @@ No orchestra credits recorded.
 | Costume Supervision | Edward Burbridge |
 | Johnny Williams | Douglas Turner Ward |
 | Scenery Supervision | Edward Burbridge |
-| Writer | Joseph A Walker |
 | costume supervisor | Edward Burbridge |
-| playwright | Joseph A Walker |
 
 ## Box Office
 

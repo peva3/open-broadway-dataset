@@ -300,6 +300,14 @@ people:
       role: "Associate Conductor"
       name: "Cherie Rosen"
       person_id: "17477"
+    - department: "writing"
+      role: "source material (suggested by life and works)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "director/choreographer"
       name: "Albert Marre"
@@ -759,9 +767,7 @@ No guest appearances recorded.
 | Music | Mitch Leigh |
 | Musical Coordinator | Bill Meade |
 | Suggested by the life and works of | Miguel de Cervantes |
-| Writer | Dale Wasserman |
 | musical coordinator | Bill Meade |
-| source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

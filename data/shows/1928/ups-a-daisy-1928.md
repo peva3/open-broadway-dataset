@@ -576,6 +576,10 @@ people:
       role: "Orchestration"
       name: "Frank Black"
       person_id: "35229"
+    - department: "writing"
+      role: "Source Material (from the play)"
+      name: "Curt Kraatz"
+      person_id: "pbp-curtkraatz"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsay"
@@ -850,7 +854,6 @@ No stage crew credits recorded.
 | Book | Clifford Grey, Robert A Simon |
 | Lyrics | Clifford Grey, Robert A Simon |
 | Music | Lewis E Gensler |
-| Source Material (from the play) | Curt Kraatz |
 
 ## Box Office
 

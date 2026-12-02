@@ -500,6 +500,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Martin Sherman"
+      person_id: "75362"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jessica Hartman"
@@ -1477,10 +1481,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1750,7 +1754,6 @@ No guest appearances recorded.
 | assistant to mr. long | Donald Sanders |
 | assistant to mr. mckinley | Ryan Mackey |
 | book revisions | Martin Sherman |
-| bookwriter | Martin Sherman |
 | concert master | Sylvia D'Avanzo |
 | consultant | Stephen MacLean |
 | dialect coach | Stephen Gabis |

@@ -509,6 +509,14 @@ people:
       role: "Music Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "assistant to the director"
       name: "Gerald Freedman"
@@ -954,8 +962,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Roger L Stevens |
 | Production Associate | Sylvia Drulie |
 | assistant to oliver smith | Robert O'Hearn |
-| bookwriter | Arthur Laurents |
-| source material (based on concept) | Jerome Robbins |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

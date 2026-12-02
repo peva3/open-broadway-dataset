@@ -231,6 +231,10 @@ people:
       role: "Orchestrations"
       name: "Aaron Halva"
       person_id: "477"
+    - department: "writing"
+      role: "Playwright"
+      name: "Paula Vogel"
+      person_id: "88192"
     - department: "direction"
       role: "choreographer"
       name: "David Dorfman"
@@ -790,10 +794,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -954,7 +958,6 @@ No orchestra credits recorded.
 | General Management | DR Theatrical Management, Grant A Rice |
 | Music Coordinator | John Miller |
 | Music Copying | Aaron Halva |
-| Playwright | Paula Vogel |
 | Produced in association with | LaJolla Playhouse, Vineyard Theatre, Yale Repertory Theatre |
 | Production Photographer | Carol Rosegg |
 | Production Supervisor | Full Stage Productions, LLC |

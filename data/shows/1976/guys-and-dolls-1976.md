@@ -444,6 +444,14 @@ people:
       role: "Choral Arrangements"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
     - department: "direction"
       role: "director"
       name: "Billy Wilson"
@@ -726,10 +734,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,10 +935,8 @@ No orchestra credits recorded.
 | Produced In Association with | Beresford Productions, Ltd., Frank Enterprises, Victor Potamkin |
 | Promotion Consultant | Norman Kean |
 | assistant to mr. wilson | Charles Augins |
-| bookwriter | Jo Swerling |
 | dance captain | Andy Torres |
 | production supervisor | Abe Burrows |
-| source material (based on material) | Damon Runyon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

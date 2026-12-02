@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lanie Robertson"
+      person_id: "64598"
     - department: "direction"
       role: "director"
       name: "Lonny Price"
@@ -395,7 +399,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | author | Lanie Robertson |
-| bookwriter | Lanie Robertson |
 | music arranged | Tim Weil |
 
 ## Box Office

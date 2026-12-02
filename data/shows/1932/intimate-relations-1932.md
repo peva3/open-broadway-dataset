@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "writing"
+      role: "Writer"
+      name: "Earle Crooker"
+      person_id: "26470"
     - department: "direction"
       role: "director"
       name: "Edward Hartford"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Earle Crooker |
-| playwright | Earle Crooker |
+No other credits credits recorded.
 
 ## Box Office
 

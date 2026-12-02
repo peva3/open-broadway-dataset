@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sherman Yellen"
+      person_id: "99802"
+    - department: "writing"
+      role: "Writer"
+      name: "Sherman Yellen"
+      person_id: "99802"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -423,10 +431,8 @@ No orchestra credits recorded.
 | Produced in Association with | Peter Owens |
 | The Role of Dorothy Based On | Dorothy Thompson |
 | The Role of Sinclair Based On | Sinclair Lewis |
-| Writer | Sherman Yellen |
 | associate to messrs. harris and bernstein | Nancy Simmons |
 | dialect coach | Tim Monich |
-| playwright | Sherman Yellen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

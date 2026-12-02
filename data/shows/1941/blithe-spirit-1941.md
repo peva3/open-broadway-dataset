@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "Staging"
       name: "John C Wilson"
@@ -335,8 +343,6 @@ No orchestra credits recorded.
 | Dresses for Miss Wood and Miss Corbett | Mainbocher |
 | Mr. Webb's clothes | Tony Williams |
 | Production Assistant | Martin Manulis |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | production assistant | Martin Manulis |
 | theatre owner / operator | Select Operating Corporation |
 

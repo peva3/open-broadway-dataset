@@ -596,6 +596,14 @@ people:
       role: "Musical Supervisor"
       name: "Tim Stella"
       person_id: "105001"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "choreographer"
       name: "Lee Roy Reams"
@@ -1272,12 +1280,10 @@ No guest appearances recorded.
 | Reed | Bill Meade, Frank Santigata, Lawrence Feldman, Robert Keller |
 | Scenic Supervision | Rosaria Sinisi |
 | assistant to mr. billington | Benjamin Pearcy |
-| bookwriter | Michael Stewart |
 | dance captain | Bill Bateman |
 | production supervisor | Jerry Herman |
 | reed | Frank Santigata |
 | scenic supervisor | Rosaria Sinisi |
-| source material (based on play) | Thornton Wilder |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

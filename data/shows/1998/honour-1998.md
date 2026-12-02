@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joanna Murray Smith"
+      person_id: "56095"
+    - department: "writing"
+      role: "Playwright"
+      name: "Joanna Murray Smith"
+      person_id: "56095"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -398,10 +406,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -530,8 +538,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Commissioned and first performed in Melbourne, Australia | The Playbox Theater Centre |
 | Photographer | Joan Marcus |
-| Playwright | Joanna Murray Smith |
-| playwright | Joanna Murray Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

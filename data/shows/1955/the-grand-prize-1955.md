@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Alexander"
+      person_id: "95721"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Alexander"
+      person_id: "95721"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -280,8 +288,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervision | Virginia Volland |
-| Writer | Ronald Alexander |
-| playwright | Ronald Alexander |
 
 ## Box Office
 

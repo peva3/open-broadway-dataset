@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "writing"
+      role: "Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "director"
       name: "John Patrick"
@@ -541,8 +549,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | John Patrick |
-| playwright | John Patrick |
 | production assistant | Phil Friedman |
 
 ## Box Office

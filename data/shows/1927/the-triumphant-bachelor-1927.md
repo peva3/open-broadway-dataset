@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Writer"
+      name: "Owen Davis"
+      person_id: "86400"
     - department: "direction"
       role: "director (staging)"
       name: "David Burton"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Owen Davis |
-| playwright | Owen Davis |
+No other credits credits recorded.
 
 ## Box Office
 

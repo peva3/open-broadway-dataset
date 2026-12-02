@@ -258,6 +258,10 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Dansicker"
       person_id: "78581"
+    - department: "writing"
+      role: "Musical Adaptation"
+      name: "Michael Dansicker"
+      person_id: "78581"
     - department: "direction"
       role: "resident director"
       name: "Kim Craven"
@@ -835,7 +839,6 @@ No guest appearances recorded.
 | Lyrics | Bob Dylan |
 | Music | Bob Dylan |
 | Music Coordinator | Howard Joines |
-| Musical Adaptation | Michael Dansicker |
 | Production Photographer | Bruce Glikas, Richard Termine |
 | Technical Supervisor | Smitty/Theatersmith, Inc. |
 | World Premiere | The Old Globe Theatre |

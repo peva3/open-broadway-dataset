@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"iii\" David Turner"
+      person_id: "22368"
+    - department: "writing"
+      role: "Writer"
+      name: "David Turner"
+      person_id: "22366"
     - department: "direction"
       role: "director"
       name: "Anthony Richardson"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | Design Supervision | Will Steven Armstrong |
 | Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
 | Produced in Association with | Jerome E Rosenfeld |
-| Writer | David Turner |
-| playwright | "iii" David Turner |
 
 ## Box Office
 

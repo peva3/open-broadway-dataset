@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Clark"
+      person_id: "12817"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Clark"
+      person_id: "12817"
     - department: "direction"
       role: "director"
       name: "Peter Hall"
@@ -346,8 +354,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced in association with | Astramead Ltd., Freeshooter Productions Ltd. |
 | Production Design | John Bury |
-| Writer | Brian Clark |
-| playwright | Brian Clark |
 | production photographer | Joan Marcus |
 | speech consultant | Timothy Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

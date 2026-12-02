@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Grant"
+      person_id: "84125"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Grant"
+      person_id: "84125"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -252,8 +260,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Neil Grant |
-| playwright | Neil Grant |
 | theatre owner / operator | Inc. Charles Frohman |
 
 ## Box Office

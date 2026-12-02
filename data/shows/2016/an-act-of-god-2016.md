@@ -61,6 +61,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "David Javerbaum"
+      person_id: "21885"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Javerbaum"
+      person_id: "21885"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -496,11 +504,9 @@ No music credits recorded.
 | General Management | 101 Productions, Ltd. |
 | Illusion Consultant | Paul Kieve |
 | Music | Adam Schlesinger |
-| Playwright | David Javerbaum |
 | Production Photographer | Capture Imaging, Jeremy Daniel Photography, Jim Cox, Ryan Miller |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Aurora Productions |
-| writer | David Javerbaum |
 
 ## Box Office
 

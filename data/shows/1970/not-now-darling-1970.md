@@ -150,6 +150,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ray Cooney"
+      person_id: "91493"
+    - department: "writing"
+      role: "Writer"
+      name: "Ray Cooney"
+      person_id: "91493"
+    - department: "writing"
+      role: "Writer"
+      name: "John Chapman"
+      person_id: "pbp-johnchapman"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -375,8 +387,6 @@ No orchestra credits recorded.
 | Produced by | George M. Steinbrenner III |
 | Production Design | Lloyd Burlingame |
 | Production Supervisor | Ben Janney |
-| Writer | John Chapman, Ray Cooney |
-| playwright | Ray Cooney |
 | production supervisor | Ben Janney |
 
 ## Box Office

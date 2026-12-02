@@ -198,6 +198,10 @@ people:
       role: "Composer and Sound Design"
       name: "Stefan Gregory"
       person_id: "101016"
+    - department: "writing"
+      role: "Playwright"
+      name: "Andrew Upton"
+      person_id: "4813"
     - department: "direction"
       role: "director"
       name: "John Crowley"
@@ -640,7 +644,6 @@ No guest appearances recorded.
 | Fight Captain | Daniel Frith |
 | From <i>Platonov</i>, written by | Anton Chekhov |
 | General Management | Thompson Turner Productions, Toni Marie Davis |
-| Playwright | Andrew Upton |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Stage Management Consultant | Georgia Gilbert |

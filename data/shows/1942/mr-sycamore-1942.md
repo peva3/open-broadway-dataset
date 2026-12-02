@@ -258,6 +258,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ketti Frings"
+      person_id: "63574"
+    - department: "writing"
+      role: "Writer"
+      name: "Ketti Frings"
+      person_id: "63574"
+    - department: "writing"
+      role: "Source Material"
+      name: "Robert Ayre"
+      person_id: "pbp-robertayre"
     - department: "direction"
       role: "director"
       name: "Lester Vail"
@@ -516,11 +528,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Robert Ayre |
-| Writer | Ketti Frings |
-| playwright | Ketti Frings |
+No other credits credits recorded.
 
 ## Box Office
 

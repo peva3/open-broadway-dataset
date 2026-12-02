@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Writer"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
@@ -314,8 +322,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On The Novel By | Gustave Flaubert |
 | Book Adaption | Gaston Baty |
-| Writer | Benn W Levy |
-| playwright | Benn W Levy |
 
 ## Box Office
 

@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Gow"
+      person_id: "51572"
+    - department: "writing"
+      role: "Playwright"
+      name: "James Gow"
+      person_id: "51572"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arnaud D'Usseau"
+      person_id: "pbp-arnauddusseau"
     - department: "direction"
       role: "director (staging)"
       name: "Benn W Levy"
@@ -314,9 +326,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Arnaud D'Usseau, James Gow |
 | Production Supervisor | Del Hughes |
-| playwright | James Gow |
 | production supervisor | Del Hughes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leslie Howard"
+      person_id: "66701"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Howard"
+      person_id: "66701"
     - department: "direction"
       role: "director (staging)"
       name: "Preston Clark"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leslie Howard |
-| playwright | Leslie Howard |
+No other credits credits recorded.
 
 ## Box Office
 

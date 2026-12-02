@@ -73,6 +73,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Antoinette Chinonye Nwandu"
+      person_id: "pbp-antoinettechinonyenwandu"
     - department: "direction"
       role: "Director"
       name: "Danya Taymor"
@@ -447,7 +451,6 @@ No orchestra credits recorded.
 | Intimacy Coordinator | Ann James |
 | Movement Consultant | Bill Irwin |
 | Originating Theatre | Steppenwolf Theatre Company |
-| Playwright | Antoinette Chinonye Nwandu |
 | Production Photographer | Joan Marcus |
 | Set Design | Wilson Chin |
 | Technical Supervision | Hudson Theatrical Associates |

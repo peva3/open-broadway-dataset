@@ -196,6 +196,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mark Medoff"
+      person_id: "74728"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Medoff"
+      person_id: "74728"
     - department: "direction"
       role: "director"
       name: "Gordon Davidson"
@@ -562,10 +570,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -709,11 +717,9 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Sign Language Consultant | Lou Fant |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Mark Medoff |
 | assistant to mr. davidson | April Webster |
 | assistant to mr. musser | Curt Ostermann |
 | assistant to ms. potts | Kenneth M Yount |
-| playwright | Mark Medoff |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

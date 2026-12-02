@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Demos Brown"
+      person_id: "18056"
+    - department: "writing"
+      role: "Playwright"
+      name: "Christopher Demos Brown"
+      person_id: "18056"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -612,11 +620,9 @@ No music credits recorded.
 | --- | --- |
 | Fight Captain | Brian Avers |
 | JRA/Community Outreach | Irene Gandy |
-| Playwright | Christopher Demos Brown |
 | Production Photographer | Peter Cunningham |
 | Technical Supervision | Hudson Theatrical Associates |
 | Voice Coach | Kate Wilson |
-| playwright | Christopher Demos Brown |
 
 ## Box Office
 

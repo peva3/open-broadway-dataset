@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gustav Eckstein"
+      person_id: "42249"
+    - department: "writing"
+      role: "Writer"
+      name: "Gustav Eckstein"
+      person_id: "42249"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -325,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gustav Eckstein |
-| playwright | Gustav Eckstein |
+No other credits credits recorded.
 
 ## Box Office
 

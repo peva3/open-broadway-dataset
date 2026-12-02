@@ -503,6 +503,14 @@ people:
       role: "Orchestration"
       name: "Conrad Salinger"
       person_id: "19510"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "writing"
+      role: "Scenery Sketches"
+      name: "Peter Arno"
+      person_id: "89000"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
@@ -751,8 +759,6 @@ No orchestra credits recorded.
 | Dances and Ensembles | Russell Markert |
 | Lyrics | Edward Heyman |
 | Music | John W Green |
-| Scenery Sketches | Peter Arno |
-| bookwriter | Peter Arno |
 
 ## Box Office
 

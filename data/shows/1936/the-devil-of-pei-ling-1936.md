@@ -118,6 +118,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Source Material"
+      name: "Herbert Asbury"
+      person_id: "pbp-herbertasbury"
     - department: "direction"
       role: "director"
       name: "Seth Arnold"
@@ -292,7 +296,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramatization | Howard Chenery |
-| Source Material | Herbert Asbury |
 
 ## Box Office
 

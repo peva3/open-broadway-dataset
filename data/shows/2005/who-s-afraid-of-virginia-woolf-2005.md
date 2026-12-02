@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Anthony Page"
@@ -726,11 +734,9 @@ No orchestra credits recorded.
 | Fight Direction | Rick Sordelet |
 | Literary Manager | Gaydon Phillips |
 | Photographer | Carol Rosegg |
-| Playwright | Edward Albee |
 | assistant to scott rudin | Aaron Janus |
 | fight captain | David Furr |
 | management associate | SD Wagner |
-| playwright | Edward Albee |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

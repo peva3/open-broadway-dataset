@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Harvey"
+      person_id: "35545"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Harvey"
+      person_id: "35545"
     - department: "direction"
       role: "director"
       name: "Walker Whiteside"
@@ -234,10 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Harvey |
-| playwright | Frank Harvey |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Kilty"
+      person_id: "54815"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Kilty"
+      person_id: "54815"
     - department: "direction"
       role: "director"
       name: "Rip Torn"
@@ -264,8 +272,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on Mary Todd Lincoln Her Life and Letters | Justin G. Turner, Linda Levitt Turner |
 | Produced in association with | Burry Fredrik |
-| Writer | Jerome Kilty |
-| playwright | Jerome Kilty |
 
 ## Box Office
 

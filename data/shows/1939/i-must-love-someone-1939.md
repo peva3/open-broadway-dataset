@@ -224,6 +224,18 @@ people:
       role: "Musical Director"
       name: "David Mordecai"
       person_id: "22078"
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Writer"
+      name: "Leyla Georgie"
+      person_id: "67093"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -435,8 +447,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | David Mordecai |
-| Writer | Jack Kirkland, Leyla Georgie |
-| playwright | Jack Kirkland |
 
 ## Box Office
 

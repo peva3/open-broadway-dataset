@@ -183,6 +183,18 @@ people:
       role: "Incidental Music"
       name: "Ilona Sekacz"
       person_id: "48151"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Choderlos de+Laclos"
+      person_id: "17654"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "director"
       name: "Howard Davies"
@@ -744,10 +756,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -896,10 +908,7 @@ No orchestra credits recorded.
 | Produced in October 1986 | Ambassadors Theatre |
 | Produced in association with | Jonathan Farkas |
 | Vocal Coach | Clive Vinson |
-| Writer | Christopher Hampton |
-| playwright | Christopher Hampton |
 | production photographer | Steve Macmillan |
-| source material (based on novel) | Choderlos de+Laclos |
 | theatre owner / operator | Irving Berlin |
 | vocal coach | Clive Vinson |
 

@@ -45,6 +45,14 @@ people:
       role: "composer"
       name: "Paul Dessau"
       person_id: "87554"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director"
       name: "Ida Kaminska"
@@ -229,8 +237,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Paul Dessau |
-| Writer | Bertolt Brecht |
-| playwright | Bertolt Brecht |
 
 ## Box Office
 

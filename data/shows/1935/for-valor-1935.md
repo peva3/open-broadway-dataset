@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Arthur House"
+      person_id: "45989"
+    - department: "writing"
+      role: "Writer"
+      name: "Martha Hedman"
+      person_id: "75096"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Arthur House"
+      person_id: "45989"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Craven"
@@ -393,10 +405,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry Arthur House, Martha Hedman |
-| playwright | Henry Arthur House |
+No other credits credits recorded.
 
 ## Box Office
 

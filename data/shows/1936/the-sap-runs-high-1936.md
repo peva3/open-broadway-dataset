@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Henri White"
+      person_id: "2966"
+    - department: "writing"
+      role: "Writer"
+      name: "H. T. Porter"
+      person_id: "pbp-htporter"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Henri White"
+      person_id: "2966"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore J Hammerstein"
@@ -322,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alfred Henri White, H. T. Porter |
-| playwright | Alfred Henri White |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -257,6 +257,14 @@ people:
       role: "Incidental Music based on work by"
       name: "Edgard Varèse"
       person_id: "pbp-edgardvarese"
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -450,10 +458,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -603,11 +611,9 @@ No orchestra credits recorded.
 | Book Adaptor | Maurice Valency |
 | Music Consultant | Paul Gemignani |
 | Photographer | Van Williams |
-| Writer | Friedrich Duerrenmatt |
 | assistant to miss parker | Elisabeth Seley |
 | assistant to mr. billington | Judith Binus |
 | assistant to mr. burbridge | John Dapper |
-| playwright | Friedrich Duerrenmatt |
 | production photographer | Van Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

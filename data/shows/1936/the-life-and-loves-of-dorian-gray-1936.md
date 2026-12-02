@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Cecil Clarke"
+      person_id: "15574"
+    - department: "writing"
+      role: "Writer"
+      name: "Cecil Clarke"
+      person_id: "15574"
+    - department: "writing"
+      role: "Source Material"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director (staging)"
       name: "Edwin O'Hanlon"
@@ -254,11 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Oscar Wilde |
-| Writer | Cecil Clarke |
-| playwright | Cecil Clarke |
+No other credits credits recorded.
 
 ## Box Office
 

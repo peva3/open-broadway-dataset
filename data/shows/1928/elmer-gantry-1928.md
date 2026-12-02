@@ -251,6 +251,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Kearney"
+      person_id: "87208"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Kearney"
+      person_id: "87208"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Sinclair Lewis"
+      person_id: "100328"
     - department: "direction"
       role: "director (staging)"
       name: "Lumsden Hare"
@@ -430,11 +442,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel) | Sinclair Lewis |
-| Writer | Patrick Kearney |
-| playwright | Patrick Kearney |
+No other credits credits recorded.
 
 ## Box Office
 

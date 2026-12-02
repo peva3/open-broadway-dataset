@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Greendale"
+      person_id: "2629"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Greendale"
+      person_id: "2629"
     - department: "direction"
       role: "director (staging)"
       name: "Luther Greene"
@@ -293,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexander Greendale |
-| playwright | Alexander Greendale |
+No other credits credits recorded.
 
 ## Box Office
 

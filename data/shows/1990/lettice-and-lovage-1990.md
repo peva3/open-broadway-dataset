@@ -163,6 +163,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Shaffer"
+      person_id: "89429"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Shaffer"
+      person_id: "89429"
     - department: "direction"
       role: "director"
       name: "Michael Blakemore"
@@ -662,10 +670,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -806,8 +814,6 @@ No orchestra credits recorded.
 | Originally Produced in London | The Globe Theatre |
 | Photographer | Zoë Dominic |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Peter Shaffer |
-| playwright | Peter Shaffer |
 | production photographer | Zoë Dominic |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

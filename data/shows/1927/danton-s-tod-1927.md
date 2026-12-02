@@ -278,7 +278,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Georg Buchner"
+      person_id: "38236"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -448,9 +452,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Georg Buchner |
+No other credits credits recorded.
 
 ## Box Office
 

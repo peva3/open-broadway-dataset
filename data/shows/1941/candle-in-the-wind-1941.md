@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director"
       name: "Alfred Lunt"
@@ -442,8 +450,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Maxwell Anderson |
-| Writer | Maxwell Anderson |
-| playwright | Maxwell Anderson |
 | production supervisor | Maxwell Anderson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

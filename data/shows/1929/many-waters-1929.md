@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Monckton Hoffe"
+      person_id: "81635"
+    - department: "writing"
+      role: "Writer"
+      name: "Monckton Hoffe"
+      person_id: "81635"
     - department: "direction"
       role: "director (staging)"
       name: "Leon M Lion"
@@ -441,10 +449,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Monckton Hoffe |
-| playwright | Monckton Hoffe |
+No other credits credits recorded.
 
 ## Box Office
 

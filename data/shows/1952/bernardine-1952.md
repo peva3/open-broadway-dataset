@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Chase"
+      person_id: "75666"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -491,9 +499,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Mary Chase |
 | assistant to mr. lloyd | Kenneth Lloyd Mapes |
-| playwright | Mary Chase |
 
 ## Box Office
 

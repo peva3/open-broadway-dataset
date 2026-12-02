@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Alfred Lunt"
@@ -460,9 +468,7 @@ No orchestra credits recorded.
 | Costume Supervisor | Stanley Simmons |
 | Orchestra Supervisor | Jack Eaton |
 | Setting Supervisor | Charles Elson |
-| Writer | Noel Coward |
 | costumes supervisor | Stanley Simmons |
-| playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

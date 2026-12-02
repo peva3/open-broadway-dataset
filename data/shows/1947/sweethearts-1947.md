@@ -607,6 +607,10 @@ people:
       role: "Musical Director"
       name: "Harry S Levant"
       person_id: "44364"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director"
       name: "John F Kennedy"
@@ -970,7 +974,6 @@ No orchestra credits recorded.
 | Original Book | Fred De+Gresac, Harry B Smith |
 | Presented by Special Arrangement with | Tams-Witmark Music Library, Inc. |
 | Revision | John Cecil Holm |
-| bookwriter | Harry B Smith |
 | music arrangements | Robert Russell Bennett |
 | orchestra personnel manager | Sol Gusikoff |
 

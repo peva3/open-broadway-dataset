@@ -246,6 +246,18 @@ people:
       role: "Incidental Music"
       name: "Claibe Richardson"
       person_id: "18307"
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -497,7 +509,7 @@ awards:
     result: "won"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32623"
+    person_id: "32624"
     productions:
       - "The Royal Family"
     production_ids:
@@ -531,10 +543,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -682,8 +694,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced for The Kennedy Center & Xerox Corporation | Richmond Crinkley, Roger L Stevens |
 | Produced in Association with | Brooklyn Academy of Music, McCarter Theatre |
-| Writer | Edna Ferber, George S Kaufman |
-| playwright | George S Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

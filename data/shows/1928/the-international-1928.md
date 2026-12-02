@@ -129,6 +129,10 @@ people:
       role: "composer"
       name: "Edward A Ziman"
       person_id: "27650"
+    - department: "writing"
+      role: "playwright"
+      name: "John Howard Lawson"
+      person_id: "57756"
     - department: "direction"
       role: "director"
       name: "John Howard Lawson"
@@ -292,9 +296,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | John Howard Lawson |
+No other credits credits recorded.
 
 ## Box Office
 

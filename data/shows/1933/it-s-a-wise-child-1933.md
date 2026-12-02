@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laurence E Johnson"
+      person_id: "65114"
+    - department: "writing"
+      role: "Writer"
+      name: "Laurence E Johnson"
+      person_id: "65114"
     - department: "direction"
       role: "director (staging)"
       name: "Harlan Briggs"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Laurence E Johnson |
-| playwright | Laurence E Johnson |
+No other credits credits recorded.
 
 ## Box Office
 

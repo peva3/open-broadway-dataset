@@ -452,6 +452,14 @@ people:
       role: "Vocal Arrangements"
       name: "Buck Warnick"
       person_id: "13361"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -745,8 +753,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| bookwriter | Herbert Fields |
-| source material (based on novel) | Mark Twain |
 
 ## Box Office
 

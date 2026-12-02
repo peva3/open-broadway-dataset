@@ -236,6 +236,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Ephron"
+      person_id: "46109"
+    - department: "writing"
+      role: "Writer"
+      name: "Phoebe Ephron"
+      person_id: "89967"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Ephron"
+      person_id: "46109"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -420,10 +432,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -565,8 +577,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Henry Ephron, Phoebe Ephron |
-| playwright | Henry Ephron |
 | theatre owner / operator | David J Cogan |
 
 ## Box Office

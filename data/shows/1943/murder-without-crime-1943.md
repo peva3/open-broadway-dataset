@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "J Lee Thompson"
+      person_id: "49590"
+    - department: "writing"
+      role: "Writer"
+      name: "J Lee Thompson"
+      person_id: "49590"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
@@ -227,10 +235,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J Lee Thompson |
-| playwright | J Lee Thompson |
+No other credits credits recorded.
 
 ## Box Office
 

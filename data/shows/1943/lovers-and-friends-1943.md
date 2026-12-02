@@ -84,6 +84,14 @@ people:
       role: "Orchestrations"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Dodie Smith"
+      person_id: "23699"
+    - department: "writing"
+      role: "Writer"
+      name: "Dodie Smith"
+      person_id: "23699"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -287,8 +295,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical Arrangements | Alexander Haas |
-| Writer | Dodie Smith |
-| playwright | Dodie Smith |
 
 ## Box Office
 

@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Horace B Fry"
+      person_id: "47265"
+    - department: "writing"
+      role: "Writer"
+      name: "Horace B Fry"
+      person_id: "47265"
     - department: "direction"
       role: "director"
       name: "Holland Hudson"
@@ -217,10 +225,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Horace B Fry |
-| playwright | Horace B Fry |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -146,6 +146,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Sheldon"
+      person_id: "100169"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislaus Bush Fekete"
+      person_id: "64495"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Sheldon"
+      person_id: "100169"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Helen Fay"
+      person_id: "75859"
     - department: "direction"
       role: "director"
       name: "Jack Daniels"
@@ -329,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ladislaus Bush Fekete, Mary Helen Fay, Sidney Sheldon |
-| playwright | Sidney Sheldon |
+No other credits credits recorded.
 
 ## Box Office
 

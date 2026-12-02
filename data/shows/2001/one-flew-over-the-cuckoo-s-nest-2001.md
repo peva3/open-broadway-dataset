@@ -242,6 +242,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dale Wasserman"
+      person_id: "20547"
+    - department: "writing"
+      role: "Playwright"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "fight director"
       name: "Robin H McFarquhar"
@@ -682,10 +690,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -853,13 +861,11 @@ No orchestra credits recorded.
 | Dramaturg | Michele Volansky |
 | Original Music | Michael Bodeen, Rob Milburn |
 | Photographer | Alistair Muir, Sandro, Tristram Kenton |
-| Playwright | Dale Wasserman |
 | Produced in Association with | Dori Berinstein, John York Noble, Randall L Wreghitt |
 | Set Design | Robert Brill |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Gene O'Donovan |
 | dramaturg | Michele Volansky |
-| playwright | Dale Wasserman |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

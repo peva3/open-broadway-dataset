@@ -557,6 +557,10 @@ people:
       role: "Orchestrations"
       name: "Martin Koch"
       person_id: "75291"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Universal Pictures"
+      person_id: "106438"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -2153,10 +2157,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2561,7 +2565,6 @@ No guest appearances recorded.
 | production photographer | David Scheinmann |
 | production supervisor | Patrick Sullivan |
 | resident dialect coach | Ben Furey |
-| source material (based on film) | Universal Pictures |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Suspension Productions |
 

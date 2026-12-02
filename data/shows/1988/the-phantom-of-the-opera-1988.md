@@ -1621,6 +1621,14 @@ people:
       role: "Associate Musical Supervisor"
       name: "Kristen Allen Blodgette"
       person_id: "pbp-kristenallenblodgette"
+    - department: "writing"
+      role: "source material (based on the novel \"le fantã´me de l'opã©ra\")"
+      name: "Gaston Leroux"
+      person_id: "37797"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Stilgoe"
+      person_id: "93172"
     - department: "direction"
       role: "choreographer"
       name: "Gillian Lynne"
@@ -12603,10 +12611,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -13290,7 +13298,6 @@ No guest appearances recorded.
 | assistant dance captain | Heather McFadden |
 | assistant to gillian lynne | Naomi Sorkin |
 | book and additional lyrics | Richard Stilgoe |
-| bookwriter | Richard Stilgoe |
 | dance captain | Laurie V Langdon |
 | furs | Alixandré |
 | lyrics | Charles Hart |
@@ -13301,7 +13308,6 @@ No guest appearances recorded.
 | production supervisor | Peter von+Mayrhauser |
 | promotions | The New Group |
 | shoes | Peter Fox Limited |
-| source material (based on the novel "le fantã´me de l'opã©ra") | Gaston Leroux |
 
 ## Box Office
 

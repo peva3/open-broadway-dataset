@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H F Maltby"
+      person_id: "42584"
+    - department: "writing"
+      role: "Writer"
+      name: "H F Maltby"
+      person_id: "42584"
     - department: "direction"
       role: "director"
       name: "Elwood F Bostwick"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | H F Maltby |
-| playwright | H F Maltby |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -251,6 +251,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Lait"
+      person_id: "50400"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Lait"
+      person_id: "50400"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Gross"
+      person_id: "pbp-stephengross"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -441,10 +453,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jack Lait, Stephen Gross |
-| playwright | Jack Lait |
+No other credits credits recorded.
 
 ## Box Office
 

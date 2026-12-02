@@ -339,6 +339,10 @@ people:
       role: "lyricist"
       name: "James Shelton"
       person_id: "52147"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -548,7 +552,6 @@ No orchestra credits recorded.
 | Book | Everett Marcy, Leonard Sillman |
 | Lyrics | Irvin Graham, James Shelton, June Carroll |
 | Music | Baldwin Bergersen, Irvin Graham, James Shelton, Paul McGrane |
-| bookwriter | Leonard Sillman |
 
 ## Box Office
 

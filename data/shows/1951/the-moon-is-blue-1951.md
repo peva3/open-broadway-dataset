@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "F Hugh Herbert"
+      person_id: "33206"
+    - department: "writing"
+      role: "Writer"
+      name: "F Hugh Herbert"
+      person_id: "33206"
     - department: "direction"
       role: "director (staging)"
       name: "Otto Preminger"
@@ -674,10 +682,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Julius Fleischmann |
-| Writer | F Hugh Herbert |
 | assistant to mr. chaney | Robert Davidson |
 | assistant to mr. preminger | Maximilian Schulz |
-| playwright | F Hugh Herbert |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

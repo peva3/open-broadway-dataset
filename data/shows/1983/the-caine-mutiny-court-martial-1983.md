@@ -238,6 +238,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herman Wouk"
+      person_id: "46857"
+    - department: "writing"
+      role: "Writer"
+      name: "Herman Wouk"
+      person_id: "46857"
     - department: "direction"
       role: "director"
       name: "Arthur Sherman"
@@ -504,10 +512,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -656,8 +664,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Herman Wouk |
-| playwright | Herman Wouk |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

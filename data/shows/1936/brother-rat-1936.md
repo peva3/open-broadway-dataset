@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Monks Jr."
+      person_id: "58185"
+    - department: "writing"
+      role: "Writer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+    - department: "writing"
+      role: "Writer"
+      name: "John Monks Jr."
+      person_id: "58185"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -439,8 +451,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | All Musical Arrangements and Orchestra | Alexander Haas |
-| Writer | Fred F Finklehoffe, John Monks Jr. |
-| playwright | John Monks Jr. |
 
 ## Box Office
 

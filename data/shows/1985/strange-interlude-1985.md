@@ -184,6 +184,14 @@ people:
       role: "Incidental Music"
       name: "Benedict Mason"
       person_id: "9362"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Keith Hack"
@@ -478,10 +486,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -626,8 +634,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Peter Cunningham |
 | Produced in association with | Duncan C Weldon, Jerome Minskoff, Lionel Becker, Paul Gregg |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 | production photographer | Peter Cunningham |
 | theatre owner / operator | The Nederlander Organization |
 

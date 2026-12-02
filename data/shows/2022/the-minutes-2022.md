@@ -250,6 +250,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -715,10 +723,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -878,12 +886,10 @@ No orchestra credits recorded.
 | Dramaturg | Edward Sobel |
 | General Management | RCI Theatricals |
 | Original Production | Steppenwolf Theatre Company |
-| Playwright | Tracy Letts |
 | Production Photography | Jeremy Daniel, Michael Brosilow |
 | Technical Supervision | Hudson Theatrical Associates |
 | dramaturgy | Edward Sobel |
 | original music | André Pluess |
-| playwright | Tracy Letts |
 
 ## Box Office
 

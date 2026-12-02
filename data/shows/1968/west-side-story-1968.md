@@ -331,6 +331,14 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -545,10 +553,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Arthur Laurents |
-| source material (based on concept) | Jerome Robbins |
+No other credits credits recorded.
 
 ## Box Office
 

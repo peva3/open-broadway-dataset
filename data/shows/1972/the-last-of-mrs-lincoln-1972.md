@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Prideaux"
+      person_id: "52035"
+    - department: "writing"
+      role: "Writer"
+      name: "James Prideaux"
+      person_id: "52035"
     - department: "direction"
       role: "director"
       name: "George Schaefer"
@@ -424,10 +432,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -553,10 +561,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Prideaux |
-| playwright | James Prideaux |
+No other credits credits recorded.
 
 ## Box Office
 

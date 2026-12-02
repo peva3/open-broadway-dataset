@@ -285,6 +285,14 @@ people:
       role: "Musical Supervisor"
       name: "Sam Pottle"
       person_id: "98174"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Alfred"
+      person_id: "110172"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -590,8 +598,6 @@ No orchestra credits recorded.
 | Lyrics | Phyllis Robinson, William Alfred |
 | Music | Mitch Leigh |
 | Produced in association with | Gerald Goldsmith |
-| bookwriter | Albert Marre |
-| source material (based on play) | William Alfred |
 
 ## Box Office
 

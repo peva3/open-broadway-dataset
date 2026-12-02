@@ -371,6 +371,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Loring Mandel"
+      person_id: "68671"
+    - department: "writing"
+      role: "Writer"
+      name: "Loring Mandel"
+      person_id: "68671"
     - department: "direction"
       role: "director"
       name: "Franklin Schaffner"
@@ -719,9 +727,7 @@ No orchestra credits recorded.
 | Based on the Pulitzer Prize Novel <i>Advise and Consent</i> | Allen Drury |
 | Photographer | Friedman-Abeles |
 | Produced in Association with | John Herman |
-| Writer | Loring Mandel |
 | assistant to mr. ter-arutunian | Klaus Holm |
-| playwright | Loring Mandel |
 | production associate | Robert Linden |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |

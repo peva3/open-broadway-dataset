@@ -138,6 +138,10 @@ people:
       role: "Music Supervisor"
       name: "Jacinth Greywoode"
       person_id: "pbp-jacinthgreywoode"
+    - department: "writing"
+      role: "Playwright"
+      name: "Leslye Headland"
+      person_id: "pbp-leslyeheadland"
     - department: "direction"
       role: "Director"
       name: "Trip Cullman"
@@ -581,7 +585,6 @@ No orchestra credits recorded.
 | Chief Development Officer, Second Stage Theater | Lindsey Forden |
 | Dramaturg | Eleanor Skimin |
 | Fight Captain | John C. Moore |
-| Playwright | Leslye Headland |
 | Produced in Association with | Berkeley Repertory Theatre |
 | Singing Consultant | Deborah Lapidus |
 | Vocal Coach | Gigi Buffington |

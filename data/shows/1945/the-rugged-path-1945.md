@@ -321,6 +321,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Sherwood"
+      person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
+    - department: "writing"
+      role: "Produced by The Playwrights\\' Company (Maxwell Anderson; S.N. Behrman; Elmer Rice; Robert E. Sherwood; Sidney Howard); <br> Written"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -581,10 +593,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Produced by The Playwrights\' Company (Maxwell Anderson; S.N. Behrman; Elmer Rice; Robert E. Sherwood; Sidney Howard); <br> Written | Robert E Sherwood |
-| Writer | Robert E Sherwood |
 | assistant to captain kanin | Don Richardson |
-| playwright | Robert E Sherwood |
 
 ## Box Office
 

@@ -289,6 +289,18 @@ people:
       role: "Composer"
       name: "Ilona Sekacz"
       person_id: "48151"
+    - department: "writing"
+      role: "adaptation"
+      name: "Caca Rosset"
+      person_id: "13957"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Adrian Noble"
@@ -620,10 +632,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -782,14 +794,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Company Voice Work | Andrew Wade, Barbara Houseman |
 | Movement | Sue Lefton |
-| Playwright | William Shakespeare |
 | Principal Sponsor of the RSC | Allied Domecq |
 | Production Supervisor | Alan Hall |
 | Promotions | Aperture Public Relations |
 | RSC Tour Manager | Charles Evans |
-| adaptation | Caca Rosset |
 | music | Michael Philip Ward |
-| playwright | William Shakespeare |
 | production supervisor | Alan Hall |
 | promotions | Meredith Westgate Moore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

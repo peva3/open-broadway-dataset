@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David W Rintels"
+      person_id: "22390"
+    - department: "writing"
+      role: "Writer"
+      name: "David W Rintels"
+      person_id: "22390"
     - department: "direction"
       role: "director"
       name: "John Houseman"
@@ -270,8 +278,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Clarence Darrow for the Defense" | Irving Stone |
-| Writer | David W Rintels |
-| playwright | David W Rintels |
 
 ## Box Office
 

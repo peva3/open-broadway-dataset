@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Nichols"
+      person_id: "89357"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Nichols"
+      person_id: "89357"
     - department: "direction"
       role: "director"
       name: "Marshall W Mason"
@@ -516,8 +524,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Speech Consultant | Elizabeth Smith |
-| Writer | Peter Nichols |
-| playwright | Peter Nichols |
 | production associate | Scott Green |
 | production photographer | Martha Swope |
 | speech consultant | Elizabeth Smith |

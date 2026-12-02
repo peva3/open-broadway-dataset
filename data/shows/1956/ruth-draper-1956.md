@@ -40,7 +40,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Draper"
+      person_id: "97131"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Draper"
+      person_id: "97131"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -202,10 +210,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ruth Draper |
-| playwright | Ruth Draper |
+No other credits credits recorded.
 
 ## Box Office
 

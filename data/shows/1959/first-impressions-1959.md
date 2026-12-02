@@ -510,6 +510,14 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Helen Jerome"
+      person_id: "45309"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Jane Austen"
+      person_id: "52468"
     - department: "direction"
       role: "choreographer"
       name: "Jonathan Lucas"
@@ -835,8 +843,6 @@ No orchestra credits recorded.
 | Vocal Direction | Buster Davis |
 | costume consultant | Ruth Dubonnet |
 | music contractor | Phil Palmer |
-| source material (based on novel) | Jane Austen |
-| source material (based on play) | Helen Jerome |
 
 ## Box Office
 

@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Shipman"
+      person_id: "98422"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Shipman"
+      person_id: "98422"
     - department: "direction"
       role: "director (staging)"
       name: "Frederick Stanhope"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Samuel Shipman |
-| playwright | Samuel Shipman |
+No other credits credits recorded.
 
 ## Box Office
 

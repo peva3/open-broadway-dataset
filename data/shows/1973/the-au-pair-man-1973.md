@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Leonard"
+      person_id: "47696"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Leonard"
+      person_id: "47696"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -415,11 +423,9 @@ No orchestra credits recorded.
 | Photographer | George E Joseph |
 | Production Supervisor for NY Shakespeare Festival | David Eidenberg |
 | Special sound | James Reichert |
-| Writer | Hugh Leonard |
 | assistant to martin aronstein | Lawrence Metzler |
 | assistant to miss aldredge | Hilary Rosenfeld |
 | assistant to mr. conklin | James Singelis |
-| playwright | Hugh Leonard |
 | production photographer | George E Joseph |
 
 ## Box Office

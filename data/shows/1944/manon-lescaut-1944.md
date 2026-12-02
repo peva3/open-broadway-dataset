@@ -130,6 +130,10 @@ people:
       role: "Composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore Burt Sayre"
+      person_id: "104123"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -297,7 +301,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Marcel Prevost |
-| playwright | Theodore Burt Sayre |
 
 ## Box Office
 

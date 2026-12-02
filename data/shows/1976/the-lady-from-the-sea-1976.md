@@ -105,6 +105,14 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
@@ -368,8 +376,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Manager | William Conn |
 | Translator | Michael Meyer |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

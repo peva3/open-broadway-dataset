@@ -502,6 +502,14 @@ people:
       role: "Musical Supervisor"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "writing"
+      role: "libretto"
+      name: "Patricia Michaels"
+      person_id: "87055"
+    - department: "writing"
+      role: "Libretto"
+      name: "Patricia Michaels"
+      person_id: "87055"
     - department: "direction"
       role: "assistant director"
       name: "Greg Smith"
@@ -983,7 +991,6 @@ No orchestra credits recorded.
 | Additional Dance Arrangements | Ron Melrose |
 | Dance Arrangements | Donald Johnston |
 | Dance Captain | Ivson Polk |
-| Libretto | Patricia Michaels |
 | Lyrics | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
 | Music | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
 | Music Arrangements | Steve Margoshes |
@@ -994,7 +1001,6 @@ No orchestra credits recorded.
 | Technical Supervisor | Jeremiah J Harris |
 | additional dance arrangements by | Ronald Melrose |
 | dance captain | Ivson Polk |
-| libretto | Patricia Michaels |
 | music arrangements | Steven Margoshes |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope |

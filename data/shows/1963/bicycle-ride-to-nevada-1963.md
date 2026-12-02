@@ -183,6 +183,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Thom"
+      person_id: "94892"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Thom"
+      person_id: "94892"
     - department: "direction"
       role: "director"
       name: "Herman Shumlin"
@@ -414,8 +422,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Novel "Dangerfield" | Barnaby Conrad |
 | Produced In Association With | Nelson Morris, Randolph Hale |
-| Writer | Robert Thom |
-| playwright | Robert Thom |
 
 ## Box Office
 

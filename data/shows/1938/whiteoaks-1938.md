@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Mazo De La Roche"
+      person_id: "pbp-mazodelaroche"
     - department: "direction"
       role: "director (staging)"
       name: "Stephen Haggard"
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Whiteoaks of Jalna" | Mazo De La Roche |
-| Writer | Mazo De La Roche |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

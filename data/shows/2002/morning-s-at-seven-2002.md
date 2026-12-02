@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -797,10 +805,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -958,8 +966,6 @@ No orchestra credits recorded.
 | Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
 | Technical Supervision | Patrick Merryman, Walter Murphy |
-| Writer | Paul Osborn |
-| playwright | Paul Osborn |
 | production photographer | Joan Marcus |
 | technical supervisor | Walter Murphy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

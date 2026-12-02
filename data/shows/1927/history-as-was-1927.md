@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maurice Marks"
+      person_id: "77193"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice Marks"
+      person_id: "77193"
     - department: "direction"
       role: "director"
       name: "Bertha Mandel"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Maurice Marks |
-| playwright | Maurice Marks |
+No other credits credits recorded.
 
 ## Box Office
 

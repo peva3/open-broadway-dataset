@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kate O'Brien"
+      person_id: "62100"
+    - department: "writing"
+      role: "Writer"
+      name: "Kate O'Brien"
+      person_id: "62100"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -420,8 +428,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From "For One Sweet Grape" | Kate O'Brien |
-| Writer | Kate O'Brien |
-| playwright | Kate O'Brien |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -137,6 +137,10 @@ people:
       role: "music supervision and orchestrations"
       name: "Martin Lowe"
       person_id: "75307"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Enda Walsh"
+      person_id: "31010"
     - department: "direction"
       role: "director"
       name: "Rebecca Taichman"
@@ -327,7 +331,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Enda Walsh |
 | dialect coach | Deborah Hecht |
 
 ## Box Office

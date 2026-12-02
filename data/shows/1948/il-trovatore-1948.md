@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Giuseppe Verdi"
       person_id: "40699"
+    - department: "writing"
+      role: "librettist"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
+    - department: "writing"
+      role: "Libretto"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -196,9 +204,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On "El Trovador" | Antonio García Gutiérrez |
-| Libretto | Salvatore Cammarano |
 | Music | Giuseppe Verdi |
-| librettist | Salvatore Cammarano |
 
 ## Box Office
 

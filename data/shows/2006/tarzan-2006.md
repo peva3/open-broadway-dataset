@@ -485,6 +485,18 @@ people:
       role: "Vocal Arrangements"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Henry Hwang"
+      person_id: "21838"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edgar Rice Burroughs"
+      person_id: "26943"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Noni White"
+      person_id: "85159"
     - department: "direction"
       role: "director"
       name: "Bob Crowley"
@@ -1650,7 +1662,6 @@ No guest appearances recorded.
 | Technical Supervisor | Tom Shane Bussey |
 | assistant dance captain | Stefan Raulston |
 | automated lighting programmer | Aland Henderson |
-| bookwriter | David Henry Hwang |
 | dance captain | Marlyn Ortiz |
 | dialogue and vocal coach | Deborah Hecht |
 | music preparation | Anixter+Rice+Music+Service |
@@ -1660,8 +1671,6 @@ No guest appearances recorded.
 | production supervisor | Clifford Schwartz |
 | project manager | Lizbeth Cone |
 | soundscape | Lou Bender |
-| source material (based on novel) | Edgar Rice Burroughs |
-| source material (based on screenplay) | Noni White |
 | special creatures | Ivo Coveney |
 | synthesizer programmer | Andrew Barrett |
 | technical supervisor | Tom Shane Bussey |

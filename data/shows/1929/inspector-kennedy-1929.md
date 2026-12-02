@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edna Sherry"
+      person_id: "27547"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Herbert Gropper"
+      person_id: "80082"
+    - department: "writing"
+      role: "Writer"
+      name: "Edna Sherry"
+      person_id: "27547"
     - department: "direction"
       role: "director (staging)"
       name: "William Hodge"
@@ -314,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edna Sherry, Milton Herbert Gropper |
-| playwright | Edna Sherry |
+No other credits credits recorded.
 
 ## Box Office
 

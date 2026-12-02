@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Ogden Stewart"
+      person_id: "24344"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Ogden Stewart"
+      person_id: "24344"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -310,10 +318,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Producing Executive | George Greenberg |
-| Writer | Donald Ogden Stewart |
 | assistant to mr. kanin | Kip Good |
 | assistant to mr. oenslager | Charles Elson |
-| playwright | Donald Ogden Stewart |
 
 ## Box Office
 

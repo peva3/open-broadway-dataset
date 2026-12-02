@@ -344,6 +344,14 @@ people:
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "writing"
+      role: "source material (based on novels)"
+      name: "Anne Rice"
+      person_id: "5903"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Linda Woolverton"
+      person_id: "67840"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Jonathan Butterell"
@@ -898,10 +906,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1147,14 +1155,12 @@ No guest appearances recorded.
 | Technical Supervision | Juniper Street Productions |
 | Visual Concept Design | Dave McKean |
 | automated lights programmer | David Arch |
-| bookwriter | Linda Woolverton |
 | concert master | Dale Stuckenbruck |
 | dance captain | Sarah Solie |
 | fight captain | Steve Wilson |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
 | production photographer | Paul Kolnik |
-| source material (based on novels) | Anne Rice |
 | synthesizer programmer | Guy Babylon |
 | technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

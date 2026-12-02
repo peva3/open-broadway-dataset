@@ -152,6 +152,18 @@ people:
       role: "composer (original music)"
       name: "Peter Golub"
       person_id: "89178"
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Playwright"
+      name: "Augustus Goetz"
+      person_id: "7731"
     - department: "direction"
       role: "director"
       name: "Moisés Kaufman"
@@ -520,10 +532,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -665,9 +677,7 @@ No orchestra credits recorded.
 | Digital Outreach & Website | Serino Coyne |
 | General Management | 101 Productions, Ltd. |
 | Original Music | Peter Golub |
-| Playwright | Augustus Goetz, Ruth Goetz |
 | Production Photographer | Joan Marcus |
-| playwright | Ruth Goetz |
 
 ## Box Office
 

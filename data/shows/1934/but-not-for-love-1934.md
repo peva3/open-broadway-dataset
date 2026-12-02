@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Geraldine Emerson"
+      person_id: "39978"
+    - department: "writing"
+      role: "Writer"
+      name: "Geraldine Emerson"
+      person_id: "39978"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -245,10 +253,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Geraldine Emerson |
-| playwright | Geraldine Emerson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -259,6 +259,18 @@ people:
       role: "Musical Supervisor"
       name: "Urey Krasnopolsky"
       person_id: "106452"
+    - department: "writing"
+      role: "playwright"
+      name: "Budd Schulberg"
+      person_id: "13399"
+    - department: "writing"
+      role: "Writer"
+      name: "Budd Schulberg"
+      person_id: "13399"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Breit"
+      person_id: "pbp-harveybreit"
     - department: "direction"
       role: "director"
       name: "David Pressman"
@@ -590,10 +602,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Budd Schulberg |
 | Dances by | Alexandra Gregory |
-| Writer | Budd Schulberg, Harvey Breit |
 | assistant to ann roth | Oliver Olsen |
 | assistant to ben edwards | Richard Mason |
-| playwright | Budd Schulberg |
 | production assistant | Shirley Farmer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

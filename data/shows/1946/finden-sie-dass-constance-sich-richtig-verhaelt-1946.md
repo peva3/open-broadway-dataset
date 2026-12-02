@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
     - department: "direction"
       role: "director (staging)"
       name: "Maximilian Schulz"
@@ -251,7 +255,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | W Somerset Maugham |
 | theatre owner / operator | Gladys Andes |
 
 ## Box Office

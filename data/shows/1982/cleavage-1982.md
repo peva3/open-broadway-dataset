@@ -109,6 +109,10 @@ people:
       role: "Conductor"
       name: "Keith Thompson"
       person_id: "63029"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Sheffield"
+      person_id: "22274"
     - department: "direction"
       role: "director"
       name: "Rita Baker"
@@ -409,7 +413,6 @@ No guest appearances recorded.
 | Musical Numbers Staged | Alton Geno |
 | Photographer | Martha Swope |
 | Technical Supervisor | Jeremiah J Harris |
-| bookwriter | David Sheffield |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah Harris |
 

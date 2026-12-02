@@ -211,6 +211,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -690,13 +698,11 @@ No orchestra credits recorded.
 | Events Photography | Anita Shevett, Steve Shevett |
 | Fight Coordinator | Thomas Schall |
 | Photographer | Joan Marcus |
-| Playwright | George Bernard Shaw |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Jonathan Fensom |
 | Voice Coach | Kate Wilson |
 | dialect coach | Majella Hurley |
 | fight coordinator | Tom Schall |
-| playwright | George Bernard Shaw |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

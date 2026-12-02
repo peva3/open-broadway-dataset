@@ -560,6 +560,14 @@ people:
       role: "Choral Director"
       name: "Eva Jessye"
       person_id: "32612"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "director"
       name: "Robert Breen"
@@ -888,11 +896,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play "Porgy" | Dorothy Heyward, DuBose Heyward |
-| Libretto | DuBose Heyward |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
 | Promotions | Seymour Krawitz |
-| librettist | DuBose Heyward |
 | promotions | Seymour Krawitz |
 
 ## Box Office

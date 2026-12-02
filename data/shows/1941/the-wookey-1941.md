@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Hazlitt Brennan"
+      person_id: "36940"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Hazlitt Brennan"
+      person_id: "36940"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -457,9 +465,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Frederick Hazlitt Brennan |
 | assistant to jo mielziner | George Jenkins |
-| playwright | Frederick Hazlitt Brennan |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

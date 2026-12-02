@@ -328,6 +328,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Plasted Webber"
+      person_id: "52029"
+    - department: "writing"
+      role: "Writer"
+      name: "James Plasted Webber"
+      person_id: "52029"
+    - department: "writing"
+      role: "Source Material (from the character)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Henry Stillman"
@@ -525,11 +537,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the character) | William Shakespeare |
-| Writer | James Plasted Webber |
-| playwright | James Plasted Webber |
+No other credits credits recorded.
 
 ## Box Office
 

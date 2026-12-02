@@ -397,6 +397,14 @@ people:
       role: "Musical Director"
       name: "George Hirst"
       person_id: "38894"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -657,8 +665,6 @@ No orchestra credits recorded.
 | From "The Taming of the Shrew" | William Shakespeare |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| bookwriter | Sam Spewack |
-| source material (based on play) | William Shakespeare |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

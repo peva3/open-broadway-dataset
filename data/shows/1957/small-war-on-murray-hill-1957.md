@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Sherwood"
+      person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -494,11 +502,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Miss Sharaff | Ann Roth |
-| Writer | Robert E Sherwood |
 | assistant to miss sharaff | Ann Roth |
 | assistant to mr. aronson | Robert Randolph |
 | assistant to mr. kanin | Kip Good |
-| playwright | Robert E Sherwood |
 
 ## Box Office
 

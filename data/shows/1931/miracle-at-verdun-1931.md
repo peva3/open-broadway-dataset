@@ -566,6 +566,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hans Chlumberg"
+      person_id: "43093"
+    - department: "writing"
+      role: "Writer"
+      name: "Hans Chlumberg"
+      person_id: "43093"
+    - department: "writing"
+      role: "Writer"
+      name: "Julian Leigh"
+      person_id: "pbp-julianleigh"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert J Biberman"
@@ -790,10 +802,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hans Chlumberg, Julian Leigh |
-| playwright | Hans Chlumberg |
+No other credits credits recorded.
 
 ## Box Office
 

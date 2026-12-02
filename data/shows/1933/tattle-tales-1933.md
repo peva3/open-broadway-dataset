@@ -447,6 +447,18 @@ people:
       role: "Composer"
       name: "Eddie Bienbryer"
       person_id: "pbp-eddiebienbryer"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Fay"
+      person_id: "35447"
+    - department: "writing"
+      role: "Sketches"
+      name: "Nick Copeland"
+      person_id: "84655"
+    - department: "writing"
+      role: "Sketches"
+      name: "Frank Fay"
+      person_id: "35447"
     - department: "direction"
       role: "Musical Numbers Staging"
       name: "Danny Dare"
@@ -678,8 +690,6 @@ No orchestra credits recorded.
 | Entire Production Under the Supervision of | Frank Fay |
 | Lyrics | Edward Eliscu, Frank Fay, George Waggoner, Howard Jackson, Leo Robin, Willard Robison, William Walsh |
 | Music | Edward Ward, Howard Jackson, Ralph Rainger, Willard Robison |
-| Sketches | Frank Fay, Nick Copeland |
-| bookwriter | Frank Fay |
 
 ## Box Office
 

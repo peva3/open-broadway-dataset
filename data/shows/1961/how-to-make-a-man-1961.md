@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Welch"
+      person_id: "111693"
+    - department: "writing"
+      role: "Writer"
+      name: "William Welch"
+      person_id: "111693"
     - department: "direction"
       role: "director"
       name: "Eddie Bracken"
@@ -410,8 +418,6 @@ No orchestra credits recorded.
 | Based on a story by | Clifford Simak |
 | Electronic Sound Composition | Bruce Haack |
 | Produced by Arrangement with | Jay Garon, Morgan Wilson, Spice Wood Enterprises |
-| Writer | William Welch |
-| playwright | William Welch |
 
 ## Box Office
 

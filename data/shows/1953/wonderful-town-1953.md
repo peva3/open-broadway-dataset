@@ -572,6 +572,14 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Ruth McKenney"
+      person_id: "97316"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -981,10 +989,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1205,10 +1213,8 @@ No orchestra credits recorded.
 | assistant to donald saddler | Albia Kavan |
 | assistant to lehman engel | Bill Jonson |
 | assistant to raoul pene du bois | Willa Kim |
-| bookwriter | Joseph A Fields |
 | copyist | Mathilde Pincus |
 | music contractor | Morris Stonzek |
-| source material (based on stories) | Ruth McKenney |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
     - department: "direction"
       role: "director"
       name: "Otto Preminger"
@@ -349,7 +353,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Clare Boothe Luce |
 | assistant to mr. oenslager | Isaac Benesch |
 | assistant to mr. preminger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Select Operating Corporation |

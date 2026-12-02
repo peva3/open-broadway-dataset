@@ -411,6 +411,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "choreographer"
       name: "Felicia Sorel"
@@ -715,9 +723,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Orchestra Manager | Sol Gusikoff |
-| Writer | William Shakespeare |
 | orchestra manager | Sol Gusikoff |
-| playwright | William Shakespeare |
 
 ## Box Office
 

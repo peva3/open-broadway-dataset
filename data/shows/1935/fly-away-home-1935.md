@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irving White"
+      person_id: "48816"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Bennett"
+      person_id: "24869"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving White"
+      person_id: "48816"
     - department: "direction"
       role: "director (staging)"
       name: "Thomas Mitchell"
@@ -305,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Bennett, Irving White |
-| playwright | Irving White |
+No other credits credits recorded.
 
 ## Box Office
 

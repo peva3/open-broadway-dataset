@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Manker Watters"
+      person_id: "39084"
+    - department: "writing"
+      role: "Writer"
+      name: "George Manker Watters"
+      person_id: "39084"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -489,8 +501,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dances | Billy Holbrook |
-| Writer | Arthur Hopkins, George Manker Watters |
-| playwright | George Manker Watters |
 | production assistant | Sylvia Friedlander |
 
 ## Box Office

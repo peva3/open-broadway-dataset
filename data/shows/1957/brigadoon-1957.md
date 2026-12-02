@@ -579,6 +579,10 @@ people:
       role: "Associate Conductor"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -921,7 +925,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Lowal Corp |
 | Transferred from | City Center |
 | assistant to miss dalrymple | Alan Green |
-| bookwriter | Alan Jay Lerner |
 
 ## Box Office
 

@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Preston Jones"
+      person_id: "90389"
+    - department: "writing"
+      role: "Writer"
+      name: "Preston Jones"
+      person_id: "90389"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -485,10 +493,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Speech Consultant | Robert Williams |
-| Writer | Preston Jones |
 | assistant to mr. stevens | Jean Bankier |
 | assistant to mr. whitehead | Doris Blum |
-| playwright | Preston Jones |
 | speech consultant | Robert Williams |
 | theatre owner / operator | The Shubert Organization |
 

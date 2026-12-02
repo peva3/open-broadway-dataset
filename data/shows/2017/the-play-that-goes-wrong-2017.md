@@ -225,6 +225,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Henry Lewis"
+      person_id: "46243"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jonathan Sayer"
+      person_id: "59191"
+    - department: "writing"
+      role: "Playwright"
+      name: "Henry Shields"
+      person_id: "46380"
     - department: "direction"
       role: "director"
       name: "Mark Bell"
@@ -1001,10 +1013,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1153,7 +1165,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Bespoke Theatricals |
 | Original Music | Rob Falconer |
-| Playwright | Henry Lewis, Henry Shields, Jonathan Sayer |
 | Production Management | David Benken |
 | U.S. Production Photographer | Jeremy Daniel |
 | UK Production Management | Digby Robinson |

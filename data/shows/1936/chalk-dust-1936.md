@@ -300,6 +300,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Nurnberg"
+      person_id: "77529"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold A. Clarke"
+      person_id: "pbp-haroldaclarke"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Nurnberg"
+      person_id: "77529"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -501,10 +513,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold A. Clarke, Maxwell Nurnberg |
-| playwright | Maxwell Nurnberg |
+No other credits credits recorded.
 
 ## Box Office
 

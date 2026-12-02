@@ -180,6 +180,14 @@ people:
       role: "Music Supervisor"
       name: "Randall Poster"
       person_id: "pbp-randallposter"
+    - department: "writing"
+      role: "playwright"
+      name: "Gretchen Damrosch"
+      person_id: "42064"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "choreographer"
       name: "Chase Brock"
@@ -660,12 +668,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Kate Wilson |
-| Playwright | William Inge |
 | Produced in Association with | Darren Bagert, Martin Massman |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Andrew Lieberman |
-| playwright | Gretchen Damrosch |
 
 ## Box Office
 

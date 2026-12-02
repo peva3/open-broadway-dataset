@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Howard Lawson"
+      person_id: "57756"
+    - department: "writing"
+      role: "Writer"
+      name: "John Howard Lawson"
+      person_id: "57756"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -280,8 +288,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | D.a. Doran Jr. |
-| Writer | John Howard Lawson |
-| playwright | John Howard Lawson |
 
 ## Box Office
 

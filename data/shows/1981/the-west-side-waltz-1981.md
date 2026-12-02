@@ -116,6 +116,14 @@ people:
       role: "Musical Supervisor"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Thompson"
+      person_id: "31595"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Thompson"
+      person_id: "31595"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
@@ -439,12 +447,10 @@ No guest appearances recorded.
 | Cover Photo | John Bryson |
 | Music Arrangements | David Krane |
 | Produced in Association with | Center Theatre Group |
-| Writer | Ernest Thompson |
 | assistant to miss greenwood | Eduardo Sicangco |
 | assistant to mr. skelton | Craig Miller |
 | assistant to mr. stevens | Jean Bankier |
 | assistant to mr. whitehead | Doris Blum |
-| playwright | Ernest Thompson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

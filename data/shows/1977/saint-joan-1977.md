@@ -332,6 +332,14 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "John Clark"
@@ -646,8 +654,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Poster Art | Barbara Sandler |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

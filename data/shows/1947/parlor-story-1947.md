@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William McCleery"
+      person_id: "111143"
+    - department: "writing"
+      role: "Writer"
+      name: "William McCleery"
+      person_id: "111143"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -291,10 +299,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William McCleery |
-| playwright | William McCleery |
+No other credits credits recorded.
 
 ## Box Office
 

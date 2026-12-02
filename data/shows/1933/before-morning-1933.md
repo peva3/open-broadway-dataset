@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edna G Riley"
+      person_id: "27433"
+    - department: "writing"
+      role: "Writer"
+      name: "Edna G Riley"
+      person_id: "27433"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward P. Riley"
+      person_id: "pbp-edwardpriley"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -293,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edna G Riley, Edward P. Riley |
-| playwright | Edna G Riley |
+No other credits credits recorded.
 
 ## Box Office
 

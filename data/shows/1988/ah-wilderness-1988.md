@@ -203,6 +203,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -397,10 +405,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -541,9 +549,7 @@ No orchestra credits recorded.
 | Produced in Association with | Elizabeth D White, Irma Oestreicher, Richard Norton, Yale Repertory Theatre |
 | Technical Supervisor | Neil A Mazzella |
 | This production originally mounted by | Yale Repertory Theatre |
-| Writer | Eugene O'Neill |
 | dramaturg | Anthony J Fichera |
-| playwright | Eugene O'Neill |
 | production photographer | Peter Cunningham |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

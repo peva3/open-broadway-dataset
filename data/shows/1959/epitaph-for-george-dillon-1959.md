@@ -198,6 +198,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Osborne"
+      person_id: "58272"
+    - department: "writing"
+      role: "Writer"
+      name: "John Osborne"
+      person_id: "58272"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Creighton"
+      person_id: "pbp-anthonycreighton"
     - department: "direction"
       role: "director (staging)"
       name: "William Gaskill"
@@ -550,8 +562,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | The English Stage Company |
-| Writer | Anthony Creighton, John Osborne |
-| playwright | John Osborne |
 
 ## Box Office
 

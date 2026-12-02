@@ -323,8 +323,28 @@ people:
       role: "Musical Director"
       name: "Al Rickey"
       person_id: "1664"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
+      name: "Christopher Hewett"
+      person_id: "18091"
+    - department: "writing"
+      role: "sketches"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "writing"
+      role: "Sketches"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "writing"
+      role: "Sketches"
+      name: "Hal Hackady"
+      person_id: "42895"
+    - department: "writing"
+      role: "Sketches"
+      name: "Robert A. Bernstein"
+      person_id: "pbp-robertabernstein"
+    - department: "writing"
+      role: "Sketches Director"
       name: "Christopher Hewett"
       person_id: "18091"
     - department: "direction"
@@ -339,10 +359,6 @@ people:
       role: "Choreographer"
       name: "William Skipper"
       person_id: "111509"
-    - department: "direction"
-      role: "Sketches Director"
-      name: "Christopher Hewett"
-      person_id: "18091"
     - department: "design"
       role: "scenic designer"
       name: "John Robert Lloyd"
@@ -535,10 +551,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | William Skipper |
-| Sketches Director | Christopher Hewett |
 | Staging for Entire Production | Lew Kesler |
 | choreographer | William Skipper |
-| director (sketches director) | Christopher Hewett |
 
 ## Design
 
@@ -577,8 +591,6 @@ No orchestra credits recorded.
 | Lyrics | James Shelton, Portia Nelson, Raymond Taylor |
 | Music | James Shelton, Portia Nelson, Raymond Taylor |
 | Music Arrangements | Ted Royal |
-| Sketches | Hal Hackady, James Shelton, Robert A. Bernstein |
-| sketches | James Shelton |
 
 ## Box Office
 

@@ -406,6 +406,14 @@ people:
       role: "Incidental Music"
       name: "Dolphe Martin"
       person_id: "23849"
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Green"
+      person_id: "87647"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Green"
+      person_id: "87647"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Pratt"
@@ -642,8 +650,6 @@ No stage crew credits recorded.
 | --- | --- |
 | Musician | Everett L. Westcott, Virginia Criscuoli |
 | Orchestral Choir conducted | Dolphe Martin |
-| Writer | Paul Green |
-| playwright | Paul Green |
 
 ## Box Office
 

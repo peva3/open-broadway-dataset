@@ -326,6 +326,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Writer"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -654,10 +662,8 @@ No orchestra credits recorded.
 | Produced in Association with | David Shaber, William Snyder, Jr. |
 | Production Design | Boris Aronson |
 | Production Supervisor | David M Pardoll |
-| Writer | Garson Kanin |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to mr. kanin | Joan Suny |
-| playwright | Garson Kanin |
 | production supervisor | David Pardoll |
 | theatre owner / operator | The Shubert Organization |
 

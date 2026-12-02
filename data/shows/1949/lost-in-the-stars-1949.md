@@ -578,6 +578,10 @@ people:
       role: "Orchestrations"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Alan Paton"
+      person_id: "1904"
     - department: "direction"
       role: "choreographer"
       name: "La Verne French"
@@ -1118,7 +1122,6 @@ No guest appearances recorded.
 | assistant to mr. jenkins | Leo Kerz |
 | orchestra manager | Morris Stonzek |
 | production coordinator | Alan Anderson |
-| source material (based on novel) | Alan Paton |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

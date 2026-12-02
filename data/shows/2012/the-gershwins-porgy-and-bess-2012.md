@@ -232,6 +232,14 @@ people:
       role: "associate conductor"
       name: "Paul Masse"
       person_id: "87818"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "bookwriter (adaptation)"
+      name: "Suzan Lori Parks"
+      person_id: "102292"
     - department: "direction"
       role: "director"
       name: "Diane Paulus"
@@ -619,10 +627,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter (adaptation) | Suzan Lori Parks |
-| librettist | DuBose Heyward |
+No other credits credits recorded.
 
 ## Box Office
 

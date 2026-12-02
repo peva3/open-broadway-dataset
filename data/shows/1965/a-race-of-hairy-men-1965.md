@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Evan Hunter"
+      person_id: "32710"
+    - department: "writing"
+      role: "Writer"
+      name: "Evan Hunter"
+      person_id: "32710"
     - department: "direction"
       role: "Director"
       name: "Elaine Perry"
@@ -267,10 +275,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Evan Hunter |
-| playwright | Evan Hunter |
+No other credits credits recorded.
 
 ## Box Office
 

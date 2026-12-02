@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Naughton"
+      person_id: "11222"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Naughton"
+      person_id: "11222"
     - department: "direction"
       role: "director"
       name: "Donald McWhinnie"
@@ -427,8 +435,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lighting and American Production Supervisor | Tharon Musser |
 | Produced In Association With | John Boulting, Roy Boulting |
-| Writer | Bill Naughton |
-| playwright | Bill Naughton |
 
 ## Box Office
 

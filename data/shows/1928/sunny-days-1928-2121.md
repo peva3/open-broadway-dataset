@@ -147,6 +147,14 @@ people:
       role: "composer"
       name: "Jean Schwartz"
       person_id: "53743"
+    - department: "writing"
+      role: "Source Material (from the French)"
+      name: "Maurice Hennequin"
+      person_id: "77161"
+    - department: "writing"
+      role: "Source Material (from the French)"
+      name: "Pierre Veber"
+      person_id: "90189"
     - department: "direction"
       role: "choreographer"
       name: "Ralph Reader"
@@ -325,7 +333,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Clifford Grey, William Carey Duncan |
 | Lyrics | Clifford Grey, William Carey Duncan |
-| Source Material (from the French) | Maurice Hennequin, Pierre Veber |
 
 ## Box Office
 

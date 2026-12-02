@@ -294,6 +294,14 @@ people:
       role: "Conductor"
       name: "Lynne Shankel"
       person_id: "70517"
+    - department: "writing"
+      role: "playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Playwright"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "director"
       name: "Michael Wilson"
@@ -884,10 +892,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1054,7 +1062,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Digital | AKA |
-| Playwright | Horton Foote |
 | Produced in Association with | Andrea M. Price, Charles Salameno, Howard &amp; Janet Kagan, Joe Sirola, Patricia R. Klausner, Ray Gaspard, Reginald M. Browne, Sharon A. Carr, Willette Murphy Klausner |
 | Production Coordinator | Patrick Mediate |
 | Production Photography | Joan Marcus |
@@ -1062,7 +1069,6 @@ No guest appearances recorded.
 | Technical Supervisor | Hudson Theatrical Associates |
 | Vocals | Aisha de+Haas |
 | Voice Coach | Kate Wilson |
-| playwright | Horton Foote |
 
 ## Box Office
 

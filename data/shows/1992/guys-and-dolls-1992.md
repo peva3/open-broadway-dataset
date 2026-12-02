@@ -753,6 +753,14 @@ people:
       role: "Musical Supervisor"
       name: "Edward Strauss"
       person_id: "28320"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Chadman"
@@ -2256,10 +2264,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2563,12 +2571,10 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | assistant to mr. gallo | David Weiner |
 | assistant to mr. long | Erin Folsey |
-| bookwriter | Jo Swerling |
 | dance captain | Mark Esposito |
 | music preparation | Donald Oliver |
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Martha Swope |
-| source material (based on material) | Damon Runyon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

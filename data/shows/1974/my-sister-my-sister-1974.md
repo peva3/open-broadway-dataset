@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ray Aranha"
+      person_id: "91464"
+    - department: "writing"
+      role: "Writer"
+      name: "Ray Aranha"
+      person_id: "91464"
     - department: "direction"
       role: "director"
       name: "Paul Weidner"
@@ -394,8 +402,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Supervisor | John Gleason |
-| Writer | Ray Aranha |
-| playwright | Ray Aranha |
 
 ## Box Office
 

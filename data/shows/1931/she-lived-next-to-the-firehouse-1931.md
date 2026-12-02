@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William A Grew"
+      person_id: "110152"
+    - department: "writing"
+      role: "Writer"
+      name: "William A Grew"
+      person_id: "110152"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Delf"
+      person_id: "43902"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -326,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Delf, William A Grew |
-| playwright | William A Grew |
+No other credits credits recorded.
 
 ## Box Office
 

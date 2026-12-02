@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Conger Stewart"
+      person_id: "16109"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Conger Stewart"
+      person_id: "16109"
     - department: "direction"
       role: "director"
       name: "Norman Miller"
@@ -243,10 +251,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Conger Stewart |
-| playwright | Charles Conger Stewart |
+No other credits credits recorded.
 
 ## Box Office
 

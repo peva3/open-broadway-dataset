@@ -63,6 +63,14 @@ people:
       role: "Incidental Music"
       name: "Doug Skinner"
       person_id: "25610"
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Irwin"
+      person_id: "11166"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Irwin"
+      person_id: "11166"
     - department: "direction"
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
@@ -303,9 +311,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Joseph Busheme |
-| Writer | Bill Irwin |
 | Written in Collaboration with | Doug Skinner, MC O'Connor, Nancy Harrington |
-| playwright | Bill Irwin |
 | production supervisor | Joseph Busheme |
 
 ## Box Office

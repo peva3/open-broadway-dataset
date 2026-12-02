@@ -474,6 +474,10 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Bruce Milholland"
+      person_id: "13221"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -926,10 +930,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1138,7 +1142,6 @@ No orchestra credits recorded.
 | music contractor | Mel Rodnon |
 | production associate | Edward Merkow |
 | production photographer | Martha Swope |
-| source material (based on play) | Bruce Milholland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

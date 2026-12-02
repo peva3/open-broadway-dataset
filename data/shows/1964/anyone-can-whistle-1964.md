@@ -402,6 +402,10 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -706,7 +710,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Betty Walberg |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| bookwriter | Arthur Laurents |
 
 ## Box Office
 

@@ -372,6 +372,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant to the director"
       name: "Jessica Levy"
@@ -750,10 +758,8 @@ No orchestra credits recorded.
 | Produced in Association with | Frenman Productions, John Heyman |
 | Production Assistant to Jean Rosenthal | Marian Kinsella |
 | Production Associate | Andre Goulston, Annette Segal, Gabriel Katzka, Robin Rudd |
-| Writer | William Shakespeare |
 | assistant to jane greenwood | Jack Edwards |
 | music contractor | Vincent Rifici |
-| playwright | William Shakespeare |
 | production assistant to jean rosenthal | Marian Kinsella |
 | production associate | Annette Segal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

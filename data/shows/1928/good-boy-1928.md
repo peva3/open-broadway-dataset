@@ -711,6 +711,10 @@ people:
       role: "Musical Director"
       name: "Herbert P Stothart"
       person_id: "46684"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Henry Myers"
+      person_id: "46296"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -995,7 +999,6 @@ No orchestra credits recorded.
 | Lyrics | Bert Kalmar, Harry Ruby |
 | Mechanical and Treadmill Effects | Edward Dolan, Peter Clark, Inc. |
 | Music | Herbert P Stothart |
-| bookwriter | Henry Myers |
 
 ## Box Office
 

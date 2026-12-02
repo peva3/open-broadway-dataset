@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lisa D'Amour"
+      person_id: "67969"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lisa D'Amour"
+      person_id: "67969"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -611,10 +619,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -772,10 +780,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Eva Breneman |
 | Original Music | Fitz Patton |
-| Playwright | Lisa D'Amour |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Eva Breneman |
-| playwright | Lisa D'Amour |
 
 ## Box Office
 

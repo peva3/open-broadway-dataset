@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Tabori"
+      person_id: "39464"
+    - department: "writing"
+      role: "Writer"
+      name: "George Tabori"
+      person_id: "39464"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -371,10 +379,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Tabori |
-| playwright | George Tabori |
+No other credits credits recorded.
 
 ## Box Office
 

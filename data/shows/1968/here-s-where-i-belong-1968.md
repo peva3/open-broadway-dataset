@@ -516,6 +516,14 @@ people:
       role: "Vocal Arrangements"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "John Steinbeck"
+      person_id: "58604"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
@@ -818,8 +826,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Arnold Goland |
 | Lyrics | Alfred Uhry |
 | Music | Robert Waldman |
-| bookwriter | Terrence McNally |
-| source material (based on novel) | John Steinbeck |
 
 ## Box Office
 

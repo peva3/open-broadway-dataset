@@ -213,6 +213,10 @@ people:
       role: "musical supervisor"
       name: "\"Spud\" Stephen Murphy"
       person_id: "101184"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Allan Scott"
+      person_id: "3711"
     - department: "direction"
       role: "choreographer"
       name: "Ross Coleman"
@@ -460,7 +464,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Allan Scott |
 | production assistant | Carly J Price |
 
 ## Box Office

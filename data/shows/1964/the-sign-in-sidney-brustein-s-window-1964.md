@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "director"
       name: "Peter Kass"
@@ -472,8 +480,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Lorraine Hansberry |
-| playwright | Lorraine Hansberry |
 | production associate | Alan Heyman |
 
 ## Box Office

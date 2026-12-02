@@ -359,6 +359,10 @@ people:
       role: "musical director"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Richard Bissell"
+      person_id: "92528"
     - department: "direction"
       role: "choreographer"
       name: "Matt Mattox"
@@ -554,10 +558,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -729,7 +733,6 @@ No guest appearances recorded.
 | Music | Jule Styne |
 | assistant to abe burrows | Evelyn Greene |
 | production | Oliver Smith |
-| source material (based on novel) | Richard Bissell |
 | theatre owner / operator | Inc. Anta |
 
 ## Box Office

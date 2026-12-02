@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John J Coman"
+      person_id: "57796"
+    - department: "writing"
+      role: "Writer"
+      name: "John J Coman"
+      person_id: "57796"
+    - department: "writing"
+      role: "Source Material"
+      name: "Paul Vulpius"
+      person_id: "pbp-paulvulpius"
     - department: "direction"
       role: "director (staging)"
       name: "Lucius Moore Cook"
@@ -337,11 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Paul Vulpius |
-| Writer | John J Coman |
-| playwright | John J Coman |
+No other credits credits recorded.
 
 ## Box Office
 

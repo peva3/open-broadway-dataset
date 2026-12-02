@@ -268,6 +268,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Rabe"
+      person_id: "22174"
+    - department: "writing"
+      role: "Writer"
+      name: "David Rabe"
+      person_id: "22174"
     - department: "direction"
       role: "director"
       name: "David Wheeler"
@@ -479,10 +487,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -630,8 +638,6 @@ No orchestra credits recorded.
 | Poster Design | Gilbert Lesser |
 | Special Consultant for Music and Sound | Peter Judd |
 | Technical Coordinator | Arthur P Siccardi |
-| Writer | David Rabe |
-| playwright | David Rabe |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

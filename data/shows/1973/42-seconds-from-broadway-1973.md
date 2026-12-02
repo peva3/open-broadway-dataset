@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Del Grande"
+      person_id: "69042"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Del Grande"
+      person_id: "69042"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -368,10 +376,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Del Grande |
-| playwright | Louis Del Grande |
+No other credits credits recorded.
 
 ## Box Office
 

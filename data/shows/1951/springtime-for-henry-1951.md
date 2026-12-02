@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Writer"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "direction"
       role: "Director"
       name: "Harald Bromley"
@@ -261,8 +269,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Richard Doscher |
-| Writer | Benn W Levy |
-| playwright | Benn W Levy |
 
 ## Box Office
 

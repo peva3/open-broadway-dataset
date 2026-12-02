@@ -110,7 +110,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
   producers:
     - role: "producer"
       name: "Maurice Evans"
@@ -274,10 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
+No other credits credits recorded.
 
 ## Box Office
 

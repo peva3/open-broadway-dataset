@@ -439,6 +439,14 @@ people:
       role: "Incidental Music"
       name: "Duke Ellington"
       person_id: "pbp-dukeellington"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -764,10 +772,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -957,8 +965,6 @@ No orchestra credits recorded.
 | Production Supervisor | Suzanne Prueter |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Technical Theater Services, Ltd. |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 | production supervisor | Suzanne Prueter |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

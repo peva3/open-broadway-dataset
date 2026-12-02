@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Wright"
+      person_id: "93274"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Green"
+      person_id: "87647"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Wright"
+      person_id: "93274"
     - department: "direction"
       role: "director"
       name: "Orson Welles"
@@ -415,8 +427,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Richard Wright |
-| Writer | Paul Green, Richard Wright |
-| playwright | Richard Wright |
 | theatre operator | Magoro Operating Corporation |
 
 ## Box Office

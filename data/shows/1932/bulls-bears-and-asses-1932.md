@@ -321,6 +321,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Milton Herbert Gropper"
+      person_id: "80082"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Herbert Gropper"
+      person_id: "80082"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -502,10 +510,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Milton Herbert Gropper |
-| playwright | Milton Herbert Gropper |
+No other credits credits recorded.
 
 ## Box Office
 

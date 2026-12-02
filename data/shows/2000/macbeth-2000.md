@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -576,12 +584,10 @@ No orchestra credits recorded.
 | Fight Captain | Bruce A Young |
 | Original Music | Colin Towns |
 | Photographer | Joan Marcus |
-| Playwright | William Shakespeare |
 | Set Design | Timothy O'Brien |
 | Special Effects | Gregory Meeh |
 | Technical Supervision | Unitech II, Corp |
 | fight captain | Bruce A Young |
-| playwright | William Shakespeare |
 | public relations | Barlow Hartman Public Relations |
 | technical supervisor | Unitech |
 | theatre owner / operator | Irving Berlin |

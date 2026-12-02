@@ -48,6 +48,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Walter"
+      person_id: "32468"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Walter"
+      person_id: "32468"
+    - department: "writing"
+      role: "Source Material (from the French)"
+      name: "Louis Verneuil"
+      person_id: "69299"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -198,11 +210,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the French) | Louis Verneuil |
-| Writer | Eugene Walter |
-| playwright | Eugene Walter |
+No other credits credits recorded.
 
 ## Box Office
 

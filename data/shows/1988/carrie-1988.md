@@ -454,6 +454,14 @@ people:
       role: "Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lawrence D Cohen"
+      person_id: "65279"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Stephen King"
+      person_id: "101312"
     - department: "direction"
       role: "choreographer"
       name: "Debbie Allen"
@@ -967,10 +975,8 @@ No guest appearances recorded.
 | Production Photographer | Peter Cunningham |
 | Pyrotechnician | Sebastian Schulherr |
 | Tenor Sax | Kenneth Dybisz, Robert Steen |
-| bookwriter | Lawrence D Cohen |
 | music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Peter Cunningham |
-| source material (based on novel) | Stephen King |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

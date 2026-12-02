@@ -52,6 +52,18 @@ people:
       role: "music arranger"
       name: "Burt Wallace"
       person_id: "13565"
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Hayes Dean"
+      person_id: "89740"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phillip Hayes Dean"
+      person_id: "89913"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Hayes Dean"
+      person_id: "89740"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -344,11 +356,8 @@ No orchestra credits recorded.
 | Photographer | Bert Andrews |
 | Produced by Arrangement with | Carmen F Zollo |
 | Production Crew | Ed Gazich |
-| Writer | Philip Hayes Dean |
 | assistant to mr. reilly | Timothy Helgeson |
-| bookwriter | Phillip Hayes Dean |
 | dialect consultant | Nora Dunfee |
-| playwright | Philip Hayes Dean |
 | production coordinator | Ed Gazich |
 | production photographer | Bert Andrews |
 | theatre owner / operator | The Nederlander Organization |

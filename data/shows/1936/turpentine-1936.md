@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Morell"
+      person_id: "89344"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Morell"
+      person_id: "89344"
+    - department: "writing"
+      role: "Writer"
+      name: "J Augustus Smith"
+      person_id: "49264"
     - department: "direction"
       role: "director"
       name: "Augustus Smith"
@@ -280,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J Augustus Smith, Peter Morell |
-| playwright | Peter Morell |
+No other credits credits recorded.
 
 ## Box Office
 

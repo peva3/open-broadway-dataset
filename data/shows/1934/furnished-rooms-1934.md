@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ragnhilde Bruland"
+      person_id: "90964"
+    - department: "writing"
+      role: "Writer"
+      name: "Ragnhilde Bruland"
+      person_id: "90964"
     - department: "direction"
       role: "director (staging)"
       name: "Russell Morrison"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ragnhilde Bruland |
-| playwright | Ragnhilde Bruland |
+No other credits credits recorded.
 
 ## Box Office
 

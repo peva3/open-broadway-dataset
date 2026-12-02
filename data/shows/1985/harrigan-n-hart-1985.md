@@ -284,6 +284,14 @@ people:
       role: "Vocal Arrangements"
       name: "John McKinney"
       person_id: "58125"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "E.j. Kahn Jr."
+      person_id: "26290"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Nedda Harrigan Logan"
+      person_id: "84075"
     - department: "direction"
       role: "choreographer"
       name: "D J Giagni"
@@ -592,10 +600,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -784,8 +792,6 @@ No guest appearances recorded.
 | dance captain | Michael Gorman |
 | music contractor | Peter Howard |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on book) | E.j. Kahn Jr. |
-| source material (based on material) | Nedda Harrigan Logan |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

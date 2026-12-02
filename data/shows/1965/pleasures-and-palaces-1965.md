@@ -300,6 +300,10 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -501,7 +505,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Sam Spewack |
 | settings/lighting | Robert Randolph |
 
 ## Box Office

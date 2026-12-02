@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "J A Ross"
+      person_id: "49231"
+    - department: "writing"
+      role: "Writer"
+      name: "J A Ross"
+      person_id: "49231"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -352,10 +360,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J A Ross |
-| playwright | J A Ross |
+No other credits credits recorded.
 
 ## Box Office
 

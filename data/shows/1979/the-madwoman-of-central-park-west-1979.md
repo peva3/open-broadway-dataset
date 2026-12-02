@@ -82,6 +82,10 @@ people:
       role: "Special Orchestrations"
       name: "Kirk Nurock"
       person_id: "63931"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phyllis Newman"
+      person_id: "90088"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -370,7 +374,6 @@ No orchestra credits recorded.
 | Original Presenter | The Studio Arena Theatre |
 | Photographer | Marc Raboy, Peter Cunningham |
 | Slides | John Hammil, Lucie D Grosvenor |
-| bookwriter | Phyllis Newman |
 | musical coordinator | Earl Shendell |
 | production photographer | Marc Raboy |
 | theatre owner / operator | Vaudetron Ltd |

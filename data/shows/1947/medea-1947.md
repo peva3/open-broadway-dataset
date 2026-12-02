@@ -210,6 +210,14 @@ people:
       role: "Incidental Music"
       name: "Tibor Serly"
       person_id: "104881"
+    - department: "writing"
+      role: "Playwright"
+      name: "Euripides"
+      person_id: "pbp-euripides"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Robinson Jeffers"
+      person_id: "95203"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -506,8 +514,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Robinson Jeffers |
-| Playwright | Euripides |
 | music contractor | Morris Stonzek |
 | production associate | Virginia Bolen |
 | theatre owner / operator | The Shubert Organization |

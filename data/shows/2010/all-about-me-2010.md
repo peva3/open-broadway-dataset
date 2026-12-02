@@ -115,6 +115,10 @@ people:
       role: "Music Supervisor"
       name: "Rob Bowman"
       person_id: "93589"
+    - department: "writing"
+      role: "playwright"
+      name: "Barry Humphries"
+      person_id: "8542"
     - department: "direction"
       role: "choreographer"
       name: "Casey Nicholaw"
@@ -579,7 +583,6 @@ No guest appearances recorded.
 | Original Songs | Barry Humphries, Chad Beguelin, Glen Kelly, Matthew Sklar, Michael Feinstein, Nick Rowley, Wayne Barker |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | Video Design | Christopher Cronin |
-| playwright | Barry Humphries |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

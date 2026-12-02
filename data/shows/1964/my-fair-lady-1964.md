@@ -43,6 +43,10 @@ people:
       role: "composer"
       name: "Frederick Loewe"
       person_id: "36975"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -186,9 +190,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on play) | George Bernard Shaw |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -309,6 +309,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Heinar Kipphardt"
+      person_id: "44940"
+    - department: "writing"
+      role: "Writer"
+      name: "Heinar Kipphardt"
+      person_id: "44940"
     - department: "direction"
       role: "director"
       name: "Gordon Davidson"
@@ -627,8 +635,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Ruth Speirs |
-| Writer | Heinar Kipphardt |
-| playwright | Heinar Kipphardt |
 
 ## Box Office
 

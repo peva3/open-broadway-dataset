@@ -351,6 +351,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -917,9 +925,7 @@ No orchestra credits recorded.
 | Fight Captain | Valerie A Peterson |
 | Music Arrangements | Douglas J Cuomo |
 | Roundabout Technical Supervisor | Steve Beers |
-| Writer | Clare Boothe Luce |
 | dialect coach | Stephen Gabis |
-| playwright | Clare Boothe Luce |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

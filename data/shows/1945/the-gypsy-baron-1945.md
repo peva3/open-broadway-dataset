@@ -105,6 +105,10 @@ people:
       role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "writing"
+      role: "Adaptation into English"
+      name: "George Mead"
+      person_id: "39125"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -279,7 +283,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation into English | George Mead |
 | Music | Johann Strauss Jr. |
 
 ## Box Office

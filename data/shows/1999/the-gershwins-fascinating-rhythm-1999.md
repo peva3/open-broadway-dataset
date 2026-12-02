@@ -209,6 +209,14 @@ people:
       role: "Musical Supervisor"
       name: "Cynthia Kortman Westphal"
       person_id: "pbp-cynthiakortmanwestphal"
+    - department: "writing"
+      role: "source material"
+      name: "Deena Rosenberg"
+      person_id: "22789"
+    - department: "writing"
+      role: "Source Material"
+      name: "Deena Rosenberg"
+      person_id: "22789"
     - department: "direction"
       role: "choreographer"
       name: "David Marques"
@@ -739,7 +747,6 @@ No guest appearances recorded.
 | Reed 1 | Dennis Anderson |
 | Reed 2 | Edward Salkin |
 | Reed 3 | Frank Santagata |
-| Source Material | Deena Rosenberg |
 | Subsequent Development Production | Arizona Theatre Company |
 | Technical Supervisor | Fred Gallo Jr. |
 | conceiver | Mel Marvin |
@@ -749,7 +756,6 @@ No guest appearances recorded.
 | reed 1 | Dennis Anderson |
 | reed 2 | Edward Salkin |
 | reed 3 | Frank Santagata |
-| source material | Deena Rosenberg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

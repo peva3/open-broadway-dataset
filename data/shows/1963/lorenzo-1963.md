@@ -198,6 +198,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Richardson"
+      person_id: "50602"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Richardson"
+      person_id: "50602"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Penn"
@@ -423,10 +431,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jack Richardson |
-| playwright | Jack Richardson |
+No other credits credits recorded.
 
 ## Box Office
 

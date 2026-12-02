@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - department: "direction"
       role: "director"
       name: "Norman F Thom"
@@ -255,9 +259,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

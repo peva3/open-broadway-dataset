@@ -276,6 +276,18 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "source material (based on motion picture)"
+      name: "Gore Vidal"
+      person_id: "41374"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "source material (original teleplay)"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
     - department: "direction"
       role: "Director"
       name: "John Doyle"
@@ -1031,10 +1043,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1254,13 +1266,10 @@ No guest appearances recorded.
 | Vocal Coach | Deborah Hecht |
 | World Premiere | The Old Globe Theatre |
 | automated lighting programmer | Timothy F Rogers |
-| bookwriter | Harvey Fierstein |
 | dialect and vocal coach | Deborah Hecht |
 | music copyist | Kaye Houston Music |
 | music transcription | Mario Vaz+De+Mello |
 | produced in association with | Tom Viertel |
-| source material (based on motion picture) | Gore Vidal |
-| source material (original teleplay) | Paddy Chayefsky |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

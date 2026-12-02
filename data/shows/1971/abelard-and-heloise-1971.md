@@ -247,6 +247,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Ronald Miller"
+      person_id: "95786"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Millar"
+      person_id: "95785"
     - department: "direction"
       role: "assistant to the director"
       name: "John Handy"
@@ -580,9 +588,7 @@ No orchestra credits recorded.
 | Inspired by "Peter Abelard" by | Helen Waddell |
 | Musical Coach | Ernest St. John Metz |
 | Produced by arrangement with | John Gale |
-| Writer | Ronald Millar |
 | assistant to mr. martin | Joanne Atkins |
-| playwright | "ii" Ronald Miller |
 
 ## Box Office
 

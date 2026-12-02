@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Trahey"
+      person_id: "52781"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Trahey"
+      person_id: "52781"
     - department: "direction"
       role: "director"
       name: "Harold Stone"
@@ -346,10 +354,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jane Trahey |
-| playwright | Jane Trahey |
+No other credits credits recorded.
 
 ## Box Office
 

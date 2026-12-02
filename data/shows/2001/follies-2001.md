@@ -580,6 +580,10 @@ people:
       role: "Additional Dance Music Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Goldman"
+      person_id: "51569"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -1261,10 +1265,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1537,7 +1541,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Scott Cady |
 | Set Design | Mark Thompson |
 | automated lighting programmer | Laura Frank |
-| bookwriter | James Goldman |
 | concert master | Martin Agee |
 | dance arrangements (additional) | David Chase |
 | dance captain | Rod McCune |

@@ -335,6 +335,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "José Zorrilla"
+      person_id: "60424"
+    - department: "writing"
+      role: "Writer"
+      name: "José Zorrilla"
+      person_id: "60424"
     - department: "direction"
       role: "director (staging)"
       name: "Alejandro Ulloa"
@@ -552,10 +560,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | José Zorrilla |
-| playwright | José Zorrilla |
+No other credits credits recorded.
 
 ## Box Office
 

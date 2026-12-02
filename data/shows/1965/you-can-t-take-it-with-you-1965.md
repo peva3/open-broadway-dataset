@@ -276,6 +276,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -589,11 +601,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Coach | Thomas Pazik |
 | New York Supervision | Norris Houghton |
-| Writer | George S Kaufman, Moss Hart |
 | assistant to miss potts | Ritchie Spencer |
 | assistant to mr. rabb | Jack O'Brien |
 | assistant to mr. tilton | Paula Salamone |
-| playwright | George S Kaufman |
 
 ## Box Office
 

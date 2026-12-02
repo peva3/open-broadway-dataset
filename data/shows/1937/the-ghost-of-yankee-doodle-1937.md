@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director (staging)"
       name: "John Cromwell"
@@ -356,8 +364,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervision | Lawrence Langner, Theresa Helburn |
-| Writer | Sidney Howard |
-| playwright | Sidney Howard |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

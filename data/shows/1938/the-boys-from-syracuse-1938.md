@@ -632,6 +632,10 @@ people:
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -961,7 +965,6 @@ No orchestra credits recorded.
 | assistant to mr. balanchine | Mchale |
 | assistant to mr. mielziner | George Jenkins |
 | music | Richard Rodgers |
-| source material (based on play) | William Shakespeare |
 
 ## Box Office
 

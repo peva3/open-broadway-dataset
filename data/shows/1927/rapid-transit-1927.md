@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lajos N Egri"
+      person_id: "64521"
+    - department: "writing"
+      role: "Writer"
+      name: "Lajos N Egri"
+      person_id: "64521"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -459,8 +467,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Gustav Davidson |
-| Writer | Lajos N Egri |
-| playwright | Lajos N Egri |
 
 ## Box Office
 

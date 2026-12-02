@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James M Cain"
+      person_id: "51834"
+    - department: "writing"
+      role: "Writer"
+      name: "James M Cain"
+      person_id: "51834"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Sinclair"
@@ -311,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James M Cain |
-| playwright | James M Cain |
+No other credits credits recorded.
 
 ## Box Office
 

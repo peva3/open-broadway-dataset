@@ -143,6 +143,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "David Auburn"
+      person_id: "21509"
     - department: "direction"
       role: "Director"
       name: "Daniel Sullivan"
@@ -626,7 +630,6 @@ No orchestra credits recorded.
 | Dramaturg | Christian Parker |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| Playwright | David Auburn |
 | Set Design | John Lee Beatty |
 | Technical Supervisor | Neil A Mazzella |
 

@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jo Milward"
+      person_id: "55772"
+    - department: "writing"
+      role: "Writer"
+      name: "Jo Milward"
+      person_id: "55772"
+    - department: "writing"
+      role: "Writer"
+      name: "J Kerby Hawkes"
+      person_id: "49575"
     - department: "direction"
       role: "director (staging)"
       name: "Jo Graham"
@@ -317,10 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J Kerby Hawkes, Jo Milward |
-| playwright | Jo Milward |
+No other credits credits recorded.
 
 ## Box Office
 

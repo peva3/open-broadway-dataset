@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Calder Willingham"
+      person_id: "13989"
+    - department: "writing"
+      role: "Writer"
+      name: "Calder Willingham"
+      person_id: "13989"
     - department: "direction"
       role: "director (staging)"
       name: "Jack Garfein"
@@ -353,8 +361,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the book | Calder Willingham |
 | Production Design | Melvin Bourne |
-| Writer | Calder Willingham |
-| playwright | Calder Willingham |
 
 ## Box Office
 

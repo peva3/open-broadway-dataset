@@ -87,6 +87,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Costigan"
+      person_id: "51364"
+    - department: "writing"
+      role: "Writer"
+      name: "James Costigan"
+      person_id: "51364"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -306,10 +314,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Costigan |
-| playwright | James Costigan |
+No other credits credits recorded.
 
 ## Box Office
 

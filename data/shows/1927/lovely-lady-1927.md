@@ -592,6 +592,14 @@ people:
       role: "Musical Director"
       name: "Harold A Levey"
       person_id: "43197"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Cyrus Wood"
+      person_id: "20291"
+    - department: "writing"
+      role: "Source Material (from a play)"
+      name: "Andre Birabeau"
+      person_id: "4518"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -889,8 +897,6 @@ No stage crew credits recorded.
 | Featured Songs with Lyrics | Eddie Ward, Harry A. Steinberg |
 | Lyrics | Cyrus Wood |
 | Music | Dave Stamper, Harold A Levey |
-| Source Material (from a play) | Andre Birabeau |
-| bookwriter | Cyrus Wood |
 
 ## Box Office
 

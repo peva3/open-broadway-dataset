@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Carney"
+      person_id: "35284"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Carney"
+      person_id: "35284"
     - department: "direction"
       role: "Director"
       name: "Eddie Dowling"
@@ -314,9 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Frank Carney |
 | assistant to mr. dowling | Elizabeth Kerr |
-| playwright | Frank Carney |
 
 ## Box Office
 

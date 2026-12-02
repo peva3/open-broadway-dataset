@@ -662,6 +662,14 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "source material (based on novels)"
+      name: "Marcel Pagnol"
+      person_id: "72089"
     - department: "direction"
       role: "publicity director"
       name: "Dick Weaver"
@@ -1222,10 +1230,8 @@ No orchestra credits recorded.
 | assistant to mr. colt | Frank Spencer |
 | assistant to mr. mielziner | John Harvey |
 | assistant to mr. rome | John Childs |
-| bookwriter | Joshua Logan |
 | music contractor | Morris Stonzek |
 | settings/lighting | Jo Mielziner |
-| source material (based on novels) | Marcel Pagnol |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |

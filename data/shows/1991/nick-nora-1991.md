@@ -372,6 +372,10 @@ people:
       role: "Dance & Incidental Music Arrangements"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -830,7 +834,6 @@ No orchestra credits recorded.
 | Production Supervisor | Janet Beroza |
 | Technical Supervisor | Jeremiah J Harris |
 | Vocal Direction | Jack Lee |
-| bookwriter | Arthur Laurents |
 | dance captain | Mark S Hoebee |
 | musical coordinator | "Red" Seymour Press |
 | production supervisor | Janet Beroza |

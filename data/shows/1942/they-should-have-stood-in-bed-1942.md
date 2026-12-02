@@ -188,6 +188,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Tarloff"
+      person_id: "36007"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Rifkin"
+      person_id: "pbp-leorifkin"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Tarloff"
+      person_id: "36007"
+    - department: "writing"
+      role: "Writer"
+      name: "David Shaw"
+      person_id: "22271"
     - department: "direction"
       role: "director"
       name: "Luther Adler"
@@ -376,10 +392,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | David Shaw, Frank Tarloff, Leo Rifkin |
-| playwright | Frank Tarloff |
+No other credits credits recorded.
 
 ## Box Office
 

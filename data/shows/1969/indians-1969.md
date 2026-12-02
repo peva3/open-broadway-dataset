@@ -496,6 +496,14 @@ people:
       role: "composer"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Kopit"
+      person_id: "7119"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Kopit"
+      person_id: "7119"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -747,10 +755,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -935,9 +943,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Richard Peaslee |
-| Writer | Arthur Kopit |
 | assistant to mr. smith | Jack Brown |
-| playwright | Arthur Kopit |
 | production assistant | Binti Hoskins |
 | production associate to mr. smith | Marian Kinsella |
 | theatre owner / operator | James L Nederlander |

@@ -460,6 +460,14 @@ people:
       role: "Vocal Arrangements"
       name: "Liza Redfield"
       person_id: "68159"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phillip Pruneau"
+      person_id: "89930"
+    - department: "writing"
+      role: "source material (based on the life of)"
+      name: "Sophie Tucker"
+      person_id: "100631"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -766,8 +774,6 @@ No orchestra credits recorded.
 | Music | Steve Allen |
 | Music Arrangements | Arthur Beck, Sid Ramin |
 | Produced in Association with | Max Flalkov, Michael Pollack |
-| bookwriter | Phillip Pruneau |
-| source material (based on the life of) | Sophie Tucker |
 
 ## Box Office
 

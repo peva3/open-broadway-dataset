@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Fry"
+      person_id: "18073"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Fry"
+      person_id: "18073"
     - department: "direction"
       role: "director"
       name: "Anthony Quayle"
@@ -339,8 +347,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featured Songs | Leonard Bernstein |
-| Writer | Christopher Fry |
-| playwright | Christopher Fry |
 
 ## Box Office
 

@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "assistant director"
       name: "Bob Avian"
@@ -386,10 +394,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -529,11 +537,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Crew | Helen Kira |
 | Production Supervisor | Tom Porter |
-| Writer | Neil Simon |
 | assistant to miss musser | Richard Winkler |
 | assistant to miss rich | Ellie Heller |
 | assistant to mr. rittman | Carole Lee Carroll |
-| playwright | Neil Simon |
 | production assistant | Helen Kira |
 | production supervisor | Tom Porter |
 | theatre owner / operator | Inc. Nancy Enterprises |

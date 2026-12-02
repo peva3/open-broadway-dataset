@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -463,9 +471,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Clurman | Sanford Meisner |
 | Settings | Mordecai Gorelik |
-| Writer | Clifford Odets |
 | assistant to mr. clurman | Sanford Meisner |
-| playwright | Clifford Odets |
 
 ## Box Office
 

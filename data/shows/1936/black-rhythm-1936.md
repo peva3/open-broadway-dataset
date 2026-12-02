@@ -366,6 +366,10 @@ people:
       role: "Musical Director"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Donald Heywood"
+      person_id: "24272"
     - department: "direction"
       role: "director"
       name: "Donald Heywood"
@@ -574,7 +578,6 @@ No orchestra credits recorded.
 | Book | Donald Heywood |
 | Lyrics | Donald Heywood |
 | Music | Donald Heywood |
-| bookwriter | Donald Heywood |
 
 ## Box Office
 

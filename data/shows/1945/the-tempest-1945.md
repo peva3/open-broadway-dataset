@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "Staging"
       name: "Margaret Webster"
@@ -582,8 +590,6 @@ No orchestra credits recorded.
 | Based on a Production Idea by | Eva LeGallienne |
 | Interpretation | Margaret Webster |
 | Original Music | David Diamond |
-| Playwright | William Shakespeare |
-| playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

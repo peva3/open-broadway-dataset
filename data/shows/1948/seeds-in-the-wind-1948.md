@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Goodman"
+      person_id: "7021"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Goodman"
+      person_id: "7021"
     - department: "direction"
       role: "director"
       name: "Paul Tripp"
@@ -375,10 +383,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Goodman |
-| playwright | Arthur Goodman |
+No other credits credits recorded.
 
 ## Box Office
 

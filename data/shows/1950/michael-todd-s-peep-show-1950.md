@@ -262,6 +262,10 @@ people:
       role: "composer"
       name: "Chakrband Bhumibol"
       person_id: "90405"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bobby Clark"
+      person_id: "12259"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -498,7 +502,6 @@ No orchestra credits recorded.
 | Book | Bobby Clark |
 | Lyrics | Prince Chakrband Bhumibol |
 | Music | Prince Chakrband Bhumibol |
-| bookwriter | Bobby Clark |
 
 ## Box Office
 

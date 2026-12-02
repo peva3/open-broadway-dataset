@@ -251,6 +251,34 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
+    - department: "writing"
+      role: "Writer"
+      name: "Eisa Davis"
+      person_id: "28827"
+    - department: "writing"
+      role: "Writer"
+      name: "Theresa Rebeck"
+      person_id: "104260"
+    - department: "writing"
+      role: "Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
+    - department: "writing"
+      role: "Writer"
+      name: "Julia Jordan"
+      person_id: "pbp-juliajordan"
+    - department: "writing"
+      role: "Writer"
+      name: "Warren Leight"
+      person_id: "109523"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Lew"
+      person_id: "pbp-michaellew"
     - department: "direction"
       role: "assistant director (\"dave chappelle is not crazy\")"
       name: "Amanda White"
@@ -631,8 +659,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Consultant | Stacey Bosworth |
 | Production Supervisor | Bradford Olson |
-| Writer | David Lindsay Abaire, Eisa Davis, Julia Jordan, Michael Lew, Theresa Rebeck, Warren Leight |
-| playwright | Theresa Rebeck |
 | production consultant | Stacey Bosworth |
 | production supervisor | Bradford Olson |
 

@@ -328,6 +328,14 @@ people:
       role: "Music Orchestrations"
       name: "Clare Grundman"
       person_id: "18568"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ira Wallach"
+      person_id: "48376"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ira Wallach"
+      person_id: "48376"
     - department: "direction"
       role: "publicity director"
       name: "Ben Kornzweig"
@@ -682,9 +690,7 @@ No orchestra credits recorded.
 | Lyrics | David Craig |
 | Music | David Baker |
 | Pianists | Dorothea Freitag, John Morris |
-| Sketches | Ira Wallach |
 | assistant to mr. daniels | William Wheeling |
-| bookwriter | Ira Wallach |
 | pianists | John Morris |
 
 ## Box Office

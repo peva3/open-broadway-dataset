@@ -481,6 +481,14 @@ people:
       role: "Vocal Arrangements"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Nora Johnson"
+      person_id: "85194"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nunnally Johnson"
+      person_id: "85575"
     - department: "direction"
       role: "assistant choreographer"
       name: "Charlene Mehl"
@@ -690,10 +698,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -883,9 +891,7 @@ No orchestra credits recorded.
 | Lyrics | Bob Merrill |
 | Music | Bob Merrill |
 | Music Contractor | Herbert Harris |
-| bookwriter | Nunnally Johnson |
 | music contractor | Herbert Harris |
-| source material (based on novel) | Nora Johnson |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

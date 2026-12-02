@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fredrick Stephani"
+      person_id: "37128"
+    - department: "writing"
+      role: "Writer"
+      name: "Murray Burnett"
+      person_id: "pbp-murrayburnett"
+    - department: "writing"
+      role: "Writer"
+      name: "Fredrick Stephani"
+      person_id: "37128"
     - department: "direction"
       role: "director (staging)"
       name: "JB Daniels"
@@ -406,10 +418,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fredrick Stephani, Murray Burnett |
-| playwright | Fredrick Stephani |
+No other credits credits recorded.
 
 ## Box Office
 

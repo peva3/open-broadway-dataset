@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "assistant director"
       name: "Alexander Greenfield"
@@ -624,13 +632,11 @@ No orchestra credits recorded.
 | Dialect Consultant | Elizabeth Smith |
 | Original Music | David Van+Tieghem |
 | Photographer | Carol Rosegg |
-| Playwright | George Bernard Shaw |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Roundabout Literary Manager | Jill Rafson |
 | Set Design | Scott Pask |
 | dialect consultant | Elizabeth Smith |
-| playwright | George Bernard Shaw |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

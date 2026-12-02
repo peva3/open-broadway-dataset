@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Nikolaievitch Ostrovsky"
+      person_id: "2679"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Nikolaievitch Ostrovsky"
+      person_id: "2679"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -173,10 +181,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexander Nikolaievitch Ostrovsky |
-| playwright | Alexander Nikolaievitch Ostrovsky |
+No other credits credits recorded.
 
 ## Box Office
 

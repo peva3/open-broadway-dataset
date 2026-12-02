@@ -109,6 +109,14 @@ people:
       role: "Incidental Music"
       name: "Craig Wasson"
       person_id: "20006"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Theodore Mann"
@@ -370,8 +378,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Colin Higgins"
+      person_id: "19320"
+    - department: "writing"
+      role: "Playwright"
+      name: "Colin Higgins"
+      person_id: "19320"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -535,12 +543,10 @@ No orchestra credits recorded.
 | Manager | Malcolm Allen |
 | Music Contractor | John Monaco |
 | Music, Lyrics and Sounds | David Amram |
-| Playwright | Colin Higgins |
 | Scenery Supervisor | Lynn Pecktal |
 | Special Effects | Chic Silber |
 | Technical Coordinator | Arthur P Siccardi |
 | music contractor | John Monaco |
-| playwright | Colin Higgins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

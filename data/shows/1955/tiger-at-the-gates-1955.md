@@ -252,6 +252,14 @@ people:
       role: "Composer"
       name: "Lennox Berkeley"
       person_id: "65972"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
     - department: "direction"
       role: "assistant to the director"
       name: "Diana Boddington"
@@ -513,10 +521,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -656,9 +664,7 @@ No orchestra credits recorded.
 | Music Contractor | Meyer Davis |
 | Produced In Association With | Henry M Margolis |
 | Translator | Christopher Fry |
-| Writer | Jean Giraudoux |
 | music contractor | Meyer Davis |
-| playwright | Jean Giraudoux |
 | production assistant | Jemison Hammond |
 | theatre owner / operator | The Shubert Organization |
 

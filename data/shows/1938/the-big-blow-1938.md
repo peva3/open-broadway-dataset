@@ -318,6 +318,14 @@ people:
       role: "composer"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore Pratt"
+      person_id: "104180"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore Pratt"
+      person_id: "104180"
     - department: "direction"
       role: "director (staging)"
       name: "Anton Bundsmann"
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 | Music | Hans Bruno Meyer |
 | Produced Under the Direction of | Morris Ankrum |
 | Produced in Association with | George Brewer |
-| Writer | Theodore Pratt |
-| playwright | Theodore Pratt |
 
 ## Box Office
 

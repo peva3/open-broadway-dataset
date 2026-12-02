@@ -428,6 +428,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
+    - department: "writing"
+      role: "Writer"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
     - department: "direction"
       role: "assistant director"
       name: "Mark Vietor"
@@ -777,8 +785,6 @@ No orchestra credits recorded.
 | Artistic Advisor | Michael Langham |
 | Founder and Artistic Advisor | Tony Randall |
 | Production Supervisor | Suzanne Prueter |
-| Writer | Nikolai Vassilievitch Gogol |
-| playwright | Nikolai Vassilievitch Gogol |
 | production supervisor | Suzanne Prueter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

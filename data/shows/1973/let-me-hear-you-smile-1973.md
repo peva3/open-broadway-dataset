@@ -55,6 +55,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonora Thuna"
+      person_id: "66537"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonora Thuna"
+      person_id: "66537"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Cauley"
+      person_id: "43831"
     - department: "direction"
       role: "director"
       name: "Harry Cauley"
@@ -273,10 +285,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Cauley, Leonora Thuna |
-| playwright | Leonora Thuna |
+No other credits credits recorded.
 
 ## Box Office
 

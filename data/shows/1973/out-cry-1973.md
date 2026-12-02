@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Peter Glenville"
@@ -332,8 +340,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Associate | Lucia Victor |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | production associate | Lucia Victor |
 
 ## Box Office

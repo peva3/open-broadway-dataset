@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anthony Young"
+      person_id: "6285"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Young"
+      person_id: "6285"
     - department: "direction"
       role: "director (staging)"
       name: "Stephen Van Gluck"
@@ -409,10 +417,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anthony Young |
-| playwright | Anthony Young |
+No other credits credits recorded.
 
 ## Box Office
 

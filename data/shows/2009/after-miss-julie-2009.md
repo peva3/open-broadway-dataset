@@ -116,6 +116,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Marber"
+      person_id: "87223"
+    - department: "writing"
+      role: "Playwright"
+      name: "Patrick Marber"
+      person_id: "87223"
     - department: "direction"
       role: "assistant director"
       name: "Alec Strum"
@@ -613,16 +625,13 @@ No orchestra credits recorded.
 | Dialect Coach | Deborah Hecht |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | Patrick Marber |
 | Produced in Association with | Ostar Productions, Sonia Friedman Productions |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Allen Moyer |
 | World Stage Premiere Presented at | The Donmar Warehouse |
 | dialect coach | Deborah Hecht |
-| playwright | Patrick Marber |
 | production photographer | Joan Marcus |
-| source material (based on play) | August Strindberg |
 
 ## Box Office
 

@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Geoffrey Kerr"
+      person_id: "38205"
+    - department: "writing"
+      role: "Writer"
+      name: "Geoffrey Kerr"
+      person_id: "38205"
     - department: "direction"
       role: "director"
       name: "Dan Jarratt"
@@ -277,10 +285,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Geoffrey Kerr |
-| playwright | Geoffrey Kerr |
+No other credits credits recorded.
 
 ## Box Office
 

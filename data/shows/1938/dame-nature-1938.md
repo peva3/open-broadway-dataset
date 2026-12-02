@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patricia Collinge"
+      person_id: "86952"
+    - department: "writing"
+      role: "Writer"
+      name: "Patricia Collinge"
+      person_id: "86952"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -319,8 +327,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a French Play by | Andre Birabeau |
-| Writer | Patricia Collinge |
-| playwright | Patricia Collinge |
 
 ## Box Office
 

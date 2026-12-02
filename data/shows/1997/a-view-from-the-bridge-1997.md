@@ -409,6 +409,14 @@ people:
       role: "Incidental Music"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David Steffen"
@@ -1098,10 +1106,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1301,12 +1309,10 @@ No orchestra credits recorded.
 | Dialect Coach | Sarah Felder |
 | Management Assistant | Cheryl Dennis |
 | Photographer | Joan Marcus |
-| Playwright | Arthur Miller |
 | Produced in Association with | Old Ivy Productions |
 | Roundabout Artistic Associate | Jim Carnahan |
 | dialect coach | Sarah Felder |
 | management assistant | Cheryl Dennis |
-| playwright | Arthur Miller |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

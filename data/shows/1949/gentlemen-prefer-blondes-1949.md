@@ -869,6 +869,10 @@ people:
       role: "Musical Director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Anita Loos"
+      person_id: "5134"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -1544,7 +1548,6 @@ No orchestra credits recorded.
 | assistant to mr. white | Frank Thompson |
 | assistant to mr. wilson | Bob Ingham |
 | orchestra manager | Morris Stonzek |
-| source material (based on novel) | Anita Loos |
 
 ## Box Office
 

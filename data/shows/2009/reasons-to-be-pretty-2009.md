@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil LaBute"
+      person_id: "84138"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil LaBute"
+      person_id: "84138"
     - department: "direction"
       role: "assistant director"
       name: "Ilana Becker"
@@ -513,10 +521,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -646,12 +654,10 @@ No orchestra credits recorded.
 | Associate to Jeffrey Richards | Jeremy Scott Blaustein |
 | Dramaturg | Stephen Willems |
 | Fight Captain | Michael Dempsey |
-| Playwright | Neil LaBute |
 | Production Photographer | Robert J Saferstein |
 | Sound and Music Design | Michael Bodeen, Rob Milburn |
 | Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
 | fight captain | Michael D Dempsey |
-| playwright | Neil LaBute |
 | production photographer | Robert J Saferstein |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

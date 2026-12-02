@@ -559,6 +559,18 @@ people:
       role: "Vocal Arrangements"
       name: "Rob Fisher"
       person_id: "93597"
+    - department: "writing"
+      role: "bookwriter (revised book)"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "bookwriter (revised book (1987))"
+      name: "John Weidman"
+      person_id: "58806"
+    - department: "writing"
+      role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "roundabout director of marketing and sales promotion"
       name: "David B Steffen"
@@ -1929,10 +1941,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2223,9 +2235,6 @@ No guest appearances recorded.
 | Roundabout Technical Supervisor | Steve Beers |
 | Synthesizer Programmer | Bruce Samuels |
 | assistant dance captain | Justin Greer |
-| bookwriter | P G Wodehouse |
-| bookwriter (revised book (1987)) | John Weidman |
-| bookwriter (revised book) | Howard Lindsay |
 | dance captain | Jennifer Savelli |
 | music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
 | musical coordinator | "Red" Seymour Press |

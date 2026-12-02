@@ -122,6 +122,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Milton Katselas"
@@ -415,8 +423,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Speech Consultant | Elizabeth Smith |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | production photographer | Martha Swope |
 | speech consultant | Elizabeth Smith |
 | technical supervisor | Jeremiah J Harris |

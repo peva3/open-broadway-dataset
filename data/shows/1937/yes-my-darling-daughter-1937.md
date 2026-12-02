@@ -87,6 +87,14 @@ people:
       role: "Arrangements and Orchestratrion"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Mark Reed"
+      person_id: "74769"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Reed"
+      person_id: "74769"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -278,8 +286,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Theatre Owner/Operator | Brady Enterprises, Inc. |
-| Writer | Mark Reed |
-| playwright | Mark Reed |
 | theatre owner / operator | Inc. Brady Enterprises |
 
 ## Box Office

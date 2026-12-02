@@ -445,6 +445,10 @@ people:
       role: "Musical Director"
       name: "Stanley Bennett"
       person_id: "100845"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Garland Howard"
+      person_id: "37611"
     - department: "direction"
       role: "choreographer"
       name: "Speedy Smith"
@@ -686,7 +690,6 @@ No orchestra credits recorded.
 | Lyrics | J C Johnson |
 | Music | J C Johnson |
 | Music and Lyrics of "St. Louis Blues" | W. C. Handy |
-| bookwriter | Garland Howard |
 
 ## Box Office
 

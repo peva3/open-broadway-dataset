@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Kirkland"
+      person_id: "2649"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Afford"
+      person_id: "pbp-maxafford"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Kirkland"
+      person_id: "2649"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
@@ -305,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexander Kirkland, Max Afford |
-| playwright | Alexander Kirkland |
+No other credits credits recorded.
 
 ## Box Office
 

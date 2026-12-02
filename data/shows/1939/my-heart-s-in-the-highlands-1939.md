@@ -192,6 +192,14 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Writer"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Lewis"
@@ -383,8 +391,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Paul Bowles |
-| Writer | William Saroyan |
-| playwright | William Saroyan |
 
 ## Box Office
 

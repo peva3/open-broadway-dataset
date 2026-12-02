@@ -179,6 +179,10 @@ people:
       role: "composer (original music)"
       name: "Peter Golub"
       person_id: "89178"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -545,10 +549,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -708,7 +712,6 @@ No orchestra credits recorded.
 | Events Photographer | Bruce Glikas |
 | MTC Literary Manager | Raphael Martin |
 | Original Music | Peter Golub |
-| Playwright | William Inge |
 | Produced at the Kirk Douglas Theatre | Center Theatre Group |
 | Production Photographer | Joan Marcus |
 | production photographer | Joan Marcus |

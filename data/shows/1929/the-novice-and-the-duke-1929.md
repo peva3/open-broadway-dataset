@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Olga Katzin"
+      person_id: "85755"
+    - department: "writing"
+      role: "Writer"
+      name: "Olga Katzin"
+      person_id: "85755"
     - department: "direction"
       role: "director"
       name: "Olga Katzin"
@@ -316,8 +324,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Measure for Measure" | William Shakespeare |
-| Writer | Olga Katzin |
-| playwright | Olga Katzin |
 
 ## Box Office
 

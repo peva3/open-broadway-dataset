@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herman Wouk"
+      person_id: "46857"
+    - department: "writing"
+      role: "Writer"
+      name: "Herman Wouk"
+      person_id: "46857"
     - department: "direction"
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -347,10 +355,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herman Wouk |
-| playwright | Herman Wouk |
+No other credits credits recorded.
 
 ## Box Office
 

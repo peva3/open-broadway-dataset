@@ -130,6 +130,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Odets"
@@ -518,11 +526,9 @@ No orchestra credits recorded.
 | Assistant to Mr. Odets | Peter Kass |
 | Assistant to Mr. Wiman | Lina Abarbanell |
 | Production Supervisor | Forrest C Haring |
-| Writer | Clifford Odets |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to mr. odets | Peter Kass |
 | assistant to mr. wiman | Lina Abarbanell |
-| playwright | Clifford Odets |
 | production supervisor | Forrest C Haring |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lee Shubert |

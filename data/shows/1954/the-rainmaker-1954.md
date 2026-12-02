@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Writer"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -310,9 +318,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Hope Abelson |
-| Writer | N Richard Nash |
 | assistant to mr. hammond | Ruth Popiel |
-| playwright | N Richard Nash |
 | production assistant | Richard Heimann |
 
 ## Box Office

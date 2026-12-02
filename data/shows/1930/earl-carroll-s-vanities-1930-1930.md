@@ -478,6 +478,18 @@ people:
       role: "Orchestration"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Eddie Welch"
+      person_id: "26830"
+    - department: "writing"
+      role: "Dialogue (Sketches)"
+      name: "Eugene Conrad"
+      person_id: "32331"
+    - department: "writing"
+      role: "Dialogue (Sketches)"
+      name: "Eddie Welch"
+      person_id: "26830"
     - department: "direction"
       role: "choreographer"
       name: "Leroy J Prinz"
@@ -730,11 +742,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialogue (Sketches) | Eddie Welch, Eugene Conrad |
 | Lyrics | EY Harburg, Ted Keohler |
 | Music | Harold Arlen, Jay Gorney |
 | Production Assembly | Earl Carroll |
-| bookwriter | Eddie Welch |
 
 ## Box Office
 

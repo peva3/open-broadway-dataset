@@ -604,6 +604,10 @@ people:
       role: "Assistant Conductor"
       name: "Robert Stanley"
       person_id: "94835"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -893,10 +897,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1123,7 +1127,6 @@ No orchestra credits recorded.
 | Tap Sequences | Miriam Nelson |
 | production photographer | Martha Swope |
 | rehearsal pianist | Scott Oakley |
-| source material (based on play) | Lynn Riggs |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

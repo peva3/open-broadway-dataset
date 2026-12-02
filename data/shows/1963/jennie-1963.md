@@ -498,6 +498,14 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arnold Schulman"
+      person_id: "6743"
+    - department: "writing"
+      role: "source material (suggested by book)"
+      name: "Marguerite Courtney"
+      person_id: "72932"
     - department: "direction"
       role: "choreographer"
       name: "Matt Mattox"
@@ -804,9 +812,7 @@ No orchestra credits recorded.
 | Music | Arthur Schwartz, Howard Dietz |
 | Produced by Arrangement with | Alan J Pakula |
 | Suggested by "Laurette" | Marguerite Courtney |
-| bookwriter | Arnold Schulman |
 | costumes | Irene Sharaff |
-| source material (suggested by book) | Marguerite Courtney |
 
 ## Box Office
 

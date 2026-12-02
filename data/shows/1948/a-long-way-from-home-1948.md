@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Randolph Goodman"
+      person_id: "91325"
+    - department: "writing"
+      role: "Writer"
+      name: "Randolph Goodman"
+      person_id: "91325"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Carroll"
+      person_id: "pbp-waltercarroll"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -417,8 +429,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From The Work By | Maxim Gorky |
-| Writer | Randolph Goodman, Walter Carroll |
-| playwright | Randolph Goodman |
 
 ## Box Office
 

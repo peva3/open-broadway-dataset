@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Daisy Wolf"
+      person_id: "20500"
+    - department: "writing"
+      role: "Writer"
+      name: "Daisy Wolf"
+      person_id: "20500"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -282,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Daisy Wolf |
-| playwright | Daisy Wolf |
+No other credits credits recorded.
 
 ## Box Office
 

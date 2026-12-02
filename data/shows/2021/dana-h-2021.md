@@ -47,6 +47,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Lucas Hnath"
+      person_id: "69739"
     - department: "direction"
       role: "Director"
       name: "Les Waters"
@@ -413,10 +417,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -527,7 +531,6 @@ No orchestra credits recorded.
 | General Management | 321 Theatrical Management |
 | Illusion & Lip Sync Consultant | Steve Cuiffo |
 | Lighting & Supertitle Design | Paul Toben |
-| Playwright | Lucas Hnath |
 | Production Management | Aurora Productions |
 | Production Photographer | Chad Batka |
 

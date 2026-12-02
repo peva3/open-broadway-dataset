@@ -56,6 +56,14 @@ people:
       role: "Musical Director"
       name: "Bob Stein"
       person_id: "12158"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Klein"
+      person_id: "94354"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Klein"
+      person_id: "94354"
     - department: "direction"
       role: "artistic director"
       name: "Theodore Mann"
@@ -259,8 +267,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Robert Klein |
-| Writer | Robert Klein |
-| playwright | Robert Klein |
 
 ## Box Office
 

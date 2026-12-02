@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Kearney"
+      person_id: "87208"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Kearney"
+      person_id: "87208"
     - department: "direction"
       role: "director"
       name: "Patrick Kearney"
@@ -271,10 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Patrick Kearney |
-| playwright | Patrick Kearney |
+No other credits credits recorded.
 
 ## Box Office
 

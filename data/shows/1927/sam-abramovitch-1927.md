@@ -335,6 +335,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Francois Porche"
+      person_id: "35143"
+    - department: "writing"
+      role: "Writer"
+      name: "Francois Porche"
+      person_id: "35143"
     - department: "direction"
       role: "Director"
       name: "Clifford Brooke"
@@ -524,8 +532,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Charlton Andrews |
-| Writer | Francois Porche |
-| playwright | Francois Porche |
 
 ## Box Office
 

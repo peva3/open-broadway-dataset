@@ -465,6 +465,14 @@ people:
       role: "Choral Arrangement and Direction"
       name: "Leonard De Paur"
       person_id: "87"
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Wilson"
+      person_id: "36095"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Wilson"
+      person_id: "36095"
     - department: "direction"
       role: "director"
       name: "Frank Wilson"
@@ -695,9 +703,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Directing Supervisor | John Houseman |
 | Musician | Gabriel Brown, Joseph N. Breen, Roy Holland, Virgil Van Clive |
-| Writer | Frank Wilson |
 | musician | Roy Holland |
-| playwright | Frank Wilson |
 
 ## Box Office
 

@@ -211,6 +211,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gip Hoppe"
+      person_id: "40670"
+    - department: "writing"
+      role: "Playwright"
+      name: "Gip Hoppe"
+      person_id: "40670"
     - department: "direction"
       role: "assistant to the director"
       name: "Daisy Walker"
@@ -759,13 +767,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Management Associate | John Forbes |
 | Photographer | Carol Rosegg |
-| Playwright | Gip Hoppe |
 | Production Consultant | Christopher Ashley |
 | Production Supervisor | Aurora Productions |
 | Promotions | The Nancy Richards Group |
 | Puppet Design | The Big Nazo Studio |
 | Set Design | David Gallo |
-| playwright | Gip Hoppe |
 | production consultant | Christopher Ashley |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

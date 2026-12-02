@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gypsy Rose Lee"
+      person_id: "42489"
+    - department: "writing"
+      role: "Writer"
+      name: "Gypsy Rose Lee"
+      person_id: "42489"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -522,8 +530,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Gypsy Rose Lee |
-| playwright | Gypsy Rose Lee |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

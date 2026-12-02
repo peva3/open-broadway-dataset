@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Playwright"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "director"
       name: "Vincent J Donehue"
@@ -285,10 +293,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -406,8 +414,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Horton Foote |
-| playwright | Horton Foote |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

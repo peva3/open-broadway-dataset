@@ -123,6 +123,18 @@ people:
       role: "Conductor"
       name: "Samuel L. M. Barlow"
       person_id: "pbp-samuellmbarlow"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "director"
       name: "Bretaigne Windust"
@@ -344,10 +356,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | SN Behrman |
 | Music | Samuel L. M. Barlow |
-| Writer | Jean Giraudoux |
-| playwright | Jean Giraudoux |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -332,6 +332,10 @@ people:
       role: "Lyricist"
       name: "Stanley Adams"
       person_id: "100834"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Clayton Ashley"
+      person_id: "18923"
     - department: "direction"
       role: "choreographer"
       name: "Boots McKenna"
@@ -576,7 +580,6 @@ No orchestra credits recorded.
 | Book | Clayton Ashley |
 | Featured Songs | Bud Burton |
 | Produced in Association With | Clayton Ashley |
-| bookwriter | Clayton Ashley |
 
 ## Box Office
 

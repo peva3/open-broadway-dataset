@@ -177,6 +177,14 @@ people:
       role: "Composer"
       name: "Ian McDonald"
       person_id: "47941"
+    - department: "writing"
+      role: "playwright"
+      name: "Jill Shearer"
+      person_id: "55406"
+    - department: "writing"
+      role: "Writer"
+      name: "Jill Shearer"
+      person_id: "55406"
     - department: "direction"
       role: "director"
       name: "Simon Phillips"
@@ -474,8 +482,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Sally Sears |
 | Technical Supervisor | Peter Fulbright |
-| Writer | Jill Shearer |
-| playwright | Jill Shearer |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

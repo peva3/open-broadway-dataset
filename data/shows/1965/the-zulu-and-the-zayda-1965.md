@@ -268,6 +268,14 @@ people:
       role: "Musical Supervisor"
       name: "Meyer Kupferman"
       person_id: "78365"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Dan Jacobson"
+      person_id: "20669"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Da Silva"
+      person_id: "47388"
     - department: "direction"
       role: "director"
       name: "Dore Schary"
@@ -535,9 +543,7 @@ No orchestra credits recorded.
 | Conducted | Michael Spivakowsky |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| bookwriter | Howard Da Silva |
 | settings/lighting | Jean Eckart |
-| source material (based on story) | Dan Jacobson |
 
 ## Box Office
 

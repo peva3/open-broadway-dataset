@@ -308,6 +308,10 @@ people:
       role: "Conductor"
       name: "Stephen Reinhardt"
       person_id: "101386"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bob Randall"
+      person_id: "12120"
     - department: "direction"
       role: "choreographer"
       name: "Grover Dale"
@@ -819,7 +823,6 @@ No guest appearances recorded.
 | assistant to mr. henning | Glen Priest |
 | assistant to mr. nelson | Jim Harrison |
 | assistant to mr. ramone | Hank Cattaneo |
-| bookwriter | Bob Randall |
 | magic | Doug Henning |
 | production assistant | Walter Wood |
 | production photographer | Kenn Duncan |

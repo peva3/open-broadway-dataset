@@ -33,6 +33,10 @@ people:
       role: "composer/lyricist"
       name: "Harold Rome"
       person_id: "43412"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phillip G Epstein"
+      person_id: "89909"
   producers: []
   crew: []
   orchestra: []
@@ -164,9 +168,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Phillip G Epstein |
+No other credits credits recorded.
 
 ## Box Office
 

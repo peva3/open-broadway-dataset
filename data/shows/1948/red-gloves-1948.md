@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Daniel Taradash"
+      person_id: "21076"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -419,11 +431,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Daniel Taradash |
 | Produced by Arrangement with | Gabriel Pascal |
-| Writer | Jean Paul Sartre |
 | assistant to mr. harris | Shirley Berick |
-| playwright | Jean Paul Sartre |
 | production assistant to mr. harris | Fred F Finklehoffe |
 
 ## Box Office

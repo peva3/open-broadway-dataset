@@ -436,6 +436,14 @@ people:
       role: "Orchestration"
       name: "Werner Janssen"
       person_id: "109726"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fanny Todd Mitchell"
+      person_id: "33465"
+    - department: "writing"
+      role: "Source Material (from the play \"Mlle. Ma Mere\")"
+      name: "Louis Verneuil"
+      person_id: "69299"
     - department: "direction"
       role: "director (staging)"
       name: "George Marion"
@@ -692,8 +700,6 @@ No orchestra credits recorded.
 | Book | Fanny Todd Mitchell |
 | Lyrics | J Keirn Brennan, Mann Holiner |
 | Music | Werner Janssen |
-| Source Material (from the play "Mlle. Ma Mere") | Louis Verneuil |
-| bookwriter | Fanny Todd Mitchell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

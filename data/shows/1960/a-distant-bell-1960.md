@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Katherine Morrill"
+      person_id: "62346"
+    - department: "writing"
+      role: "Writer"
+      name: "Katherine Morrill"
+      person_id: "62346"
     - department: "direction"
       role: "director"
       name: "Norman Twain"
@@ -413,8 +421,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Norman Twain |
-| Writer | Katherine Morrill |
-| playwright | Katherine Morrill |
 
 ## Box Office
 

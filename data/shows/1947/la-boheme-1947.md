@@ -106,6 +106,14 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Henri Murger"
+      person_id: "45915"
+    - department: "writing"
+      role: "libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -287,10 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| libretto | Luigi Illica |
-| source material (based on material) | Henri Murger |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Randolph Carter"
+      person_id: "91321"
+    - department: "writing"
+      role: "Writer"
+      name: "Randolph Carter"
+      person_id: "91321"
     - department: "direction"
       role: "director"
       name: "Herbert Machiz"
@@ -357,8 +365,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "The Europeans" | Henry James |
 | Produced In Association With | Theatre Corporation of America |
-| Writer | Randolph Carter |
-| playwright | Randolph Carter |
 
 ## Box Office
 

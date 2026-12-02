@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lonnie Coleman"
+      person_id: "68486"
+    - department: "writing"
+      role: "Writer"
+      name: "Lonnie Coleman"
+      person_id: "68486"
     - department: "direction"
       role: "director"
       name: "Porter Van Zandt"
@@ -330,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lonnie Coleman |
-| playwright | Lonnie Coleman |
+No other credits credits recorded.
 
 ## Box Office
 

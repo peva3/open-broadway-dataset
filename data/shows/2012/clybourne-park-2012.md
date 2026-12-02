@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bruce Norris"
+      person_id: "13226"
+    - department: "writing"
+      role: "Playwright"
+      name: "Bruce Norris"
+      person_id: "13226"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -602,10 +610,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -738,10 +746,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originating Theatre | Playwrights Horizons |
-| Playwright | Bruce Norris |
 | Produced in Association with | Lincoln Center Theater |
 | Production Management | Aurora Productions |
-| playwright | Bruce Norris |
 
 ## Box Office
 

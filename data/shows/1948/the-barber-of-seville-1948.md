@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Gioacchino Rossini"
       person_id: "40649"
+    - department: "writing"
+      role: "librettist"
+      name: "Cesare Sterbini"
+      person_id: "15755"
+    - department: "writing"
+      role: "Libretto"
+      name: "Cesare Sterbini"
+      person_id: "15755"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -187,9 +195,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Le Barbier de Séville" | Pierre Augustin Beaumarchais |
-| Libretto | Cesare Sterbini |
 | Music | Gioacchino Rossini |
-| librettist | Cesare Sterbini |
 
 ## Box Office
 

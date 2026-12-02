@@ -165,6 +165,10 @@ people:
       role: "Incidental Music"
       name: "Maurice Jarre"
       person_id: "77171"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Vilar"
@@ -429,7 +433,6 @@ No orchestra credits recorded.
 | General Administrator of Theatre National Populaire | Jean Rouvet |
 | Produced in Association with | Government of the French Republic |
 | Secretary of Administration of Theatre National Populaire | Rejane Bansard |
-| playwright | Molière |
 
 ## Box Office
 

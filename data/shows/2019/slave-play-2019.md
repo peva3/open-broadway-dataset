@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jeremy O Harris"
+      person_id: "54744"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jeremy O Harris"
+      person_id: "54744"
     - department: "direction"
       role: "movement director"
       name: "Byron Easley"
@@ -739,10 +747,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -884,14 +892,12 @@ No orchestra credits recorded.
 | Dramaturg | Amauta Marston Firmino |
 | General Management | Foresight Theatrical, Mark Shacket |
 | Movement | Byron Easley |
-| Playwright | Jeremy O Harris |
 | Production Counsel | Nevin Law Group |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
 | Social Media | Marathon Digital |
 | author | Jeremy O Harris |
 | dramaturgy | Amauta Marston Firmino |
-| playwright | Jeremy O Harris |
 | production counsel | Doug Nevin |
 
 ## Box Office

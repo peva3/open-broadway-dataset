@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Clark"
+      person_id: "12817"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Clark"
+      person_id: "12817"
     - department: "direction"
       role: "director"
       name: "Patrick Garland"
@@ -276,8 +284,6 @@ No orchestra credits recorded.
 | Produced by arrangement with | Astramead Ltd., Freeshooter Productions Ltd. |
 | Technical Coordinator | Arthur P Siccardi |
 | Technical Supervisor | Joseph Monaco |
-| Writer | Brian Clark |
-| playwright | Brian Clark |
 | technical coordinator | Arthur Siccardi |
 | technical supervisor | Joseph Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

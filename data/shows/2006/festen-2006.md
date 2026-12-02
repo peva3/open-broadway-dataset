@@ -216,6 +216,14 @@ people:
       role: "composer (original music)"
       name: "Orlando Gough"
       person_id: "86150"
+    - department: "writing"
+      role: "playwright"
+      name: "David Eldridge"
+      person_id: "21699"
+    - department: "writing"
+      role: "source material (based on play & motion picture)"
+      name: "Thomas Vinterberg"
+      person_id: "104793"
     - department: "direction"
       role: "director"
       name: "Rufus Norris"
@@ -632,9 +640,7 @@ No orchestra credits recorded.
 | Technical Supervisor | Larry Morley |
 | Vocal Coach | Deborah Hecht |
 | fight coordinator | Michael G Chin |
-| playwright | David Eldridge |
 | production photographer | Joan Marcus |
-| source material (based on play & motion picture) | Thomas Vinterberg |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Irving Berlin |
 | vocal coach | Deborah Hecht |

@@ -78,6 +78,18 @@ people:
       role: "Music Orchestrations"
       name: "Eva C Brooks"
       person_id: "32580"
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Hayes Dean"
+      person_id: "89740"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phillip Hayes Dean"
+      person_id: "89913"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Hayes Dean"
+      person_id: "89740"
     - department: "direction"
       role: "choreographer"
       name: "Dianne McIntyre"
@@ -366,9 +378,6 @@ No orchestra credits recorded.
 | Produced in Association with | South Street Theater |
 | Production Conception | Crossroads Theatre Company |
 | This production was further nourished at | Peterborough Players |
-| Writer | Philip Hayes Dean |
-| bookwriter | Phillip Hayes Dean |
-| playwright | Philip Hayes Dean |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

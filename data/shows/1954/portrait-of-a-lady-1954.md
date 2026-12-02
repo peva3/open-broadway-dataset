@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Archibald"
+      person_id: "110185"
+    - department: "writing"
+      role: "Writer"
+      name: "William Archibald"
+      person_id: "110185"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -375,10 +383,8 @@ No music credits recorded.
 | --- | --- |
 | Assistant to William and Jean Eckart | Klaus Holm |
 | Based On The Novel By | Henry James |
-| Writer | William Archibald |
 | assistant to mr. quintero | Leigh Connell |
 | assistant to william and jean eckart | Klaus Holm |
-| playwright | William Archibald |
 | production assistant | Joan Hassett |
 
 ## Box Office

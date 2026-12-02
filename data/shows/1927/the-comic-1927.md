@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lajos Luria"
+      person_id: "64520"
+    - department: "writing"
+      role: "Writer"
+      name: "Lajos Luria"
+      person_id: "64520"
     - department: "direction"
       role: "director (staging)"
       name: "J C Nugent"
@@ -235,8 +243,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | James L. A. Burrell, Lawrence R. Brown |
-| Writer | Lajos Luria |
-| playwright | Lajos Luria |
 
 ## Box Office
 

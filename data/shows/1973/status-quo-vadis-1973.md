@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Driver"
+      person_id: "24226"
     - department: "direction"
       role: "director"
       name: "Donald Driver"
@@ -414,8 +422,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Associate | Joy Welfeld |
-| Writer | Donald Driver |
-| playwright | Donald Driver |
 | production associate | Joy Welfeld |
 
 ## Box Office

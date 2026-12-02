@@ -171,6 +171,10 @@ people:
       role: "lyricist"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Will Morrissey"
+      person_id: "110018"
     - department: "direction"
       role: "director"
       name: "William Morrissey"
@@ -356,7 +360,6 @@ No orchestra credits recorded.
 | Book | Ballard MacDonald, Edward Hurley, Will Morrissey |
 | Lyrics | Donald Heywood, Porter Grainger |
 | Music | Donald Heywood, Porter Grainger |
-| bookwriter | Will Morrissey |
 
 ## Box Office
 

@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Cortis"
+      person_id: "31470"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Cortis"
+      person_id: "31470"
+    - department: "writing"
+      role: "Writer"
+      name: "Louise Cortis"
+      person_id: "pbp-louisecortis"
     - department: "direction"
       role: "director (staging)"
       name: "Jasper Deeter"
@@ -246,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ernest Cortis, Louise Cortis |
-| playwright | Ernest Cortis |
+No other credits credits recorded.
 
 ## Box Office
 

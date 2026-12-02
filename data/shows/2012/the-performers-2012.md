@@ -146,6 +146,14 @@ people:
       role: "Composer"
       name: "Julian Fleisher"
       person_id: "pbp-julianfleisher"
+    - department: "writing"
+      role: "playwright"
+      name: "David West Read"
+      person_id: "22414"
+    - department: "writing"
+      role: "Playwright"
+      name: "David West Read"
+      person_id: "22414"
     - department: "direction"
       role: "director"
       name: "Evan Cabnet"
@@ -543,11 +551,9 @@ No orchestra credits recorded.
 | Executive Consultant | Emanuel Azenberg |
 | General Management | Aged in Wood, Lizbeth Cone, Stephen Kocis |
 | Originally Commissioned by | South Coast Repertory |
-| Playwright | David West Read |
 | Production Management | Brian Lynch, Chris Kluth, Theatretech, Inc. |
 | Production Photography | Carol Rosegg |
 | Set Design | Anna Louizos |
-| playwright | David West Read |
 
 ## Box Office
 

@@ -412,6 +412,18 @@ people:
       role: "Additional orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Père Alexandre Dumas"
+      person_id: "2777"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Kirk Nurock"
+      person_id: "63931"
     - department: "direction"
       role: "Director"
       name: "Tom O'Horgan"
@@ -720,13 +732,10 @@ No orchestra credits recorded.
 | Fight Direction | Steve Dunnington |
 | Lyrics | Clifford Grey, P G Wodehouse |
 | Music | Rudolf Friml |
-| Music Adaptation | Kirk Nurock |
 | Music arrangements | Kirk Nurock |
 | New book | Mark Bramble |
 | Photographer | Martha Swope |
 | Technical Supervisor | Jeremiah J Harris |
-| bookwriter | William Anthony McGuire |
-| source material (based on novel) | Père Alexandre Dumas |
 
 ## Box Office
 

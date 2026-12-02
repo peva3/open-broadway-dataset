@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Reginald Lawrence"
+      person_id: "92049"
+    - department: "writing"
+      role: "Writer"
+      name: "S K Lauren"
+      person_id: "97629"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Lawrence"
+      person_id: "92049"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -297,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Reginald Lawrence, S K Lauren |
-| playwright | Reginald Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

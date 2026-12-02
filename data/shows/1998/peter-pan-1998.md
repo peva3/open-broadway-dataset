@@ -479,6 +479,10 @@ people:
       role: "Vocal Arrangements"
       name: "Craig Barna"
       person_id: "19951"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director"
       name: "Glenn Casale"
@@ -1213,7 +1217,6 @@ No guest appearances recorded.
 | Photographer | Craig Schwartz, Michael Lamont |
 | Rehearsal Pianist | Bruce Barnes |
 | Special Effects | Bear Burge, Dark Hoffman |
-| bookwriter | James M Barrie |
 | dance captain | William Alan Coats |
 | flying effects | Inc. Zfx |
 | reed | David Wechsler |

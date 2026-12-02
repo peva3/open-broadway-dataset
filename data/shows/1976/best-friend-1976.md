@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Sawyer"
+      person_id: "79147"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Sawyer"
+      person_id: "79147"
     - department: "direction"
       role: "director"
       name: "Marty Jacobs"
@@ -368,9 +376,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Creative Consultant | Doug Taylor |
 | Produced in Association with | Nancy Davis, Rosemary Vuocolo |
-| Writer | Michael Sawyer |
 | creative consultant | Doug Taylor |
-| playwright | Michael Sawyer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

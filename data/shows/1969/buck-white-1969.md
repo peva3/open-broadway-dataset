@@ -156,6 +156,10 @@ people:
       role: "Music Orchestrations"
       name: "Mike Terry"
       person_id: "79648"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Oscar Brown Jr."
+      person_id: "86212"
     - department: "direction"
       role: "director"
       name: "Jean Pace"
@@ -392,7 +396,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play "Big Time Buck White" by | Joseph Dolan Tuotti |
-| Book Adaptation | Oscar Brown Jr. |
 | Lyrics | Oscar Brown Jr. |
 | Music | Oscar Brown Jr. |
 | Music Arrangements | Merl Saunders, Mike Terry |

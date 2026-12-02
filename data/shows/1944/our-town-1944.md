@@ -188,6 +188,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director (staging)"
       name: "Wesley McKee"
@@ -371,7 +375,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Thornton Wilder |
-| playwright | Thornton Wilder |
 
 ## Box Office
 

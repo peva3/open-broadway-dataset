@@ -345,6 +345,14 @@ people:
       role: "Original Composer"
       name: "Adam Cork"
       person_id: "766"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "movement director"
       name: "Georgina Lamb"
@@ -766,10 +774,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -940,9 +948,7 @@ No orchestra credits recorded.
 | Production Staff | Actors' Equity Association |
 | Set Design | Anthony Ward |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella, Sam Ellis |
-| Writer | William Shakespeare |
 | automated lighting programmer | Marc Polimeni |
-| playwright | William Shakespeare |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

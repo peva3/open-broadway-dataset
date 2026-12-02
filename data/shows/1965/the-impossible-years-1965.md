@@ -265,6 +265,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Marx"
+      person_id: "7173"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Fisher"
+      person_id: "94100"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Marx"
+      person_id: "7173"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -612,9 +624,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Arthur Marx, Robert Fisher |
 | assistant to miss roth | Ramse Mostoller |
-| playwright | Arthur Marx |
 
 ## Box Office
 

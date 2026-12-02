@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jules Feiffer"
+      person_id: "60854"
+    - department: "writing"
+      role: "Writer"
+      name: "Jules Feiffer"
+      person_id: "60854"
     - department: "direction"
       role: "assistant director"
       name: "John H Davis"
@@ -382,10 +390,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -516,8 +524,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | The Circle Repertory Company |
 | Special Effects | Robert E McCarthy |
-| Writer | Jules Feiffer |
-| playwright | Jules Feiffer |
 | production photographer | Martha Swope |
 | theatre owner / operator | David J Cogan |
 

@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George H Corey"
+      person_id: "38835"
+    - department: "writing"
+      role: "Writer"
+      name: "George H Corey"
+      person_id: "38835"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -171,10 +179,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George H Corey |
-| playwright | George H Corey |
+No other credits credits recorded.
 
 ## Box Office
 

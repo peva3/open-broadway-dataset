@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "John A Kirkpatrick"
+      person_id: "56722"
     - department: "direction"
       role: "director"
       name: "Edgar Henning"
@@ -294,9 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John A Kirkpatrick |
+No other credits credits recorded.
 
 ## Box Office
 

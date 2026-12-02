@@ -201,6 +201,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -435,10 +443,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -585,9 +593,7 @@ No orchestra credits recorded.
 | Dialect Consultant | Tim Monich |
 | Photographer | Martha Swope |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Arthur Miller |
 | dialect consultant | Tim Monich |
-| playwright | Arthur Miller |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

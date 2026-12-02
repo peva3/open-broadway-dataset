@@ -495,10 +495,14 @@ people:
       role: "Dance Music Arrangements"
       name: "John Morris"
       person_id: "58197"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
       name: "Aaron Ruben"
       person_id: "498"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
     - department: "direction"
       role: "assistant to the director"
       name: "Ashley Feinstein"
@@ -762,7 +766,6 @@ No guest appearances recorded.
 | assistant to the choreographer | Nina Popova |
 | assistant to the director | Ashley Feinstein |
 | choreographer | Boris Runanin |
-| director (sketches director) | Aaron Ruben |
 
 ## Design
 
@@ -813,7 +816,6 @@ No orchestra credits recorded.
 | Music | Richard Lewine |
 | Music Contractor | Meyer Davis |
 | Music Copyist Supervisor | Bert Clayton Williams |
-| Sketches by | Arnold B Horwitt |
 | music contractor | Meyer Davis |
 | music copyist supervisor | Bert Clayton Williams |
 | settings/lighting | Ralph Alswang |

@@ -146,6 +146,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -371,7 +375,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Men's Costumes | Helene Pons |
 | Translation | Constance Garnett |
-| Writer | Anton Chekhov |
 | assistant to aline bernstein | Irene Sharaff |
 
 ## Box Office

@@ -154,6 +154,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anthony Marriott"
+      person_id: "6212"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Marriott"
+      person_id: "6212"
+    - department: "writing"
+      role: "Writer"
+      name: "Alistair Foot"
+      person_id: "pbp-alistairfoot"
     - department: "direction"
       role: "director"
       name: "Christopher Hewett"
@@ -388,8 +400,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | John Gale |
-| Writer | Alistair Foot, Anthony Marriott |
-| playwright | Anthony Marriott |
 
 ## Box Office
 

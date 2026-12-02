@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Rosendahl"
+      person_id: "46353"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Rosendahl"
+      person_id: "46353"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ober"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry Rosendahl |
-| playwright | Henry Rosendahl |
+No other credits credits recorded.
 
 ## Box Office
 

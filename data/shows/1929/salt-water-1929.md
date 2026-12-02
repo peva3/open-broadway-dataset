@@ -111,6 +111,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Jarrett"
+      person_id: "20956"
     - department: "direction"
       role: "director (staging)"
       name: "John Golden"
@@ -266,9 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Daniel Jarrett |
+No other credits credits recorded.
 
 ## Box Office
 

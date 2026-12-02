@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John P Marquand"
+      person_id: "58286"
+    - department: "writing"
+      role: "Writer"
+      name: "John P Marquand"
+      person_id: "58286"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -422,8 +434,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Pulitzer Prize-winning Novel | John P Marquand |
-| Writer | George S Kaufman, John P Marquand |
-| playwright | John P Marquand |
 
 ## Box Office
 

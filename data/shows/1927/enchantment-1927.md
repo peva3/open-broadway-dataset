@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Jefferson Farjeon"
+      person_id: "59699"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Jefferson Farjeon"
+      person_id: "59699"
     - department: "direction"
       role: "director"
       name: "Robert Rendel"
@@ -233,10 +241,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Jefferson Farjeon |
-| playwright | Joseph Jefferson Farjeon |
+No other credits credits recorded.
 
 ## Box Office
 

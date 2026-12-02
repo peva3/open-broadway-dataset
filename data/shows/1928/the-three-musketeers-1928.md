@@ -768,6 +768,18 @@ people:
       role: "Composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Père Alexandre Dumas"
+      person_id: "2777"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Alexandre Dumas"
+      person_id: "pbp-alexandredumas"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Albertina Rasch"
@@ -1078,9 +1090,6 @@ No orchestra credits recorded.
 | Book | William Anthony McGuire |
 | Duel Arrangment | Louis Hector |
 | Lyrics | Clifford Grey, P G Wodehouse |
-| Source Material (from the novel) | Alexandre Dumas |
-| bookwriter | William Anthony McGuire |
-| source material (based on novel) | Père Alexandre Dumas |
 
 ## Box Office
 

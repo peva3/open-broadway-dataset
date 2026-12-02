@@ -75,7 +75,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Burrill"
+      person_id: "75638"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Burrill"
+      person_id: "75638"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -222,10 +230,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary Burrill |
-| playwright | Mary Burrill |
+No other credits credits recorded.
 
 ## Box Office
 

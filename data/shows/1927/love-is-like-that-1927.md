@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
     - department: "direction"
       role: "director (staging)"
       name: "Dudley Digges"
@@ -286,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenyon Nicholson, SN Behrman |
-| playwright | Kenyon Nicholson |
+No other credits credits recorded.
 
 ## Box Office
 

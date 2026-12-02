@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rufus King"
+      person_id: "96846"
+    - department: "writing"
+      role: "Writer"
+      name: "Rufus King"
+      person_id: "96846"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rufus King |
-| playwright | Rufus King |
+No other credits credits recorded.
 
 ## Box Office
 

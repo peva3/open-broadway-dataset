@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Wead"
+      person_id: "36075"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Wead"
+      person_id: "36075"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -379,10 +387,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Wead |
-| playwright | Frank Wead |
+No other credits credits recorded.
 
 ## Box Office
 

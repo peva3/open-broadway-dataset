@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Source Material"
+      name: "Mary Lesswell"
+      person_id: "pbp-marylesswell"
     - department: "direction"
       role: "director"
       name: "Jack Kirkland"
@@ -414,11 +426,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Mary Lesswell |
-| Writer | Jack Kirkland |
-| playwright | Jack Kirkland |
+No other credits credits recorded.
 
 ## Box Office
 

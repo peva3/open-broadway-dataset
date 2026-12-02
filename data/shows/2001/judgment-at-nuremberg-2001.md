@@ -277,6 +277,14 @@ people:
       role: "Composer"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Abby Mann"
+      person_id: "538"
+    - department: "writing"
+      role: "Writer"
+      name: "Abby Mann"
+      person_id: "538"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -678,10 +686,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -840,8 +848,6 @@ No orchestra credits recorded.
 | Production Supervisor | Mitchell Erickson |
 | Set Design | James Noone |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Abby Mann |
-| playwright | Abby Mann |
 | production supervisor | Mitchell Erickson |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

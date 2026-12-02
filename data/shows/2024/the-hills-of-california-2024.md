@@ -227,6 +227,10 @@ people:
       role: "Associate Music Supervisor"
       name: "Rebekah Bruce"
       person_id: "pbp-rebekahbruce"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jez Butterworth"
+      person_id: "55353"
     - department: "direction"
       role: "Director"
       name: "Sam Mendes"
@@ -802,10 +806,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -954,7 +958,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Jez Butterworth |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | U.K. Dialect Coach | Danièle Lydon |

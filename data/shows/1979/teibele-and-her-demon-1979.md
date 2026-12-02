@@ -136,6 +136,14 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "playwright"
+      name: "Isaac Bashevis Singer"
+      person_id: "48850"
+    - department: "writing"
+      role: "Writer"
+      name: "Eve Friedman"
+      person_id: "pbp-evefriedman"
     - department: "direction"
       role: "director"
       name: "Stephen Kanee"
@@ -490,9 +498,7 @@ No orchestra credits recorded.
 | Photographer | Sy Friedman |
 | Production Supervisor | Fritz Holt |
 | Writen | Isaac Bashevis Singer |
-| Writer | Eve Friedman |
 | musical coordinator | Earl Shendell |
-| playwright | Isaac Bashevis Singer |
 | production photographer | Sy Friedman |
 | production supervisor | Fritz Holt |
 | theatre owner / operator | The Messrs Nederlander |

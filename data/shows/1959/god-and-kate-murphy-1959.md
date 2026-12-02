@@ -141,6 +141,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kieran Tunne"
+      person_id: "63762"
+    - department: "writing"
+      role: "Writer"
+      name: "Kieran Tunne"
+      person_id: "63762"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -314,10 +322,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -431,10 +439,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kieran Tunne |
-| playwright | Kieran Tunne |
+No other credits credits recorded.
 
 ## Box Office
 

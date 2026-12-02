@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Ashton"
+      person_id: "46518"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -300,9 +304,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert Ashton |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -116,6 +116,10 @@ people:
       role: "musical director"
       name: "Constantine Kitsopoulos"
       person_id: "19631"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Oscar Hijuelos"
+      person_id: "86228"
     - department: "direction"
       role: "director"
       name: "Arne Glimcher"
@@ -311,9 +315,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on book) | Oscar Hijuelos |
+No other credits credits recorded.
 
 ## Box Office
 

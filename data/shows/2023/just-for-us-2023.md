@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Alex Edelman"
+      person_id: "pbp-alexedelman"
     - department: "direction"
       role: "Director"
       name: "Adam Brace"
@@ -378,7 +382,6 @@ No orchestra credits recorded.
 | Production Photographer | Matthew Murphy |
 | Social Media | Marathon Digital |
 | Vocal Coach | Kate Wilson |
-| Writer | Alex Edelman |
 
 ## Box Office
 

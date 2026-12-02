@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis LaRusso II"
+      person_id: "pbp-louislarussoii"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -473,9 +481,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Consultant | Jose Torres |
 | Presenter | SEE Theatre Network |
-| Writer | Louis LaRusso II |
 | assistant to mr. torres | Danny Aiello III |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | presenter | SEE Theatre Network |
 | theatre operator | Lester Osterman |
 

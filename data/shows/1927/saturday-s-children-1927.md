@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -271,10 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Maxwell Anderson |
-| playwright | Maxwell Anderson |
+No other credits credits recorded.
 
 ## Box Office
 

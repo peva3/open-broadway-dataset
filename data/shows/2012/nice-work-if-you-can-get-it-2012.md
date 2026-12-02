@@ -498,6 +498,10 @@ people:
       role: "Orchestrations"
       name: "Bill Elliott"
       person_id: "11116"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe DiPietro"
+      person_id: "56292"
     - department: "direction"
       role: "director"
       name: "Kathleen Marshall"
@@ -1774,10 +1778,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2016,7 +2020,6 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Tech Production Services | James Kolpin, Mary Duffe, Peter Fulbright |
 | Technical Supervision | Hudson Theatrical Associates |
-| bookwriter | Joe DiPietro |
 
 ## Box Office
 

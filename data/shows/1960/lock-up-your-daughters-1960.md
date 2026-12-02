@@ -125,6 +125,10 @@ people:
       role: "musical director"
       name: "Max Goberman"
       person_id: "77335"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bernard Miles"
+      person_id: "9652"
     - department: "direction"
       role: "director"
       name: "Alfred Drake"
@@ -310,9 +314,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Bernard Miles |
+No other credits credits recorded.
 
 ## Box Office
 

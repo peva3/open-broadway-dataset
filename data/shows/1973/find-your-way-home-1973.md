@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" John Hopkins"
+      person_id: "57746"
+    - department: "writing"
+      role: "Writer"
+      name: "John Hopkins"
+      person_id: "pbp-johnhopkins"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -249,10 +257,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -346,10 +354,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Hopkins |
-| playwright | "ii" John Hopkins |
+No other credits credits recorded.
 
 ## Box Office
 

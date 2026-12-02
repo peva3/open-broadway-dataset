@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benjamin Graham"
+      person_id: "9400"
+    - department: "writing"
+      role: "Writer"
+      name: "Benjamin Graham"
+      person_id: "9400"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
@@ -348,10 +356,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Benjamin Graham |
-| playwright | Benjamin Graham |
+No other credits credits recorded.
 
 ## Box Office
 

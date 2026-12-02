@@ -300,6 +300,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Francis Edwards Faragoh"
+      person_id: "34994"
+    - department: "writing"
+      role: "Writer"
+      name: "Francis Edwards Faragoh"
+      person_id: "34994"
     - department: "direction"
       role: "director (staging)"
       name: "Joseph Losey"
@@ -498,10 +506,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Francis Edwards Faragoh |
-| playwright | Francis Edwards Faragoh |
+No other credits credits recorded.
 
 ## Box Office
 

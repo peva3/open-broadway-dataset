@@ -188,6 +188,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright (original (german))"
+      name: "Vicki Baum"
+      person_id: "107087"
+    - department: "writing"
+      role: "playwright"
+      name: "W A Drake"
+      person_id: "108645"
+    - department: "writing"
+      role: "Writer"
+      name: "William A Drake"
+      person_id: "110150"
+    - department: "writing"
+      role: "Source Material"
+      name: "Vicki Baum"
+      person_id: "107087"
     - department: "direction"
       role: "assistant director"
       name: "Fritz Feld"
@@ -426,10 +442,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material | Vicki Baum |
-| Writer | William A Drake |
-| playwright | W A Drake |
-| playwright (original (german)) | Vicki Baum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

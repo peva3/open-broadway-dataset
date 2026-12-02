@@ -126,6 +126,10 @@ people:
       role: "composer"
       name: "Manning Sherwin"
       person_id: "71878"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Macrae"
+      person_id: "7164"
     - department: "direction"
       role: "director"
       name: "Jack Hulburt"
@@ -329,7 +333,6 @@ No orchestra credits recorded.
 | Lyrics | Harold Purcell |
 | Music | Manning Sherwin |
 | Produced in Association with | The Shuberts |
-| bookwriter | Arthur Macrae |
 
 ## Box Office
 

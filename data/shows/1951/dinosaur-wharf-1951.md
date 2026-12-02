@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joel Wyman"
+      person_id: "56634"
+    - department: "writing"
+      role: "Writer"
+      name: "Joel Wyman"
+      person_id: "56634"
     - department: "direction"
       role: "director"
       name: "Terese Hayden"
@@ -354,10 +362,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joel Wyman |
-| playwright | Joel Wyman |
+No other credits credits recorded.
 
 ## Box Office
 

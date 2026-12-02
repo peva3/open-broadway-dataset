@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Duff"
+      person_id: "51426"
+    - department: "writing"
+      role: "Writer"
+      name: "James Duff"
+      person_id: "51426"
     - department: "direction"
       role: "director"
       name: "Michael Attenborough"
@@ -385,10 +393,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Barry Heins |
 | Photographer | Martha Swope |
-| Writer | James Duff |
 | assistant to mr. fallabella | Richard Schurkamp |
 | dialect coach | Barrett Heins |
-| playwright | James Duff |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

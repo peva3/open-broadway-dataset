@@ -258,6 +258,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph O Kesselring"
+      person_id: "59893"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -513,9 +517,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph O Kesselring |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Willard"
+      person_id: "58836"
+    - department: "writing"
+      role: "Writer"
+      name: "John Willard"
+      person_id: "58836"
     - department: "direction"
       role: "director"
       name: "J Bernard Steele"
@@ -306,10 +314,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Willard |
-| playwright | John Willard |
+No other credits credits recorded.
 
 ## Box Office
 

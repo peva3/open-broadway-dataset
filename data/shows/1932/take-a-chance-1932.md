@@ -645,6 +645,10 @@ people:
       role: "Vocal Arrangements for Miss Merman's songs"
       name: "Roger Edens"
       person_id: "95378"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sid Silvers"
+      person_id: "100044"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -967,7 +971,6 @@ No orchestra credits recorded.
 | Frocks | Charles LeMaire, Kiviette |
 | Lyrics | Buddy DeSylva |
 | Music | Nacio Herb Brown, Richard A Whiting |
-| bookwriter | Sid Silvers |
 
 ## Box Office
 

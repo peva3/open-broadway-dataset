@@ -237,6 +237,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wilbur Daniel Steele"
+      person_id: "109832"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Brown"
+      person_id: "6135"
+    - department: "writing"
+      role: "Writer"
+      name: "Wilbur Daniel Steele"
+      person_id: "109832"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Brown"
@@ -425,10 +437,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anthony Brown, Wilbur Daniel Steele |
-| playwright | Wilbur Daniel Steele |
+No other credits credits recorded.
 
 ## Box Office
 

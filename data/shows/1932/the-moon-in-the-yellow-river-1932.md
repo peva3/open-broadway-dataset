@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Denis Johnston"
+      person_id: "22940"
+    - department: "writing"
+      role: "Writer"
+      name: "Denis Johnston"
+      person_id: "22940"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Denis Johnston |
-| playwright | Denis Johnston |
+No other credits credits recorded.
 
 ## Box Office
 

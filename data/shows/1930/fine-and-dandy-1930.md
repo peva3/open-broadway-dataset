@@ -1016,6 +1016,10 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Donald Ogden Stewart"
+      person_id: "24344"
     - department: "direction"
       role: "director (dialogue director)"
       name: "Frank McCoy"
@@ -1429,7 +1433,6 @@ No orchestra credits recorded.
 | Lyrics | Paul James |
 | Music | Kay Swift |
 | Uncredited Book | Joe Cook |
-| bookwriter | Donald Ogden Stewart |
 
 ## Box Office
 

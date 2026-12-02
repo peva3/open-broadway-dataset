@@ -137,6 +137,10 @@ people:
       role: "Musical Director"
       name: "Renee Solomon"
       person_id: "92231"
+    - department: "writing"
+      role: "Writer of Musical Version of the Play"
+      name: "Sylvia Regan"
+      person_id: "102710"
     - department: "direction"
       role: "director"
       name: "Joseph Buloff"
@@ -365,7 +369,6 @@ No orchestra credits recorded.
 | Adapted in Yiddish and English | Luba Kadison |
 | Lyrics | Dick Manning |
 | Music | Dick Manning |
-| Writer of Musical Version of the Play | Sylvia Regan |
 | Yiddish adaptaion of lyrics | Isaac Dogim |
 
 ## Box Office

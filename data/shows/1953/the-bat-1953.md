@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Roberts Rinehart"
+      person_id: "76215"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Roberts Rinehart"
+      person_id: "76215"
+    - department: "writing"
+      role: "Writer"
+      name: "Avery Hopwood"
+      person_id: "7831"
     - department: "direction"
       role: "director (staging)"
       name: "Jonathan Seymour"
@@ -319,10 +331,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Avery Hopwood, Mary Roberts Rinehart |
-| playwright | Mary Roberts Rinehart |
+No other credits credits recorded.
 
 ## Box Office
 

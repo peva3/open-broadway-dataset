@@ -224,6 +224,14 @@ people:
       role: "Incidental Music"
       name: "Leslie Bridgewater"
       person_id: "66658"
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
+    - department: "writing"
+      role: "Writer"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director"
       name: "Jack Minster"
@@ -480,8 +488,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Howard Young, Russell Lewis |
-| Writer | Oscar Wilde |
-| playwright | Oscar Wilde |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

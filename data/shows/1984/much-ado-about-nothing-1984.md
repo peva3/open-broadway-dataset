@@ -324,6 +324,14 @@ people:
       role: "Incidental Music"
       name: "Nigel Hess"
       person_id: "84816"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant director"
       name: "Brigid Larmour"
@@ -783,10 +791,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -979,9 +987,7 @@ No guest appearances recorded.
 | Photographer | Chris Davies, John Brown, Martha Swope, Nobby Clark |
 | Produced by arrangement with | The Royal Shakespeare Company |
 | Sound Associate | John Leonard |
-| Writer | William Shakespeare |
 | music contractor | Mel Rodnon |
-| playwright | William Shakespeare |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 

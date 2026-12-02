@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Beitell Smith"
+      person_id: "14226"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Beitell Smith"
+      person_id: "14226"
     - department: "direction"
       role: "director"
       name: "Carl Beitell Smith"
@@ -446,10 +454,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carl Beitell Smith |
-| playwright | Carl Beitell Smith |
+No other credits credits recorded.
 
 ## Box Office
 

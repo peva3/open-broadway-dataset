@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -476,8 +484,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | A Production Under the Sponsorship of | The American National Theatre and Academy |
-| Writer | Arnold Sundgaard |
-| playwright | Arnold Sundgaard |
 
 ## Box Office
 

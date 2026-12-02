@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -553,10 +561,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -702,8 +710,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | The Messrs Nederlander |

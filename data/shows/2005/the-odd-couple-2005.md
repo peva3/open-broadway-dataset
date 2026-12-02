@@ -160,6 +160,14 @@ people:
       role: "composer (original music)"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -702,9 +710,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Marc Shaiman |
 | Photographer | Carol Rosegg |
-| Playwright | Neil Simon |
 | Technical Supervision | Brian Lynch, Neil A Mazzella, Theatretech, Inc. |
-| playwright | Neil Simon |
 | production photographer | Carol Rosegg |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

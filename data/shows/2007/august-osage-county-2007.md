@@ -374,6 +374,14 @@ people:
       role: "composer (original music)"
       name: "David Singer"
       person_id: "22292"
+    - department: "writing"
+      role: "playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -1469,10 +1477,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1670,12 +1678,10 @@ No orchestra credits recorded.
 | Dramaturg | Edward Sobel |
 | Original Music | David Singer |
 | Photographer | Joan Marcus |
-| Playwright | Tracy Letts |
 | Production Supervisor | Jane Grey-Jones |
 | Technical Supervisor | Christopher C Smith, Smitty/Theatersmith, Inc. |
 | World Premiere Presented at | Steppenwolf Theatre Company |
 | dialect coach | Cecilie O'Reilly |
-| playwright | Tracy Letts |
 | production dramaturg | Edward Sobel |
 | production photographer | Joan Marcus |
 | production supervisor | Jane Grey |

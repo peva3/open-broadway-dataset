@@ -666,6 +666,10 @@ people:
       role: "Orchestrator"
       name: "Eric Rogers"
       person_id: "31238"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "associate director"
       name: "Geoffrey Ferris"
@@ -1112,7 +1116,6 @@ No guest appearances recorded.
 | Technical Supervisor | Theatrical Services, Inc. |
 | production photographer | Martha Swope |
 | settings/costumes | Sean Kenny |
-| source material (based on novel) | Charles Dickens |
 | technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | The Messrs Nederlander |
 

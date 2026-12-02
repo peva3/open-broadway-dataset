@@ -134,6 +134,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bob Randall"
+      person_id: "12120"
+    - department: "writing"
+      role: "Writer"
+      name: "Bob Randall"
+      person_id: "12120"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -319,10 +327,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -447,9 +455,7 @@ No orchestra credits recorded.
 | Production Associate | Hildy Parks |
 | Production Supervisor | Jerry Adler |
 | Public Relations | James D Proctor |
-| Writer | Bob Randall |
 | assistant to ann roth | Robert Pusilo |
-| playwright | Bob Randall |
 | production associate | Hildy Parks |
 | production supervisor | Jerry Adler |
 

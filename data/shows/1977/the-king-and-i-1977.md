@@ -757,6 +757,14 @@ people:
       role: "Musical Director"
       name: "John Lesko"
       person_id: "57977"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Margaret Landon"
+      person_id: "72510"
+    - department: "writing"
+      role: "Source Material"
+      name: "Margaret Landon"
+      person_id: "72510"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Jerome Robbins"
@@ -1232,11 +1240,9 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Manager | Robb Lady |
 | Music | Richard Rodgers |
-| Source Material | Margaret Landon |
 | Technical Supervisor | Mitch Miller |
 | costumes (original designs) | Irene Sharaff |
 | dance captain | Susan Kikuchi |
-| source material (based on novel) | Margaret Landon |
 | technical supervisor | Mitch Miller |
 | theatre owner / operator | Gerald Oestreicher |
 

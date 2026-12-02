@@ -238,6 +238,14 @@ people:
       role: "Musical Director"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "writing"
+      role: "source material (based on treatment)"
+      name: "Ted Allan"
+      person_id: "103163"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Inc. Theatre Workshop"
+      person_id: "103995"
     - department: "direction"
       role: "choreographer"
       name: "Bob Stevenson"
@@ -456,10 +464,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -596,10 +604,8 @@ No orchestra credits recorded.
 | Featured Songs | Bingham and Greene, Murphy and David, Valliant and Couturier |
 | Featured Songs with Lyrics | Lena Gulibert Ford, Stoddard King |
 | Music Arrangements | Alfred Ralston |
-| bookwriter | Inc. Theatre Workshop |
 | music arrangements | Alfred Ralston |
 | production design (supervision) | Klaus Holm |
-| source material (based on treatment) | Ted Allan |
 
 ## Box Office
 

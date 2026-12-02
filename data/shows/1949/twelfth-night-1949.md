@@ -189,6 +189,14 @@ people:
       role: "Musical Director"
       name: "Harold R Coletta"
       person_id: "43404"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Valentine Windt"
@@ -439,8 +447,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Management | Michael Myerberg |
-| Playwright | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

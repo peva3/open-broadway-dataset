@@ -494,6 +494,18 @@ people:
       role: "Musical Supervisor"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Christopher Isherwood"
+      person_id: "18094"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bonnie Walker"
@@ -1093,10 +1105,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1330,10 +1342,7 @@ No guest appearances recorded.
 | Produced in Association with | Phil Witt |
 | Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Joe Masteroff |
-| bookwriter | Joe Masteroff |
 | musical coordinator | John Monaco |
-| source material (based on play) | John Van+Druten |
-| source material (based on stories) | Christopher Isherwood |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

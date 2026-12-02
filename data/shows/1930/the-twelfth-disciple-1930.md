@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Parmly Koues Sachs"
+      person_id: "pbp-maryparmlykouessachs"
     - department: "direction"
       role: "director"
       name: "Frederick Kitson Cowley"
@@ -398,8 +406,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Mary Parmly Koues Sachs |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

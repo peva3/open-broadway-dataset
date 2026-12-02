@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Florence Ryerson"
+      person_id: "34242"
+    - department: "writing"
+      role: "Writer"
+      name: "Florence Ryerson"
+      person_id: "34242"
+    - department: "writing"
+      role: "Writer"
+      name: "Colin Clements"
+      person_id: "19304"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
@@ -348,10 +360,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Colin Clements, Florence Ryerson |
-| playwright | Florence Ryerson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nick Payne"
+      person_id: "84696"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nick Payne"
+      person_id: "84696"
     - department: "direction"
       role: "movement director"
       name: "Lucy Cullingford"
@@ -443,10 +451,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -582,12 +590,10 @@ No orchestra credits recorded.
 | British Sign Language Consultant | Christopher Tester |
 | Dialect Consultant | Kate Wilson |
 | Original Music | Simon Slater |
-| Playwright | Nick Payne |
 | Produced by special arrangement with | ATG Entertainment, The+Dodgers |
 | Producing Fund Partner | Andrew Martin Weber |
 | Scenic & Costumer Design | Tom Scutt |
 | original music | Simon Slater |
-| playwright | Nick Payne |
 
 ## Box Office
 

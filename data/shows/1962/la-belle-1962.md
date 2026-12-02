@@ -54,6 +54,14 @@ people:
       role: "composer/lyricist"
       name: "William Roy"
       person_id: "111422"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Brendan Gill"
+      person_id: "12739"
+    - department: "writing"
+      role: "source material (based on music)"
+      name: "Jacques Offenbach"
+      person_id: "51033"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -195,10 +203,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Brendan Gill |
-| source material (based on music) | Jacques Offenbach |
+No other credits credits recorded.
 
 ## Box Office
 

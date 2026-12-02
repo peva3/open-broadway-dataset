@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Dickens"
+      person_id: "16173"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "director (staging)"
       name: "Patrick Stewart"
@@ -273,8 +281,6 @@ No orchestra credits recorded.
 | Originally Presented in New York | Terri B. Childs, Timothy Childs |
 | Proceeds Benefit | Coalition for the Homeless, Food for Survival |
 | Proceeds Benefit the September 11th Campaign of | The Entertainment Community Fund |
-| Writer | Charles Dickens |
-| playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

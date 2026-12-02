@@ -645,6 +645,14 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Fields"
+      person_id: "59590"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -978,13 +986,11 @@ No orchestra credits recorded.
 | Book | Jerome Chodorov, Joseph A Fields |
 | Lyrics | Leo Robin |
 | Music | Sigmund Romberg |
-| Music Adaptation | Don Walker |
 | Music Preparation | Mathilde Pincus |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Produced in association with | Anthony B Farrell |
 | assistant to eldon elder | Warwick Brown |
 | assistant to miles white | Elinor Robbins |
-| bookwriter | Joseph Fields |
 | dance arrangements (ballet) | Trude Rittman |
 | music preparation | Mathilde Pincus |
 | orchestra personnel manager | Sol Gusikoff |

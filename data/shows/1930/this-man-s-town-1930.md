@@ -314,6 +314,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willard Robertson"
+      person_id: "110120"
+    - department: "writing"
+      role: "Writer"
+      name: "Willard Robertson"
+      person_id: "110120"
     - department: "direction"
       role: "director (staging)"
       name: "Lester Lonergan"
@@ -502,10 +510,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Willard Robertson |
-| playwright | Willard Robertson |
+No other credits credits recorded.
 
 ## Box Office
 

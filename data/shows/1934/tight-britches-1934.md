@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hubert Hayes"
+      person_id: "47607"
+    - department: "writing"
+      role: "Writer"
+      name: "John Taintor Foote"
+      person_id: "58658"
+    - department: "writing"
+      role: "Writer"
+      name: "Hubert Hayes"
+      person_id: "47607"
     - department: "direction"
       role: "director (staging)"
       name: "Miriam Doyle"
@@ -272,10 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hubert Hayes, John Taintor Foote |
-| playwright | Hubert Hayes |
+No other credits credits recorded.
 
 ## Box Office
 

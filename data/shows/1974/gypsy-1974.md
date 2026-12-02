@@ -433,6 +433,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (suggested by memoirs)"
+      name: "Gypsy Rose Lee"
+      person_id: "42489"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -742,10 +750,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -939,11 +947,9 @@ No orchestra credits recorded.
 | assistant to mr. du bois | David Toser |
 | assistant to mr. laurents | Robert W Pitman |
 | associate to barry m. brown and fritz holt | Amos Abrams |
-| bookwriter | Arthur Laurents |
 | dance captain | Bonnie Walker |
 | musical coordinator | Earl Shendell |
 | production photographer | Martha Swope |
-| source material (suggested by memoirs) | Gypsy Rose Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Lieferant"
+      person_id: "46245"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Lieferant"
+      person_id: "46245"
+    - department: "writing"
+      role: "Writer"
+      name: "Sylvia Lieferant"
+      person_id: "pbp-sylvialieferant"
     - department: "direction"
       role: "director (staging)"
       name: "Marcel Strauss"
@@ -361,10 +373,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry Lieferant, Sylvia Lieferant |
-| playwright | Henry Lieferant |
+No other credits credits recorded.
 
 ## Box Office
 

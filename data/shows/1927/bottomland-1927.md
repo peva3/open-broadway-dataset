@@ -234,6 +234,10 @@ people:
       role: "Musical Director"
       name: "Clarence Williams"
       person_id: "18665"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Clarence Williams"
+      person_id: "18665"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Williams"
@@ -440,7 +444,6 @@ No orchestra credits recorded.
 | Featuring Songs with Lyrics | Jo Trent, Len Gray |
 | Lyrics | Clarence Williams |
 | Music | Clarence Williams |
-| bookwriter | Clarence Williams |
 
 ## Box Office
 

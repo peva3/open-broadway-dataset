@@ -355,6 +355,14 @@ people:
       role: "Additional Orchestrations"
       name: "Allen Cohen"
       person_id: "3749"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -710,11 +718,9 @@ No orchestra credits recorded.
 | Music | Bob Merrill |
 | Music Contractor | John Monaco |
 | Produced by Arrangement with | The Shubert Performing Arts Center |
-| bookwriter | Joseph Stein |
 | dance captain | Ed Brazo |
 | music contractor | John Monaco |
 | settings | Gary Leonard Bell |
-| source material (based on play) | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

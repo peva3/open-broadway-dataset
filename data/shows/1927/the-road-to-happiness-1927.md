@@ -194,7 +194,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martinez Sierra"
+      person_id: "75403"
+    - department: "writing"
+      role: "Writer"
+      name: "Eduardo Marquina"
+      person_id: "pbp-eduardomarquina"
+    - department: "writing"
+      role: "Writer"
+      name: "Martinez Sierra"
+      person_id: "75403"
   producers:
     - role: "producer"
       name: "Crosby Gaige"
@@ -355,10 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eduardo Marquina, Martinez Sierra |
-| playwright | Martinez Sierra |
+No other credits credits recorded.
 
 ## Box Office
 

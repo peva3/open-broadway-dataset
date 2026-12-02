@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "director"
       name: "Jeff Bleckner"
@@ -344,8 +352,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Arne Lewis |
 | Production Supervisor | Fritz Holt |
-| Writer | Herb Gardner |
-| playwright | Herb Gardner |
 | production photographer | Arne Lewis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

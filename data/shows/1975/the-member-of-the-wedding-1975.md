@@ -197,6 +197,14 @@ people:
       role: "Incidental Music"
       name: "Charles Strouse"
       person_id: "17016"
+    - department: "writing"
+      role: "playwright"
+      name: "Carson McCullers"
+      person_id: "15187"
+    - department: "writing"
+      role: "Writer"
+      name: "Carson McCullers"
+      person_id: "15187"
     - department: "direction"
       role: "director"
       name: "Michael Montel"
@@ -456,10 +464,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carson McCullers |
-| playwright | Carson McCullers |
+No other credits credits recorded.
 
 ## Box Office
 

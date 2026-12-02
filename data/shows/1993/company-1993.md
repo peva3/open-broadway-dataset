@@ -159,6 +159,10 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "director"
       name: "Barry Brown"
@@ -384,7 +388,6 @@ No orchestra credits recorded.
 | Music | Stephen Sondheim |
 | Presenter | Barry M Brown, Broadway Cares / Equity Fights AIDS, New York Magazine |
 | Produced in Association with | Lincoln Center Theater |
-| bookwriter | George Furth |
 | presenter | New York Magazine |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

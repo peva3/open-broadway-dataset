@@ -33,7 +33,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -173,9 +177,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Nikolai Vassilievitch Gogol |
+No other credits credits recorded.
 
 ## Box Office
 

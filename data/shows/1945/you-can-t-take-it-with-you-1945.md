@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCoy"
@@ -366,10 +378,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George S Kaufman, Moss Hart |
-| playwright | George S Kaufman |
+No other credits credits recorded.
 
 ## Box Office
 

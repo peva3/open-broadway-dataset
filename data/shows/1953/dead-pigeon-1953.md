@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lenard Kantor"
+      person_id: "65957"
+    - department: "writing"
+      role: "Writer"
+      name: "Lenard Kantor"
+      person_id: "65957"
     - department: "direction"
       role: "director (staging)"
       name: "Harald Bromley"
@@ -228,10 +236,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lenard Kantor |
-| playwright | Lenard Kantor |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -169,6 +169,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Icke"
+      person_id: "pbp-roberticke"
     - department: "direction"
       role: "Director"
       name: "Robert Icke"
@@ -796,10 +800,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -939,7 +943,6 @@ No orchestra credits recorded.
 | Produced in association with | Roundabout Theatre Company |
 | Production Management | Juniper Street Productions |
 | Video Design | Tal Yarden |
-| Writer | Robert Icke |
 
 ## Box Office
 

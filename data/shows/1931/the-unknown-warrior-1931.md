@@ -54,7 +54,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Raynal"
+      person_id: "87931"
+    - department: "writing"
+      role: "Writer"
+      name: "Cecil Lewis"
+      person_id: "15601"
+    - department: "writing"
+      role: "Source Material (\"Le Tombeau Sons l'Arc de Triomphe\")"
+      name: "Paul Reynal"
+      person_id: "pbp-paulreynal"
   producers:
     - role: "producer"
       name: "James B Pond"
@@ -195,11 +207,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("Le Tombeau Sons l'Arc de Triomphe") | Paul Reynal |
-| Writer | Cecil Lewis |
-| playwright | Paul Raynal |
+No other credits credits recorded.
 
 ## Box Office
 

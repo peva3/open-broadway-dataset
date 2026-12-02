@@ -76,6 +76,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sarah Burgess"
+      person_id: "98695"
     - department: "direction"
       role: "director"
       name: "Emily Frankel"
@@ -237,7 +241,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on works by | Sophocles |
 | Book Adaptor | Emily Frankel, John Cullum |
-| playwright | Sarah Burgess |
 
 ## Box Office
 

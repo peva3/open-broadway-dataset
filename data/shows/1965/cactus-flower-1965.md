@@ -233,6 +233,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Writer"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "director"
       name: "Abe Burrows"
@@ -642,10 +650,8 @@ No orchestra credits recorded.
 | Based on a play | Jean Pierre Gredy, Pierre Barillet |
 | Miss Bacall's clothes | Norman Norell |
 | Produced in association with | Beresford Productions, Ltd. |
-| Writer | Abe Burrows |
 | assistant to mr. burrows | Evelyn Greene |
 | assistant to mr. schlissel | David W Payne |
-| playwright | Abe Burrows |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

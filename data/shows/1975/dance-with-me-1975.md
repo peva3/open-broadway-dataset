@@ -112,6 +112,14 @@ people:
       role: "Incidental Music"
       name: "Greg Antonacci"
       person_id: "41874"
+    - department: "writing"
+      role: "playwright"
+      name: "Greg Antonacci"
+      person_id: "41874"
+    - department: "writing"
+      role: "Writer"
+      name: "Greg Antonacci"
+      person_id: "41874"
     - department: "direction"
       role: "director"
       name: "Joel Zwick"
@@ -288,10 +296,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -391,10 +399,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Greg Antonacci |
-| playwright | Greg Antonacci |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -325,6 +325,14 @@ people:
       role: "Incidental Music"
       name: "Henry Nemo"
       person_id: "46300"
+    - department: "writing"
+      role: "playwright"
+      name: "Saul Levitt"
+      person_id: "98869"
+    - department: "writing"
+      role: "Playwright"
+      name: "Saul Levitt"
+      person_id: "98869"
     - department: "direction"
       role: "director"
       name: "José Ferrer"
@@ -629,8 +637,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lyrics | Henry Nemo |
-| Playwright | Saul Levitt |
-| playwright | Saul Levitt |
 
 ## Box Office
 

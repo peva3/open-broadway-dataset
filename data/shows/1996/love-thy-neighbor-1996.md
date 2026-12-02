@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
+      role: "Writer"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "design"
       role: "scenic designer"
       name: "Neil Peter Jampolis"
@@ -436,8 +444,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Design | Neil Peter Jampolis |
 | Technical Supervision | Harris Production Services |
-| Writer | Jackie Mason |
-| playwright | Jackie Mason |
 
 ## Box Office
 

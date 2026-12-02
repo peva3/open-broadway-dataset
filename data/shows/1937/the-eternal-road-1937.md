@@ -1339,6 +1339,14 @@ people:
       role: "Conductor"
       name: "Harry Horner"
       person_id: "99427"
+    - department: "writing"
+      role: "playwright"
+      name: "Franz Werfel"
+      person_id: "36260"
+    - department: "writing"
+      role: "Adaptation"
+      name: "William A Drake"
+      person_id: "110150"
     - department: "direction"
       role: "choreographer"
       name: "Benjamin Zemach"
@@ -1713,11 +1721,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | William A Drake |
 | Music | Kurt Weill |
 | Text | Franz Werfel |
 | Translation | Ludwig Lewisohn |
-| playwright | Franz Werfel |
 
 ## Box Office
 

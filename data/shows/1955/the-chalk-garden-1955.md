@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Enid Bagnold"
+      person_id: "31022"
+    - department: "writing"
+      role: "Writer"
+      name: "Enid Bagnold"
+      person_id: "31022"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -318,10 +326,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -431,9 +439,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Enid Bagnold |
 | costume supervisor | Anna Johnstone |
-| playwright | Enid Bagnold |
 
 ## Box Office
 

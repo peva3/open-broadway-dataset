@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Shipman"
+      person_id: "98422"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Marcin"
+      person_id: "77366"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Shipman"
+      person_id: "98422"
     - department: "direction"
       role: "director (staging)"
       name: "Max Marcin"
@@ -330,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Max Marcin, Samuel Shipman |
-| playwright | Samuel Shipman |
+No other credits credits recorded.
 
 ## Box Office
 

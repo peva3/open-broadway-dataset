@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ugo Betti"
+      person_id: "106386"
+    - department: "writing"
+      role: "Writer"
+      name: "Ugo Betti"
+      person_id: "106386"
     - department: "direction"
       role: "circle in the square pr director"
       name: "Merle Debuskey"
@@ -445,9 +453,7 @@ No orchestra credits recorded.
 | Developed and Presented at | PepsiCo SUMMERFARE '82 |
 | Produced by Special Arrangement with | Ken Marsolais, Lita Starr |
 | Translator | Henry Reed |
-| Writer | Ugo Betti |
 | circle in the square theatre consultant | Jules Fisher Associates |
-| playwright | Ugo Betti |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

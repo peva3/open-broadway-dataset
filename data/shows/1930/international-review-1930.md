@@ -176,6 +176,10 @@ people:
       role: "composer"
       name: "Jimmy McHugh"
       person_id: "55682"
+    - department: "writing"
+      role: "sketches"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "direction"
       role: "Director"
       name: "Lew Leslie"
@@ -355,7 +359,6 @@ No orchestra credits recorded.
 | Book | Lew Leslie, Nat N Dorfman |
 | Lyrics | Dorothy Fields, Jimmy McHugh |
 | Music | Dorothy Fields, Jimmy McHugh |
-| sketches | Lew Leslie |
 
 ## Box Office
 

@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Holofcener"
+      person_id: "65315"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Holofcener"
+      person_id: "65315"
     - department: "direction"
       role: "director"
       name: "Mark Gordon"
@@ -271,10 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lawrence Holofcener |
-| playwright | Lawrence Holofcener |
+No other credits credits recorded.
 
 ## Box Office
 

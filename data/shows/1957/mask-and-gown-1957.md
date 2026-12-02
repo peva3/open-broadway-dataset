@@ -88,6 +88,10 @@ people:
       role: "Musical Director"
       name: "Dorothea Freitag"
       person_id: "24805"
+    - department: "writing"
+      role: "sketches"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "direction"
       role: "choreographer"
       name: "Jim Russell"
@@ -306,7 +310,6 @@ No guest appearances recorded.
 | Music | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
 | Music Arrangements | Dorothea Freitag |
 | production associate | Jacqueline Adams |
-| sketches | Leonard Sillman |
 
 ## Box Office
 

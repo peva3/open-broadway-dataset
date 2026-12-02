@@ -98,6 +98,18 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "RH Burnside"
@@ -263,9 +275,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sir Arthur Sullivan |
-| Writer | W S Gilbert |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
 
 ## Box Office
 

@@ -175,6 +175,10 @@ people:
       role: "lyricist"
       name: "Mann Holiner"
       person_id: "71870"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "direction"
       role: "director (staging)"
       name: "Lew Leslie"
@@ -348,7 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Lew Leslie |
-| bookwriter | Lew Leslie |
 
 ## Box Office
 

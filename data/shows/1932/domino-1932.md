@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Grace George"
+      person_id: "41514"
+    - department: "writing"
+      role: "Writer"
+      name: "Grace George"
+      person_id: "41514"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -263,8 +271,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Marcel Achard |
-| Writer | Grace George |
-| playwright | Grace George |
 
 ## Box Office
 

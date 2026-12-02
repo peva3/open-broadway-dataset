@@ -265,6 +265,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore St John"
+      person_id: "104197"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Blackwell"
+      person_id: "24178"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore St John"
+      person_id: "104197"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -457,10 +469,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Donald Blackwell, Theodore St John |
-| playwright | Theodore St John |
+No other credits credits recorded.
 
 ## Box Office
 

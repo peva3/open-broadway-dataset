@@ -586,6 +586,14 @@ people:
       role: "Vocal arrangements"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Gene Fowler"
+      person_id: "37937"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Melville Shavelson"
+      person_id: "78158"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -964,9 +972,7 @@ No orchestra credits recorded.
 | Music | Bill Jacob, Patti Jacob |
 | Music Arrangements | Jack Andrews |
 | Produced in association with | Don Saxon |
-| bookwriter | Melville Shavelson |
 | dance captain | "ii" David Evans |
-| source material (based on book) | Gene Fowler |
 
 ## Box Office
 

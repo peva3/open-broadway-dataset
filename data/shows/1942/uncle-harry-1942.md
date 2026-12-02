@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Job"
+      person_id: "104574"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Job"
+      person_id: "104574"
     - department: "direction"
       role: "director (staging)"
       name: "Lem Ward"
@@ -399,8 +407,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | Lem Ward |
 | Technical Assistant to Howard Bay | Albert A Ostrander |
-| Writer | Thomas Job |
-| playwright | Thomas Job |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

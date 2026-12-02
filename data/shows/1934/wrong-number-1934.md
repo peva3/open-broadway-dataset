@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eloise Keeler"
+      person_id: "30197"
+    - department: "writing"
+      role: "Writer"
+      name: "Eloise Keeler"
+      person_id: "30197"
     - department: "direction"
       role: "director (staging)"
       name: "John F Grahame"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eloise Keeler |
-| playwright | Eloise Keeler |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Fisher"
+      person_id: "94100"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Alsberg"
+      person_id: "pbp-arthuralsberg"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Fisher"
+      person_id: "94100"
     - department: "direction"
       role: "director"
       name: "David Alexander"
@@ -357,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Alsberg, Robert Fisher |
-| playwright | Robert Fisher |
+No other credits credits recorded.
 
 ## Box Office
 

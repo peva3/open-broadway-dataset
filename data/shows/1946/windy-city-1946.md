@@ -37,6 +37,10 @@ people:
       role: "composer"
       name: "Walter Jurman"
       person_id: "109143"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Philip Yordan"
+      person_id: "89877"
   producers: []
   crew: []
   orchestra: []
@@ -169,9 +173,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Philip Yordan |
+No other credits credits recorded.
 
 ## Box Office
 

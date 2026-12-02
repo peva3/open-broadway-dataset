@@ -234,6 +234,10 @@ people:
       role: "Vocal Arrangements"
       name: "Bobby Tucker"
       person_id: "12346"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Pierson"
+      person_id: "7238"
     - department: "direction"
       role: "director"
       name: "George Balanchine"
@@ -470,7 +474,6 @@ No orchestra credits recorded.
 | Book | Alan Jay Lerner, Arthur Pierson |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| bookwriter | Arthur Pierson |
 
 ## Box Office
 

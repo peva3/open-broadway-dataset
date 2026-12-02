@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Writer"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "director"
       name: "Josephine Abady"
@@ -623,8 +631,6 @@ No orchestra credits recorded.
 | In Association with | Little Prince Productions, Ltd. |
 | Production Supervisor | John Tillinger |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Garson Kanin |
-| playwright | Garson Kanin |
 | production supervisor | John Tillinger |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

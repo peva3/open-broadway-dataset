@@ -511,6 +511,10 @@ people:
       role: "musical director"
       name: "Jack Lee"
       person_id: "50412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -1103,7 +1107,6 @@ No orchestra credits recorded.
 | dialect coach | Elizabeth Smith |
 | musical coordinator | John Monaco |
 | production supervisor | Craig Jacobs |
-| source material (based on play) | George Bernard Shaw |
 | technical supervisor | Arthur Siccardi |
 
 ## Box Office

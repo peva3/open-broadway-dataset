@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Howard Culbertson"
+      person_id: "31518"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Howard Culbertson"
+      person_id: "31518"
     - department: "direction"
       role: "director"
       name: "Egon Brecher"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ernest Howard Culbertson |
-| playwright | Ernest Howard Culbertson |
+No other credits credits recorded.
 
 ## Box Office
 

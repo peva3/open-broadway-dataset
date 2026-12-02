@@ -150,6 +150,10 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Braham Murray"
@@ -502,7 +506,6 @@ No orchestra credits recorded.
 | Production Supervisor | Christopher D Buckley |
 | Translator | Jean-Claude van Itallie |
 | Vocal Coach | Andrea Haring |
-| Writer | Anton Chekhov |
 | production assistant | Lisa Luongo |
 | production supervisor | Christopher D Buckley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

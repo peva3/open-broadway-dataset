@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Bax"
+      person_id: "19057"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Bax"
+      person_id: "19057"
     - department: "direction"
       role: "director (staging)"
       name: "Ellen Van Volkenburg"
@@ -371,10 +379,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clifford Bax |
-| playwright | Clifford Bax |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -160,6 +160,14 @@ people:
       role: "Musical Supervisor"
       name: "Jeremy Stone"
       person_id: "54757"
+    - department: "writing"
+      role: "playwright"
+      name: "Claire Luckham"
+      person_id: "18380"
+    - department: "writing"
+      role: "Writer"
+      name: "Claire Luckham"
+      person_id: "18380"
     - department: "direction"
       role: "director"
       name: "Chris Bond"
@@ -480,8 +488,6 @@ No orchestra credits recorded.
 | Production Supervisor | Jeremiah J Harris |
 | Scenic Environment | Lawrence Miller |
 | Wrestling | Brian Maxine |
-| Writer | Claire Luckham |
-| playwright | Claire Luckham |
 | production photographer | Martha Swope |
 | production supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Nederlander Organization |

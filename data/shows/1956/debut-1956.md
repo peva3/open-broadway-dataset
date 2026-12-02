@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Drayton"
+      person_id: "75712"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Drayton"
+      person_id: "75712"
     - department: "direction"
       role: "director"
       name: "John Gerstad"
@@ -289,8 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Novel "Maria and the Captain" By | Isabel Dunn |
-| Writer | Mary Drayton |
-| playwright | Mary Drayton |
 
 ## Box Office
 

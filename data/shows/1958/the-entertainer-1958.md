@@ -171,6 +171,14 @@ people:
       role: "Incidental Music"
       name: "John Addison"
       person_id: "56740"
+    - department: "writing"
+      role: "playwright"
+      name: "John Osborne"
+      person_id: "58272"
+    - department: "writing"
+      role: "Writer"
+      name: "John Osborne"
+      person_id: "58272"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
@@ -503,9 +511,7 @@ No orchestra credits recorded.
 | Lawrence Olivier's Numbers Arranged by | Honor Blair |
 | Produced by Arrangement With | L.O.P. Ltd., The English Stage Company |
 | Production Crew | David M Pelham |
-| Writer | John Osborne |
 | assistant to mr. merrick | David M Pelham |
-| playwright | John Osborne |
 | production assistant | Eduard Fuller |
 
 ## Box Office

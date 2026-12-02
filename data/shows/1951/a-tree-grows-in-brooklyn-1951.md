@@ -564,6 +564,10 @@ people:
       role: "Musical Supervisor"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Betty Smith"
+      person_id: "10815"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -998,7 +1002,6 @@ No orchestra credits recorded.
 | costumes | Irene Sharaff |
 | dance arrangements (ballet) | Oscar Kosarin |
 | music contractor | Sol Gusikoff |
-| source material (based on novel) | Betty Smith |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

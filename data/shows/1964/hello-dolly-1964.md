@@ -759,6 +759,14 @@ people:
       role: "Vocal Arrangements"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
@@ -1805,10 +1813,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2203,13 +2211,11 @@ No orchestra credits recorded.
 | assistant to mr. schlissel | David Payne |
 | assistant to mr. smith | Robin Wagner |
 | assistant to mr. wittop | Mary McKinley |
-| bookwriter | Michael Stewart |
 | dance captain | Lowell Purvis |
 | music contractor | Morris Stonzek |
 | music copyist | Thomas Brown |
 | production assistant | Mickey Kinsella |
 | production supervisor | Samuel Liff |
-| source material (based on play) | Thornton Wilder |
 | staff associate | Juliet Taylor |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

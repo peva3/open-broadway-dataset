@@ -107,6 +107,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Branden Jacobs-Jenkins"
+      person_id: "pbp-brandenjacobsjenkins"
     - department: "direction"
       role: "Director"
       name: "Phylicia Rashad"
@@ -755,10 +759,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -880,7 +884,6 @@ No orchestra credits recorded.
 | Dramaturg | Jonathan L. Green |
 | Fight Captain | Esau Pritchett |
 | General Management | 321 Theatrical Management |
-| Playwright | Branden Jacobs-Jenkins |
 | Produced In Association With | Second Stage Theater |
 | Production Management | Bethany Weinstein Stewert, Stewert Productions |
 | Production Photographer | Marc J. Franklin |

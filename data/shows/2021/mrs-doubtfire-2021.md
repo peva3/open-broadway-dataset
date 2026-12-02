@@ -425,6 +425,10 @@ people:
       role: "Music Director"
       name: "Matthew Smedal"
       person_id: "pbp-matthewsmedal"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John O'Farrell"
+      person_id: "58252"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -1118,10 +1122,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1340,7 +1344,6 @@ No guest appearances recorded.
 | Musical Supervision | Ethan Popp |
 | Production Photographer | Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates, SenovvA |
-| bookwriter | John O'Farrell |
 
 ## Box Office
 

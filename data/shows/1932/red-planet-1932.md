@@ -321,6 +321,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "J E Hoare"
+      person_id: "49374"
+    - department: "writing"
+      role: "Writer"
+      name: "John L Balderston"
+      person_id: "57919"
+    - department: "writing"
+      role: "Writer"
+      name: "J E Hoare"
+      person_id: "49374"
     - department: "direction"
       role: "director (staging)"
       name: "Burk Symon"
@@ -532,10 +544,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J E Hoare, John L Balderston |
-| playwright | J E Hoare |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Welsey Towner"
+      person_id: "109660"
+    - department: "writing"
+      role: "Writer"
+      name: "Welsey Towner"
+      person_id: "109660"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -340,8 +348,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Play | Eugene Wolf, Ludwig Hirshfeld |
-| Writer | Welsey Towner |
-| playwright | Welsey Towner |
 
 ## Box Office
 

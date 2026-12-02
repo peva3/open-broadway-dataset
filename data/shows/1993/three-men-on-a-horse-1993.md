@@ -253,6 +253,18 @@ people:
       role: "Musical Director"
       name: "John Kander"
       person_id: "57857"
+    - department: "writing"
+      role: "playwright"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -614,8 +626,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | Bonnie Panson |
 | Technical | Christopher C Smith |
-| Writer | George Abbott, John Cecil Holm |
-| playwright | John Cecil Holm |
 | production supervisor | Bonnie Panson |
 | technical advisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

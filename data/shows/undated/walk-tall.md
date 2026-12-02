@@ -42,6 +42,10 @@ people:
       role: "lyricist"
       name: "Marshall Barer"
       person_id: "74970"
+    - department: "writing"
+      role: "sketches"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
   producers: []
   crew: []
   orchestra: []
@@ -176,9 +180,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | Arnold B Horwitt |
+No other credits credits recorded.
 
 ## Box Office
 

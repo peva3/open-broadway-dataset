@@ -99,6 +99,14 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "writing"
+      role: "Libretto"
+      name: "Henri Meilhac"
+      person_id: "45914"
+    - department: "writing"
+      role: "Libretto"
+      name: "Ludovic Halévy"
+      person_id: "70083"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -278,7 +286,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Henri Meilhac, Ludovic Halévy |
 | Music | Georges Bizet |
 
 ## Box Office

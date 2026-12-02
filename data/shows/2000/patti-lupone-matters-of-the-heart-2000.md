@@ -49,6 +49,10 @@ people:
       role: "musical director"
       name: "Dick Gallagher"
       person_id: "23469"
+    - department: "writing"
+      role: "bookwriter (additional dialogue)"
+      name: "John Weidman"
+      person_id: "58806"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -252,7 +256,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter (additional dialogue) | John Weidman |
 | conceiver | Scott Wittman |
 | production supervisor | Richard Hester |
 

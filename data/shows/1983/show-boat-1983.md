@@ -715,6 +715,10 @@ people:
       role: "Assistant Conductor"
       name: "Michael Battistelli"
       person_id: "78454"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "fight director"
       name: "Conal O'Brien"
@@ -985,10 +989,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1225,7 +1229,6 @@ No guest appearances recorded.
 | Lyrics for "Bill" | P G Wodehouse |
 | Music | Jerome Kern |
 | dance captain | Joanna Beck |
-| source material (based on novel) | Edna Ferber |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

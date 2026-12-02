@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Homer Little"
+      person_id: "47185"
+    - department: "writing"
+      role: "Writer"
+      name: "Myla Jo Closser"
+      person_id: "pbp-mylajoclosser"
+    - department: "writing"
+      role: "Writer"
+      name: "Homer Little"
+      person_id: "47185"
     - department: "direction"
       role: "director"
       name: "William A Williams"
@@ -273,10 +285,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Homer Little, Myla Jo Closser |
-| playwright | Homer Little |
+No other credits credits recorded.
 
 ## Box Office
 

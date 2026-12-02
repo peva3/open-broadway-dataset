@@ -298,14 +298,26 @@ people:
       role: "Vocal Arrangements"
       name: "Harold Cooke"
       person_id: "pbp-haroldcooke"
+    - department: "writing"
+      role: "director (sketches)"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Haydn"
+      person_id: "92804"
+    - department: "writing"
+      role: "Sketches and Lyrics"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "writing"
+      role: "Direction of Sketches"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "technical director"
       name: "Carlton Winckler"
       person_id: "14572"
-    - department: "direction"
-      role: "director (sketches)"
-      name: "Joshua Logan"
-      person_id: "60363"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Alton"
@@ -523,7 +535,6 @@ No guest appearances recorded.
 | Technical Director | Carlton Winckler |
 | choreographer | "i" Robert Alton |
 | choreographer (musical staging) | Robert Alton |
-| director (sketches) | Joshua Logan |
 | technical director | Carlton Winckler |
 
 ## Design
@@ -560,13 +571,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | "The Age of Innocence" and "Cookery" | Richard Haydn |
-| Direction of Sketches | Joshua Logan |
 | Music | Morgan Lewis |
 | Orchestra Supervisor | Ray Kavanaugh |
-| Sketches and Lyrics | Nancy Hamilton |
 | assistant to mr. anderson | Lauretta Jefferson |
 | assistant to mr. du bois | Mary Grant |
-| bookwriter | Richard Haydn |
 | settings/costumes | Raoul Pène+Du+Bois |
 
 ## Box Office

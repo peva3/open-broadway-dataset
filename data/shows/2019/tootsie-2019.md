@@ -357,6 +357,14 @@ people:
       role: "Associate Music Director"
       name: "Andy Peterson"
       person_id: "pbp-andypeterson"
+    - department: "writing"
+      role: "source material"
+      name: "Don McGuire"
+      person_id: "24040"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Horn"
+      person_id: "94262"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -1551,10 +1559,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1770,10 +1778,8 @@ No guest appearances recorded.
 | Production Photographer | Matthew Murphy |
 | Vocal Coach | Kate Wilson |
 | Vocal and Incidental Arrangements | Andrea Grody |
-| bookwriter | Robert Horn |
 | dance arrangements | David Chase |
 | music supervision | Dean Sharenow |
-| source material | Don McGuire |
 
 ## Box Office
 

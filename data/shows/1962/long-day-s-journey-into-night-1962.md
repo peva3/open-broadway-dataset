@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "Director"
       name: "Bengt Ekerot"
@@ -253,8 +261,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Roger L Stevens |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 
 ## Box Office
 

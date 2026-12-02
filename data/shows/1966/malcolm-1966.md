@@ -246,6 +246,14 @@ people:
       role: "Incidental Music"
       name: "William Flanagan"
       person_id: "110614"
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -486,8 +494,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | James Purdy |
-| Writer | Edward Albee |
-| playwright | Edward Albee |
 
 ## Box Office
 

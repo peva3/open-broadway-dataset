@@ -382,6 +382,14 @@ people:
       role: "Conductor"
       name: "Jack Baker"
       person_id: "50059"
+    - department: "writing"
+      role: "playwright"
+      name: "Mae West"
+      person_id: "71596"
+    - department: "writing"
+      role: "Writer"
+      name: "Mae West"
+      person_id: "71596"
     - department: "direction"
       role: "director (staging)"
       name: "Charles K Freeman"
@@ -676,9 +684,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Contractor | Jack Baker |
-| Writer | Mae West |
 | music contractor | Jack Baker |
-| playwright | Mae West |
 
 ## Box Office
 

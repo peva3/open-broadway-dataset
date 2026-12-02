@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William J Perlman"
+      person_id: "110934"
+    - department: "writing"
+      role: "Writer"
+      name: "John Tucker Battle"
+      person_id: "58701"
+    - department: "writing"
+      role: "Writer"
+      name: "William J Perlman"
+      person_id: "110934"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Stillman"
@@ -264,8 +276,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | John Tucker Battle, William J Perlman |
-| playwright | William J Perlman |
 | theatre owner / operator | William J Perlman |
 
 ## Box Office

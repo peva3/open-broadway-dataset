@@ -399,6 +399,14 @@ people:
       role: "Dance Music Arrangements"
       name: "Gary Adler"
       person_id: "37668"
+    - department: "writing"
+      role: "co-book writer"
+      name: "Greg Garcia"
+      person_id: "41879"
+    - department: "writing"
+      role: "co-book writer"
+      name: "Mike O'Malley"
+      person_id: "79628"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -1084,7 +1092,6 @@ No guest appearances recorded.
 | Production Photographer | Matthew Murphy |
 | Quick Change Consultant | Dania Maas, David Maas |
 | Social Media | Marathon Digital |
-| co-book writer | Greg Garcia, Mike O'Malley |
 | general management | Foresight Theatrical |
 | songs | Jimmy Buffett |
 

@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "EM Delafield"
+      person_id: "26305"
+    - department: "writing"
+      role: "Writer"
+      name: "EM Delafield"
+      person_id: "26305"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -232,10 +240,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | EM Delafield |
-| playwright | EM Delafield |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lanford Wilson"
+      person_id: "64579"
+    - department: "writing"
+      role: "Writer"
+      name: "Lanford Wilson"
+      person_id: "64579"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -356,10 +364,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lanford Wilson |
-| playwright | Lanford Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

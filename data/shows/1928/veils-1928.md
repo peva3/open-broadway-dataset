@@ -276,6 +276,10 @@ people:
       role: "composer"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Irving Kaye Davis"
+      person_id: "48767"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -465,7 +469,6 @@ No orchestra credits recorded.
 | Book | Irving Kaye Davis |
 | Lyrics | Donald Heywood |
 | Music | Donald Heywood |
-| bookwriter | Irving Kaye Davis |
 
 ## Box Office
 

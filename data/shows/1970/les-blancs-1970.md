@@ -229,6 +229,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "director"
       name: "\"i\" John Berry"
@@ -429,10 +437,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -579,8 +587,6 @@ No orchestra credits recorded.
 | Production Staff | Stephanie Bass |
 | Ritual | Louis Johnson |
 | Script Associate | Charlotte Zaltzberg |
-| Writer | Lorraine Hansberry |
-| playwright | Lorraine Hansberry |
 | staff associate | Stephanie Bass |
 
 ## Box Office

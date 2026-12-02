@@ -459,6 +459,10 @@ people:
       role: "Vocal Arrangements"
       name: "Timothy Gray"
       person_id: "105059"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "assistant choreographer"
       name: "Arthur Faria"
@@ -830,7 +834,6 @@ No orchestra credits recorded.
 | Book Adaptor | Abe Burrows |
 | Lyrics | Buddy DeSylva, Lew Brown, Ray Henderson |
 | Music | Buddy DeSylva, Lew Brown, Ray Henderson |
-| bookwriter | Laurence Schwab |
 
 ## Box Office
 

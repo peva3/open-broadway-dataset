@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Allensworth"
+      person_id: "14217"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Allensworth"
+      person_id: "14217"
     - department: "direction"
       role: "director (staging)"
       name: "Felix Jacoves"
@@ -319,10 +327,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carl Allensworth |
-| playwright | Carl Allensworth |
+No other credits credits recorded.
 
 ## Box Office
 

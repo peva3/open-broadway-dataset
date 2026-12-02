@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director (staging)"
       name: "John Stix"
@@ -465,8 +473,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On The "The Cherry Orchard" by | Anton Chekhov |
 | Music Selections And Arrangements | Max Marlin |
-| Writer | Joshua Logan |
-| playwright | Joshua Logan |
 
 ## Box Office
 

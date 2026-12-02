@@ -277,6 +277,10 @@ people:
       role: "composer"
       name: "Harvey Schmidt"
       person_id: "44594"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom Jones"
+      person_id: "105459"
     - department: "direction"
       role: "choreographer"
       name: "Vernon Lusby"
@@ -628,7 +632,6 @@ No guest appearances recorded.
 | Lyrics | Tom Jones |
 | Music | Harvey Schmidt |
 | Music Publisher | Chappell &amp; Co. Inc. |
-| bookwriter | Tom Jones |
 | dance captain | Stephan de Ghelder |
 
 ## Box Office

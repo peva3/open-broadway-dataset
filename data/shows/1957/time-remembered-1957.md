@@ -214,6 +214,14 @@ people:
       role: "Incidental Music"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -646,12 +654,10 @@ No orchestra credits recorded.
 | Music Contractor | Morris Stonzek |
 | Pianist | Edmund Horn |
 | Produced in Association With | Milton Sperling |
-| Writer | Jean Anouilh |
 | assistant to mr. smith | Robert O'Hearn |
 | assistant to mr. white | Florence Klotz |
 | music contractor | Morris Stonzek |
 | pianist | Edmund Horn |
-| playwright | Jean Anouilh |
 | production assistant | Edward H Davis |
 | production associate | George Hamlin |
 

@@ -196,6 +196,18 @@ people:
       role: "Music Orchestrations"
       name: "Gary William Friedman"
       person_id: "37785"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herb Schapiro"
+      person_id: "46499"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Stephen M Joseph"
+      person_id: "101329"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Herb Schapiro"
+      person_id: "46499"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Gerri Dean"
@@ -519,10 +531,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -671,7 +683,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Herb Schapiro |
 | Adapted | Robert H Livingston |
 | Additional lyrics | Herb Schapiro |
 | Based on the book "The Me Nobody Knows" edited by | Stephen M Joseph |
@@ -686,13 +697,11 @@ No orchestra credits recorded.
 | Photographer | Bert Andrews |
 | Produced in association with | Sagittarius Productions, Inc. |
 | assistant to mr. dunham | Sandi Marks |
-| bookwriter | Herb Schapiro |
 | conceiver | Herb Shapiro |
 | multimedia (media/photography) | Stan Goldberg |
 | music preparation | Scott Fisher |
 | production photographer | Bert Andrews |
 | settings/lighting | Clarke Dunham |
-| source material (based on book) | Stephen M Joseph |
 
 ## Box Office
 

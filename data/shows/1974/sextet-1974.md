@@ -138,6 +138,14 @@ people:
       role: "Music Orchestrations"
       name: "David Frank"
       person_id: "21739"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Perr"
+      person_id: "44590"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Perr"
+      person_id: "44590"
     - department: "direction"
       role: "choreographer"
       name: "Jered Barclay"
@@ -392,8 +400,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Lee Goldsmith |
 | Lyrics | Lee Goldsmith |
-| Writer | Harvey Perr |
-| bookwriter | Harvey Perr |
 
 ## Box Office
 

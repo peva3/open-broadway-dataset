@@ -251,6 +251,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Georg Buchner"
+      person_id: "38236"
     - department: "direction"
       role: "director (staging)"
       name: "Orson Welles"
@@ -429,9 +433,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Georg Buchner |
+No other credits credits recorded.
 
 ## Box Office
 

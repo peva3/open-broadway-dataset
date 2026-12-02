@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edwin Justus Mayer"
+      person_id: "28518"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin Justus Mayer"
+      person_id: "28518"
     - department: "direction"
       role: "director"
       name: "Edwin Justus Mayer"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edwin Justus Mayer |
-| playwright | Edwin Justus Mayer |
+No other credits credits recorded.
 
 ## Box Office
 

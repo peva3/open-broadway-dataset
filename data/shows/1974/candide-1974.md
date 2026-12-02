@@ -396,6 +396,22 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "adaptation"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
@@ -897,10 +913,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1076,18 +1092,14 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional lyrics | John Latouche, Stephen Sondheim |
 | Based on the novel "Candide" by | Voltaire |
-| Book Adaptation | Hugh Wheeler |
 | Dance Captain | Carlos Gorbea |
 | Lyrics | Richard Wilbur |
 | Music | Leonard Bernstein |
 | Produced in conjunction with | Harold Prince, Ruth Mitchell |
 | Production Supervisor | Ruth Mitchell |
-| adaptation | Hugh Wheeler |
 | assistant to franne and eugene lee | Carrie Laurie Rosten |
 | assistant to tharon musser | Richard Winkler |
-| bookwriter | Lillian Hellman |
 | dance captain | Carlos Gorbea |
-| source material (based on novel) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -221,6 +221,14 @@ people:
       role: "music arranger"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -572,10 +580,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -732,11 +740,9 @@ No orchestra credits recorded.
 | Music Arrangements | Stanley Silverman |
 | Original Music | Stanley Silverman |
 | Photographer | Joan Marcus |
-| Playwright | Eugene O'Neill |
 | Set Design | Thomas Lynch |
 | Vocal Coach | Charlotte Fleck |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Charlotte Fleck |
 

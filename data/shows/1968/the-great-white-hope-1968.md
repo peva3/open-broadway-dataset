@@ -969,6 +969,14 @@ people:
       role: "Choral Supervision and Arrangements"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Sackler"
+      person_id: "47527"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Sackler"
+      person_id: "47527"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -1316,10 +1324,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1580,8 +1588,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Charles Gross |
-| Writer | Howard Sackler |
-| playwright | Howard Sackler |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

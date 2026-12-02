@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mark Reed"
+      person_id: "74769"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Reed"
+      person_id: "74769"
     - department: "direction"
       role: "Staging"
       name: "Guthrie McClintic"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mark Reed |
-| playwright | Mark Reed |
+No other credits credits recorded.
 
 ## Box Office
 

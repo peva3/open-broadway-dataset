@@ -423,6 +423,10 @@ people:
       role: "Musical Director"
       name: "Paul Jury"
       person_id: "87736"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Janes"
+      person_id: "1848"
     - department: "direction"
       role: "director"
       name: "Rob Bettinson"
@@ -724,10 +728,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -921,7 +925,6 @@ No guest appearances recorded.
 | Movement Coach | Trudy Moffatt |
 | Music | Buddy Holly |
 | Musical Consultant | Bruce Welch |
-| bookwriter | Alan Janes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

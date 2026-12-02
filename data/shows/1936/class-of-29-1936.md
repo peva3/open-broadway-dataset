@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Orrie Lashin"
+      person_id: "86165"
+    - department: "writing"
+      role: "Writer"
+      name: "Milo Hastings"
+      person_id: "pbp-milohastings"
+    - department: "writing"
+      role: "Writer"
+      name: "Orrie Lashin"
+      person_id: "86165"
     - department: "direction"
       role: "director (staging)"
       name: "Halstead Welles"
@@ -311,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Milo Hastings, Orrie Lashin |
-| playwright | Orrie Lashin |
+No other credits credits recorded.
 
 ## Box Office
 

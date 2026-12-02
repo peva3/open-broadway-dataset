@@ -287,6 +287,18 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Source Material"
+      name: "Franz Werfel"
+      person_id: "36260"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -563,11 +575,8 @@ No orchestra credits recorded.
 | Costume Supervisor | Emeline C Roche |
 | Lighting Consultant | Hans Sondheimer |
 | Production Design | Stewart Chaney |
-| Source Material | Franz Werfel |
-| Writer | SN Behrman |
 | assistant to mr. chaney | Edward Gilbert |
 | costumes supervisor | Emeline Roche |
-| playwright | SN Behrman |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

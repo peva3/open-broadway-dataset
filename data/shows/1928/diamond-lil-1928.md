@@ -293,6 +293,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mae West"
+      person_id: "71596"
+    - department: "writing"
+      role: "Writer"
+      name: "Mae West"
+      person_id: "71596"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -546,8 +554,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Mark Linder |
-| Writer | Mae West |
-| playwright | Mae West |
 
 ## Box Office
 

@@ -412,6 +412,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rafael Sabatini"
+      person_id: "90948"
+    - department: "writing"
+      role: "Writer"
+      name: "Rafael Sabatini"
+      person_id: "90948"
     - department: "direction"
       role: "director (staging)"
       name: "Horace Sinclair"
@@ -614,10 +622,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rafael Sabatini |
-| playwright | Rafael Sabatini |
+No other credits credits recorded.
 
 ## Box Office
 

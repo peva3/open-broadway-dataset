@@ -198,6 +198,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -483,10 +491,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Steven Keull |
 | World Premiere | Center Theatre Group |
-| Writer | Neil Simon |
 | assistant to jane greenwood | David Charles |
 | assistant to tharon musser | Marilyn Rennagel |
-| playwright | Neil Simon |
 | production photographer | Steven Keull |
 | theatre owner / operator | Neil Simon |
 

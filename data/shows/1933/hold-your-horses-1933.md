@@ -737,6 +737,10 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Corey Ford"
+      person_id: "19745"
     - department: "direction"
       role: "director"
       name: "John Shubert"
@@ -1060,7 +1064,6 @@ No orchestra credits recorded.
 | Music | Arthur Swanstrom, Ben Oakland, Louis Alter, Owen Murphy, Robert A Simon, Robert Russell Bennett |
 | Produced Under the Supervision of | John Shubert |
 | With Many Nonsensical Moments by | Joe Cook |
-| bookwriter | Corey Ford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

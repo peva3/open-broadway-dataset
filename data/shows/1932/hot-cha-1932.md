@@ -743,6 +743,14 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "HS Kraft"
+      person_id: "42821"
+    - department: "writing"
+      role: "Source Material"
+      name: "HS Kraft"
+      person_id: "42821"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -1045,8 +1053,6 @@ No orchestra credits recorded.
 | Book | HS Kraft, Lew Brown, Mark Hellinger, Ray Henderson |
 | Lyrics | Lew Brown |
 | Music | Ray Henderson |
-| Source Material | HS Kraft |
-| bookwriter | HS Kraft |
 
 ## Box Office
 

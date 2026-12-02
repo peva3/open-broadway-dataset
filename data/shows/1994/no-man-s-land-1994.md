@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -350,10 +358,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -481,9 +489,7 @@ No orchestra credits recorded.
 | Roundabout Artistic Associate | Gloria Muzio |
 | Stunt Consultant | Linwood Harcum |
 | Technical Supervisor | Larry Morley |
-| Writer | Harold Pinter |
 | dialect coach | Elizabeth Smith |
-| playwright | Harold Pinter |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

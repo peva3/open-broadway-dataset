@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Root"
+      person_id: "70469"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Fenton"
+      person_id: "35449"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Root"
+      person_id: "70469"
     - department: "direction"
       role: "director (staging)"
       name: "William Schorr"
@@ -337,10 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Fenton, Lynn Root |
-| playwright | Lynn Root |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gilbert Emery"
+      person_id: "40470"
+    - department: "writing"
+      role: "Writer"
+      name: "Gilbert Emery"
+      person_id: "40470"
     - department: "direction"
       role: "director"
       name: "Pauline Frederick"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gilbert Emery |
-| playwright | Gilbert Emery |
+No other credits credits recorded.
 
 ## Box Office
 

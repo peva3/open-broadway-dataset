@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Ford Manley"
+      person_id: "110618"
+    - department: "writing"
+      role: "Writer"
+      name: "William Ford Manley"
+      person_id: "110618"
     - department: "direction"
       role: "director (staging)"
       name: "Worthington Miner"
@@ -550,10 +558,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Ford Manley |
-| playwright | William Ford Manley |
+No other credits credits recorded.
 
 ## Box Office
 

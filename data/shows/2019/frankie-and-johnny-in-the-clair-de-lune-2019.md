@@ -60,6 +60,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Arin Arbus"
@@ -448,10 +452,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -572,7 +576,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Captain | Brian Bogin |
-| Playwright | Terrence McNally |
 | Production Photographer | Deen Van+Meer |
 | Social Media | Marathon Digital |
 | Technical Supervision | Hudson Theatrical Associates |

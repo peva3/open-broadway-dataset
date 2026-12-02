@@ -196,6 +196,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -735,7 +739,6 @@ No orchestra credits recorded.
 | Fight Direction | J Steven White |
 | Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
-| Writer | Arthur Miller |
 | dialect coach | Deborah Hecht |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |

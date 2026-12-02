@@ -377,6 +377,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Zoe Akins"
+      person_id: "112611"
+    - department: "writing"
+      role: "Writer"
+      name: "Zoe Akins"
+      person_id: "112611"
     - department: "direction"
       role: "director (staging)"
       name: "Leontine Sagan"
@@ -585,10 +593,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Zoe Akins |
-| playwright | Zoe Akins |
+No other credits credits recorded.
 
 ## Box Office
 

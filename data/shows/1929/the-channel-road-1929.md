@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Woollcott"
+      person_id: "2725"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Woollcott"
+      person_id: "2725"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -322,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexander Woollcott, George S Kaufman |
-| playwright | Alexander Woollcott |
+No other credits credits recorded.
 
 ## Box Office
 

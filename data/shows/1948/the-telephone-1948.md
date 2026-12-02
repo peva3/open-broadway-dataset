@@ -60,6 +60,10 @@ people:
       role: "Musical Director"
       name: "Emanuel Balaban"
       person_id: "30526"
+    - department: "writing"
+      role: "Libretto"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -238,7 +242,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Gian Carlo Menotti |
 | Music | Gian Carlo Menotti |
 | Produced by Arrangement with | Chandler Cowles, Edith Luytens, Efrem Zimbalist Jr., The Ballet Society |
 

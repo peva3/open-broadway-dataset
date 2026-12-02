@@ -486,6 +486,10 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Kass"
+      person_id: "54812"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Bob Avian"
@@ -920,10 +924,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1122,7 +1126,6 @@ No guest appearances recorded.
 | Music | Billy Goldenberg |
 | Music Contractor | Seymour Red Press |
 | Technical Coordinator | Arthur P Siccardi |
-| bookwriter | Jerome Kass |
 | music contractor | "Red" Seymour Press |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

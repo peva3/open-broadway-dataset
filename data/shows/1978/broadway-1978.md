@@ -87,6 +87,10 @@ people:
       role: "musical director"
       name: "Jack Lee"
       person_id: "50412"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Philip Dunning"
+      person_id: "89708"
   producers: []
   crew: []
   orchestra: []
@@ -239,9 +243,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Philip Dunning |
+No other credits credits recorded.
 
 ## Box Office
 

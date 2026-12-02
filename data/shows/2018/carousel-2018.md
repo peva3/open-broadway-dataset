@@ -555,6 +555,14 @@ people:
       role: "Original Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (translation)"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -1832,8 +1840,6 @@ No guest appearances recorded.
 | Original Dance Arrangements | Trude Rittman |
 | Production Photographer | Julieta Cervantes |
 | musical supervision and direction | Andy Einhorn |
-| source material (based on play) | Ferenc Molnár |
-| source material (translation) | Benjamin F Glazer |
 
 ## Box Office
 

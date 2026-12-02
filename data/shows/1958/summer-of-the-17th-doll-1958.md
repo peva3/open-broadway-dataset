@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ray Lawler"
+      person_id: "91561"
+    - department: "writing"
+      role: "Writer"
+      name: "Ray Lawler"
+      person_id: "91561"
     - department: "direction"
       role: "director"
       name: "John Sumner"
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement With | Australian Elizabethan Theatre Trust, St. James's Players, Ltd. |
-| Writer | Ray Lawler |
-| playwright | Ray Lawler |
 
 ## Box Office
 

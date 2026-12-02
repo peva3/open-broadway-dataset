@@ -504,6 +504,10 @@ people:
       role: "Dance Music and Vocal Arrangements"
       name: "John Morris"
       person_id: "58197"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Weinstock"
+      person_id: "50737"
     - department: "design"
       role: "costume designer"
       name: "Rouben Ter Arutunian"
@@ -791,7 +795,6 @@ No orchestra credits recorded.
 | Lyrics | Martin Charnin |
 | Music | Mary Rodgers |
 | Music Arrangements | Luther Henderson, Ralph Burns |
-| bookwriter | Jack Weinstock |
 
 ## Box Office
 

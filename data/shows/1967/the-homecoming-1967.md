@@ -198,6 +198,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "Artistic Director"
       name: "Peter Hall"
@@ -449,10 +457,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -592,9 +600,7 @@ No orchestra credits recorded.
 | Produced in association with | Gerry Geraldo |
 | Production Supervisor | Jerry Adler |
 | Re-staged | Rosemary Beattie |
-| Writer | Harold Pinter |
 | comptroller | Seymour Herscher |
-| playwright | Harold Pinter |
 | production assistant | Jan Monkhouse |
 | production supervisor | Jerry Adler |
 | theatre owner / operator | J J Shubert |

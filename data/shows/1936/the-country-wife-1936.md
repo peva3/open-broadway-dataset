@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Wycherley"
+      person_id: "111733"
+    - department: "writing"
+      role: "Writer"
+      name: "William Wycherley"
+      person_id: "111733"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -456,10 +464,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Wycherley |
-| playwright | William Wycherley |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Nikolayevitch Afinogenov"
+      person_id: "2680"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Nikolayevitch Afinogenov"
+      person_id: "2680"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - department: "direction"
       role: "director (staging)"
       name: "Sanford Meisner"
@@ -310,11 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Peggy Phillips |
-| Writer | Alexander Nikolayevitch Afinogenov |
-| playwright | Alexander Nikolayevitch Afinogenov |
+No other credits credits recorded.
 
 ## Box Office
 

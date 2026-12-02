@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Pielmeier"
+      person_id: "58345"
+    - department: "writing"
+      role: "Writer"
+      name: "John Pielmeier"
+      person_id: "58345"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -485,11 +493,9 @@ No orchestra credits recorded.
 | Produced in association with | Elle Shushan |
 | Pyrotechnics | Bill McDonough, Neil Schatz |
 | Special Effects | Carrie F Robbins |
-| Writer | John Pielmeier |
 | associate to mr. bloch | Mary Fisher |
 | associate to the production | Deborah D Mathews |
 | fight captain | Wendell Pierce |
-| playwright | John Pielmeier |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

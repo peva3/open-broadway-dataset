@@ -304,6 +304,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "writing"
+      role: "Writer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "writing"
+      role: "Writer"
+      name: "Amos Elon"
+      person_id: "pbp-amoselon"
     - department: "direction"
       role: "director"
       name: "J Ranelli"
@@ -630,8 +642,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the biography | Amos Elon |
 | Photographer | Martha Swope |
-| Writer | Amos Elon, Dore Schary |
-| playwright | Dore Schary |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 

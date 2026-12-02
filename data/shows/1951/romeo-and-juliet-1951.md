@@ -348,6 +348,14 @@ people:
       role: "Incidental Music"
       name: "David Diamond"
       person_id: "21671"
+    - department: "writing"
+      role: "adaptation"
+      name: "Rob Barron"
+      person_id: "93580"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant to the director"
       name: "Hardy William Smith"
@@ -669,8 +677,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Orchestra Personnel Manager | Sol Gusikoff |
-| Writer | William Shakespeare |
-| adaptation | Rob Barron |
 | assistant to mr. messel | Charles Lisanby |
 | music | Jonathan Sanborn |
 | orchestra personnel manager | Sol Gusikoff |

@@ -314,6 +314,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis N Parker"
+      person_id: "69204"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis N Parker"
+      person_id: "69204"
+    - department: "writing"
+      role: "Spanish adaptation"
+      name: "Linares Rivas"
+      person_id: "pbp-linaresrivas"
+    - department: "writing"
+      role: "Spanish adaptation"
+      name: "Reparaz"
+      person_id: "pbp-reparaz"
     - department: "direction"
       role: "director (staging)"
       name: "Alejandro Ulloa"
@@ -521,11 +537,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Spanish adaptation | Linares Rivas, Reparaz |
-| Writer | Louis N Parker |
-| playwright | Louis N Parker |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -307,6 +307,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Erwin Piscator"
+      person_id: "31694"
+    - department: "writing"
+      role: "Writer"
+      name: "Lena Goldschmidt"
+      person_id: "pbp-lenagoldschmidt"
+    - department: "writing"
+      role: "Writer"
+      name: "Erwin Piscator"
+      person_id: "31694"
+    - department: "writing"
+      role: "Source Material (\"The American Tragedy\")"
+      name: "Theodore Dreiser"
+      person_id: "104131"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -508,11 +524,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("The American Tragedy") | Theodore Dreiser |
-| Writer | Erwin Piscator, Lena Goldschmidt |
-| playwright | Erwin Piscator |
+No other credits credits recorded.
 
 ## Box Office
 

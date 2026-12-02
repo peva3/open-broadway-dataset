@@ -361,6 +361,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -597,10 +605,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
+No other credits credits recorded.
 
 ## Box Office
 

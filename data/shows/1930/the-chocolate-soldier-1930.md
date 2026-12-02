@@ -140,6 +140,18 @@ people:
       role: "bookwriter/lyricist"
       name: "Stanislaus Stange"
       person_id: "100827"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leopold Jacobson"
+      person_id: "66563"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Hugh Stanislaus Stange"
+      person_id: "47739"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -311,11 +323,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Hugh Stanislaus Stange |
 | Book | Leopold Jacobson, Rudolph Bernauer |
 | Music | Oscar Strauss |
-| bookwriter | Leopold Jacobson |
-| source material (based on play) | George Bernard Shaw |
 
 ## Box Office
 

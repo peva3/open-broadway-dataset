@@ -1300,6 +1300,14 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Sholom Aleichem"
+      person_id: "99985"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -1858,10 +1866,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2211,10 +2219,8 @@ No orchestra credits recorded.
 | assistant to miss zipprodt | Albert Wolsky |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to mr. prince | Annette Brafman Meyers |
-| bookwriter | Joseph Stein |
 | copyist supervisor | Mathilde Pincus |
 | dance captain | Steve Bohm |
-| source material (based on stories) | Sholom Aleichem |
 
 ## Box Office
 

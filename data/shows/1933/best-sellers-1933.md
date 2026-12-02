@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Cheston Bennett"
+      person_id: "24945"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Cheston Bennett"
+      person_id: "24945"
+    - department: "writing"
+      role: "Source Material (from \"Vient de Paraitre\")"
+      name: "Edouard Bourdet"
+      person_id: "27595"
     - department: "direction"
       role: "director (staging)"
       name: "F Cowles Strickland"
@@ -297,11 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from "Vient de Paraitre") | Edouard Bourdet |
-| Writer | Dorothy Cheston Bennett |
-| playwright | Dorothy Cheston Bennett |
+No other credits credits recorded.
 
 ## Box Office
 

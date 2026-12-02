@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul F Treichler"
+      person_id: "87594"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul F Treichler"
+      person_id: "87594"
     - department: "direction"
       role: "director (staging)"
       name: "Ad Karns"
@@ -315,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul F Treichler |
-| playwright | Paul F Treichler |
+No other credits credits recorded.
 
 ## Box Office
 

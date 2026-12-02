@@ -434,6 +434,18 @@ people:
       role: "Musical Supervisor"
       name: "David M Lutken"
       person_id: "22016"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Playwright"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -910,10 +922,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1101,12 +1113,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Assistant | Sarah Sophia Turner |
 | Original Music | David Van+Tieghem |
-| Playwright | Jerome Lawrence, Robert E Lee |
 | Scenic Assistant | Kanae Heike, Tobin Ost |
 | Set Design | Santo Loquasto |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | costume assistant | Sarah Sophia Turner |
-| playwright | Robert E Lee |
 | scenic assistant | Tobin Ost |
 | technical supervisor | Peter Fulbright |
 

@@ -652,6 +652,14 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "Source Material (from the play \"The Willow Tree\")"
+      name: "J. Harry Benrimo"
+      person_id: "pbp-jharrybenrimo"
+    - department: "writing"
+      role: "Source Material (from the play \"The Willow Tree\")"
+      name: "Harrison Rhodes"
+      person_id: "43688"
     - department: "direction"
       role: "director (staging)"
       name: "Lew Morton"
@@ -939,7 +947,6 @@ No orchestra credits recorded.
 | Book | Harry B Smith |
 | Lyrics | Harry B Smith, J Keirn Brennan |
 | Music | Sigmund Romberg, Will Ortman |
-| Source Material (from the play "The Willow Tree") | Harrison Rhodes, J. Harry Benrimo |
 
 ## Box Office
 

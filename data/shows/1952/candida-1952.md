@@ -76,6 +76,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Herman Shumlin"
@@ -315,7 +319,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | Marvin Mar |
-| Writer | George Bernard Shaw |
 | assistant to mr. oenslager | Cecil Holm |
 | production assistant | Marvin Mar |
 | theatre owner / operator | Select Theatres Corporation |

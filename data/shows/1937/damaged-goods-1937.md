@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Warbasse"
+      person_id: "52274"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Brieux"
+      person_id: "32323"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Henry Herbert"
+      person_id: "46180"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Herbert"
@@ -273,10 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Henry Herbert |
 | Translation | John Pollock |
-| Writer | Eugene Brieux |
-| playwright | James Warbasse |
 
 ## Box Office
 

@@ -130,6 +130,14 @@ people:
       role: "Incidental Music"
       name: "Ned Rorem"
       person_id: "84064"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
@@ -365,8 +373,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Neil C Hartley |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

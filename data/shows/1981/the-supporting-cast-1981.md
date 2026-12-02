@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Writer"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -346,8 +354,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | George Furth |
-| playwright | George Furth |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
 | theatre operator | The Messrs Nederlander |

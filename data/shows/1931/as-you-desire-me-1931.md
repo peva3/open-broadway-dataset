@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Adaptation from the Italian"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
     - department: "direction"
       role: "director (staging)"
       name: "Marcel Varneli"
@@ -379,9 +391,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation from the Italian | Dmitri Ostrov |
-| Writer | Luigi Pirandello |
-| playwright | Luigi Pirandello |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

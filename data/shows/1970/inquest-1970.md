@@ -252,6 +252,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Freed"
+      person_id: "24245"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Freed"
+      person_id: "24245"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -502,8 +510,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From work by | Miriam Schneir, Walter Schneir |
-| Writer | Donald Freed |
-| playwright | Donald Freed |
 
 ## Box Office
 

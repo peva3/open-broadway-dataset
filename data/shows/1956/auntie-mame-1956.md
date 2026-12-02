@@ -448,6 +448,18 @@ people:
       role: "Incidental Music"
       name: "Saul Schechtman"
       person_id: "98875"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director"
       name: "Morton Da Costa"
@@ -683,10 +695,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -856,9 +868,7 @@ No orchestra credits recorded.
 | Based On The Novel by | Patrick Dennis |
 | Miss Russell\'s clothes | Travis Banton |
 | Production Design | Oliver Smith |
-| Writer | Jerome Lawrence, Robert E Lee |
 | assistant to mr. taylor | George Sullivan |
-| playwright | Robert E Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

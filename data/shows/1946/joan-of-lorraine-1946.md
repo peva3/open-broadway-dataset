@@ -202,6 +202,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director"
       name: "Margo Jones"
@@ -475,7 +479,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Maxwell Anderson |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

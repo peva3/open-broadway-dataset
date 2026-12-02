@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A N Langley"
+      person_id: "298"
+    - department: "writing"
+      role: "Writer"
+      name: "A N Langley"
+      person_id: "298"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,10 +285,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A N Langley |
-| playwright | A N Langley |
+No other credits credits recorded.
 
 ## Box Office
 

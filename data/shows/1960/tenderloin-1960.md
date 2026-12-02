@@ -659,6 +659,14 @@ people:
       role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Weidman"
+      person_id: "54860"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Samuel Hopkins Adams"
+      person_id: "98350"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -908,10 +916,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1138,10 +1146,8 @@ No orchestra credits recorded.
 | assistant to mr. beaton (costumes) | Patton Campbell |
 | assistant to mr. beaton (scenery) | Bob Randolph |
 | assistant to mr. layton | John Smolko |
-| bookwriter | Jerome Weidman |
 | copyist supervisor | Mathilde Pincus |
 | settings/costumes | Cecil Beaton |
-| source material (based on novel) | Samuel Hopkins Adams |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

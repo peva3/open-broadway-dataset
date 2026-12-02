@@ -169,6 +169,18 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Rigsby"
+      person_id: "47520"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Heyward"
+      person_id: "25141"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Rigsby"
+      person_id: "47520"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -352,8 +364,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | W Horace Schmidlapp |
-| Writer | Dorothy Heyward, Howard Rigsby |
-| playwright | Howard Rigsby |
 | production supervisor | W Horace Schmidlapp |
 
 ## Box Office

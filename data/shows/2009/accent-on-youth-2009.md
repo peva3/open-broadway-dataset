@@ -161,6 +161,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samson Raphaelson"
+      person_id: "98291"
+    - department: "writing"
+      role: "Playwright"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -686,9 +694,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Obadiah Eaves |
-| Playwright | Samson Raphaelson |
 | Production Photographer | Joan Marcus |
-| playwright | Samson Raphaelson |
 | production photographer | Joan Marcus |
 
 ## Box Office

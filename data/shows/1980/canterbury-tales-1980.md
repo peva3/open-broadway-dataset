@@ -367,6 +367,14 @@ people:
       role: "Vocal Arrangements"
       name: "John Kroner"
       person_id: "57911"
+    - department: "writing"
+      role: "source material (based on books)"
+      name: "Geoffrey Chaucer"
+      person_id: "38189"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Martin Starkie"
+      person_id: "75372"
     - department: "direction"
       role: "choreographer"
       name: "Randy Hugill"
@@ -706,9 +714,7 @@ No guest appearances recorded.
 | Photographer | Gary Wheeler |
 | Presented Through Special Arrangement with | Music Theatre International |
 | This Production Originally Produced | Equity Library Theatre |
-| bookwriter | Martin Starkie |
 | production photographer | Gary Wheeler |
-| source material (based on books) | Geoffrey Chaucer |
 | theatre operator | Inc. Loubern Broadway |
 
 ## Box Office

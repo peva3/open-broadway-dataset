@@ -506,6 +506,18 @@ people:
       role: "Musical Director"
       name: "Joseph Tushinsky"
       person_id: "60072"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Stein"
+      person_id: "66143"
+    - department: "writing"
+      role: "Original Viennese Libretto"
+      name: "Victor Leon"
+      person_id: "pbp-victorleon"
+    - department: "writing"
+      role: "Original Viennese Libretto"
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "direction"
       role: "director (staging)"
       name: "John Pierce"
@@ -765,8 +777,6 @@ No stage crew credits recorded.
 | --- | --- |
 | English Lyrics | Adrian Ross |
 | Music | Franz Lehár |
-| Original Viennese Libretto | Leo Stein, Victor Leon |
-| bookwriter | Leo Stein |
 
 ## Box Office
 

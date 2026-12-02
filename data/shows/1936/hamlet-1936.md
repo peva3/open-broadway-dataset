@@ -363,6 +363,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -642,8 +650,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Technical Assistant to Jo Mielziner | Rose Bogdanoff |
 | Theatre Owned / Operated | Nesca Realty Co., Inc. |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

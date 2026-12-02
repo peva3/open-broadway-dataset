@@ -477,6 +477,18 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "writing"
+      role: "librettist"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Wilhelm Meyer Foerster"
+      person_id: "109899"
+    - department: "writing"
+      role: "Libretto"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
     - department: "direction"
       role: "choreographer"
       name: "Alexis Dolinoff"
@@ -781,10 +793,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Alt Heidelberg" | Wilhelm Meyer Foerster |
-| Libretto | Dorothy Donnelly |
 | Music | Sigmund Romberg |
-| librettist | Dorothy Donnelly |
-| source material (based on play) | Wilhelm Meyer Foerster |
 
 ## Box Office
 

@@ -131,7 +131,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -298,8 +306,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Messrs Shubert |
-| Writer | Sean O'Casey |
-| playwright | Sean O'Casey |
 
 ## Box Office
 

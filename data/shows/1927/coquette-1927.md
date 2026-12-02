@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ann Preston"
+      person_id: "5389"
+    - department: "writing"
+      role: "Writer"
+      name: "Ann Preston"
+      person_id: "5389"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -314,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ann Preston, George Abbott |
-| playwright | Ann Preston |
+No other credits credits recorded.
 
 ## Box Office
 

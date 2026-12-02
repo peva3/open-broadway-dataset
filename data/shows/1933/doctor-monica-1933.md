@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marja M Szczepkowska"
+      person_id: "74299"
+    - department: "writing"
+      role: "Writer"
+      name: "Marja M Szczepkowska"
+      person_id: "74299"
     - department: "direction"
       role: "director (staging)"
       name: "Dmitri Ostrov"
@@ -212,8 +220,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the Polish by | Laura Walker |
-| Writer | Marja M Szczepkowska |
-| playwright | Marja M Szczepkowska |
 
 ## Box Office
 

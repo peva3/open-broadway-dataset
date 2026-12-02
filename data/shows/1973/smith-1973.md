@@ -256,6 +256,10 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tony Hendra"
+      person_id: "105904"
     - department: "direction"
       role: "choreographer"
       name: "Michael Shawn"
@@ -519,7 +523,6 @@ No orchestra credits recorded.
 | Music | Dean Fuller, Matt Dubey |
 | Produced in association with | Alexander Bedrosian, Iris Kopelan, Jack Millstein, Robert Anglund |
 | Special Effects | Peter Fitzgerald |
-| bookwriter | Tony Hendra |
 
 ## Box Office
 

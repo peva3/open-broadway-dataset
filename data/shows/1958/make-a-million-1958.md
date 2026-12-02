@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carroll Moore"
+      person_id: "15176"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Barasch"
+      person_id: "pbp-normanbarasch"
+    - department: "writing"
+      role: "Writer"
+      name: "Carroll Moore"
+      person_id: "15176"
     - department: "direction"
       role: "director (staging)"
       name: "Jerome Chodorov"
@@ -438,10 +450,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carroll Moore, Norman Barasch |
-| playwright | Carroll Moore |
+No other credits credits recorded.
 
 ## Box Office
 

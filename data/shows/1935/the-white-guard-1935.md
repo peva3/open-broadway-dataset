@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mikhael Bulgakov"
+      person_id: "79661"
+    - department: "writing"
+      role: "Writer"
+      name: "Mikhael Bulgakov"
+      person_id: "79661"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -173,10 +181,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mikhael Bulgakov |
-| playwright | Mikhael Bulgakov |
+No other credits credits recorded.
 
 ## Box Office
 

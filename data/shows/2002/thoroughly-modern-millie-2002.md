@@ -711,6 +711,14 @@ people:
       role: "Dance Music Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Richard Morris"
+      person_id: "92992"
+    - department: "writing"
+      role: "Original Story and Screenplay for the Universal Pictures Film"
+      name: "Richard Morris"
+      person_id: "92992"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Jim Augustine"
@@ -2412,10 +2420,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2727,7 +2735,6 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | New Lyrics | Dick Scanlan |
 | New Music | Jeanine Tesori |
-| Original Story and Screenplay for the Universal Pictures Film | Richard Morris |
 | Production Photographer | Joan Marcus |
 | Rehearsal Pianist | Lawrence Yurman |
 | Technical Supervisor | Smitty/Theatersmith, Inc. |
@@ -2735,7 +2742,6 @@ No guest appearances recorded.
 | music preparation | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
-| source material (based on material) | Richard Morris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

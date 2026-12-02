@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Thompson"
+      person_id: "25434"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Thompson"
+      person_id: "25434"
+    - department: "writing"
+      role: "Writer"
+      name: "Fritz Kortner"
+      person_id: "37201"
     - department: "direction"
       role: "director (staging)"
       name: "Fritz Kortner"
@@ -291,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Thompson, Fritz Kortner |
-| playwright | Dorothy Thompson |
+No other credits credits recorded.
 
 ## Box Office
 

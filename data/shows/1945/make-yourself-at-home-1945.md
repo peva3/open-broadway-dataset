@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vera Mathews"
+      person_id: "106895"
+    - department: "writing"
+      role: "Writer"
+      name: "Vera Mathews"
+      person_id: "106895"
     - department: "direction"
       role: "director"
       name: "Johnnie Walker"
@@ -321,10 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vera Mathews |
-| playwright | Vera Mathews |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -90,6 +90,14 @@ people:
       role: "Incidental Music"
       name: "Paul Epstein"
       person_id: "pbp-paulepstein"
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Sabath"
+      person_id: "9681"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Sabath"
+      person_id: "9681"
     - department: "direction"
       role: "director"
       name: "Theodore Mann"
@@ -391,10 +399,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard Sabath |
-| playwright | Bernard Sabath |
+No other credits credits recorded.
 
 ## Box Office
 

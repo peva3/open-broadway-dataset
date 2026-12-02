@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Stirling"
+      person_id: "28316"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Stirling"
+      person_id: "28316"
     - department: "direction"
       role: "director"
       name: "Edward Stirling"
@@ -256,8 +264,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a French Play by | Sacha Guitry |
-| Writer | Edward Stirling |
-| playwright | Edward Stirling |
 
 ## Box Office
 

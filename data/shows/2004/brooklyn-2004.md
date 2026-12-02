@@ -197,6 +197,10 @@ people:
       role: "Musical Supervisor"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mark Schoenfeld"
+      person_id: "74793"
     - department: "direction"
       role: "associate director"
       name: "Coy Middlebrook"
@@ -990,7 +994,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Justin A Malakhow |
 | Technical Supervisor | Full Stage Productions, LLC |
 | assistant to mark & barri | Timothy Boynton |
-| bookwriter | Mark Schoenfeld |
 | dance captain | Julie Reiber |
 | production photographer | Joan Marcus |
 | special effects | Chic Silber |

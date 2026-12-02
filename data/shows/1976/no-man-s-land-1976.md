@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "director"
       name: "Peter Hall"
@@ -280,7 +288,7 @@ awards:
     result: "won"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "100351"
+    person_id: "57551"
     productions:
       - "No Man's Land"
     production_ids:
@@ -385,7 +393,7 @@ awards:
     result: "won"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "100351"
+    person_id: "57551"
     productions:
       - "No Man's Land"
     production_ids:
@@ -418,10 +426,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 | Produced in Association with | Frank Milton |
 | Production Design | John Bury |
 | Tour Manager | Patricia Bancroft |
-| Writer | Harold Pinter |
-| playwright | Harold Pinter |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

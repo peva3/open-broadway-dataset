@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kent Wiley"
+      person_id: "63529"
+    - department: "writing"
+      role: "Writer"
+      name: "Kent Wiley"
+      person_id: "63529"
     - department: "direction"
       role: "director"
       name: "Samuel Golding"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kent Wiley |
-| playwright | Kent Wiley |
+No other credits credits recorded.
 
 ## Box Office
 

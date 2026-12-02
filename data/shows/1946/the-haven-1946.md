@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dennis Hoey"
+      person_id: "23039"
+    - department: "writing"
+      role: "Writer"
+      name: "Dennis Hoey"
+      person_id: "23039"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
@@ -297,8 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Novel by | Anthony Gilbert |
-| Writer | Dennis Hoey |
-| playwright | Dennis Hoey |
 
 ## Box Office
 

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Winnie Baldwin"
+      person_id: "111995"
+    - department: "writing"
+      role: "Writer"
+      name: "Winnie Baldwin"
+      person_id: "111995"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -246,10 +254,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Winnie Baldwin |
-| playwright | Winnie Baldwin |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -376,6 +376,10 @@ people:
       role: "Orchestrations"
       name: "Harry Connick Jr."
       person_id: "43851"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Emile Zola"
+      person_id: "30621"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -886,10 +890,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1126,7 +1130,6 @@ No guest appearances recorded.
 | dialect coach | Tim Monich |
 | lct dramaturg | Anne Cattaneo |
 | reed | Jerry Weldon |
-| source material (based on novel) | Emile Zola |
 | technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

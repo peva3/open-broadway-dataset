@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Seaman Lewis"
+      person_id: "99107"
+    - department: "writing"
+      role: "Writer"
+      name: "Seaman Lewis"
+      person_id: "99107"
     - department: "direction"
       role: "director"
       name: "Francis Fraunie"
@@ -230,10 +238,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Seaman Lewis |
-| playwright | Seaman Lewis |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harrison King"
+      person_id: "43685"
+    - department: "writing"
+      role: "Writer"
+      name: "Harrison King"
+      person_id: "43685"
     - department: "direction"
       role: "director"
       name: "A O Huhn"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harrison King |
-| playwright | Harrison King |
+No other credits credits recorded.
 
 ## Box Office
 

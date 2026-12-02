@@ -346,6 +346,14 @@ people:
       role: "Composer/Sound Design"
       name: "Paul James Prendergast"
       person_id: "87721"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Schenkkan"
+      person_id: "94784"
+    - department: "writing"
+      role: "Playwright"
+      name: "Robert Schenkkan"
+      person_id: "94784"
     - department: "direction"
       role: "director"
       name: "Bill Rauch"
@@ -920,10 +928,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1095,12 +1103,10 @@ No orchestra credits recorded.
 | Dramaturg | Tom Bryant |
 | First performed at | Oregon+Shakespeare+Festival |
 | General Management | RichardsCliman Inc |
-| Playwright | Robert Schenkkan |
 | Production Photographer | Evgenia Eliseeva |
 | Sound Consultant | Peter Fitzgerald |
 | Subsequently performed at | American Repertory Theater |
 | Technical Supervision | Hudson Theatrical Associates |
-| playwright | Robert Schenkkan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

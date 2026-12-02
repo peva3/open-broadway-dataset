@@ -57,6 +57,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil LaBute"
+      person_id: "84138"
     - department: "direction"
       role: "director"
       name: "Neil LaBute"
@@ -211,9 +215,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Neil LaBute |
+No other credits credits recorded.
 
 ## Box Office
 

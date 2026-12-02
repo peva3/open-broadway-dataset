@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Barry Conners"
+      person_id: "8519"
+    - department: "writing"
+      role: "Writer"
+      name: "Barry Conners"
+      person_id: "8519"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Dinehart"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Barry Conners |
-| playwright | Barry Conners |
+No other credits credits recorded.
 
 ## Box Office
 

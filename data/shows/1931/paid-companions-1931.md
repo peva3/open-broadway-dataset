@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard J McOwen"
+      person_id: "9620"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard J McOwen"
+      person_id: "9620"
     - department: "direction"
       role: "director (staging)"
       name: "Dan Malloy"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard J McOwen |
-| playwright | Bernard J McOwen |
+No other credits credits recorded.
 
 ## Box Office
 

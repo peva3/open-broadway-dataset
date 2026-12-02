@@ -81,6 +81,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ron Clark"
+      person_id: "95607"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Bobrick"
+      person_id: "pbp-sambobrick"
+    - department: "writing"
+      role: "Writer"
+      name: "Ron Clark"
+      person_id: "95607"
     - department: "direction"
       role: "director"
       name: "Fritz Holt"
@@ -362,8 +374,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | Ron Clark, Sam Bobrick |
-| playwright | Ron Clark |
 | production assistant | Charles Suisman |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis LaRusso II"
+      person_id: "pbp-louislarussoii"
     - department: "direction"
       role: "director"
       name: "Paul Sorvino"
@@ -371,8 +379,6 @@ No orchestra credits recorded.
 | Production Associate | David Silberg, Diane Matthews |
 | Production Supervisor | Carol Luiken |
 | Supervisor | Ken Billington |
-| Writer | Louis LaRusso II |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | David Silberg |
 | production photographer | Ronald Reagan |
 | production supervisor | Carol Luiken |

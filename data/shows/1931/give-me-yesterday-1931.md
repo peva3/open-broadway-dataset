@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A A Milne"
+      person_id: "105"
+    - department: "writing"
+      role: "Writer"
+      name: "A A Milne"
+      person_id: "105"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Hopkins"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A A Milne |
-| playwright | A A Milne |
+No other credits credits recorded.
 
 ## Box Office
 

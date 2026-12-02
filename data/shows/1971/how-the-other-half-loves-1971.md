@@ -89,6 +89,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -337,8 +345,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Lawrence Shubert Lawrence, Jr. |
 | Production Executive | Tom Erhardt |
-| Writer | Alan Ayckbourn |
-| playwright | Alan Ayckbourn |
 
 ## Box Office
 

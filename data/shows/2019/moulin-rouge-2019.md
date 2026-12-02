@@ -379,6 +379,10 @@ people:
       role: "Associate Music Supervisor"
       name: "Cian McCarthy"
       person_id: "pbp-cianmccarthy"
+    - department: "writing"
+      role: "book writer"
+      name: "John Logan"
+      person_id: "57995"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -1581,10 +1585,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1905,7 +1909,6 @@ No guest appearances recorded.
 | Toulouse-Lautrec | Sahr Ngaujah |
 | Vocal Consultant | Liz Caplan |
 | author | Baz Luhrmann |
-| book writer | John Logan |
 | general management | Foresight Theatrical |
 
 ## Box Office

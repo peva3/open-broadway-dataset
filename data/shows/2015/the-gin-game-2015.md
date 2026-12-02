@@ -60,6 +60,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "DL Coburn"
+      person_id: "20397"
+    - department: "writing"
+      role: "Playwright"
+      name: "DL Coburn"
+      person_id: "20397"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
@@ -489,12 +497,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Consultant | Rick Sordelet |
-| Playwright | DL Coburn |
 | Produced in association with | Barbara Freitag, Carl Moellenberg, Loraine Alterman Boyle, Ron Simons |
 | Special Effects | Ben Hagen, Jeremy Chernick |
 | Technical Supervision | Hudson Theatrical Associates |
 | Vocal Consultant | Kate Wilson |
-| playwright | DL Coburn |
 
 ## Box Office
 

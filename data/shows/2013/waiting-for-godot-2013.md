@@ -120,6 +120,14 @@ people:
       role: "composer (original music)"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
+    - department: "writing"
+      role: "Playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
     - department: "direction"
       role: "assistant director"
       name: "Andrew Britt"
@@ -530,14 +538,12 @@ No orchestra credits recorded.
 | General Management | Marshall B Purdy, Stuart Thompson Productions |
 | Ian McKellen is appearing with the permission of | Actors' Equity Association |
 | Originally produced in August 2013 by | Berkeley Repertory Theatre |
-| Playwright | Samuel Beckett |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | action coordinator | Christian Kelly Sordelet |
 | dialect consultant | Elizabeth A Smith |
 | digital outreach & website | Kyle Yong |
 | moving light programmer | Jay Penfield |
-| playwright | Samuel Beckett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

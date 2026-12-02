@@ -113,6 +113,18 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leopold Jacobson"
+      person_id: "66563"
+    - department: "writing"
+      role: "Source Material (\"Arms and the Man\")"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -301,9 +313,6 @@ No orchestra credits recorded.
 | Art Direction | Charles Baatz |
 | Music | Oscar Strauss |
 | Original German Book and Lyrics | Leopold Jacobson, Rudolph Bernauer |
-| Source Material ("Arms and the Man") | George Bernard Shaw |
-| bookwriter | Leopold Jacobson |
-| source material (based on play) | George Bernard Shaw |
 
 ## Box Office
 

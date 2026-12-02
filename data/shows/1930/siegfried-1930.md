@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Carr"
+      person_id: "89681"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Carr"
+      person_id: "89681"
+    - department: "writing"
+      role: "Source Material"
+      name: "Jean Giraudoux"
+      person_id: "53568"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -365,11 +377,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Jean Giraudoux |
-| Writer | Philip Carr |
-| playwright | Philip Carr |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -48,6 +48,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ray Goulding"
+      person_id: "91525"
+    - department: "writing"
+      role: "Writer"
+      name: "Bob Elliott"
+      person_id: "11980"
+    - department: "writing"
+      role: "Writer"
+      name: "Ray Goulding"
+      person_id: "91525"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -299,9 +311,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Assistant | Iris Merlis |
 | Slides produced by | Visual Environments |
-| Writer | Bob Elliott, Ray Goulding |
 | assistant to mr. skelton | Richard Nelson |
-| playwright | Ray Goulding |
 | production assistant | Iris Merlis |
 
 ## Box Office

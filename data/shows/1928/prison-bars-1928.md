@@ -75,7 +75,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Bixby"
+      person_id: "14230"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Bixby"
+      person_id: "14230"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -222,10 +230,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carl Bixby |
-| playwright | Carl Bixby |
+No other credits credits recorded.
 
 ## Box Office
 

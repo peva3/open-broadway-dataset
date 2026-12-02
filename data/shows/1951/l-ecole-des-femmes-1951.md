@@ -108,6 +108,14 @@ people:
       role: "composer"
       name: "Vittorio Rieti"
       person_id: "108105"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director (staging)"
       name: "Louis Jouvet"
@@ -297,8 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Vittorio Rieti |
-| Writer | Molière |
-| playwright | Molière |
 
 ## Box Office
 

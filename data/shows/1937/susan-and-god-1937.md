@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rachel Crothers"
+      person_id: "90835"
+    - department: "writing"
+      role: "Writer"
+      name: "Rachel Crothers"
+      person_id: "90835"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -304,8 +312,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Rachel Crothers |
-| playwright | Rachel Crothers |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

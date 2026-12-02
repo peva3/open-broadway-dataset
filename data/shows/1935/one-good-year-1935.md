@@ -130,6 +130,18 @@ people:
       role: "Composer, \"One Good Year\""
       name: "Eddie de Lange"
       person_id: "26839"
+    - department: "writing"
+      role: "playwright"
+      name: "Lin S Root"
+      person_id: "67692"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Gross"
+      person_id: "pbp-stephengross"
+    - department: "writing"
+      role: "Writer"
+      name: "Lin S Root"
+      person_id: "67692"
     - department: "direction"
       role: "director (staging)"
       name: "George Rosener"
@@ -330,8 +342,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Lin S Root, Stephen Gross |
-| playwright | Lin S Root |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

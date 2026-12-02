@@ -146,6 +146,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Libretto"
+      name: "Wolf Younin"
+      person_id: "112075"
     - department: "direction"
       role: "director"
       name: "Mina Bern"
@@ -331,7 +335,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on texts and music | Asaf Halevi, E. Kishon, H. Kon, Joel Chayes, M. Neu, M. Warshavsky, Moishe Broderson, Shlomo Weisfisch, Wolf Younin |
 | Conducted | Ami Gilad |
-| Libretto | Wolf Younin |
 | Music Arrangements | Ami Gilad |
 | Special material | M. Nudelman |
 

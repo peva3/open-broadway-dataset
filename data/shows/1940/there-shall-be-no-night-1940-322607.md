@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Sherwood"
+      person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director"
       name: "Alfred Lunt"
@@ -561,8 +569,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Robert E Sherwood |
-| playwright | Robert E Sherwood |
 | theatre owner / operator | AH Pincus |
 
 ## Box Office

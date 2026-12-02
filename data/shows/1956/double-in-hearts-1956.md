@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Nathan"
+      person_id: "87869"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Nathan"
+      person_id: "87869"
     - department: "direction"
       role: "director"
       name: "John Gerstad"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Nathan |
-| playwright | Paul Nathan |
+No other credits credits recorded.
 
 ## Box Office
 

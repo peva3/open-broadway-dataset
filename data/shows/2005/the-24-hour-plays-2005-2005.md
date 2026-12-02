@@ -209,6 +209,42 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Betty Shamieh"
+      person_id: "10807"
+    - department: "writing"
+      role: "Writer"
+      name: "Clevins Browne"
+      person_id: "pbp-clevinsbrowne"
+    - department: "writing"
+      role: "Writer"
+      name: "Jenn Nenadich"
+      person_id: "pbp-jennnenadich"
+    - department: "writing"
+      role: "Writer"
+      name: "Greg Kotis"
+      person_id: "41890"
+    - department: "writing"
+      role: "Writer"
+      name: "Steve Harper"
+      person_id: "pbp-steveharper"
+    - department: "writing"
+      role: "Writer"
+      name: "Warren Leight"
+      person_id: "109523"
+    - department: "writing"
+      role: "Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
+    - department: "writing"
+      role: "Writer"
+      name: "Betty Shamieh"
+      person_id: "10807"
+    - department: "writing"
+      role: "Writer"
+      name: "Adam Bock"
+      person_id: "pbp-adambock"
     - department: "direction"
       role: "director (\"pressure is a privelege\")"
       name: "Ari Edelson"
@@ -500,8 +536,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | moxie pictures |
-| Writer | Adam Bock, Betty Shamieh, Clevins Browne, David Lindsay Abaire, Greg Kotis, Jenn Nenadich, Steve Harper, Warren Leight |
-| playwright | Betty Shamieh |
 
 ## Box Office
 

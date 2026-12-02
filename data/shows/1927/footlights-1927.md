@@ -276,6 +276,10 @@ people:
       role: "Orchestrator"
       name: "Otto Drescher"
       person_id: "86341"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Roland Oliver"
+      person_id: "95510"
     - department: "direction"
       role: "director"
       name: "Bunny Weldon"
@@ -489,7 +493,6 @@ No orchestra credits recorded.
 | Book | Roland Oliver |
 | Lyrics | Harry Denny |
 | Music | Harry Denny |
-| bookwriter | Roland Oliver |
 
 ## Box Office
 

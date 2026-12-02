@@ -391,6 +391,10 @@ people:
       name: "Daryl Waters"
       person_id: "21371"
     - department: "music"
+      role: "songwriter"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "music"
       role: "musical director"
       name: "Shelton Becton"
       person_id: "99739"
@@ -418,6 +422,10 @@ people:
       role: "Additional Orchestration"
       name: "Chris Crenshaw"
       person_id: "pbp-chriscrenshaw"
+    - department: "writing"
+      role: "book writer"
+      name: "George C Wolfe"
+      person_id: "38480"
     - department: "direction"
       role: "producer (producing director, center theatre group)"
       name: "Douglas C Baker"
@@ -1533,10 +1541,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1650,6 +1658,7 @@ No guest appearances recorded.
 | Orchestrations | Daryl Waters |
 | music supervision, arrangements, and orchestrations | Daryl Waters |
 | musical director | Shelton Becton |
+| songwriter | Noble Sissle |
 
 ## Direction and Choreography
 
@@ -1769,9 +1778,7 @@ No guest appearances recorded.
 | Tommy | Arbender J Robinson |
 | Videographer | Harry McFann |
 | William Grant Still | Phillip Attmore |
-| book writer | George C Wolfe |
 | original book | FE Miller |
-| songwriter | Noble Sissle |
 
 ## Box Office
 

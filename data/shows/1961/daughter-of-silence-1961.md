@@ -284,6 +284,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Morris L West"
+      person_id: "81869"
+    - department: "writing"
+      role: "Writer"
+      name: "Morris L West"
+      person_id: "81869"
     - department: "direction"
       role: "director"
       name: "Vincent J Donehue"
@@ -431,10 +439,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -571,8 +579,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the book by | Morris L West |
-| Writer | Morris L West |
-| playwright | Morris L West |
 
 ## Box Office
 

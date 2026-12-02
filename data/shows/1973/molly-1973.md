@@ -336,6 +336,14 @@ people:
       role: "Vocal Arrangements"
       name: "Jerry Goldberg"
       person_id: "54933"
+    - department: "writing"
+      role: "source material (based on characters)"
+      name: "Gertrude Berg"
+      person_id: "40171"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Louis Garfinkle"
+      person_id: "69087"
     - department: "direction"
       role: "director"
       name: "Alan Arkin"
@@ -711,11 +719,9 @@ No orchestra credits recorded.
 | assistant to mr. aaron | Michael Zande |
 | assistant to mr. coronato | Joe Blitz |
 | assistant to mr. fisher | Maxine Glorsky Fouros |
-| bookwriter | Louis Garfinkle |
 | dance captain | Don Bonnell |
 | production assistant | Donald Oliver |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on characters) | Gertrude Berg |
 
 ## Box Office
 

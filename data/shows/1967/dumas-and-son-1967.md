@@ -38,6 +38,10 @@ people:
       role: "composer/lyricist"
       name: "Robert Wright"
       person_id: "95018"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Chodorov"
+      person_id: "54786"
   producers: []
   crew: []
   orchestra: []
@@ -174,9 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Jerome Chodorov |
+No other credits credits recorded.
 
 ## Box Office
 

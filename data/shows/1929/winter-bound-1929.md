@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas H Dickinson"
+      person_id: "104501"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas H Dickinson"
+      person_id: "104501"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -239,10 +247,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Thomas H Dickinson |
-| playwright | Thomas H Dickinson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -495,6 +495,14 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -979,10 +987,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1211,10 +1219,8 @@ No orchestra credits recorded.
 | Music | Frank Loesser |
 | Music Arrangements | George Bassman, Ted Royal |
 | Music Contractor | Henry Topper |
-| bookwriter | Jo Swerling |
 | music contractor | Henry Topper |
 | settings/costumes | Jo Mielziner |
-| source material (based on material) | Damon Runyon |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 

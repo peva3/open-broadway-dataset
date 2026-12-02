@@ -220,6 +220,18 @@ people:
       role: "composer"
       name: "William Penn"
       person_id: "111303"
+    - department: "writing"
+      role: "adaptation"
+      name: "Caca Rosset"
+      person_id: "13957"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
   producers:
     - role: "producer"
       name: "Max Reinhardt"
@@ -394,10 +406,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Shakespeare |
-| adaptation | Caca Rosset |
 | music | Michael Philip Ward |
-| playwright | William Shakespeare |
 
 ## Box Office
 

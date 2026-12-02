@@ -711,6 +711,10 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hy S Kraft"
+      person_id: "47831"
     - department: "direction"
       role: "Director"
       name: "Jack Donohue"
@@ -1165,7 +1169,6 @@ No orchestra credits recorded.
 | Lyrics | Johnny Mercer |
 | Music | Johnny Mercer |
 | Orchestra Personnel Manager | Meyer Davis |
-| bookwriter | Hy S Kraft |
 | orchestra personnel manager | Meyer Davis |
 
 ## Box Office

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Rose Caylor"
+      person_id: "pbp-rosecaylor"
     - department: "direction"
       role: "Staging"
       name: "Jed Harris"
@@ -280,10 +288,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Rose Caylor |
-| Writer | Anton Chekhov |
+No other credits credits recorded.
 
 ## Box Office
 

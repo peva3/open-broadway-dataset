@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John McDermott"
+      person_id: "58109"
+    - department: "writing"
+      role: "Writer"
+      name: "John McDermott"
+      person_id: "58109"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -433,10 +441,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John McDermott |
-| playwright | John McDermott |
+No other credits credits recorded.
 
 ## Box Office
 

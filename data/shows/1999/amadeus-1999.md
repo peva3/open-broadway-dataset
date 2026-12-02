@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Shaffer"
+      person_id: "89429"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Shaffer"
+      person_id: "89429"
     - department: "direction"
       role: "director"
       name: "Peter Hall"
@@ -853,10 +861,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1029,8 +1037,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Joan Marcus |
 | Technical Supervisor | Tech Production Services, Inc. |
-| Writer | Peter Shaffer |
-| playwright | Peter Shaffer |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Irving Berlin |
 

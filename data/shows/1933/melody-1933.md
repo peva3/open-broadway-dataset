@@ -729,6 +729,10 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
     - department: "direction"
       role: "Director"
       name: "George White"
@@ -1014,7 +1018,6 @@ No orchestra credits recorded.
 | Book | Edward Childs Carpenter |
 | Lyrics | Irving Caesar |
 | Music | Sigmund Romberg |
-| bookwriter | Edward Childs Carpenter |
 
 ## Box Office
 

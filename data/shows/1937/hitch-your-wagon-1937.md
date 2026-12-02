@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard C Schoenfeld"
+      person_id: "9572"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard C Schoenfeld"
+      person_id: "9572"
     - department: "direction"
       role: "director (staging)"
       name: "Garson Kanin"
@@ -372,10 +380,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard C Schoenfeld |
-| playwright | Bernard C Schoenfeld |
+No other credits credits recorded.
 
 ## Box Office
 

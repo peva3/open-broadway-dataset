@@ -125,6 +125,10 @@ people:
       role: "composer (original music)"
       name: "Dominic Muldowney"
       person_id: "23875"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Howard Davies"
@@ -519,10 +523,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -665,7 +669,6 @@ No orchestra credits recorded.
 | Original Music | Dominic Muldowney |
 | Original Presenter | The Old Vic Theatre |
 | Originally Produced in London | The Old Vic Theatre |
-| Playwright | Eugene O'Neill |
 | Production Photographer | Lorenzo Agius |
 | Production Staff | Actors' Equity Association |
 | Sound System Design | Carl Casella, T Richard Fitzgerald |

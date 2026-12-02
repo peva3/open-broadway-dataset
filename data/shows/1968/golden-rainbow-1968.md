@@ -479,6 +479,10 @@ people:
       role: "Vocal Arrangements and additional scoring"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ernest Kinoy"
+      person_id: "31524"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -914,7 +918,6 @@ No orchestra credits recorded.
 | Lyrics | Walter Marks |
 | Music | Walter Marks |
 | Supervisor Copyist | Gerald Bass |
-| bookwriter | Ernest Kinoy |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

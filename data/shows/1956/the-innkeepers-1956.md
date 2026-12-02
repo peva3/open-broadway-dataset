@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore Apstein"
+      person_id: "104112"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore Apstein"
+      person_id: "104112"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -322,8 +330,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Peter Flournoy, Richard Cook |
-| Writer | Theodore Apstein |
-| playwright | Theodore Apstein |
 | production associate | Theodore Mann |
 
 ## Box Office

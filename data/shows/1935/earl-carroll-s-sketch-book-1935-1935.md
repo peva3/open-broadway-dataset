@@ -865,6 +865,10 @@ people:
       role: "Musical Director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Sherman"
+      person_id: "16977"
     - department: "direction"
       role: "choreographer"
       name: "Boots McKenna"
@@ -1236,7 +1240,6 @@ No guest appearances recorded.
 | Pianist | Johnny Broderick |
 | Supervisor of Dialogue | Charles Ashley |
 | Theatre Owner/Operator | 1634-1649 Broadway Realty Co., Inc. |
-| bookwriter | Charles Sherman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

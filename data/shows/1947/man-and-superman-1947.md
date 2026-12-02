@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "Director"
       name: "Maurice Evans"
@@ -333,8 +341,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 | theatre owner / operator | Howard Lindsay |
 
 ## Box Office

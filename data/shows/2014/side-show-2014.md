@@ -370,6 +370,10 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bill Russell"
+      person_id: "11261"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -1162,7 +1166,6 @@ No guest appearances recorded.
 | Produced in Association with | LaJolla Playhouse, The John F. Kennedy Center for the Performing Arts |
 | Production Photographer | Joan Marcus |
 | Vocal Supervisor | Liz Caplan |
-| bookwriter | Bill Russell |
 | creative supervisor | Jack Tantleff |
 | musical direction and arrangements | Sam Davis |
 

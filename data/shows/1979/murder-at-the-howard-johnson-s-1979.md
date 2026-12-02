@@ -81,6 +81,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ron Clark"
+      person_id: "95607"
+    - department: "writing"
+      role: "Writer"
+      name: "Ron Clark"
+      person_id: "95607"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Bobrick"
+      person_id: "pbp-sambobrick"
     - department: "direction"
       role: "director"
       name: "Marshall W Mason"
@@ -363,9 +375,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Creative Consultant | Bob Dishy |
 | Technical Supervisor | Mitch Miller |
-| Writer | Ron Clark, Sam Bobrick |
 | creative consultant | Bob Dishy |
-| playwright | Ron Clark |
 | technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

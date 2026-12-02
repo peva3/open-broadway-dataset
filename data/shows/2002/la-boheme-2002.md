@@ -894,6 +894,22 @@ people:
       role: "Orchestrator"
       name: "Nicholas Kitsopoulos"
       person_id: "84586"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Henri Murger"
+      person_id: "45915"
+    - department: "writing"
+      role: "libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
     - department: "direction"
       role: "director"
       name: "Baz Luhrmann"
@@ -1727,10 +1743,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1997,7 +2013,6 @@ No guest appearances recorded.
 | Artistic Administrator for the Music Department | Katherine M. Olsen |
 | Based on <i>Scènes de la Vie de Bohème</i> by | Henri Murger |
 | Key Artwork Photography | Douglas Kirkland |
-| Libretto | Giuseppe Giacosa, Luigi Illica |
 | Movement Coordinator | Mark T Swanhart |
 | Music | Giacomo Puccini |
 | Music Copyist | Miller Music Services |
@@ -2006,8 +2021,6 @@ No guest appearances recorded.
 | Production Photography | Sue Adler |
 | Production Premiered at | The Curran Theatre |
 | Technical Supervisor | Brian Lynch |
-| libretto | Luigi Illica |
-| source material (based on material) | Henri Murger |
 
 ## Box Office
 

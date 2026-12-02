@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Per Olov Enquist"
+      person_id: "88812"
+    - department: "writing"
+      role: "Writer"
+      name: "Per Olov Enquist"
+      person_id: "88812"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
@@ -406,8 +414,6 @@ No orchestra credits recorded.
 | Production Supervisor | Frank C Prince |
 | Translator | Ross Shideler |
 | Vocal Coach | Tim Monich |
-| Writer | Per Olov Enquist |
-| playwright | Per Olov Enquist |
 | production photographer | Clifford Moore |
 | production supervisor | Frank C Prince |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

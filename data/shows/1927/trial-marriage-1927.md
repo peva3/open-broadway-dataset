@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Kallesser"
+      person_id: "78829"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kallesser"
+      person_id: "78829"
     - department: "direction"
       role: "director"
       name: "George Smithfield"
@@ -229,10 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Kallesser |
-| playwright | Michael Kallesser |
+No other credits credits recorded.
 
 ## Box Office
 

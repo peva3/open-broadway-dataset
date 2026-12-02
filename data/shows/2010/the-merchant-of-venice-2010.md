@@ -387,6 +387,10 @@ people:
       role: "Composer"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -1082,10 +1086,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1285,7 +1289,6 @@ No orchestra credits recorded.
 | Dramaturgy | Barry Edelstein |
 | General Management | Joey Parnes, John Johnson, Sue Wagner |
 | Photographer | Joan Marcus |
-| Writer | William Shakespeare |
 | music | Michael Torke |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Source Material"
+      name: "Helen Zenna Smith"
+      person_id: "pbp-helenzennasmith"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -326,11 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Helen Zenna Smith |
-| Writer | Kenyon Nicholson |
-| playwright | Kenyon Nicholson |
+No other credits credits recorded.
 
 ## Box Office
 

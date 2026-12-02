@@ -236,6 +236,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herman Wouk"
+      person_id: "46857"
+    - department: "writing"
+      role: "Playwright"
+      name: "Herman Wouk"
+      person_id: "46857"
     - department: "direction"
       role: "assistant director"
       name: "Jamibeth Margolis"
@@ -633,10 +641,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -792,11 +800,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Herman Wouk |
 | Produced in Association with | Roy Furman |
 | Production Photographer | Scott Landis |
 | Technical Supervision | Neil A Mazzella |
-| playwright | Herman Wouk |
 | production photographer | Scott Landis |
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

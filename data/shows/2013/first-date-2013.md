@@ -205,6 +205,10 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Dominick Amendum"
       person_id: "23880"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Austin Winsberg"
+      person_id: "7809"
     - department: "direction"
       role: "director"
       name: "Bill Berry"
@@ -875,7 +879,6 @@ No guest appearances recorded.
 | Produced in Association with | Alhadeff Productions, Edward and Mimi Kirsch, Frank and Denise Phillips, Jeff and Julie Goldstein, John Yonover, Kevin and Lynn Foley, Land Line Productions, Laura Little Productions, Pat Halloran, Remmel T. Dickinson, ShadowCatcher Entertainment, Sheri Biller &amp; Les Biller, Steve &amp; Paula Reynolds, Tom and Connie Walsh, Tony Meola, Vijay and Sita Vashee, Yasuhiro Kawana |
 | Production Management | Juniper Street Productions |
 | Scenic and Media Design | David Gallo |
-| bookwriter | Austin Winsberg |
 | dance captain | Kevin Kern |
 | moving light programmer | Jason Marin |
 | music copyist | Ryan Driscoll |

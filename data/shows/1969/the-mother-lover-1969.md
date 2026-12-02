@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Weisman"
+      person_id: "54861"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Weisman"
+      person_id: "54861"
     - department: "direction"
       role: "director"
       name: "Larry Blyden"
@@ -253,8 +261,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | AVCO Embassy Pictures, Joseph E Levine |
-| Writer | Jerome Weisman |
-| playwright | Jerome Weisman |
 
 ## Box Office
 

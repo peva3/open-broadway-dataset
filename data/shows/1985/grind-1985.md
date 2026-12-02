@@ -389,6 +389,14 @@ people:
       role: "Dance music for \"New Man\" arranged"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
+    - department: "writing"
+      role: "source material (from an idea by)"
+      name: "Bob Wynn"
+      person_id: "12186"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fay Kanin"
+      person_id: "33515"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -836,10 +844,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1026,11 +1034,9 @@ No orchestra credits recorded.
 | Music | Larry Grossman |
 | Photographer | Martha Swope |
 | Produced in Association with | Jonathan Farkas, Susan Madden Samson |
-| bookwriter | Fay Kanin |
 | dance arrangements (additional) | Gordon Lowry Harrell |
 | dance captain | Dwight Baxter |
 | production photographer | Martha Swope |
-| source material (from an idea by) | Bob Wynn |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

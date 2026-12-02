@@ -473,6 +473,22 @@ people:
       role: "Associate Conductor"
       name: "Dan Berlinghoff"
       person_id: "pbp-danberlinghoff"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "music adaptation"
+      name: "William Elliott"
+      person_id: "110565"
+    - department: "writing"
+      role: "libretto"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "William Elliott"
+      person_id: "110566"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -1141,10 +1157,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1382,7 +1398,6 @@ No guest appearances recorded.
 | Dance Captain | Dean Badolato |
 | Mallets | Bill Moersch |
 | Music | Sir Arthur Sullivan |
-| Music Adaptation | William Elliott |
 | NYSF Production Supervisor | Jason Steven Cohen |
 | Photographer | Martha Swope |
 | Pirate Boat Designed | Jack Chandler |
@@ -1392,10 +1407,7 @@ No guest appearances recorded.
 | Vocal Coach | Marjorie Rivingston |
 | Words | W S Gilbert |
 | dance captain | Dean Badolato |
-| librettist | W S Gilbert |
-| libretto | William S Gilbert |
 | mallets | Bill Moersch |
-| music adaptation | William Elliott |
 | nysf production supervisor | Jason Steven Cohen |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |

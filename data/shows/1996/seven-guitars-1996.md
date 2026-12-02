@@ -143,6 +143,18 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Originally Presented at National Playwright's Conference of"
+      name: "The Eugene O'Neill Memorial Theatre Center"
+      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -778,10 +790,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -921,13 +933,10 @@ No orchestra credits recorded.
 | Dialect Coach | Tom Todoroff |
 | Featured Songs ("Buddy Bolden Blues") | Jelly Roll Morton |
 | Featured Songs ("That's All Right") | Arthur Crudup |
-| Originally Presented at National Playwright's Conference of | The Eugene O'Neill Memorial Theatre Center |
-| Playwright | August Wilson |
 | Produced in Association with | American Conservatory Theatre, Huntington Theatre Company, Manhattan+Theatre+Club, The Goodman Theatre |
 | Promotions | Aperture Public Relations |
 | Technical Supervisor | Gene O'Donovan |
 | dialect coach | Tom Todoroff |
-| playwright | August Wilson |
 | promotions | Meredith Westgate Moore |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

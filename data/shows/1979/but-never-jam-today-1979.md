@@ -280,6 +280,10 @@ people:
       role: "Choral Arrangements and Vocal Preparation"
       name: "Cleavant Derricks"
       person_id: "18944"
+    - department: "writing"
+      role: "source material (based on books)"
+      name: "Lewis Carroll"
+      person_id: "67003"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -599,7 +603,6 @@ No orchestra credits recorded.
 | Production Supervisor | Robert L Borod |
 | Special Effects | Chic Silber |
 | production photographer | Martha Swope |
-| source material (based on books) | Lewis Carroll |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

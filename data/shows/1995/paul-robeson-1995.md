@@ -64,6 +64,18 @@ people:
       role: "Music Orchestrations / Special Arrangements"
       name: "Eva C Brooks"
       person_id: "32580"
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Hayes Dean"
+      person_id: "89740"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phillip Hayes Dean"
+      person_id: "89913"
+    - department: "writing"
+      role: "Playwright"
+      name: "Philip Hayes Dean"
+      person_id: "89740"
     - department: "direction"
       role: "choreographer"
       name: "Dianne McIntyre"
@@ -344,11 +356,8 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics ("Nobody Knows You When You're Down and Out") | James Cox |
 | Featured Songs with Lyrics ("Ol' Man River") | Oscar Hammerstein II |
 | Music Arrangements | Ernie Scott |
-| Playwright | Philip Hayes Dean |
 | Production Conception | Crossroads Theatre Company |
 | Promotions | Lone Hill Productions |
-| bookwriter | Phillip Hayes Dean |
-| playwright | Philip Hayes Dean |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

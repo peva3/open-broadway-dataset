@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Larry Cohen"
+      person_id: "64667"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Cohen"
+      person_id: "64667"
     - department: "direction"
       role: "director"
       name: "Larry Cohen"
@@ -358,8 +366,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Graphic Art | Larry Lurin |
 | Sound Effects | Gary Harris |
-| Writer | Larry Cohen |
-| playwright | Larry Cohen |
 
 ## Box Office
 

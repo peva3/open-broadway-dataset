@@ -500,6 +500,10 @@ people:
       role: "Additional Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Don Marquis"
+      person_id: "24030"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Arthur Mitchell"
@@ -860,7 +864,6 @@ No orchestra credits recorded.
 | orchestra manager | Morris Stonzek |
 | production assistant | Frances Lewis |
 | production associate | Jerry Leider |
-| source material (based on stories) | Don Marquis |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -136,6 +136,14 @@ people:
       role: "composer"
       name: "André Singer"
       person_id: "4850"
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Gardner"
+      person_id: "25093"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Gardner"
+      person_id: "25093"
     - department: "direction"
       role: "director"
       name: "Ellen Van Volkenburg"
@@ -319,8 +327,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | André Singer |
-| Writer | Dorothy Gardner |
-| playwright | Dorothy Gardner |
 
 ## Box Office
 

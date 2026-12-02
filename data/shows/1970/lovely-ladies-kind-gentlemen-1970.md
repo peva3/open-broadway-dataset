@@ -569,6 +569,10 @@ people:
       role: "Choral Arrangements"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Vernon J Sneider"
+      person_id: "107005"
     - department: "direction"
       role: "associate choreographer"
       name: "Gary Menteer"
@@ -941,7 +945,6 @@ No orchestra credits recorded.
 | Lyrics | Franklin Underwood, Stan Freeman |
 | Music | Franklin Underwood, Stan Freeman |
 | Musical Direction | Theodore Saidenberg |
-| source material (based on novel) | Vernon J Sneider |
 
 ## Box Office
 

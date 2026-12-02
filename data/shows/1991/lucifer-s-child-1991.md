@@ -49,6 +49,14 @@ people:
       role: "Incidental Music"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "writing"
+      role: "playwright"
+      name: "William Luce"
+      person_id: "111097"
+    - department: "writing"
+      role: "Writer"
+      name: "William Luce"
+      person_id: "111097"
     - department: "direction"
       role: "director"
       name: "Tony Abatemarco"
@@ -231,10 +239,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -338,8 +346,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the writings by | Isak Dinesen |
 | Developed and First Performed at | Duke University |
-| Writer | William Luce |
-| playwright | William Luce |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

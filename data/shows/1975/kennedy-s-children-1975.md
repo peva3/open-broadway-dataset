@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Patrick"
+      person_id: "94646"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Patrick"
+      person_id: "94646"
     - department: "direction"
       role: "director"
       name: "Clive Donner"
@@ -296,10 +304,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -418,8 +426,6 @@ No orchestra credits recorded.
 | Originally presented in May, 1973 | Playwrights Horizons |
 | Produced in Association with | Robert Colby |
 | Production Design | Santo Loquasto |
-| Writer | Robert Patrick |
-| playwright | Robert Patrick |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

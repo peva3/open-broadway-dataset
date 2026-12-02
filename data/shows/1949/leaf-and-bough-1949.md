@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Hayes"
+      person_id: "59661"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Hayes"
+      person_id: "59661"
     - department: "direction"
       role: "director (staging)"
       name: "Rouben Mamoulian"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Hayes |
-| playwright | Joseph Hayes |
+No other credits credits recorded.
 
 ## Box Office
 

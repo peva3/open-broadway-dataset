@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Will Cotton"
+      person_id: "109940"
+    - department: "writing"
+      role: "Writer"
+      name: "Will Cotton"
+      person_id: "109940"
     - department: "direction"
       role: "director (staging)"
       name: "Knowles Entrikin"
@@ -374,10 +382,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Will Cotton |
-| playwright | Will Cotton |
+No other credits credits recorded.
 
 ## Box Office
 

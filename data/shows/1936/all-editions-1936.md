@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - department: "writing"
+      role: "Writer"
+      name: "Clyde North"
+      person_id: "19220"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Washburn"
+      person_id: "17126"
     - department: "direction"
       role: "director (staging)"
       name: "Clyde North"
@@ -329,10 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Washburn, Clyde North |
-| playwright | Charles Washburn |
+No other credits credits recorded.
 
 ## Box Office
 

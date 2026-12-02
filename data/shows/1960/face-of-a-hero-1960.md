@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert L Joseph"
+      person_id: "94368"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert L Joseph"
+      person_id: "94368"
     - department: "direction"
       role: "director"
       name: "Alexander Mackendrick"
@@ -378,8 +386,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Pierre Boulle |
-| Writer | Robert L Joseph |
-| playwright | Robert L Joseph |
 
 ## Box Office
 

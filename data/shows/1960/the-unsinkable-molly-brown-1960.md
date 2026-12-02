@@ -654,6 +654,10 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Morris"
+      person_id: "92992"
     - department: "direction"
       role: "director"
       name: "Dore Schary"
@@ -1257,7 +1261,6 @@ No orchestra credits recorded.
 | Book | Richard Morris |
 | Lyrics | Meredith Willson |
 | Music | Meredith Willson |
-| bookwriter | Richard Morris |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

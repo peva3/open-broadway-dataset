@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Pascal"
+      person_id: "31554"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Pascal"
+      person_id: "31554"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin Blum"
+      person_id: "pbp-edwinblum"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -261,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edwin Blum, Ernest Pascal |
-| playwright | Ernest Pascal |
+No other credits credits recorded.
 
 ## Box Office
 

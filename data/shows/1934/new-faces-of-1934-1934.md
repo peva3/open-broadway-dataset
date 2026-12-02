@@ -170,6 +170,14 @@ people:
       role: "Composer"
       name: "Martha Caples"
       person_id: "pbp-marthacaples"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "writing"
+      role: "sketches"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "direction"
       role: "director (staging)"
       name: "Elsie Janis"
@@ -346,10 +354,8 @@ No orchestra credits recorded.
 | Book | Leonard Sillman |
 | Lyrics | June Carroll, Nancy Hamilton, Viola Brothers Shore |
 | Music | James Shelton, Morgan Lewis, Warburton Guilbert |
-| bookwriter | Leonard Sillman |
 | lyrics | June Sillman |
 | music | James Shelton |
-| sketches | Leonard Sillman |
 
 ## Box Office
 

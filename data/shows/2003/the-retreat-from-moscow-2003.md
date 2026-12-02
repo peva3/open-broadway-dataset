@@ -98,6 +98,14 @@ people:
       role: "Composer"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "William Nicholson"
+      person_id: "111239"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Nicholson"
+      person_id: "111240"
     - department: "direction"
       role: "assistant director"
       name: "Jeremy Lewit"
@@ -529,10 +537,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -671,11 +679,9 @@ No orchestra credits recorded.
 | Associate Set Design | Eric Renschler |
 | Fight Consultant | Thomas Schall |
 | Photographer | Joan Marcus |
-| Playwright | William Nicholson |
 | Vocal Consultant | Elizabeth Smith |
 | assistant to stuart thompson | Caroline Prugh |
 | fight consultant | Thomas Schall |
-| playwright | William Nicholson |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | Elizabeth Smith |

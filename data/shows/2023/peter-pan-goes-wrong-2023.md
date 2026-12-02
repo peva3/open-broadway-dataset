@@ -192,6 +192,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Henry Lewis"
+      person_id: "46243"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jonathan Sayer"
+      person_id: "59191"
+    - department: "writing"
+      role: "Playwright"
+      name: "Henry Shields"
+      person_id: "46380"
     - department: "direction"
       role: "Director"
       name: "Adam Meggido"
@@ -786,7 +798,6 @@ No orchestra credits recorded.
 | Fight Captain | Greg Tannahill |
 | General Management | Theater Matters |
 | Original Music | Richard Baker, Rob Falconer |
-| Playwright | Henry Lewis, Henry Shields, Jonathan Sayer |
 | Production Photographer | Jeremy Daniel |
 | Social Media | The Pekoe Group |
 | Technical Supervisor | Hudson Theatrical Associates |

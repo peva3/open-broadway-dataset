@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Steinbeck"
+      person_id: "58604"
+    - department: "writing"
+      role: "Writer"
+      name: "John Steinbeck"
+      person_id: "58604"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -337,9 +345,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Steinbeck | Elaine Anderson |
-| Writer | John Steinbeck |
 | assistant to mr. steinbeck | Elaine Anderson |
-| playwright | John Steinbeck |
 
 ## Box Office
 

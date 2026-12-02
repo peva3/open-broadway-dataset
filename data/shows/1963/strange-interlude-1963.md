@@ -163,6 +163,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -462,8 +470,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Circle in the Square |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 | production assistant to mr. hays | Keith Cuerden |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

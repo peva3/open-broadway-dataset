@@ -547,6 +547,10 @@ people:
       role: "Dance Music Arrangements"
       name: "John Berkman"
       person_id: "56897"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Goldman"
+      person_id: "51569"
     - department: "direction"
       role: "director"
       name: "Eric Schaeffer"
@@ -1428,10 +1432,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1669,7 +1673,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Mat Eisenstein |
 | Sponsor | HRH Foundation |
 | Vice President of the Kennedy Center | Max A. Woodward |
-| bookwriter | James Goldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

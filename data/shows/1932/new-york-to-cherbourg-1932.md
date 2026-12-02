@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "HG Buller"
+      person_id: "42791"
+    - department: "writing"
+      role: "Writer"
+      name: "HG Buller"
+      person_id: "42791"
     - department: "direction"
       role: "director"
       name: "Paul E Martin"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | HG Buller |
-| playwright | HG Buller |
+No other credits credits recorded.
 
 ## Box Office
 

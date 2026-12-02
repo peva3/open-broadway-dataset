@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "writing"
+      role: "Writer"
+      name: "George Rosener"
+      person_id: "39329"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -233,10 +241,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Rosener |
-| playwright | George Rosener |
+No other credits credits recorded.
 
 ## Box Office
 

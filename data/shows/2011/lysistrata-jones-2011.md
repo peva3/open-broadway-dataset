@@ -241,6 +241,10 @@ people:
       role: "Orchestrations"
       name: "Lewis Flinn"
       person_id: "67019"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
     - department: "direction"
       role: "director"
       name: "Dan Knechtges"
@@ -593,10 +597,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -769,7 +773,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Marianne Mills, Martin McCallum, Tony Meola |
 | Production Management | Juniper Street Productions |
-| bookwriter | Douglas Carter Beane |
 
 ## Box Office
 

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth Phillips Britton"
+      person_id: "63420"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Phillips Britton"
+      person_id: "63420"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -301,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenneth Phillips Britton |
-| playwright | Kenneth Phillips Britton |
+No other credits credits recorded.
 
 ## Box Office
 

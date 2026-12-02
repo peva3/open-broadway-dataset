@@ -70,6 +70,14 @@ people:
       role: "Incidental Music"
       name: "Alex North"
       person_id: "2530"
+    - department: "writing"
+      role: "playwright"
+      name: "William Archibald"
+      person_id: "110185"
+    - department: "writing"
+      role: "Writer"
+      name: "William Archibald"
+      person_id: "110185"
     - department: "direction"
       role: "director"
       name: "Peter Glenville"
@@ -355,9 +363,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "The Turn of the Screw" | Henry James |
 | Original Ballads | Alex North, William Archibald |
-| Writer | William Archibald |
 | assistant to mr. mielziner | John Harvey |
-| playwright | William Archibald |
 | theatre operator | Inc. Playhouse Enterprises |
 
 ## Box Office

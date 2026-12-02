@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
     - department: "direction"
       role: "director"
       name: "\"i\" John Mcgowan"
@@ -294,9 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John McGowan |
+No other credits credits recorded.
 
 ## Box Office
 

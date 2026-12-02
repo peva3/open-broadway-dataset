@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Percy"
+      person_id: "28204"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Percy"
+      person_id: "28204"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -266,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Percy, Reginald Denham |
-| playwright | Edward Percy |
+No other credits credits recorded.
 
 ## Box Office
 

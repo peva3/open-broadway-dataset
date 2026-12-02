@@ -300,6 +300,14 @@ people:
       role: "Composer"
       name: "Grant Olding"
       person_id: "pbp-grantolding"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Carlo Goldoni"
+      person_id: "14478"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Bean"
+      person_id: "92509"
     - department: "direction"
       role: "physical comedy director"
       name: "Cal McCrystal"
@@ -879,10 +887,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1055,8 +1063,6 @@ No guest appearances recorded.
 | Production Staff | Actors' Equity Association |
 | Set Design | Mark Thompson |
 | Technical Supervisor | David Benken |
-| playwright | Richard Bean |
-| source material (based on play) | Carlo Goldoni |
 
 ## Box Office
 

@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
+      role: "Writer"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "direction"
       role: "director"
       name: "Jackie Mason"
@@ -324,9 +332,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Legal Counsel | Donald Kaplan, Grubman, Indursky, and Schindler, P.C., Raoul Lionel Felder |
 | Production Supervisor | Juniper Street Productions |
-| Writer | Jackie Mason |
 | associate to joseph harris | Nancy Simmons |
-| playwright | Jackie Mason |
 | production supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

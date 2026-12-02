@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Writer"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Hugh Walpole"
+      person_id: "pbp-hughwalpole"
     - department: "direction"
       role: "director (staging)"
       name: "John D Williams"
@@ -265,11 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel) | Hugh Walpole |
-| Writer | Benn W Levy |
-| playwright | Benn W Levy |
+No other credits credits recorded.
 
 ## Box Office
 

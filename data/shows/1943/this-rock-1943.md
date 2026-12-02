@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rachel Crothers"
+      person_id: "90835"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Livingston Faust"
+      person_id: "pbp-walterlivingstonfaust"
     - department: "direction"
       role: "Director"
       name: "Eddie Dowling"
@@ -408,10 +416,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Walter Livingston Faust |
-| playwright | Rachel Crothers |
+No other credits credits recorded.
 
 ## Box Office
 

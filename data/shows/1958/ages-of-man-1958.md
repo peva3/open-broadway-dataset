@@ -48,6 +48,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "design"
       role: "lighting designer"
       name: "Ben Edwards"
@@ -260,7 +264,6 @@ No orchestra credits recorded.
 | Produced in Association With | Tennent Productions Ltd |
 | Scenes and sonnets | William Shakespeare |
 | Scenes and sonnets from the "Shakespeare Anthology" of | George Rylands |
-| playwright | William Shakespeare |
 
 ## Box Office
 

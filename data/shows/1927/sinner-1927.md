@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thompson Buchanan"
+      person_id: "104835"
+    - department: "writing"
+      role: "Writer"
+      name: "Thompson Buchanan"
+      person_id: "104835"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Dinehart"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Thompson Buchanan |
-| playwright | Thompson Buchanan |
+No other credits credits recorded.
 
 ## Box Office
 

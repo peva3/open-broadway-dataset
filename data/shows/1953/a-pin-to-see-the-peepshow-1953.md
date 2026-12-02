@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "F Tennyson Jesse"
+      person_id: "33285"
+    - department: "writing"
+      role: "Writer"
+      name: "F Tennyson Jesse"
+      person_id: "33285"
+    - department: "writing"
+      role: "Writer"
+      name: "H M Harwood"
+      person_id: "42658"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Cotes"
@@ -435,8 +447,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | F Tennyson Jesse |
-| Writer | F Tennyson Jesse, H M Harwood |
-| playwright | F Tennyson Jesse |
 
 ## Box Office
 

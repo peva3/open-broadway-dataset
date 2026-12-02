@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nathaniel Benchley"
+      person_id: "83960"
+    - department: "writing"
+      role: "Writer"
+      name: "Nathaniel Benchley"
+      person_id: "83960"
     - department: "direction"
       role: "director (staging)"
       name: "Meredith"
@@ -330,8 +338,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Robert B Radnitz, Robert Sagalyn |
-| Writer | Nathaniel Benchley |
-| playwright | Nathaniel Benchley |
 
 ## Box Office
 

@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adam Rapp"
+      person_id: "817"
+    - department: "writing"
+      role: "Playwright"
+      name: "Adam Rapp"
+      person_id: "817"
     - department: "direction"
       role: "director"
       name: "David Cromer"
@@ -539,10 +547,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -666,11 +674,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Adam Rapp |
 | Production Photographer | Jeremy Daniel |
 | Production Supervision | SenovvA |
 | Technical Supervision | Hudson Theatrical Associates |
-| playwright | Adam Rapp |
 
 ## Box Office
 

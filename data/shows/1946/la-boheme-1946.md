@@ -108,6 +108,18 @@ people:
       role: "composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Henri Murger"
+      person_id: "45915"
+    - department: "writing"
+      role: "libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,10 +289,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On "Scenes de la vie de Boheme" By | Henri Murger |
-| Libretto | Luigi Illica |
 | Music | Giacomo Puccini |
-| libretto | Luigi Illica |
-| source material (based on material) | Henri Murger |
 
 ## Box Office
 

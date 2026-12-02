@@ -414,6 +414,10 @@ people:
       role: "Orchestrations & Additional Arrangements"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "writing"
+      role: "playwright"
+      name: "Daniel S Wise"
+      person_id: "21056"
     - department: "direction"
       role: "choreographer"
       name: "Benoit Swan Pouffer"
@@ -1026,7 +1030,6 @@ No guest appearances recorded.
 | additional material | Neshama Carlebach |
 | creative advisor | Wendy C Goldberg |
 | music coordinator | Antoine Silverman |
-| playwright | Daniel S Wise |
 | production consultant | Production+Core |
 | production management | Aurora Productions |
 | theatrical management | Bespoke Theatricals |

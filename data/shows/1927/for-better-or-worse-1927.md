@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allen De Lano"
+      person_id: "3754"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen Delano"
+      person_id: "3755"
     - department: "direction"
       role: "director"
       name: "Tom Powers"
@@ -229,10 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allen Delano |
-| playwright | Allen De Lano |
+No other credits credits recorded.
 
 ## Box Office
 

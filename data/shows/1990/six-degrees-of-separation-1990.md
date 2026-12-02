@@ -307,6 +307,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Writer"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -1041,10 +1049,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1223,9 +1231,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | LCT Dramaturg | Anne Cattaneo |
-| Writer | John Guare |
 | lct dramaturg | Anne Cattaneo |
-| playwright | John Guare |
 
 ## Box Office
 

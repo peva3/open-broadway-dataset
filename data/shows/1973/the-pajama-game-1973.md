@@ -467,6 +467,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Richard Bissell"
+      person_id: "92528"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -753,7 +757,6 @@ No orchestra credits recorded.
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
 | settings/costumes | David Guthrie |
-| source material (based on novel) | Richard Bissell |
 
 ## Box Office
 

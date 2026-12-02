@@ -272,6 +272,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Chester Erskin"
+      person_id: "17538"
+    - department: "writing"
+      role: "Adaptation (from the Hungarian)"
+      name: "Ladislaus Fodor"
+      person_id: "pbp-ladislausfodor"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -450,10 +458,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation (from the Hungarian) | Ladislaus Fodor |
-| Book Adaptation | Chester Erskin |
+No other credits credits recorded.
 
 ## Box Office
 

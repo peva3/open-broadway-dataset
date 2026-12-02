@@ -320,6 +320,14 @@ people:
       role: "Musical Director"
       name: "Jerry Arlen"
       person_id: "54881"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Saidy"
+      person_id: "36625"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lilith James"
+      person_id: "67252"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -582,8 +590,6 @@ No orchestra credits recorded.
 | Book Direction | William Schorr |
 | Lyrics | EY Harburg |
 | Music | Harold Arlen |
-| bookwriter | Fred Saidy |
-| source material (based on play) | Lilith James |
 
 ## Box Office
 

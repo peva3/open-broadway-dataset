@@ -107,6 +107,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Sandy Rustin"
+      person_id: "pbp-sandyrustin"
     - department: "direction"
       role: "Director"
       name: "Jason Alexander"
@@ -623,7 +627,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Jerome Butler |
-| Playwright | Sandy Rustin |
 | Production Photography | Joan Marcus |
 | Stunt Captain | Brant Sennett |
 

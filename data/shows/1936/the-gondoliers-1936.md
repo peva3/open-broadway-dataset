@@ -183,6 +183,18 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "libretto"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -355,9 +367,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sir Arthur Sullivan |
-| Writer | W S Gilbert |
-| librettist | W S Gilbert |
-| libretto | William S Gilbert |
 
 ## Box Office
 

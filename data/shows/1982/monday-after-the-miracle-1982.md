@@ -136,6 +136,14 @@ people:
       role: "Incidental Music"
       name: "Claude Kerry White"
       person_id: "18789"
+    - department: "writing"
+      role: "playwright"
+      name: "William Gibson"
+      person_id: "110676"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -439,9 +447,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Finger Spelling, Orientation and Mobility Consultant | Julie K. Balassa |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | William Gibson |
 | associate to mr. harris | Nancy Simmons |
-| playwright | William Gibson |
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

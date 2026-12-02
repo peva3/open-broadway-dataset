@@ -273,6 +273,14 @@ people:
       role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -677,9 +685,7 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Jim Carnahan |
-| Writer | Tennessee Williams |
 | dialect coach | Deborah Hecht |
-| playwright | Tennessee Williams |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -1001,6 +1001,10 @@ people:
       role: "Production Musical Supervisor"
       name: "Jeffrey Huard"
       person_id: "54308"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -2593,10 +2597,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2990,7 +2994,6 @@ No guest appearances recorded.
 | music preparation | Donald Oliver |
 | musical coordinator | John Monaco |
 | production consultant | Pat Thomas |
-| source material (based on novel) | Edna Ferber |
 | technical supervisor | Robert Whelan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

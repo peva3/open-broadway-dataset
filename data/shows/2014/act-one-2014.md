@@ -358,6 +358,14 @@ people:
       role: "composer (original music)"
       name: "Louis Rosen"
       person_id: "69241"
+    - department: "writing"
+      role: "source material (based on autobiography)"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Playwright"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -776,10 +784,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -951,12 +959,10 @@ No orchestra credits recorded.
 | --- | --- |
 | From the autobiography by | Moss Hart |
 | Original Music | Louis Rosen |
-| Playwright | James Lapine |
 | Production Photographer | Joan Marcus |
 | Set Design | Beowulf Boritt |
 | Vocal & Dialect Coach | Deborah Hecht |
 | adapter | James Lapine |
-| source material (based on autobiography) | Moss Hart |
 | theatre owner / operator | Lincoln+Center+Theater+(AndrÃ©+Bishop:+Producing+A |
 
 ## Box Office

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mervyn Nelson"
+      person_id: "78319"
+    - department: "writing"
+      role: "Writer"
+      name: "Mervyn Nelson"
+      person_id: "78319"
     - department: "direction"
       role: "director (staging)"
       name: "Roy Hargrave"
@@ -320,10 +328,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mervyn Nelson |
-| playwright | Mervyn Nelson |
+No other credits credits recorded.
 
 ## Box Office
 

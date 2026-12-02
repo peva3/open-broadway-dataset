@@ -122,6 +122,14 @@ people:
       role: "composer"
       name: "Ring Lardner"
       person_id: "93423"
+    - department: "writing"
+      role: "Writer"
+      name: "Ring Lardner"
+      person_id: "93423"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -291,9 +299,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George S Kaufman, Ring Lardner |
+No other credits credits recorded.
 
 ## Box Office
 

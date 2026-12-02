@@ -168,6 +168,10 @@ people:
       role: "lyricist"
       name: "Irving Caesar"
       person_id: "48728"
+    - department: "writing"
+      role: "bookwriter"
+      name: "J P McEvoy"
+      person_id: "49670"
     - department: "direction"
       role: "director"
       name: "Harold Johnsrud"
@@ -362,7 +366,6 @@ No orchestra credits recorded.
 | Book | JP McEvoy |
 | Lyrics | EY Harburg |
 | Music | Harold Arlen, Herman Hupfeld, Jay Gorney, Richard Meyers |
-| bookwriter | J P McEvoy |
 
 ## Box Office
 

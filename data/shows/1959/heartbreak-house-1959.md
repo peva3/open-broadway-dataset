@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -395,7 +399,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Ben Edwards | Richard Burns, Robert Randolph |
-| Playwright | George Bernard Shaw |
 | assistant to ben edwards | Robert Randolph |
 | production assistant | Marianne MacKay |
 | theatre manager | Saul Abraham |

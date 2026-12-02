@@ -349,6 +349,10 @@ people:
       role: "Associate Music Director"
       name: "Dale Rieling"
       person_id: "20539"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Billy Wilder"
+      person_id: "11635"
     - department: "direction"
       role: "director"
       name: "Lonny Price"
@@ -1215,7 +1219,6 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Set Design | James Noone |
 | Synthesizer Programmer | Stuart Andrews |
-| source material (based on film) | Billy Wilder |
 
 ## Box Office
 

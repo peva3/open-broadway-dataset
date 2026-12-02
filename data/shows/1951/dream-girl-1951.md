@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "direction"
       role: "director (staging)"
       name: "Morton Da Costa"
@@ -438,8 +446,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | William Brooks |
-| Writer | Elmer Rice |
-| playwright | Elmer Rice |
 
 ## Box Office
 

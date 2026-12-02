@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ralph Murphy"
+      person_id: "91136"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Gallaher"
+      person_id: "76446"
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Murphy"
+      person_id: "91136"
     - department: "direction"
       role: "director"
       name: "Donald Gallaher"
@@ -292,10 +304,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Donald Gallaher, Ralph Murphy |
-| playwright | Ralph Murphy |
+No other credits credits recorded.
 
 ## Box Office
 

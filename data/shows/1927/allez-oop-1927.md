@@ -221,6 +221,10 @@ people:
       role: "Composer"
       name: "Charig Myers"
       person_id: "15823"
+    - department: "writing"
+      role: "bookwriter"
+      name: "J P McEvoy"
+      person_id: "49670"
     - department: "direction"
       role: "director"
       name: "Carl Hemmer"
@@ -399,7 +403,6 @@ No orchestra credits recorded.
 | Book | JP McEvoy |
 | Lyrics | Leo Robin |
 | Music | Richard Myers |
-| bookwriter | J P McEvoy |
 
 ## Box Office
 

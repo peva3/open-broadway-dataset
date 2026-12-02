@@ -145,7 +145,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Max Simon"
+      person_id: "77414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jessie Hein Ernst"
+      person_id: "pbp-jessieheinernst"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Simon"
+      person_id: "77414"
   producers:
     - role: "producer"
       name: "Inc. Personality Players"
@@ -306,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jessie Hein Ernst, Max Simon |
-| playwright | Max Simon |
+No other credits credits recorded.
 
 ## Box Office
 

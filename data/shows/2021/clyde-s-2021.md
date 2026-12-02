@@ -99,6 +99,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Lynn Nottage"
+      person_id: "70461"
     - department: "direction"
       role: "Director"
       name: "Kate Whoriskey"
@@ -618,10 +622,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -749,7 +753,6 @@ No orchestra credits recorded.
 | Fight Consultant | Dan O'Driscoll |
 | Movement Consultant | Christopher Bayes |
 | Original Music | Justin Hicks |
-| Playwright | Lynn Nottage |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Gigi Buffington |
 

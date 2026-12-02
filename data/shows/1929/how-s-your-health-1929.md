@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Leon Wilson"
+      person_id: "44173"
+    - department: "writing"
+      role: "Writer"
+      name: "Booth Tarkington"
+      person_id: "12465"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Leon Wilson"
+      person_id: "44173"
     - department: "direction"
       role: "director (staging)"
       name: "RH Burnside"
@@ -293,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Booth Tarkington, Harry Leon Wilson |
-| playwright | Harry Leon Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

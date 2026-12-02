@@ -266,6 +266,26 @@ people:
       role: "lyricist"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Aben Kandel"
+      person_id: "581"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "writing"
+      role: "Writer"
+      name: "Aben Kandel"
+      person_id: "581"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "Geza Herczeg"
+      person_id: "pbp-gezaherczeg"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "Karl Farkas"
+      person_id: "61889"
     - department: "direction"
       role: "director (staging)"
       name: "William Mollison"
@@ -466,9 +486,6 @@ No orchestra credits recorded.
 | Additional Music | J. Peterburski, Manuel M Ponce |
 | Lyrics | Irving Caesar |
 | Music | Robert Katscher |
-| Source Material (from the German) | Geza Herczeg, Karl Farkas |
-| Writer | Aben Kandel, Irving Caesar |
-| bookwriter | Aben Kandel |
 
 ## Box Office
 

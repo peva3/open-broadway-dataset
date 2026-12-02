@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wall Spence"
+      person_id: "108804"
+    - department: "writing"
+      role: "Writer"
+      name: "Wall Spence"
+      person_id: "108804"
     - department: "direction"
       role: "director"
       name: "Elmer H Brown"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Wall Spence |
-| playwright | Wall Spence |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -325,6 +325,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Walter Leigh"
       person_id: "pbp-walterleigh"
+    - department: "writing"
+      role: "playwright"
+      name: "Laurence Housman"
+      person_id: "65126"
+    - department: "writing"
+      role: "Writer"
+      name: "Laurence Housman"
+      person_id: "65126"
     - department: "direction"
       role: "director (stage director)"
       name: "Peter Mather"
@@ -578,8 +586,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Entire Production Designed by | Rex Whistler |
 | Musical arrangements and orchestra under the direction of | Alexander Haas |
-| Writer | Laurence Housman |
-| playwright | Laurence Housman |
 
 ## Box Office
 

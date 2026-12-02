@@ -194,6 +194,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dion Boucicault"
+      person_id: "23623"
+    - department: "writing"
+      role: "Writer"
+      name: "Dion Boucicault"
+      person_id: "23623"
     - department: "direction"
       role: "director"
       name: "Ronald Eyre"
@@ -443,10 +451,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -575,8 +583,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Ronald Eyre |
 | Produced by Arrangement with | Eddie Kulukundis, The Royal Shakespeare Company |
-| Writer | Dion Boucicault |
-| playwright | Dion Boucicault |
 
 ## Box Office
 

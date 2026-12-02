@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "D Frank Marcus"
+      person_id: "20324"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo A. Levy"
+      person_id: "pbp-leoalevy"
+    - department: "writing"
+      role: "Writer"
+      name: "D Frank Marcus"
+      person_id: "20324"
     - department: "direction"
       role: "director (staging)"
       name: "D Frank Marcus"
@@ -323,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | D Frank Marcus, Leo A. Levy |
-| playwright | D Frank Marcus |
+No other credits credits recorded.
 
 ## Box Office
 

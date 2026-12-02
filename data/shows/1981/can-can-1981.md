@@ -507,6 +507,10 @@ people:
       role: "Vocal Arrangements"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "director"
       name: "Roland Petit"
@@ -926,7 +930,6 @@ No orchestra credits recorded.
 | Miss Jeanmaire's dresses | Denise Fougerolle, Hector Pasquale |
 | Music | Cole Porter |
 | Music Contractor | Earl Shendell |
-| bookwriter | Abe Burrows |
 | costume supervisor | Patricia Adshead |
 | costumes (additional) | Hector Pasquale |
 | music contractor | Earl Shendell |

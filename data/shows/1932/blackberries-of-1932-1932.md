@@ -270,6 +270,10 @@ people:
       role: "Musical Director"
       name: "Sam Wooding"
       person_id: "98235"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lee Posner"
+      person_id: "65706"
     - department: "direction"
       role: "choreographer"
       name: "Sidney Sprague"
@@ -497,7 +501,6 @@ No orchestra credits recorded.
 | Book | Eddie Green, Lee Posner |
 | Lyrics | Donald Heywood, Tom Peluso |
 | Music | Donald Heywood, Tom Peluso |
-| bookwriter | Lee Posner |
 
 ## Box Office
 

@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar Lee Masters"
+      person_id: "26922"
+    - department: "writing"
+      role: "Writer"
+      name: "George Farquhar"
+      person_id: "38706"
     - department: "direction"
       role: "director (staging)"
       name: "Howard Lindsay"
@@ -560,8 +568,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Prologue | Edgar Lee Masters |
-| Writer | George Farquhar |
-| playwright | Edgar Lee Masters |
 
 ## Box Office
 

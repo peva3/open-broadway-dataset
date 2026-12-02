@@ -652,6 +652,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -970,10 +974,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1194,7 +1198,6 @@ No orchestra credits recorded.
 | Musical Contractor | Al Nano |
 | assistant to miss krupska | Arthur Partington |
 | music contractor | Al Nano |
-| source material (based on film) | Sidney Howard |
 
 ## Box Office
 

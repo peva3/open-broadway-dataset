@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "assistant director"
       name: "Marie Masters"
@@ -610,10 +618,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Carol Rosegg |
-| Playwright | Neil Simon |
 | Produced in Association with | Paramount Pictures Corporation |
 | Set Design | Derek McLane |
-| playwright | Neil Simon |
 | production assistant | Sara S Sahin |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

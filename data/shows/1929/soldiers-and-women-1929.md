@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Tilton"
+      person_id: "39481"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Hervey Fox"
+      person_id: "87691"
+    - department: "writing"
+      role: "Writer"
+      name: "George Tilton"
+      person_id: "39481"
     - department: "direction"
       role: "director (staging)"
       name: "Joseph H Graham"
@@ -325,10 +337,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Tilton, Paul Hervey Fox |
-| playwright | George Tilton |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -645,6 +645,10 @@ people:
       role: "Musical Director"
       name: "Richard Parrinello"
       person_id: "93034"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Margaret Landon"
+      person_id: "72510"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Jerome Robbins"
@@ -877,10 +881,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1100,7 +1104,6 @@ No orchestra credits recorded.
 | assistant to mr. leigh | Shelley Nadell |
 | musical coordinator | Martin Grupp |
 | production supervisor | Conwell Worthington II |
-| source material (based on novel) | Margaret Landon |
 | the king of siam | Yul Brynner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

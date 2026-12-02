@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Max Marcin"
+      person_id: "77366"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Marcin"
+      person_id: "77366"
     - department: "direction"
       role: "director (staging)"
       name: "Max Marcin"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Max Marcin |
-| playwright | Max Marcin |
+No other credits credits recorded.
 
 ## Box Office
 

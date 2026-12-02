@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John G Fuller"
+      person_id: "57504"
+    - department: "writing"
+      role: "Writer"
+      name: "John G Fuller"
+      person_id: "57504"
     - department: "direction"
       role: "director"
       name: "Alfred Drake"
@@ -389,8 +397,6 @@ No orchestra credits recorded.
 | --- | --- |
 | From the Novel by | Amanda Vail |
 | Production Associate | Arthur C. Twitchell, Jr. |
-| Writer | John G Fuller |
-| playwright | John G Fuller |
 | production associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Booth Tarkington"
+      person_id: "12465"
+    - department: "writing"
+      role: "Writer"
+      name: "Booth Tarkington"
+      person_id: "12465"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Booth Tarkington |
-| playwright | Booth Tarkington |
+No other credits credits recorded.
 
 ## Box Office
 

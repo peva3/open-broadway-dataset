@@ -307,6 +307,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Dunning"
@@ -508,8 +520,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | George Jessel |
-| Writer | Jerome Chodorov, Joseph A Fields |
-| playwright | Joseph A Fields |
 
 ## Box Office
 

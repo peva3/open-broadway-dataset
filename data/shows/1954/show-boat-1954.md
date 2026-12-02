@@ -868,6 +868,10 @@ people:
       role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "assistant to the director"
       name: "Michael Shurtleff"
@@ -1207,7 +1211,6 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Music | Jerome Kern |
 | settings | Howard Bay |
-| source material (based on novel) | Edna Ferber |
 
 ## Box Office
 

@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Seff+"
+      person_id: "93135"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Seff+"
+      person_id: "93135"
     - department: "direction"
       role: "director"
       name: "Paul Aaron"
@@ -387,8 +395,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Albert I Fill, Donald J Trump |
-| Writer | Richard Seff+ |
-| playwright | Richard Seff+ |
 | theatre owner / operator | Joseph Nederlander |
 
 ## Box Office

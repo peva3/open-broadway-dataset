@@ -662,6 +662,10 @@ people:
       role: "musical director"
       name: "Gus Salzer"
       person_id: "42211"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "direction"
       role: "choreographer"
       name: "Mary Read"
@@ -957,7 +961,6 @@ No orchestra credits recorded.
 | Book | William Anthony McGuire |
 | Lyrics | Graham John, Irving Caesar |
 | Music | Albert Sirmay, Oscar Levant |
-| bookwriter | William Anthony McGuire |
 
 ## Box Office
 

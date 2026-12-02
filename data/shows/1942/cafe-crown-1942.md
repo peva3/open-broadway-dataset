@@ -209,6 +209,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "HS Kraft"
+      person_id: "42821"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -463,7 +467,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lighting Supervisor | Wil Washcoe |
 | Theatre Owner/Operator | 138 West 48th St. Theatre Co., Inc. |
-| Writer | HS Kraft |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

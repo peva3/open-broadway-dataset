@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Jean Louis Barrault"
@@ -363,7 +367,6 @@ No orchestra credits recorded.
 | Cover drawing | Raoul Dufy |
 | Scenic Consultant | Wolfgang Roth |
 | Tour Manager for Compagnie Renaud - Barrault | Marcel Karsenty |
-| playwright | Molière |
 | scenic consultant | Wolfgang Roth |
 | theatre owner / operator | The Shubert Organization |
 

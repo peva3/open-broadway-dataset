@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Atherton Brownell"
+      person_id: "7537"
+    - department: "writing"
+      role: "Writer"
+      name: "Atherton Brownell"
+      person_id: "7537"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Whiteside"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Atherton Brownell |
-| playwright | Atherton Brownell |
+No other credits credits recorded.
 
 ## Box Office
 

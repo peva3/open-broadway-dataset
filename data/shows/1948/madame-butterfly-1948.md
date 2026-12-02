@@ -38,6 +38,18 @@ people:
       role: "composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "writing"
+      role: "librettist"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -187,9 +199,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Drama By | David Belasco |
-| Libretto | Giuseppe Giacosa, Luigi Illica |
 | Music | Giacomo Puccini |
-| librettist | Luigi Illica |
 
 ## Box Office
 

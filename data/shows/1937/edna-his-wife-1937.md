@@ -45,6 +45,14 @@ people:
       role: "composer"
       name: "Elliott Jacoby"
       person_id: "30075"
+    - department: "writing"
+      role: "playwright"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
+    - department: "writing"
+      role: "Writer"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -210,8 +218,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on a Book by | Margaret Ayer Barnes |
 | Music | Elliott Jacoby |
-| Writer | Cornelia Otis Skinner |
-| playwright | Cornelia Otis Skinner |
 
 ## Box Office
 

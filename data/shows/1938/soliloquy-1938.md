@@ -213,6 +213,14 @@ people:
       role: "composer"
       name: "Adrian Mack"
       person_id: "1165"
+    - department: "writing"
+      role: "playwright"
+      name: "Victor Victor"
+      person_id: "107258"
+    - department: "writing"
+      role: "Writer"
+      name: "Victor Victor"
+      person_id: "107258"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene Schulz Breiden"
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Adrian Mack |
-| Writer | Victor Victor |
-| playwright | Victor Victor |
 
 ## Box Office
 

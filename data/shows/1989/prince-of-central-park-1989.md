@@ -364,6 +364,10 @@ people:
       role: "Additional Vocal Arrangements"
       name: "John McMahon"
       person_id: "58128"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Evan H Rhodes"
+      person_id: "32706"
     - department: "direction"
       role: "associate choreographer"
       name: "Stephen Bourneuf"
@@ -788,7 +792,6 @@ No orchestra credits recorded.
 | Technical Supervisor | Theatrical Services, Inc. |
 | music contractor | Jim Young |
 | promotions | Rachel Hirshfeld |
-| source material (based on novel) | Evan H Rhodes |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

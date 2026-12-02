@@ -391,6 +391,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Damon Runyon"
+      person_id: "20593"
     - department: "direction"
       role: "director (staging)"
       name: "Damon Runyon"
@@ -608,10 +620,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Damon Runyon, Howard Lindsay |
-| playwright | Damon Runyon |
+No other credits credits recorded.
 
 ## Box Office
 

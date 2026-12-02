@@ -383,6 +383,14 @@ people:
       role: "Choral Director"
       name: "Eva Jessye"
       person_id: "32612"
+    - department: "writing"
+      role: "libretto"
+      name: "Gertrude Stein"
+      person_id: "40371"
+    - department: "writing"
+      role: "Libretto"
+      name: "Gertrude Stein"
+      person_id: "40371"
     - department: "direction"
       role: "choreographer"
       name: "Frederick Ashton"
@@ -637,11 +645,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Gertrude Stein |
 | Music | Virgil Thomson |
 | Produced in Association with | Friends and Enemies of Modern Music |
 | Scenario | Maurice Grosser |
-| libretto | Gertrude Stein |
 
 ## Box Office
 

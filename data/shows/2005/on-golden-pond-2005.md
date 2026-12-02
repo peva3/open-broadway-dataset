@@ -145,6 +145,14 @@ people:
       role: "composer (original music)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Thompson"
+      person_id: "31595"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ernest Thompson"
+      person_id: "31595"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
@@ -476,10 +484,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -622,11 +630,9 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus, Scott Suchman |
-| Playwright | Ernest Thompson |
 | Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | assistant (to stuart thompson) | Caroline Prugh |
 | dialect coach | Kate Maré |
-| playwright | Ernest Thompson |
 | production photographer | Scott Suchman |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

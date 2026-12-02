@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "assistant to the director"
       name: "Brendan Clifford"
@@ -577,13 +585,11 @@ No orchestra credits recorded.
 | Fight Captain | Michael McGoff |
 | Movement Coordinator | Rick Sordelet |
 | Photographer | Joan Marcus |
-| Playwright | Edward Albee |
 | Poster Art | James McMullan |
 | Set Design | Michael Yeargan |
 | Technical Supervision | Patrick Merryman, Walter Murphy |
 | assistant (to mr. albee) | Jakob Holder |
 | movement coordinator | Rick Sordelet |
-| playwright | Edward Albee |
 | poster art | James McMullan |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

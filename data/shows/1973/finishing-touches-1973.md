@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Kerr"
+      person_id: "53612"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -399,10 +407,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | Bill Becker |
-| Writer | Jean Kerr |
 | assistant to mr. stevens | Jean Bankier |
 | assistant to mr. whitehead | Doris Blum |
-| playwright | Jean Kerr |
 | production assistant | Bill Becker |
 
 ## Box Office

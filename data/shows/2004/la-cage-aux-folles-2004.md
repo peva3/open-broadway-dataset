@@ -432,6 +432,18 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Jean Poiret"
+      person_id: "53708"
+    - department: "writing"
+      role: "Source Material"
+      name: "Jean Poiret"
+      person_id: "53708"
     - department: "direction"
       role: "choreographer"
       name: "Jerry Mitchell"
@@ -1238,10 +1250,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1493,10 +1505,8 @@ No guest appearances recorded.
 | Production Supervisor | Steven Beckler |
 | Reed | Ben Kono, David Young, Ronald Jannelli |
 | Set Design | Scott Pask |
-| Source Material | Jean Poiret |
 | Special Effects | Chic Silber |
 | Synthesizer Programmer | Bruce Samuels |
-| bookwriter | Harvey Fierstein |
 | concert master | Paul Woodiel |
 | dance arrangements (additional) | David Krane |
 | dance captain | Nathan Peck |
@@ -1505,7 +1515,6 @@ No guest appearances recorded.
 | photographer | Carol Rosegg |
 | production assistant | Chris McGriff |
 | production supervisor | Steven Beckler |
-| source material (based on play) | Jean Poiret |
 
 ## Box Office
 

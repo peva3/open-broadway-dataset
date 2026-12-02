@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aaron Hoffman"
+      person_id: "480"
+    - department: "writing"
+      role: "Writer"
+      name: "Aaron Hoffman"
+      person_id: "480"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Sinclair"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aaron Hoffman |
-| playwright | Aaron Hoffman |
+No other credits credits recorded.
 
 ## Box Office
 

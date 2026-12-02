@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Hector Bolitho"
+      person_id: "pbp-hectorbolitho"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -257,10 +269,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hector Bolitho, Terence Rattigan |
-| playwright | Terence Rattigan |
+No other credits credits recorded.
 
 ## Box Office
 

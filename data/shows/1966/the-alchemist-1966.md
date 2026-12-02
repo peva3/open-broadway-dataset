@@ -154,6 +154,14 @@ people:
       role: "Musical Director"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Jonson"
+      person_id: "9225"
     - department: "direction"
       role: "director"
       name: "Jules Irving"
@@ -369,10 +377,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben Jonson |
-| playwright | Ben Jonson |
+No other credits credits recorded.
 
 ## Box Office
 

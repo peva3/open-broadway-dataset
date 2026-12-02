@@ -301,6 +301,22 @@ people:
       role: "Orchestrations"
       name: "Shaun Davey"
       person_id: "99570"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "James Joyce"
+      person_id: "51723"
+    - department: "writing"
+      role: "Lyrics Conception and Adaptation"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "writing"
+      role: "Lyrics Conception and Adaptation"
+      name: "Shaun Davey"
+      person_id: "99570"
+    - department: "writing"
+      role: "Playwrights Horizons Artistic Director"
+      name: "Tim Sanford"
+      person_id: "pbp-timsanford"
     - department: "direction"
       role: "choreographer"
       name: "Seán Curran"
@@ -313,10 +329,6 @@ people:
       role: "Choreographer"
       name: "Seán Curran"
       person_id: "99396"
-    - department: "direction"
-      role: "Playwrights Horizons Artistic Director"
-      name: "Tim Sanford"
-      person_id: "pbp-timsanford"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -883,10 +895,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -994,7 +1006,6 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Seán Curran |
 | Director | Richard Nelson |
-| Playwrights Horizons Artistic Director | Tim Sanford |
 | choreographer | Seán Curran |
 
 ## Design
@@ -1066,7 +1077,6 @@ No guest appearances recorded.
 | Based on "The Dead" | James Joyce |
 | Book | Richard Nelson |
 | Dialect Coach | Stephen Gabis |
-| Lyrics Conception and Adaptation | Richard Nelson, Shaun Davey |
 | Music | Shaun Davey |
 | Music Copyist | Emily Grishman, Sarah M. Burns |
 | Photographer | Joan Marcus |
@@ -1078,7 +1088,6 @@ No guest appearances recorded.
 | dialect coach | Stephen Gabis |
 | music copyist | Emily Grishman |
 | settings | David Jenkins |
-| source material (based on story) | James Joyce |
 | synthesizer/harmonium | Virginia Pike |
 | technical supervisor | Drew Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

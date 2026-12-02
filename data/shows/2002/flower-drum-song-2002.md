@@ -346,6 +346,18 @@ people:
       role: "Vocal Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "C Y Lee"
+      person_id: "13877"
+    - department: "writing"
+      role: "bookwriter (revisions)"
+      name: "David Henry Hwang"
+      person_id: "21838"
+    - department: "writing"
+      role: "Music Adaptation and Supervision"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "associate choreographer"
       name: "Darlene Wilson"
@@ -1038,10 +1050,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1283,7 +1295,6 @@ No guest appearances recorded.
 | Dance Arrangements | David Chase |
 | Dance Captain | Marc Oka |
 | Lyrics | Oscar Hammerstein II |
-| Music Adaptation and Supervision | David Chase |
 | Music Preparation | Miller Music Services |
 | Musical Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
@@ -1294,12 +1305,10 @@ No guest appearances recorded.
 | assistant dance captain | Susan Ancheta |
 | assistant to mr hwang | Cheryl Matson |
 | assistant to mr. barnes | Sky Switser |
-| bookwriter (revisions) | David Henry Hwang |
 | dance captain | Marc Oka |
 | music preparation | Miller Music Services |
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Joan Marcus |
-| source material (based on novel) | C Y Lee |
 | technical supervisor | Arthur P Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

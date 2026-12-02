@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ray Hodgdon"
+      person_id: "91538"
+    - department: "writing"
+      role: "Writer"
+      name: "Ray Hodgdon"
+      person_id: "91538"
     - department: "direction"
       role: "director"
       name: "Priestly Morrison"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ray Hodgdon |
-| playwright | Ray Hodgdon |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -131,6 +131,14 @@ people:
       role: "Composer"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "writing"
+      role: "playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Playwright"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "assistant to the director"
       name: "Abigail Deser"
@@ -491,10 +499,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -631,12 +639,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Liz Lauren |
-| Playwright | Horton Foote |
 | Produced in Chicago in January 1997 | The Goodman Theatre |
 | Second Production in October 1995 | Huntington Theatre Company |
 | Technical Supervisor | Gene O'Donovan |
 | World Premiere Originally Produced by | Signature Theatre Company |
-| playwright | Horton Foote |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

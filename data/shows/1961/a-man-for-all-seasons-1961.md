@@ -218,6 +218,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Bolt"
+      person_id: "93785"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
@@ -498,10 +502,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -653,7 +657,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Presenter | The American National Theatre and Academy |
 | Produced by Arrangement with | H.M. Tennent, Ltd. |
-| Writer | Robert Bolt |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

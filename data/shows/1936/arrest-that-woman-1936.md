@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxine Alton"
+      person_id: "77463"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxine Alton"
+      person_id: "77463"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -329,10 +337,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Maxine Alton |
-| playwright | Maxine Alton |
+No other credits credits recorded.
 
 ## Box Office
 

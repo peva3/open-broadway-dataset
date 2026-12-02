@@ -402,6 +402,10 @@ people:
       role: "Orchestrations"
       name: "David Cullen"
       person_id: "21650"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Wilkie Collins"
+      person_id: "109910"
     - department: "direction"
       role: "u.k. fight director"
       name: "Malcom Ranson"
@@ -997,10 +1001,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1251,7 +1255,6 @@ No guest appearances recorded.
 | dialect and vocal coach | Deborah Hecht |
 | music copying | Emily Grishman Music Preparation |
 | musical coordinator | David Lai |
-| source material (based on novel) | Wilkie Collins |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | u.k. movement associate | Paul Kemble |

@@ -377,6 +377,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martha Madison"
+      person_id: "75121"
+    - department: "writing"
+      role: "Writer"
+      name: "Eva Kay Flint"
+      person_id: "32614"
+    - department: "writing"
+      role: "Writer"
+      name: "Martha Madison"
+      person_id: "75121"
     - department: "direction"
       role: "Director"
       name: "Chester Erskin"
@@ -569,10 +581,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eva Kay Flint, Martha Madison |
-| playwright | Martha Madison |
+No other credits credits recorded.
 
 ## Box Office
 

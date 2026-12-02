@@ -245,6 +245,10 @@ people:
       role: "lyricist"
       name: "Molly Picon"
       person_id: "81557"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jacob Jalich"
+      person_id: "50879"
     - department: "direction"
       role: "director"
       name: "Jacob Kalich"
@@ -455,7 +459,6 @@ No orchestra credits recorded.
 | Book | Jacob Jalich |
 | Lyrics | Molly Picon |
 | Music | Joseph Rumshinsky |
-| bookwriter | Jacob Jalich |
 
 ## Box Office
 

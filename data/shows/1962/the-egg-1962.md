@@ -192,6 +192,14 @@ people:
       role: "Incidental Music"
       name: "Gerald Fried"
       person_id: "pbp-geraldfried"
+    - department: "writing"
+      role: "playwright"
+      name: "Félicien Marceau"
+      person_id: "37252"
+    - department: "writing"
+      role: "Writer"
+      name: "Félicien Marceau"
+      person_id: "37252"
     - department: "direction"
       role: "director"
       name: "Lamont Johnson"
@@ -416,8 +424,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Robert Schlitt |
-| Writer | Félicien Marceau |
-| playwright | Félicien Marceau |
 
 ## Box Office
 

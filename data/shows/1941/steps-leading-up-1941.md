@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Harr"
+      person_id: "38866"
+    - department: "writing"
+      role: "Writer"
+      name: "George Harr"
+      person_id: "38866"
     - department: "direction"
       role: "director"
       name: "Paul Foley"
@@ -181,10 +189,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Harr |
-| playwright | George Harr |
+No other credits credits recorded.
 
 ## Box Office
 

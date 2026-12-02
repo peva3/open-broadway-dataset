@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Hart"
+      person_id: "109097"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Buckner"
+      person_id: "93818"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Hart"
+      person_id: "109097"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -283,10 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Buckner, Walter Hart |
-| playwright | Walter Hart |
+No other credits credits recorded.
 
 ## Box Office
 

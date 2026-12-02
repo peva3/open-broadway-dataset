@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Gillette"
+      person_id: "110682"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Conan Doyle"
+      person_id: "6923"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gillette"
+      person_id: "110682"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brook"
@@ -366,10 +378,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Conan Doyle, William Gillette |
-| playwright | William Gillette |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -215,6 +215,10 @@ people:
       role: "Musical Director"
       name: "Robert Howarth"
       person_id: "pbp-roberthowarth"
+    - department: "writing"
+      role: "Playwright"
+      name: "Claire van+Kampen"
+      person_id: "18437"
     - department: "direction"
       role: "director"
       name: "John Dove"
@@ -715,10 +719,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -868,7 +872,6 @@ No guest appearances recorded.
 | --- | --- |
 | Cover Musician | Aaron Brown, Elliot Figg, Hideki Yamaya, Maureen Murchie, Wen Yang |
 | Music Coordinator | David Titcomb |
-| Playwright | Claire van+Kampen |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | UK Costume Coordinator | Lorraine Ebdon-Price |

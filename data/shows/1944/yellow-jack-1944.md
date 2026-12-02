@@ -192,6 +192,18 @@ people:
       role: "music arranger"
       name: "MSgt Norman Leyden"
       person_id: "70886"
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Collaborating Writer"
+      name: "Paul De Kruif"
+      person_id: "pbp-pauldekruif"
     - department: "direction"
       role: "director"
       name: "Martin Ritt"
@@ -377,11 +389,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Collaborating Writer | Paul De Kruif |
 | Musical Arrangements | Norman Leyden |
 | Quartet | Earl Redding, Pvt. Emanuel Rosenberg, Tom Dillon |
-| Writer | Sidney Howard |
-| playwright | Sidney Howard |
 
 ## Box Office
 

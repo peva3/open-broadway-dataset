@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Robinson"
+      person_id: "16905"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Robinson"
+      person_id: "16905"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -360,10 +372,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Robinson, Kenyon Nicholson |
-| playwright | Charles Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -172,6 +172,14 @@ people:
       role: "composer (original music)"
       name: "Bob James"
       person_id: "12039"
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Jacobs"
+      person_id: "78805"
+    - department: "writing"
+      role: "Playwright"
+      name: "Michael Jacobs"
+      person_id: "78805"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -706,10 +714,8 @@ No orchestra credits recorded.
 | Assistant to Scott Pask | Warren Stiles |
 | Dialect Coach | Tim Monich |
 | Original Music | Bob James |
-| Playwright | Michael Jacobs |
 | Production Photographer | Joan Marcus |
 | dialect coach | Tim Monich |
-| playwright | Michael Jacobs |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

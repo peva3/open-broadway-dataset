@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dillard Long"
+      person_id: "23579"
+    - department: "writing"
+      role: "Writer"
+      name: "Dillard Long"
+      person_id: "23579"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dillard Long |
-| playwright | Dillard Long |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -222,6 +222,18 @@ people:
       role: "lyricist"
       name: "Ron Miller"
       person_id: "95654"
+    - department: "writing"
+      role: "source material"
+      name: "Louis Sapin"
+      person_id: "69250"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Richard Wright"
+      person_id: "93274"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Shauneille Perry"
+      person_id: "99580"
     - department: "direction"
       role: "choreographer"
       name: "Mike Malone"
@@ -430,10 +442,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Shauneille Perry |
 | music arrangements | Danny Holgate |
-| source material | Louis Sapin |
-| source material (based on play) | Richard Wright |
 
 ## Box Office
 

@@ -255,6 +255,14 @@ people:
       role: "Composer"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Pomerance"
+      person_id: "9668"
+    - department: "writing"
+      role: "Playwright"
+      name: "Bernard Pomerance"
+      person_id: "9668"
     - department: "direction"
       role: "director"
       name: "Scott Ellis"
@@ -789,10 +797,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -951,10 +959,8 @@ No guest appearances recorded.
 | Fight Consultant | Thomas Schall |
 | First Produced and Presented in July 2012 | The Williamstown Theatre Festival |
 | General Management | 101 Productions, Ltd. |
-| Playwright | Bernard Pomerance |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| playwright | Bernard Pomerance |
 
 ## Box Office
 

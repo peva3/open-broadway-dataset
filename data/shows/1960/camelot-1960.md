@@ -843,6 +843,10 @@ people:
       role: "Dance and Choral Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "T H White"
+      person_id: "102789"
     - department: "direction"
       role: "director"
       name: "Alan Jay Lerner"
@@ -1344,10 +1348,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1647,7 +1651,6 @@ No orchestra credits recorded.
 | assistant to mr. duquette | Stanley Simmons |
 | assistant to mr. smith | Bill Pitkin |
 | orchestra personnel manager | Sol Gusikoff |
-| source material (based on novel) | T H White |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

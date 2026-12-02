@@ -200,6 +200,14 @@ people:
       role: "composer (incidental music)"
       name: "Louis Rosen"
       person_id: "69241"
+    - department: "writing"
+      role: "playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -690,13 +698,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Louis Rosen |
 | Photographer | Joan Marcus |
-| Playwright | N Richard Nash |
 | Presented a production in July 1998 under the direction of Scott Ellis | The Williamstown Theatre Festival |
 | Set Design | James Noone |
 | Special Effects | Gregory Meeh |
 | Technical Supervision | Unitech II, Corp |
 | Vocal Coach | Kate Wilson |
-| playwright | N Richard Nash |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Kate Wilson |

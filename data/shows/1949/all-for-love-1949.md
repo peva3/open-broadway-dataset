@@ -338,6 +338,14 @@ people:
       role: "Orchestration"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "sketches"
+      name: "Billy K Wells"
+      person_id: "11552"
+    - department: "writing"
+      role: "Sketch Editor"
+      name: "Max Shulman"
+      person_id: "77411"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Reveaux"
@@ -629,8 +637,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Allan Roberts, Lester Lee |
 | Music | Allan Roberts, Lester Lee |
-| Sketch Editor | Max Shulman |
-| sketches | Billy K Wells |
 
 ## Box Office
 

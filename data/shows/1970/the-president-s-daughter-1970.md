@@ -127,6 +127,10 @@ people:
       role: "Musical Director"
       name: "Murray Rumshinsky"
       person_id: "83060"
+    - department: "writing"
+      role: "bookwriter"
+      name: "H Kalmanov"
+      person_id: "42635"
     - department: "direction"
       role: "choreographer"
       name: "Henrietta Jacobson"
@@ -339,7 +343,6 @@ No orchestra credits recorded.
 | Book | Harry Kalmanowich |
 | Lyrics | Jacob Jacobs |
 | Music | Murray Rumshinsky |
-| bookwriter | H Kalmanov |
 | production design | Barry Arnold |
 
 ## Box Office

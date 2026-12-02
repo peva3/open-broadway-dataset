@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Shirley Warde"
+      person_id: "99966"
+    - department: "writing"
+      role: "Writer"
+      name: "Vivian Crosby"
+      person_id: "pbp-viviancrosby"
+    - department: "writing"
+      role: "Writer"
+      name: "Shirley Warde"
+      person_id: "99966"
     - department: "direction"
       role: "director"
       name: "Shirley Warde"
@@ -278,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Shirley Warde, Vivian Crosby |
-| playwright | Shirley Warde |
+No other credits credits recorded.
 
 ## Box Office
 

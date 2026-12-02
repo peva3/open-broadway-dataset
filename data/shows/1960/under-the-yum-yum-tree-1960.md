@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Roman"
+      person_id: "65376"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Roman"
+      person_id: "65376"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lawrence Roman |
-| playwright | Lawrence Roman |
+No other credits credits recorded.
 
 ## Box Office
 

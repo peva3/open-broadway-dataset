@@ -272,6 +272,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Audrey Carten"
+      person_id: "7602"
+    - department: "writing"
+      role: "Writer"
+      name: "Audrey Carten"
+      person_id: "7602"
+    - department: "writing"
+      role: "Writer"
+      name: "Waveney Carten"
+      person_id: "pbp-waveneycarten"
     - department: "direction"
       role: "director (staging)"
       name: "Cecil Humphreys"
@@ -465,10 +477,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Audrey Carten, Waveney Carten |
-| playwright | Audrey Carten |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -318,6 +318,10 @@ people:
       role: "Music Director"
       name: "Patrick Sulken"
       person_id: "pbp-patricksulken"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Garry Marshall"
+      person_id: "37655"
     - department: "direction"
       role: "director"
       name: "Jerry Mitchell"
@@ -942,7 +946,6 @@ No guest appearances recorded.
 | Technical Supervisor | Full Stage Productions, LLC |
 | Violetta | Allison Blackwell |
 | Vivian Ward | Samantha Barks |
-| bookwriter | Garry Marshall |
 
 ## Box Office
 

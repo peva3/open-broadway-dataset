@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth Webb"
+      person_id: "63474"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Webb"
+      person_id: "63474"
     - department: "direction"
       role: "director"
       name: "George Sherwood"
@@ -261,10 +269,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenneth Webb |
-| playwright | Kenneth Webb |
+No other credits credits recorded.
 
 ## Box Office
 

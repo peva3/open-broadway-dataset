@@ -224,6 +224,10 @@ people:
       role: "Musical Director"
       name: "Hilding Anderson"
       person_id: "47050"
+    - department: "writing"
+      role: "Based on a libretto"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "Director"
       name: "Alexander Leftwich"
@@ -430,7 +434,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Based on a libretto | George S Kaufman |
 | Book | Morrie Ryskind |
 | Lyrics | Ira Gershwin |
 | Member of Red Nichols' Orchestra | Benny Goodman, Gene Krupa, Glenn Miller, Jack Teagarden, Jimmy Dorsey |

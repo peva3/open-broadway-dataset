@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hadley Waters"
+      person_id: "42842"
+    - department: "writing"
+      role: "Writer"
+      name: "Hadley Waters"
+      person_id: "42842"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Beahan"
+      person_id: "15962"
     - department: "direction"
       role: "director"
       name: "Frederick Stanhope"
@@ -310,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Beahan, Hadley Waters |
-| playwright | Hadley Waters |
+No other credits credits recorded.
 
 ## Box Office
 

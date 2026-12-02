@@ -614,6 +614,14 @@ people:
       role: "Choral Arrangements and Direction"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "James Street"
+      person_id: "52186"
     - department: "direction"
       role: "director (book direction)"
       name: "David Alexander"
@@ -824,10 +832,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1048,8 +1056,6 @@ No orchestra credits recorded.
 | music contractor | Phil Palmer |
 | production assistant | George Gilbert |
 | production supervisor | "i" Robert Alton |
-| source material (based on screenplay) | Ben Hecht |
-| source material (based on story) | James Street |
 | technical supervisor | Jack Landau |
 | theatre owner / operator | Anthony Brady Farrell |
 

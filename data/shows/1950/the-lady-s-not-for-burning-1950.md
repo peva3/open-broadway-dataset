@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Fry"
+      person_id: "18073"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Fry"
+      person_id: "18073"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -427,8 +435,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Decor | Oliver Messel |
 | Produced in association with | John C Wilson, Tennent Productions Ltd, The Theatre Guild |
-| Writer | Christopher Fry |
-| playwright | Christopher Fry |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

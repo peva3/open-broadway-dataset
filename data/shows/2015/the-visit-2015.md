@@ -243,6 +243,18 @@ people:
       role: "Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Durrenmatt"
+      person_id: "37178"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Friedrich Durrenmatt"
+      person_id: "37178"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "associate director"
       name: "Adam John Hunter"
@@ -956,10 +968,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1154,13 +1166,10 @@ No guest appearances recorded.
 | Translations | Maurice Valency |
 | Vocal and Dance Arrangements | David Loud |
 | book | Terrence McNally |
-| bookwriter | Terrence McNally |
 | lyrics | Fred Ebb |
 | music | John Kander |
 | music coordination | John Monaco |
 | music direction and arrangements | David Loud |
-| playwright | Friedrich Durrenmatt |
-| source material (based on play) | Friedrich Durrenmatt |
 | technical supervision | Hudson Theatrical Associates |
 | translation | Maurice Valency |
 

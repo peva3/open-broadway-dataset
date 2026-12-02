@@ -75,7 +75,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Amy Wales"
+      person_id: "4450"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kallesser"
+      person_id: "78829"
+    - department: "writing"
+      role: "Writer"
+      name: "Amy Wales"
+      person_id: "4450"
   producers:
     - role: "producer"
       name: "Michael Kallesser"
@@ -219,10 +231,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Amy Wales, Michael Kallesser |
-| playwright | Amy Wales |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Stanley Prager"
@@ -460,8 +468,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Neil Simon |
-| playwright | Neil Simon |
 | theatre owner / operator | Michael Myerberg |
 
 ## Box Office

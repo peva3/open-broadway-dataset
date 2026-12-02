@@ -137,6 +137,14 @@ people:
       role: "Incidental Music"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
     - department: "direction"
       role: "director"
       name: "Jean Louis Barrault"
@@ -384,8 +392,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Government of the French Republic |
 | Scenic Consultant | Wolfgang Roth |
 | Tour Manager for Compagnie Renaud - Barrault | Marcel Karsenty |
-| Writer | Jean Giraudoux |
-| playwright | Jean Giraudoux |
 | scenic consultant | Wolfgang Roth |
 | theatre owner / operator | The Shubert Organization |
 

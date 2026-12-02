@@ -112,6 +112,10 @@ people:
       role: "lyricist"
       name: "Tom McKee"
       person_id: "105510"
+    - department: "writing"
+      role: "sketches"
+      name: "Frank Orefice"
+      person_id: "35821"
     - department: "design"
       role: "scenic designer"
       name: "Charles Teichner"
@@ -272,9 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | Frank Orefice |
+No other credits credits recorded.
 
 ## Box Office
 

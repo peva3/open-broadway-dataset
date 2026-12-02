@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Molly Day Thacher"
+      person_id: "pbp-mollydaythacher"
     - department: "direction"
       role: "director"
       name: "Hume Cronyn"
@@ -368,7 +372,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Molly Day Thacher |
 | production assistant | Susan Roy |
 
 ## Box Office

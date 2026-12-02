@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Barry"
+      person_id: "105288"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Barry"
+      person_id: "105288"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Tom Barry |
-| playwright | Tom Barry |
+No other credits credits recorded.
 
 ## Box Office
 

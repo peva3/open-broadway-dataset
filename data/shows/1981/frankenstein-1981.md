@@ -225,6 +225,14 @@ people:
       role: "Musical Supervisor"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "writing"
+      role: "playwright"
+      name: "Victor Gialanella"
+      person_id: "107163"
+    - department: "writing"
+      role: "Writer"
+      name: "Victor Gialanella"
+      person_id: "107163"
     - department: "direction"
       role: "director"
       name: "Tom Moore"
@@ -620,9 +628,7 @@ No orchestra credits recorded.
 | Puppet Conception | Carrie F Robbins |
 | Puppet Master | Peter Baird |
 | Special Effects | Bran Ferren |
-| Writer | Victor Gialanella |
 | musical coordinator | Earl Shendell |
-| playwright | Victor Gialanella |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 

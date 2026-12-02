@@ -122,6 +122,10 @@ people:
       role: "Incidental Music Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "Director"
       name: "Lloyd Richards"
@@ -624,7 +628,6 @@ No orchestra credits recorded.
 | Originally Mounted in 1987 | Huntington Theatre Company, Yale Repertory Theatre |
 | Produced in Association with | Huntington Theatre Company, Manhattan+Theatre+Club, The Eugene O'Neill Memorial Theatre Center, The Goodman Theatre, The Old Globe Theatre |
 | Production Supervisor | Neil A Mazzella |
-| Writer | August Wilson |
 
 ## Box Office
 

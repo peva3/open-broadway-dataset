@@ -168,6 +168,10 @@ people:
       role: "musical director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "writing"
+      role: "librettist"
+      name: "Eric Crozier"
+      person_id: "31137"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
@@ -334,9 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| librettist | Eric Crozier |
+No other credits credits recorded.
 
 ## Box Office
 

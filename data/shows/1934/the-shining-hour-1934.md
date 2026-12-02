@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Keith Winter"
+      person_id: "63037"
+    - department: "writing"
+      role: "Writer"
+      name: "Keith Winter"
+      person_id: "63037"
     - department: "direction"
       role: "director (staging)"
       name: "Raymond Massey"
@@ -288,8 +296,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Keith Winter |
-| playwright | Keith Winter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

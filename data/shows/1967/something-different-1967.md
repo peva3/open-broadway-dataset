@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Reiner"
+      person_id: "14364"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Reiner"
+      person_id: "14364"
     - department: "direction"
       role: "director"
       name: "Carl Reiner"
@@ -476,8 +484,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Jose Véga |
-| Writer | Carl Reiner |
-| playwright | Carl Reiner |
 | production supervisor | Jose Véga |
 | theatre owner / operator | The Shubert Organization |
 

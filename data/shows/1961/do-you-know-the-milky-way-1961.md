@@ -70,6 +70,14 @@ people:
       role: "lyricist"
       name: "Lyon Phelps"
       person_id: "70530"
+    - department: "writing"
+      role: "playwright"
+      name: "Karl Wittlinger"
+      person_id: "61939"
+    - department: "writing"
+      role: "Writer"
+      name: "Karl Wittlinger"
+      person_id: "61939"
     - department: "direction"
       role: "director"
       name: "Herbert Berghof"
@@ -283,8 +291,6 @@ No orchestra credits recorded.
 | Lyrics | Lyon Phelps |
 | Music | Alex Fry |
 | Produced in Association with | The Vancouver International Festival |
-| Writer | Karl Wittlinger |
-| playwright | Karl Wittlinger |
 
 ## Box Office
 

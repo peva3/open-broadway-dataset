@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -568,10 +576,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -711,9 +719,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Jeffrey Hinchee, Orit Jacoby Carroll |
 | Photographer | Scott Landis |
-| Playwright | David Mamet |
 | Technical Supervisor | Hudson Theatrical Associates |
-| playwright | David Mamet |
 | production photographer | Scott Landis |
 | technical supervision | Hudson Theatrical Associates |
 | technical supervisor | Irene Wang |

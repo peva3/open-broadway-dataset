@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Abby Merchant"
+      person_id: "539"
+    - department: "writing"
+      role: "Writer"
+      name: "Abby Merchant"
+      person_id: "539"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -297,8 +305,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association With | Joseph F Loewl |
 | Produced in Association with | Alfred Bloomingdale |
-| Writer | Abby Merchant |
-| playwright | Abby Merchant |
 
 ## Box Office
 

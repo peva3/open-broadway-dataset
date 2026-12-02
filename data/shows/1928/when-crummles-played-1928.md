@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nigel Playfair"
+      person_id: "84826"
+    - department: "writing"
+      role: "Writer"
+      name: "Nigel Playfair"
+      person_id: "84826"
     - department: "direction"
       role: "director"
       name: "Halliwell Hobbes"
@@ -422,10 +430,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nigel Playfair |
-| playwright | Nigel Playfair |
+No other credits credits recorded.
 
 ## Box Office
 

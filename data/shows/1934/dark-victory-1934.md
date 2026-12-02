@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Brewer"
+      person_id: "38423"
+    - department: "writing"
+      role: "Writer"
+      name: "George Brewer"
+      person_id: "38423"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertram Bloch"
+      person_id: "10076"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Milton"
@@ -280,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertram Bloch, George Brewer |
-| playwright | George Brewer |
+No other credits credits recorded.
 
 ## Box Office
 

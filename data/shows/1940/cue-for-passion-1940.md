@@ -265,6 +265,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "writing"
+      role: "Writer"
+      name: "HS Kraft"
+      person_id: "42821"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Chodorov"
+      person_id: "27765"
     - department: "direction"
       role: "director"
       name: "Otto Preminger"
@@ -466,10 +478,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Chodorov, HS Kraft |
-| playwright | Edward Chodorov |
+No other credits credits recorded.
 
 ## Box Office
 

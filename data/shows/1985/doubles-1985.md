@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Wiltse"
+      person_id: "22426"
+    - department: "writing"
+      role: "Writer"
+      name: "David Wiltse"
+      person_id: "22426"
     - department: "direction"
       role: "director"
       name: "Morton Da Costa"
@@ -449,8 +457,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Jujamcyn Theaters, Richard G Wolff |
-| Writer | David Wiltse |
-| playwright | David Wiltse |
 
 ## Box Office
 

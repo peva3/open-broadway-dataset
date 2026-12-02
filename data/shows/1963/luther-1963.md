@@ -310,6 +310,14 @@ people:
       role: "Choral Director"
       name: "Max Walmer"
       person_id: "77432"
+    - department: "writing"
+      role: "playwright"
+      name: "John Osborne"
+      person_id: "58272"
+    - department: "writing"
+      role: "Writer"
+      name: "John Osborne"
+      person_id: "58272"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
@@ -495,10 +503,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -655,8 +663,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | The English Stage Company |
 | Production Assistant | Jocelyn Tawse |
 | Production Supervisor | Thea Neu |
-| Writer | John Osborne |
-| playwright | John Osborne |
 | production assistant | Jocelyn Tawse |
 | production supervisor | Thea Neu |
 

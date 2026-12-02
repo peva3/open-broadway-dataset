@@ -325,6 +325,14 @@ people:
       role: "composer"
       name: "Ben Yomen"
       person_id: "9345"
+    - department: "writing"
+      role: "playwright"
+      name: "L Resnick"
+      person_id: "64387"
+    - department: "writing"
+      role: "Writer"
+      name: "L Resnick"
+      person_id: "64387"
     - department: "direction"
       role: "director (staging)"
       name: "Benno Schneider"
@@ -540,8 +548,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Ben Yomen |
-| Writer | L Resnick |
-| playwright | L Resnick |
 
 ## Box Office
 

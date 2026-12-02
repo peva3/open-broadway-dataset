@@ -683,6 +683,10 @@ people:
       role: "Vocal Arrangements"
       name: "Ian Fraser"
       person_id: "47915"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Wolf Mankowitz"
+      person_id: "112073"
     - department: "direction"
       role: "choreographer"
       name: "Gillian Lynne"
@@ -1056,7 +1060,6 @@ No orchestra credits recorded.
 | Lyrics | Leslie Bricusse |
 | Music | Cyril Ornadel |
 | Produced in association with | Bernard Delfont |
-| bookwriter | Wolf Mankowitz |
 
 ## Box Office
 

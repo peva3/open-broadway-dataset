@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Roberts"
+      person_id: "28251"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Cavett"
+      person_id: "pbp-frankcavett"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Roberts"
+      person_id: "28251"
     - department: "direction"
       role: "director (staging)"
       name: "Thomas Mitchell"
@@ -322,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Roberts, Frank Cavett |
-| playwright | Edward Roberts |
+No other credits credits recorded.
 
 ## Box Office
 

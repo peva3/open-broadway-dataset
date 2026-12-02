@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
+    - department: "writing"
+      role: "Playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -648,9 +656,7 @@ No orchestra credits recorded.
 | MTC Literary Manager | Emily Shooltz |
 | Original Music | Michael Roth |
 | Photographer | Joan Marcus |
-| Playwright | Donald Margulies |
 | Set Design | Ralph Funicello |
-| playwright | Donald Margulies |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

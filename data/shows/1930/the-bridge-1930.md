@@ -68,7 +68,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Blanchard"
+      person_id: "24885"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Blanchard"
+      person_id: "24885"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -218,8 +226,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Dorothy Blanchard |
-| playwright | Dorothy Blanchard |
 
 ## Box Office
 

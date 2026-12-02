@@ -112,6 +112,14 @@ people:
       role: "Composer"
       name: "Milton Davidson"
       person_id: "80066"
+    - department: "writing"
+      role: "playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Writer"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "director (staging)"
       name: "Vincent J Donehue"
@@ -327,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Horton Foote |
-| playwright | Horton Foote |
+No other credits credits recorded.
 
 ## Box Office
 

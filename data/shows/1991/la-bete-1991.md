@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Hirson"
+      person_id: "21850"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hirson"
+      person_id: "21850"
     - department: "direction"
       role: "director"
       name: "Richard Jones"
@@ -553,10 +561,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -688,8 +696,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Technical Supervisor | Harris Production Services, Jeremiah J Harris |
-| Writer | David Hirson |
-| playwright | David Hirson |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

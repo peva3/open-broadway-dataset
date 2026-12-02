@@ -291,6 +291,14 @@ people:
       role: "Incidental Music"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "William Strunk Jr."
+      person_id: "pbp-williamstrunkjr"
     - department: "direction"
       role: "director"
       name: "Reginald Bach"
@@ -503,10 +511,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | William Strunk Jr. |
-| Writer | William Shakespeare |
+No other credits credits recorded.
 
 ## Box Office
 

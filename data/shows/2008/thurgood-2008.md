@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Stevens Jr."
+      person_id: "39441"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Stevens Jr."
+      person_id: "39441"
     - department: "direction"
       role: "assistant director"
       name: "Cat Williams"
@@ -460,10 +468,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -590,12 +598,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Suzanne Celeste Brown |
-| Playwright | George Stevens Jr. |
 | Produced in Association with | Ostar Productions |
 | Produced in Association with/Originating Theatre | Westport Country Playhouse |
 | Technical Supervision | Juniper Street Productions |
 | dialect coach | Suzanne Celeste Brown |
-| playwright | George Stevens Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

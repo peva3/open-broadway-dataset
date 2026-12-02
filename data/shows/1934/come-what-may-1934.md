@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard F Flournoy"
+      person_id: "92703"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard F Flournoy"
+      person_id: "92703"
     - department: "direction"
       role: "director"
       name: "Leo Bulgakov"
@@ -323,8 +331,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Richard F Flournoy |
-| playwright | Richard F Flournoy |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

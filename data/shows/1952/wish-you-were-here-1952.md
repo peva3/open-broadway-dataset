@@ -517,6 +517,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (original author)"
+      name: "Arthur Kober"
+      person_id: "7117"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -1148,7 +1152,6 @@ No orchestra credits recorded.
 | assistant to mr. rome | Margot Hopkins |
 | music contractor | Sol Gusikoff |
 | production assistant | Joseph Curtis |
-| source material (original author) | Arthur Kober |
 | theatre operator | Select Operating Corporation |
 
 ## Box Office

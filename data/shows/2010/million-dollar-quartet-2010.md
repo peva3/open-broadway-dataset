@@ -210,6 +210,10 @@ people:
       name: "Chuck Mead"
       person_id: "18222"
     - department: "music"
+      role: "songwriter (additional)"
+      name: "Curly Williams"
+      person_id: "20098"
+    - department: "music"
       role: "music arranger (additional arrangements)"
       name: "Levi Kreis"
       person_id: "66913"
@@ -217,6 +221,10 @@ people:
       role: "Associate Music Supervisor"
       name: "August Eriksmoen"
       person_id: "7666"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Floyd Mutrux"
+      person_id: "34392"
     - department: "direction"
       role: "director of marketing"
       name: "Carol Chiavetta"
@@ -939,10 +947,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1035,6 +1043,7 @@ No guest appearances recorded.
 | Associate Music Supervisor | August Eriksmoen |
 | music arranger (additional arrangements) | Levi Kreis |
 | musical supervisor | Chuck Mead |
+| songwriter (additional) | Curly Williams |
 
 ## Direction and Choreography
 
@@ -1129,11 +1138,9 @@ No guest appearances recorded.
 | Original Presenter | Seaside Music Theater |
 | Photographer | Joan Marcus |
 | Production Management | Juniper Street Productions |
-| bookwriter | Floyd Mutrux |
 | drummer | Larry Lelli |
 | moving light programmer | David Arch |
 | production photographer | Joan Marcus |
-| songwriter (additional) | Curly Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

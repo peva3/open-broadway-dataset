@@ -286,6 +286,10 @@ people:
       role: "Music Orchestrations"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -628,7 +632,6 @@ No orchestra credits recorded.
 | Photographer | Peter Cunningham |
 | Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
 | Production Consultant | Warren Pincus |
-| bookwriter | Fred Thompson |
 | dance captain | Teri Corcoran |
 | production assistant | Allen Haines |
 | production associate | Sheila Tronn Cooper |

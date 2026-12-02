@@ -419,6 +419,14 @@ people:
       role: "Incidental Music, Vocal Arrangements and Dance Music Arrangements"
       name: "Jim Abbott"
       person_id: "55429"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeffrey Lane"
+      person_id: "54317"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Pedro Almodóvar"
+      person_id: "88427"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -1099,10 +1107,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1365,7 +1373,6 @@ No guest appearances recorded.
 | Special Effects | Gregory Meeh |
 | Synthesizer Programmer | Randy Cohen |
 | assistant dance captain | Samantha Shafer |
-| bookwriter | Jeffrey Lane |
 | dance captain | John Carroll |
 | dialect coach | Deborah Hecht |
 | music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
@@ -1374,7 +1381,6 @@ No guest appearances recorded.
 | reed 1 | Todd Groves |
 | reed 2 | Dan Willis |
 | reed 3 | Alden Banta |
-| source material (based on film) | Pedro Almodóvar |
 | synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -529,6 +529,10 @@ people:
       role: "Vocal Arrangements"
       name: "Lyn Murray"
       person_id: "70363"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -869,7 +873,6 @@ No orchestra credits recorded.
 | Orchestral Arrangments | Robert Russell Bennett |
 | Technical Advisor for Production | Albert A Ostrander |
 | assistant to robert alton | Charles Millang |
-| bookwriter | Herbert Fields |
 | settings/costumes | Raoul Pène+Du+Bois |
 | theatre owner / operator | Select Operating Corporation |
 

@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Johnson"
+      person_id: "89755"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Johnson"
+      person_id: "89755"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -236,10 +244,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Philip Johnson |
-| playwright | Philip Johnson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -307,6 +307,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Daniel Reed"
+      person_id: "21049"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Reed"
+      person_id: "21049"
+    - department: "writing"
+      role: "Source Material"
+      name: "Julia Peterkin"
+      person_id: "pbp-juliapeterkin"
     - department: "direction"
       role: "director"
       name: "E M Blyth"
@@ -549,9 +561,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material | Julia Peterkin |
-| Writer | Daniel Reed |
-| playwright | Daniel Reed |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

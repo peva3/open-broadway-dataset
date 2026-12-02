@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Walter Kelly"
+      person_id: "58780"
+    - department: "writing"
+      role: "Writer"
+      name: "John Walter Kelly"
+      person_id: "58780"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -260,10 +268,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Walter Kelly |
-| playwright | John Walter Kelly |
+No other credits credits recorded.
 
 ## Box Office
 

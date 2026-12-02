@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Crump"
+      person_id: "57193"
+    - department: "writing"
+      role: "Writer"
+      name: "John Crump"
+      person_id: "57193"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
@@ -285,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Crump |
-| playwright | John Crump |
+No other credits credits recorded.
 
 ## Box Office
 

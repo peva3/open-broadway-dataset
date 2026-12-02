@@ -111,6 +111,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Reinaldo Povod"
+      person_id: "92088"
     - department: "direction"
       role: "director"
       name: "Bill Hart"
@@ -320,7 +324,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Reinaldo Povod |
 | production photographer | Martha Swope |
 | sound consultant | Gene Ricciardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

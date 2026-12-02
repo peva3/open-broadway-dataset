@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roland Pertwee"
+      person_id: "95512"
+    - department: "writing"
+      role: "Writer"
+      name: "Roland Pertwee"
+      person_id: "95512"
     - department: "direction"
       role: "director"
       name: "Stanley Bell"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roland Pertwee |
-| playwright | Roland Pertwee |
+No other credits credits recorded.
 
 ## Box Office
 

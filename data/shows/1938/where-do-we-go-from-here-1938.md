@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Bowers"
+      person_id: "110281"
+    - department: "writing"
+      role: "Writer"
+      name: "William Bowers"
+      person_id: "110281"
     - department: "direction"
       role: "director (staging)"
       name: "Anatol Winogradoff"
@@ -348,10 +356,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Bowers |
-| playwright | William Bowers |
+No other credits credits recorded.
 
 ## Box Office
 

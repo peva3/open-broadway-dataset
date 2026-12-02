@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Lewis"
+      person_id: "89773"
+    - department: "writing"
+      role: "Writer"
+      name: "Eleanor Carroll Chilton"
+      person_id: "pbp-eleanorcarrollchilton"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Lewis"
+      person_id: "89773"
     - department: "direction"
       role: "director"
       name: "Heinrich Schnitzler"
@@ -284,8 +296,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Follow the Furi" | Eleanor Carroll Chilton |
-| Writer | Eleanor Carroll Chilton, Philip Lewis |
-| playwright | Philip Lewis |
 
 ## Box Office
 

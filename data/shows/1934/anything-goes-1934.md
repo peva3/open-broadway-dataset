@@ -605,6 +605,18 @@ people:
       role: "Choral Arrangements"
       name: "Ray Johnson"
       person_id: "91548"
+    - department: "writing"
+      role: "bookwriter (revised book)"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "bookwriter (revised book (1987))"
+      name: "John Weidman"
+      person_id: "58806"
+    - department: "writing"
+      role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director (stage director)"
       name: "Harry Howell"
@@ -920,9 +932,6 @@ No orchestra credits recorded.
 | Music | Cole Porter |
 | Music Arrangements | Hans Spialek |
 | Revised Book | Howard Lindsay, Russel Crouse |
-| bookwriter | P G Wodehouse |
-| bookwriter (revised book (1987)) | John Weidman |
-| bookwriter (revised book) | Howard Lindsay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

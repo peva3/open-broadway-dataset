@@ -410,6 +410,10 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sidney Shelton"
+      person_id: "100170"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -718,7 +722,6 @@ No orchestra credits recorded.
 | Wazier | Alex Rotov |
 | Western Union Boy | Alex Rotov |
 | Wolf | Ray Cook |
-| bookwriter | Sidney Shelton |
 
 ## Box Office
 

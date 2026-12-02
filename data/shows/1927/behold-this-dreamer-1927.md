@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fulton Oursler"
+      person_id: "37238"
+    - department: "writing"
+      role: "Writer"
+      name: "Fulton Oursler"
+      person_id: "37238"
+    - department: "writing"
+      role: "Writer"
+      name: "Aubrey Kennedy"
+      person_id: "pbp-aubreykennedy"
     - department: "direction"
       role: "director (staging)"
       name: "Frederick Stanhope"
@@ -296,9 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Aubrey Kennedy, Fulton Oursler |
 | from the novel | Fulton Oursler |
-| playwright | Fulton Oursler |
 
 ## Box Office
 

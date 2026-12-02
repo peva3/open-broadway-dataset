@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Whedon"
+      person_id: "58824"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Caplan"
+      person_id: "pbp-arthurcaplan"
+    - department: "writing"
+      role: "Writer"
+      name: "John Whedon"
+      person_id: "58824"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -309,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Caplan, John Whedon |
-| playwright | John Whedon |
+No other credits credits recorded.
 
 ## Box Office
 

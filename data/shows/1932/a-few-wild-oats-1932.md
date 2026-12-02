@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Hoerl"
+      person_id: "7065"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Hoerl"
+      person_id: "7065"
     - department: "direction"
       role: "director"
       name: "CW Keim"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Hoerl |
-| playwright | Arthur Hoerl |
+No other credits credits recorded.
 
 ## Box Office
 

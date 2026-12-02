@@ -314,6 +314,14 @@ people:
       role: "Composer"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -705,12 +713,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Richard Brinsley Sheridan |
 | Produced by Special Arrangement with | The Acting Company |
 | Produced in Association with | Great Lakes Theater Festival |
 | Production Supervisor | Arthur P Siccardi |
 | Voice, Speech and Period Movement | Cindia Huppeler |
-| playwright | Richard Brinsley Sheridan |
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

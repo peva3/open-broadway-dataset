@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wallace A Manheimer"
+      person_id: "108805"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "writing"
+      role: "Writer"
+      name: "Wallace A Manheimer"
+      person_id: "108805"
     - department: "direction"
       role: "director"
       name: "Edward Eliscu"
@@ -296,10 +308,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Wagstaff Gribble, Wallace A Manheimer |
-| playwright | Wallace A Manheimer |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -407,6 +407,14 @@ people:
       role: "Vocal Arrangements"
       name: "Joyce Brown"
       person_id: "60489"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Judith Ross"
+      person_id: "60731"
+    - department: "writing"
+      role: "Writer"
+      name: "Judith Ross"
+      person_id: "60731"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -720,8 +728,6 @@ No orchestra credits recorded.
 | Lyrics | Christopher Gore |
 | Music | Galt MacDermot |
 | Production Associate | Arthur Gorton |
-| Writer | Judith Ross |
-| bookwriter | Judith Ross |
 | production associate | Arthur Gorton |
 
 ## Box Office

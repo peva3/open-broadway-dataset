@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Mannheimer"
+      person_id: "2156"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Kohner"
+      person_id: "pbp-frederickkohner"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Mannheimer"
+      person_id: "2156"
     - department: "direction"
       role: "director"
       name: "Albert Mannheimer"
@@ -296,10 +308,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Mannheimer, Frederick Kohner |
-| playwright | Albert Mannheimer |
+No other credits credits recorded.
 
 ## Box Office
 

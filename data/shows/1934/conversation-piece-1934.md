@@ -519,6 +519,14 @@ people:
       role: "Music Orchestrations"
       name: "Charles Prentice"
       person_id: "16850"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Noel Coward"
@@ -777,8 +785,6 @@ No orchestra credits recorded.
 | Lyrics | Noel Coward |
 | Miss Printemps' Costumes | House of Lanvin |
 | Music | Noel Coward |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 
 ## Box Office
 

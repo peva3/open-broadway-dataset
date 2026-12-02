@@ -277,6 +277,10 @@ people:
       role: "Musical Director"
       name: "John Miller"
       person_id: "58164"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Luis Rego"
+      person_id: "70139"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -738,10 +742,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -918,7 +922,6 @@ No guest appearances recorded.
 | assistant to mssrs. schlissel & kingwill | Larry Goossen |
 | drummer | Joseph Saulter |
 | production photographer | Martha Swope |
-| source material (based on play) | Luis Rego |
 | technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

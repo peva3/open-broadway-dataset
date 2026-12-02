@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Vari"
+      person_id: "58729"
+    - department: "writing"
+      role: "Writer"
+      name: "John Vari"
+      person_id: "58729"
+    - department: "writing"
+      role: "Writer"
+      name: "Rodney Ackland"
+      person_id: "95303"
     - department: "direction"
       role: "director (staging)"
       name: "Ronald Winston"
@@ -294,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Vari, Rodney Ackland |
-| playwright | John Vari |
+No other credits credits recorded.
 
 ## Box Office
 

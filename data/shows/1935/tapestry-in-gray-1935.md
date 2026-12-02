@@ -335,6 +335,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Flavin"
+      person_id: "75251"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Flavin"
+      person_id: "75251"
     - department: "direction"
       role: "director (staging)"
       name: "Marion Gering"
@@ -538,10 +546,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martin Flavin |
-| playwright | Martin Flavin |
+No other credits credits recorded.
 
 ## Box Office
 

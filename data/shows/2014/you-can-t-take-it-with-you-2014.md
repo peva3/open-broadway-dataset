@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Playwright"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -904,10 +916,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1079,14 +1091,12 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | Digital & Interactive | Serino Coyne |
 | Original Music | Jason Robert Brown |
-| Playwright | George S Kaufman, Moss Hart |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Production Photographer | Joan Marcus |
 | Rose Byrne is appearing with the support of | Actors' Equity Association |
 | Special Effects Design Consultant | Jeremy Chernick |
 | Technical Supervisor | Hudson Theatrical Associates |
 | original music | Jason Robert Brown |
-| playwright | George S Kaufman |
 | set design | David Rockwell |
 
 ## Box Office

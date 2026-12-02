@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Otto Indig"
+      person_id: "86357"
+    - department: "writing"
+      role: "Writer"
+      name: "Otto Indig"
+      person_id: "86357"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Ruth Langner"
+      person_id: "pbp-ruthlangner"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -288,11 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Ruth Langner |
-| Writer | Otto Indig |
-| playwright | Otto Indig |
+No other credits credits recorded.
 
 ## Box Office
 

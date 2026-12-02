@@ -94,6 +94,22 @@ people:
       role: "composer"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ian Wolfe"
+      person_id: "47971"
+    - department: "writing"
+      role: "Writer"
+      name: "Ian Wolfe"
+      person_id: "47971"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Voltaire"
+      person_id: "pbp-voltaire"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Weidman"
@@ -254,11 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Charles Weidman |
 | Music | Genevieve Pitot, John Coleman |
-| Source Material (from the novel) | Voltaire |
-| Writer | Ian Wolfe |
-| bookwriter | Ian Wolfe |
 
 ## Box Office
 

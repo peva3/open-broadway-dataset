@@ -271,6 +271,14 @@ people:
       role: "Incidental Music"
       name: "Michael Valenti"
       person_id: "79256"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -589,8 +597,6 @@ No orchestra credits recorded.
 | Dance Consultant | Anna Sokolow |
 | Dance Coordinator | Weyman Thompson |
 | Produced in Association With | Columbia Pictures, Donald Cecil |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

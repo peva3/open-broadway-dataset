@@ -331,6 +331,10 @@ people:
       role: "Conductor"
       name: "James Kowal"
       person_id: "51763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jim Lewis"
+      person_id: "55504"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -607,10 +611,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -790,7 +794,6 @@ No guest appearances recorded.
 | Musical Consultant | Rodolfo Alchourron |
 | Musical Coordinator | John Monaco |
 | Technical Supervisor | Peter Fulbright |
-| bookwriter | Jim Lewis |
 | dance captain | John Mineo |
 | fight captain | Gregory Mitchell |
 | musical coordinator | John Monaco |

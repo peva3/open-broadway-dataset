@@ -40,7 +40,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "source material (based on writings)"
+      name: "Mark Twain"
+      person_id: "74829"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
@@ -269,7 +273,6 @@ No orchestra credits recorded.
 | Production Supervisor | Richard Costabile |
 | Technical Supervisor | Theatretech, Inc. |
 | production supervisor | Richard Costabile |
-| source material (based on writings) | Mark Twain |
 | technical supervisor | Inc. Theatretech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

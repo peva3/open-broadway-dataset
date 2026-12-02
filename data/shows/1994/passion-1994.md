@@ -278,6 +278,18 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Ettore Scola"
+      person_id: "32296"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "I U Tarchetti"
+      person_id: "47878"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -1193,10 +1205,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1403,10 +1415,7 @@ No guest appearances recorded.
 | Produced by Arrangement with | Lincoln Center Theater |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Fred Gallo Jr. |
-| bookwriter | James Lapine |
 | lct artistic associate | Ira Weitzman |
-| source material (based on film) | Ettore Scola |
-| source material (based on novel) | I U Tarchetti |
 | technical supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
     - department: "direction"
       role: "director"
       name: "Ben Hecht"
@@ -358,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben Hecht |
-| playwright | Ben Hecht |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director"
       name: "H C Potter"
@@ -489,10 +497,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -632,9 +640,7 @@ No orchestra credits recorded.
 | Assistant to Mr. Mielziner | John Harvey |
 | Based on the Novel | John P Marquand |
 | Manager | Abe Cohen |
-| Writer | Paul Osborn |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Paul Osborn |
 
 ## Box Office
 

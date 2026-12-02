@@ -126,6 +126,14 @@ people:
       role: "composer (original music)"
       name: "Nico Muhly"
       person_id: "84745"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "associate director"
       name: "Benjamin Shaw"
@@ -783,10 +791,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -935,11 +943,9 @@ No orchestra credits recorded.
 | Movement | Steven Hoggett |
 | Music | Nico Muhly |
 | Original Production | American Repertory Theater |
-| Playwright | Tennessee Williams |
 | Presented by special arrangement with | The University of the South, Sewanee, Tennessee |
 | Production Photographer | Michael Lutch |
 | Technical Supervisor | Hudson Theatrical Associates |
-| playwright | Tennessee Williams |
 | production photographer | Michael Lutch |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

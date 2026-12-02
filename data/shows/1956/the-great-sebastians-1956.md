@@ -196,6 +196,18 @@ people:
       role: "Conductor"
       name: "Danny Epstein"
       person_id: "21165"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -486,10 +498,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Men's costumes | Brooks Costume Company |
 | Miss Fontanne's Dresses | Mainbocher |
-| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. sorvey | Ruth Morley |
 | assistant to mr. windust | James Adams |
-| playwright | Howard Lindsay |
 | presenter | Howard Lindsay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

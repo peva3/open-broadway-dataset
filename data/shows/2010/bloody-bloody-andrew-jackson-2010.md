@@ -319,6 +319,14 @@ people:
       role: "Associate Conductor"
       name: "Charlie Rosen"
       person_id: "17233"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "writing"
+      role: "Writer"
+      name: "Alex Timbers"
+      person_id: "2555"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -770,10 +778,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -976,8 +984,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Subsequently Presented in April 2010 at | The Public Theater |
 | World Premiere Presented in January 2008 by | Center Theatre Group, The Public Theater |
-| Writer | Alex Timbers |
-| bookwriter | Alex Timbers |
 | dance captain | Greg Hildreth |
 | development (developed in association with) | Les Freres Corbusier |
 | dramaturg | Mike Sablone |

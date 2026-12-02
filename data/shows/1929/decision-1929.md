@@ -117,7 +117,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Henkle"
+      person_id: "14298"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Henkle"
+      person_id: "14298"
   producers:
     - role: "producer"
       name: "Robert Sterling"
@@ -267,10 +275,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carl Henkle |
-| playwright | Carl Henkle |
+No other credits credits recorded.
 
 ## Box Office
 

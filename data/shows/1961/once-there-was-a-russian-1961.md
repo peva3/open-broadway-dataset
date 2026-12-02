@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -402,8 +410,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Justin Sturm |
-| Writer | Sam Spewack |
-| playwright | Sam Spewack |
 
 ## Box Office
 

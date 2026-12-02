@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jay Johnson"
+      person_id: "53295"
+    - department: "writing"
+      role: "Writer"
+      name: "Jay Johnson"
+      person_id: "53295"
     - department: "direction"
       role: "director"
       name: "Paul Kreppel"
@@ -418,9 +426,7 @@ No orchestra credits recorded.
 | Presented in 2006, Cambridge | American Repertory Theater |
 | Set Design | Beowulf Boritt |
 | World Premiere Presented in 2004, New York City | Atlantic Theater Company |
-| Writer | Jay Johnson |
 | conceiver | Paul Kreppel |
-| playwright | Jay Johnson |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 | world premier (presented in 2004) | Atlantic Theatre Company |

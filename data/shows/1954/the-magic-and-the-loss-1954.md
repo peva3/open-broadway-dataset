@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julian Funt"
+      person_id: "61073"
+    - department: "writing"
+      role: "Writer"
+      name: "Julian Funt"
+      person_id: "61073"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
@@ -288,9 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Julian Funt |
 | assistant to mr. alswang | Carol Steiner |
-| playwright | Julian Funt |
 | production assistant | Mary Ellen Hecht |
 | theatre owner / operator | The Shubert Organization |
 

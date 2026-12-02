@@ -219,6 +219,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Owen G Arno"
+      person_id: "86403"
+    - department: "writing"
+      role: "Writer"
+      name: "Owen G Arno"
+      person_id: "86403"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -442,10 +450,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Owen G Arno |
-| playwright | Owen G Arno |
+No other credits credits recorded.
 
 ## Box Office
 

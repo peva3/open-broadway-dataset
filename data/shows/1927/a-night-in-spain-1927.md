@@ -607,6 +607,10 @@ people:
       role: "Musical Director"
       name: "Max Hoffman Sr."
       person_id: "77350"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harold Atteridge"
+      person_id: "43205"
     - department: "direction"
       role: "director"
       name: "Charles Judels"
@@ -894,7 +898,6 @@ No orchestra credits recorded.
 | Lyrics | Alfred Bryan |
 | Music | Jean Schwartz |
 | Musician | Ben Goldstein, Harold Van Emberg, Jack Kotek, Jack Russell, Jack Scherr, Louis Horvath, Martin Tracy, Ted Zapt, Walker O'Neill, William MacMurray |
-| bookwriter | Harold Atteridge |
 | musician | Ted Zapt |
 
 ## Box Office

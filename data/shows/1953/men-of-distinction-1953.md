@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Condon"
+      person_id: "92610"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Condon"
+      person_id: "92610"
     - department: "direction"
       role: "director (staging)"
       name: "Martin Gabel"
@@ -388,10 +396,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Richard Condon |
 | assistant to mr. ffolkes | Roger P Myers |
 | assistant to mr. gabel | Ann Noyes |
-| playwright | Richard Condon |
 
 ## Box Office
 

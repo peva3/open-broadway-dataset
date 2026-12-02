@@ -160,6 +160,14 @@ people:
       role: "Incidental Music"
       name: "John Kander"
       person_id: "57857"
+    - department: "writing"
+      role: "playwright"
+      name: "Sumner Arthur Long"
+      person_id: "101985"
+    - department: "writing"
+      role: "Writer"
+      name: "Sumner Arthur Long"
+      person_id: "101985"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -480,9 +488,7 @@ No orchestra credits recorded.
 | --- | --- |
 | "Never Too Late Cha-Cha" | Jerry Bock |
 | Lyrics for "Never Too Late Cha-Cha" | Sheldon Harnick |
-| Writer | Sumner Arthur Long |
 | assistant to mr. abbott | Judith Abbott |
-| playwright | Sumner Arthur Long |
 
 ## Box Office
 

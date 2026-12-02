@@ -126,6 +126,34 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright (stage and film adaptation)"
+      name: "Axel Hellstenius"
+      person_id: "7868"
+    - department: "writing"
+      role: "source material (based on novels)"
+      name: "Ingvar Ambjornsen"
+      person_id: "48306"
+    - department: "writing"
+      role: "playwright (stage and film adaptation collaborator)"
+      name: "Petter Naess"
+      person_id: "89509"
+    - department: "writing"
+      role: "playwright (new english adaptation)"
+      name: "Simon Bent"
+      person_id: "100273"
+    - department: "writing"
+      role: "New English Adaptation"
+      name: "Simon Bent"
+      person_id: "100273"
+    - department: "writing"
+      role: "Original Stage and Film Adaptation"
+      name: "Axel Hellstenius"
+      person_id: "7868"
+    - department: "writing"
+      role: "Original Stage and Film Adaptation"
+      name: "Petter N&aelig;ss"
+      person_id: "pbp-petternaeligss"
     - department: "direction"
       role: "assistant director"
       name: "Alexander Greenfield"
@@ -578,18 +606,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novels by | Ingvar Ambj&oslash;rnsen |
-| New English Adaptation | Simon Bent |
 | Original Music | David Van+Tieghem |
-| Original Stage and Film Adaptation | Axel Hellstenius, Petter N&aelig;ss |
 | Photographer | Joan Marcus |
 | Produced by Howard Panter for ATG | ATG Entertainment |
 | Produced in Association with | Bob Boyett |
 | Production Management | Aurora Productions |
-| playwright (new english adaptation) | Simon Bent |
-| playwright (stage and film adaptation collaborator) | Petter Naess |
-| playwright (stage and film adaptation) | Axel Hellstenius |
 | production photographer | Joan Marcus |
-| source material (based on novels) | Ingvar Ambjornsen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

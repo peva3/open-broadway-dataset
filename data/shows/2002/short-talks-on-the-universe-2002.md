@@ -269,6 +269,62 @@ people:
       role: "composer (songs from \"sunday in the park with george\")"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "writing"
+      role: "playwright (\"extra\")"
+      name: "Elaine May"
+      person_id: "28908"
+    - department: "writing"
+      role: "playwright (\"show people\")"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
+    - department: "writing"
+      role: "playwright (\"e-mail\")"
+      name: "Jules Feiffer"
+      person_id: "60854"
+    - department: "writing"
+      role: "playwright (\"i hate my purse\")"
+      name: "Nora Ephron"
+      person_id: "85185"
+    - department: "writing"
+      role: "playwright (\"3 a.m.\")"
+      name: "Steve Martin"
+      person_id: "101549"
+    - department: "writing"
+      role: "playwright (\"ghost light\")"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "playwright (\"a word from tony kushner\")"
+      name: "Tony Kushner"
+      person_id: "105913"
+    - department: "writing"
+      role: "\"Ghost Light\" Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "\"I Hate My Purse\" Writer"
+      name: "Nora Ephron"
+      person_id: "85185"
+    - department: "writing"
+      role: "\"Show People\" Writer"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
+    - department: "writing"
+      role: "\"A Word from Tony Kushner\" Writer"
+      name: "Tony Kushner"
+      person_id: "105913"
+    - department: "writing"
+      role: "\"E-mail\" Writer"
+      name: "Jules Feiffer"
+      person_id: "60854"
+    - department: "writing"
+      role: "\"3 A.M.\" Writer"
+      name: "Steve Martin"
+      person_id: "101549"
+    - department: "writing"
+      role: "\"Extra\" Writer"
+      name: "Elaine May"
+      person_id: "28908"
     - department: "direction"
       role: "director"
       name: "Dan Sullivan"
@@ -520,23 +576,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| "3 A.M." Writer | Steve Martin |
-| "A Word from Tony Kushner" Writer | Tony Kushner |
-| "E-mail" Writer | Jules Feiffer |
-| "Extra" Writer | Elaine May |
-| "Ghost Light" Writer | Terrence McNally |
-| "I Hate My Purse" Writer | Nora Ephron |
-| "Show People" Writer | Jon Robin Baitz |
 | Scenic Consultant | Tony Walton |
 | Songs from "Sunday in the Park With George" | Stephen Sondheim |
 | Technical Staff | Tony Melchior |
-| playwright ("3 a.m.") | Steve Martin |
-| playwright ("a word from tony kushner") | Tony Kushner |
-| playwright ("e-mail") | Jules Feiffer |
-| playwright ("extra") | Elaine May |
-| playwright ("ghost light") | Terrence McNally |
-| playwright ("i hate my purse") | Nora Ephron |
-| playwright ("show people") | Jon Robin Baitz |
 | scenic consultant | Tony Walton |
 | technical supervisor | Tony Melchior |
 

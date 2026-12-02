@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Writer"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "director"
       name: "Mary Hunter"
@@ -238,10 +246,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Horton Foote |
-| playwright | Horton Foote |
+No other credits credits recorded.
 
 ## Box Office
 

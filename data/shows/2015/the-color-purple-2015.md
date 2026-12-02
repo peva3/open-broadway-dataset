@@ -339,6 +339,18 @@ people:
       role: "Additional Orchestrations"
       name: "Catherine Jayes"
       person_id: "pbp-catherinejayes"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Alice Walker"
+      person_id: "3493"
+    - department: "writing"
+      role: "source material (based on motion picture)"
+      name: "Amblin Entertainment Inc"
+      person_id: "4231"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Regina Taylor"
+      person_id: "92009"
     - department: "direction"
       role: "producer (artistic director, the menier chocolate factory)"
       name: "David Babani"
@@ -1229,10 +1241,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1435,9 +1447,6 @@ No guest appearances recorded.
 | Reed 1 | Jack Bashkow |
 | Reed 2 | Greg Riley, Jay Brandford |
 | Set Design | John Doyle |
-| bookwriter | Regina Taylor |
-| source material (based on motion picture) | Amblin Entertainment Inc |
-| source material (based on novel) | Alice Walker |
 
 ## Box Office
 

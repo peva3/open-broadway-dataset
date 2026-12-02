@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fanny Hatton"
+      person_id: "33445"
+    - department: "writing"
+      role: "Writer"
+      name: "Fanny Hatton"
+      person_id: "33445"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederic Hatton"
+      person_id: "36805"
     - department: "direction"
       role: "director (staging)"
       name: "Don Mullally"
@@ -254,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fanny Hatton, Frederic Hatton |
-| playwright | Fanny Hatton |
+No other credits credits recorded.
 
 ## Box Office
 

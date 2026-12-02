@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Sergel"
+      person_id: "18148"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Sergel"
+      person_id: "18148"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -400,8 +408,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Book | Sherwood Anderson |
-| Writer | Christopher Sergel |
-| playwright | Christopher Sergel |
 
 ## Box Office
 

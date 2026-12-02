@@ -188,6 +188,14 @@ people:
       role: "Incidental Music"
       name: "Kramer"
       person_id: "82349"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivan Sergeyevitch Turgenev"
+      person_id: "49130"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Mike Poulton"
+      person_id: "79633"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -659,10 +667,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -813,12 +821,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Mike Poulton |
 | Originally Presented at Rich Forum in Association with | Stamford Center for the Arts |
 | Photographer | Carol Rosegg |
 | Promotions | The Big Frog Inc |
 | Technical Supervisor | Unitech II, Corp |
-| Writer | Ivan Sergeyevitch Turgenev |
 | production photographer | Carol Rosegg |
 | promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Unitech |

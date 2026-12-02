@@ -335,6 +335,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
+    - department: "writing"
+      role: "Writer"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director"
       name: "Elia Kazan"
@@ -635,8 +643,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Thornton Wilder |
-| playwright | Thornton Wilder |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

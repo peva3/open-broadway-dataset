@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eduardo De Filippo"
+      person_id: "27620"
+    - department: "writing"
+      role: "Writer"
+      name: "Eduardo De Filippo"
+      person_id: "27620"
     - department: "direction"
       role: "director"
       name: "Franco Zeffirelli"
@@ -437,8 +445,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced By Agreement | National Theatre |
-| Writer | Eduardo De Filippo |
-| playwright | Eduardo De Filippo |
 
 ## Box Office
 

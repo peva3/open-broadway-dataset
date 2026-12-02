@@ -68,7 +68,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
   producers: []
   crew: []
   orchestra: []
@@ -248,9 +252,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Molière |
+No other credits credits recorded.
 
 ## Box Office
 

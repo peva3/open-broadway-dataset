@@ -201,6 +201,18 @@ people:
       role: "Vocal Arrangements for \"Didn't It Rain\" and \"Ship of Zion\""
       name: "Ebony Jo Ann"
       person_id: "26511"
+    - department: "writing"
+      role: "source material (based on translation of chekhov's play)"
+      name: "Curt Columbus"
+      person_id: "20103"
+    - department: "writing"
+      role: "playwright"
+      name: "Regina Taylor"
+      person_id: "92009"
+    - department: "writing"
+      role: "Playwright"
+      name: "Regina Taylor"
+      person_id: "92009"
     - department: "direction"
       role: "assistant director"
       name: "Alyse Rothman"
@@ -707,13 +719,10 @@ No orchestra credits recorded.
 | MTC Literary Manager | Elizabeth Bennett |
 | Original Music | Daryl Waters |
 | Photographer | Jean Marie Guyaux, Joan Marcus |
-| Playwright | Regina Taylor |
 | Video Design | Wendall K Harrington |
 | cover photography | Jean Marie Guyaux |
 | dance captain | Stephanie Berry |
-| playwright | Regina Taylor |
 | production photographer | Joan Marcus |
-| source material (based on translation of chekhov's play) | Curt Columbus |
 
 ## Box Office
 

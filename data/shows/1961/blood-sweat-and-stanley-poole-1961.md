@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Writer"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Writer"
+      name: "William Goldman"
+      person_id: "110691"
     - department: "direction"
       role: "Director"
       name: "Jerome Chodorov"
@@ -382,8 +394,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Lyn Austin |
-| Writer | James Goldman, William Goldman |
-| playwright | James Goldman |
 
 ## Box Office
 

@@ -276,6 +276,14 @@ people:
       role: "composer (original music)"
       name: "Charlie Rosen"
       person_id: "17233"
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "direction"
       role: "director"
       name: "Jamie Lloyd"
@@ -734,12 +742,10 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | Movement | Chris Bailey |
 | Music | Charlie Rosen |
-| Playwright | Edmond Rostand |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Soutra Gilmour |
 | Translation | Ranjit Bolt |
-| playwright | Edmond Rostand |
 
 ## Box Office
 

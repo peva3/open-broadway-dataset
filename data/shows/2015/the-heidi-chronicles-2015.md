@@ -157,6 +157,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
     - department: "direction"
       role: "director"
       name: "Pam McKinnon"
@@ -566,10 +570,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -709,7 +713,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Bespoke Theatricals |
 | Movement Consultant | Sam Pinkleton |
-| Playwright | Wendy Wasserstein |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Hudson Theatrical Associates |
 | author | Wendy Wasserstein |

@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Shipman"
+      person_id: "98422"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Dinehart"
+      person_id: "1800"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Shipman"
+      person_id: "98422"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Dinehart"
@@ -276,8 +288,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Script By | Lawrence Pohle |
-| Writer | Alan Dinehart, Samuel Shipman |
-| playwright | Samuel Shipman |
 
 ## Box Office
 

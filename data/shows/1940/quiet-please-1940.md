@@ -209,6 +209,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hans Kraly"
+      person_id: "43112"
+    - department: "writing"
+      role: "Writer"
+      name: "F Hugh Herbert"
+      person_id: "33206"
+    - department: "writing"
+      role: "Writer"
+      name: "Hans Kraly"
+      person_id: "43112"
+    - department: "writing"
+      role: "Source Material"
+      name: "Ferdinand Reyher"
+      person_id: "pbp-ferdinandreyher"
     - department: "direction"
       role: "director"
       name: "Russell Fillmore"
@@ -396,11 +412,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Ferdinand Reyher |
-| Writer | F Hugh Herbert, Hans Kraly |
-| playwright | Hans Kraly |
+No other credits credits recorded.
 
 ## Box Office
 

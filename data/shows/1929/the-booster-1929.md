@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nat Reid"
+      person_id: "83745"
+    - department: "writing"
+      role: "Writer"
+      name: "Nat Reid"
+      person_id: "83745"
     - department: "direction"
       role: "director (staging)"
       name: "Victor Morley"
@@ -265,8 +273,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Viennese of | Armin Friedmann, Louis Nertz |
-| Writer | Nat Reid |
-| playwright | Nat Reid |
 
 ## Box Office
 

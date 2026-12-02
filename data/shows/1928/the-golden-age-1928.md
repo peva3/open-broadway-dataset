@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lester Lonergan"
+      person_id: "66844"
+    - department: "writing"
+      role: "Writer"
+      name: "Charlton Andrews"
+      person_id: "pbp-charltonandrews"
+    - department: "writing"
+      role: "Writer"
+      name: "Lester Lonergan"
+      person_id: "66844"
     - department: "direction"
       role: "director (staging)"
       name: "Lester Lonergan"
@@ -286,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charlton Andrews, Lester Lonergan |
-| playwright | Lester Lonergan |
+No other credits credits recorded.
 
 ## Box Office
 

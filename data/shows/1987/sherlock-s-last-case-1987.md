@@ -156,6 +156,14 @@ people:
       role: "Incidental Music"
       name: "Michael Ward"
       person_id: "79275"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Marowitz"
+      person_id: "16698"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Marowitz"
+      person_id: "16698"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
@@ -539,8 +547,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Gerry Roberts, Herbert Kendall, R. K. Theatres, Inc. |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Charles Marowitz |
-| playwright | Charles Marowitz |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

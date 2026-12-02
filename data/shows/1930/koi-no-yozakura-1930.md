@@ -153,6 +153,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Michio Ito"
+      person_id: "79464"
     - department: "direction"
       role: "director"
       name: "Michio Ito"
@@ -318,9 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Michio Ito |
+No other credits credits recorded.
 
 ## Box Office
 

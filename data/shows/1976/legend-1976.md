@@ -255,6 +255,14 @@ people:
       role: "Incidental Music"
       name: "Dan Goggin"
       person_id: "20651"
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "director"
       name: "Robert Drivas"
@@ -563,9 +571,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Contractor | Martin Grupp |
 | Production Supervisor | Larry Forde |
-| Writer | Samuel Taylor |
 | music contractor | Martin Grupp |
-| playwright | Samuel Taylor |
 | production supervisor | Larry Forde |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -800,6 +800,42 @@ people:
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James La Ver"
+      person_id: "51777"
+    - department: "writing"
+      role: "Sketches"
+      name: "Tom McKnight"
+      person_id: "105511"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches"
+      name: "S Jay Kaufman"
+      person_id: "97624"
+    - department: "writing"
+      role: "Sketches"
+      name: "Mitchell Hodges"
+      person_id: "pbp-mitchellhodges"
+    - department: "writing"
+      role: "Sketches"
+      name: "Edward D Dowling"
+      person_id: "27799"
+    - department: "writing"
+      role: "Sketches"
+      name: "James La Ver"
+      person_id: "51777"
+    - department: "writing"
+      role: "Sketches"
+      name: "Frank Eyton"
+      person_id: "pbp-frankeyton"
+    - department: "writing"
+      role: "Sketches"
+      name: "Lee Brody"
+      person_id: "65575"
     - department: "direction"
       role: "Director"
       name: "Edward D Dowling"
@@ -1147,8 +1183,6 @@ No orchestra credits recorded.
 | Music Arrangements | Hans Spialek |
 | Produced in Association with | Olsen &amp; Johnson |
 | Production Consultant | Jean Le Seyeux |
-| Sketches | Charles Sherman, Edward D Dowling, Frank Eyton, James La Ver, Lee Brody, Mitchell Hodges, S Jay Kaufman, Tom McKnight |
-| bookwriter | James La Ver |
 
 ## Box Office
 

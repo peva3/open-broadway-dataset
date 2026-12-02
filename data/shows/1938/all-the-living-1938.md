@@ -293,6 +293,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hardie Albright"
+      person_id: "43163"
+    - department: "writing"
+      role: "Writer"
+      name: "Hardie Albright"
+      person_id: "43163"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -497,8 +505,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted from the Book "I Knew 3000 Lunatics" by | Dr. Victor R. Small |
 | Produced in Association with | John Stillman Jr. |
-| Writer | Hardie Albright |
-| playwright | Hardie Albright |
 
 ## Box Office
 

@@ -465,6 +465,18 @@ people:
       role: "Choral Arrangements and Direction"
       name: "Juanita Hall"
       person_id: "60620"
+    - department: "writing"
+      role: "playwright"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Source Material (\"Uncle Tom's Cabin\")"
+      name: "Harriet Beecher Stowe"
+      person_id: "43509"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -683,11 +695,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("Uncle Tom's Cabin") | Harriet Beecher Stowe |
-| Writer | George Abbott |
-| playwright | George Abbott |
+No other credits credits recorded.
 
 ## Box Office
 

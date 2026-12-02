@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Neil Pepe"
@@ -526,10 +534,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -648,11 +656,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Digital Content & Community | Super Awesome Friends |
-| Playwright | David Mamet |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Photographer | Richard Termine |
 | Technical Supervisor | Hudson Theatrical Associates |
-| playwright | David Mamet |
 
 ## Box Office
 

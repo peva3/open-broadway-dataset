@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roy Davidson"
+      person_id: "96511"
+    - department: "writing"
+      role: "Writer"
+      name: "Roy Davidson"
+      person_id: "96511"
     - department: "direction"
       role: "director"
       name: "Benrimo"
@@ -263,10 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roy Davidson |
-| playwright | Roy Davidson |
+No other credits credits recorded.
 
 ## Box Office
 

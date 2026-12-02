@@ -114,6 +114,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Bess Wohl"
+      person_id: "10156"
     - department: "direction"
       role: "Director"
       name: "Whitney White"
@@ -568,10 +572,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -696,7 +700,6 @@ No orchestra credits recorded.
 | EDI and Culture Partner | Tiffanie Claude |
 | General Management | RCI Theatricals |
 | Originating Theatre | Roundabout Theatre Company |
-| Playwright | Bess Wohl |
 | Production Photographer | Little Fang |
 | Set Design | David Zinn |
 | Social Media | Austin Spero |

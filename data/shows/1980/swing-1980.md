@@ -250,6 +250,10 @@ people:
       role: "composer"
       name: "Robert Waidman"
       person_id: "94952"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Conn Fleming"
+      person_id: "19429"
     - department: "direction"
       role: "choreographer"
       name: "Kenneth Rinker"
@@ -448,9 +452,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Conn Fleming |
+No other credits credits recorded.
 
 ## Box Office
 

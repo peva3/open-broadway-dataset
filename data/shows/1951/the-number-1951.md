@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Carter"
+      person_id: "6905"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Carter"
+      person_id: "6905"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -373,10 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Carter |
-| playwright | Arthur Carter |
+No other credits credits recorded.
 
 ## Box Office
 

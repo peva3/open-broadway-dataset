@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Krishna Sha"
+      person_id: "64122"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Paton"
+      person_id: "1904"
+    - department: "writing"
+      role: "Writer"
+      name: "Krishna Sha"
+      person_id: "64122"
     - department: "direction"
       role: "director"
       name: "Krishna Sha"
@@ -524,8 +536,6 @@ No orchestra credits recorded.
 | Additional Chants | Fela Sowande, Gideon Nxumalo, J.P. Mohapeloa, John Knox Bokwe |
 | Production Supervisor | John Boyt |
 | Traditional Chant Arrangements | Gideon Nxumalo |
-| Writer | Alan Paton, Krishna Sha |
-| playwright | Krishna Sha |
 | production supervisor | John Boyt |
 
 ## Box Office

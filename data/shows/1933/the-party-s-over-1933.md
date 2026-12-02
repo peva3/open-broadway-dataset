@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Daniel Kusell"
+      person_id: "20975"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Kusell"
+      person_id: "20975"
     - department: "direction"
       role: "director (staging)"
       name: "Howard Lindsay"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Daniel Kusell |
-| playwright | Daniel Kusell |
+No other credits credits recorded.
 
 ## Box Office
 

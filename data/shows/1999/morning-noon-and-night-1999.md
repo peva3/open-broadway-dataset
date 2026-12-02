@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Spalding Gray"
+      person_id: "100658"
+    - department: "writing"
+      role: "Writer"
+      name: "Spalding Gray"
+      person_id: "100658"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -358,9 +366,7 @@ No orchestra credits recorded.
 | Creative Consultant | Paul Spencer |
 | Photographer | Paula Court |
 | Sound | Marc Salzberg |
-| Writer | Spalding Gray |
 | creative consultant | Paul Spencer |
-| playwright | Spalding Gray |
 
 ## Box Office
 

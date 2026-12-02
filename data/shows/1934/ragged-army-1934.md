@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bertram Millhauser"
+      person_id: "10087"
+    - department: "writing"
+      role: "Writer"
+      name: "Beulah Marie Dix"
+      person_id: "10900"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertram Millhauser"
+      person_id: "10087"
     - department: "direction"
       role: "director (staging)"
       name: "Crosby Gaige"
@@ -355,10 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertram Millhauser, Beulah Marie Dix |
-| playwright | Bertram Millhauser |
+No other credits credits recorded.
 
 ## Box Office
 

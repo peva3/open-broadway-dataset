@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lloyd Lewis"
+      person_id: "68245"
+    - department: "writing"
+      role: "Writer"
+      name: "Sinclair Lewis"
+      person_id: "100328"
+    - department: "writing"
+      role: "Writer"
+      name: "Lloyd Lewis"
+      person_id: "68245"
     - department: "direction"
       role: "director (staging)"
       name: "Joe Losey"
@@ -433,10 +445,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lloyd Lewis, Sinclair Lewis |
-| playwright | Lloyd Lewis |
+No other credits credits recorded.
 
 ## Box Office
 

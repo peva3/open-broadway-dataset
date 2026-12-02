@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacqueline Susann"
+      person_id: "50988"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacqueline Susann"
+      person_id: "50988"
+    - department: "writing"
+      role: "Writer"
+      name: "Beatrice Cole"
+      person_id: "8758"
     - department: "direction"
       role: "director"
       name: "Jessie Royce Landis"
@@ -291,8 +303,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Arthur Siegel, Jeff Bailey |
-| Writer | Beatrice Cole, Jacqueline Susann |
-| playwright | Jacqueline Susann |
 
 ## Box Office
 

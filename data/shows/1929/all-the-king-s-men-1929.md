@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fulton Oursler"
+      person_id: "37238"
+    - department: "writing"
+      role: "Writer"
+      name: "Fulton Oursler"
+      person_id: "37238"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -230,10 +238,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fulton Oursler |
-| playwright | Fulton Oursler |
+No other credits credits recorded.
 
 ## Box Office
 

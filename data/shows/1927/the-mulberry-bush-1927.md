@@ -76,6 +76,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblock"
+      person_id: "28045"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brook"
@@ -233,9 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Knoblock |
+No other credits credits recorded.
 
 ## Box Office
 

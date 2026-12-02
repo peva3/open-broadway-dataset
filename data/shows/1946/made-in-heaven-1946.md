@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hagar Wilde"
+      person_id: "42844"
+    - department: "writing"
+      role: "Writer"
+      name: "Hagar Wilde"
+      person_id: "42844"
     - department: "direction"
       role: "director"
       name: "Martin Manulis"
@@ -295,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hagar Wilde |
-| playwright | Hagar Wilde |
+No other credits credits recorded.
 
 ## Box Office
 

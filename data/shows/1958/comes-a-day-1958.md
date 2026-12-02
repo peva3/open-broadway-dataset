@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Speed Lamkin"
+      person_id: "100664"
+    - department: "writing"
+      role: "Writer"
+      name: "Speed Lamkin"
+      person_id: "100664"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Mulligan"
@@ -387,10 +395,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Speed Lamkin |
-| playwright | Speed Lamkin |
+No other credits credits recorded.
 
 ## Box Office
 

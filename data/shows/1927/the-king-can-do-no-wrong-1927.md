@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank S Merlin"
+      person_id: "35925"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank S Merlin"
+      person_id: "35925"
     - department: "direction"
       role: "director (staging)"
       name: "Frank S Merlin"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank S Merlin |
-| playwright | Frank S Merlin |
+No other credits credits recorded.
 
 ## Box Office
 

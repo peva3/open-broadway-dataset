@@ -175,6 +175,10 @@ people:
       role: "Musical Director"
       name: "Dean Fuller"
       person_id: "22570"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Jack Sydow"
@@ -390,9 +394,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Miller |
+No other credits credits recorded.
 
 ## Box Office
 

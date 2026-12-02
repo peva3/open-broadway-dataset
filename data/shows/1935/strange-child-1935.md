@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vasily Shkvarkin"
+      person_id: "106739"
+    - department: "writing"
+      role: "Writer"
+      name: "Vasily Shkvarkin"
+      person_id: "106739"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -173,10 +181,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vasily Shkvarkin |
-| playwright | Vasily Shkvarkin |
+No other credits credits recorded.
 
 ## Box Office
 

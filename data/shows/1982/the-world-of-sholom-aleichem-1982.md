@@ -240,6 +240,14 @@ people:
       role: "Incidental Music"
       name: "Stan Free"
       person_id: "100786"
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Perl"
+      person_id: "6731"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Perl"
+      person_id: "6731"
     - department: "direction"
       role: "director"
       name: "Milton Moss"
@@ -537,8 +545,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Supervisor | Larry Arrick |
 | Stage Movement | Pearl Lang |
-| Writer | Arnold Perl |
-| playwright | Arnold Perl |
 | production photographer | Martha Swope |
 | production supervisor | Larry Arrick |
 | theatre owner / operator | Inc. Loubern Broadway |

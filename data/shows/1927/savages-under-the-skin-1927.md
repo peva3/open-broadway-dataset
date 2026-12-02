@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wynn Proctor"
+      person_id: "112164"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry L. Foster"
+      person_id: "pbp-harrylfoster"
+    - department: "writing"
+      role: "Writer"
+      name: "Wynn Proctor"
+      person_id: "112164"
     - department: "direction"
       role: "director (staging)"
       name: "John D Williams"
@@ -294,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry L. Foster, Wynn Proctor |
-| playwright | Wynn Proctor |
+No other credits credits recorded.
 
 ## Box Office
 

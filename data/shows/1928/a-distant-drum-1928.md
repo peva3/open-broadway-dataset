@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vincent Lawrence"
+      person_id: "107440"
+    - department: "writing"
+      role: "Writer"
+      name: "Vincent Lawrence"
+      person_id: "107440"
     - department: "direction"
       role: "director"
       name: "William H. Harris Jr."
@@ -239,10 +247,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vincent Lawrence |
-| playwright | Vincent Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

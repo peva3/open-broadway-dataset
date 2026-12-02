@@ -140,6 +140,14 @@ people:
       role: "Incidental Music"
       name: "Rudi Revil"
       person_id: "96769"
+    - department: "writing"
+      role: "playwright"
+      name: "Leonardo Bercovici"
+      person_id: "66475"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonardo Bercovici"
+      person_id: "66475"
     - department: "direction"
       role: "director"
       name: "Randolph Carter"
@@ -329,8 +337,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Tristan" | Thomas Mann |
-| Writer | Leonardo Bercovici |
-| playwright | Leonardo Bercovici |
 
 ## Box Office
 

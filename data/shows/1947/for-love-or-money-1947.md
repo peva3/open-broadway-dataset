@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "F Hugh Herbert"
+      person_id: "33206"
+    - department: "writing"
+      role: "Writer"
+      name: "F Hugh Herbert"
+      person_id: "33206"
     - department: "direction"
       role: "director"
       name: "Harry Ellerbe"
@@ -357,10 +365,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | F Hugh Herbert |
-| playwright | F Hugh Herbert |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -458,6 +458,14 @@ people:
       role: "composer"
       name: "Chemjo Vinaver"
       person_id: "17464"
+    - department: "writing"
+      role: "playwright"
+      name: "Stefan Zweig"
+      person_id: "101019"
+    - department: "writing"
+      role: "Writer"
+      name: "Stefan Zweig"
+      person_id: "101019"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -694,8 +702,6 @@ No orchestra credits recorded.
 | Acting Version | John Gassner, Worthington Miner |
 | Music | Chemjo Vinaver |
 | Translation | Cedar Paul, Eden Paul |
-| Writer | Stefan Zweig |
-| playwright | Stefan Zweig |
 
 ## Box Office
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rosemary Casey"
+      person_id: "96272"
+    - department: "writing"
+      role: "Writer"
+      name: "Rosemary Casey"
+      person_id: "96272"
     - department: "direction"
       role: "director"
       name: "John C Wilson"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rosemary Casey |
-| playwright | Rosemary Casey |
+No other credits credits recorded.
 
 ## Box Office
 

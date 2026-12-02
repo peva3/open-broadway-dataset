@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Inge"
+      person_id: "110894"
+    - department: "writing"
+      role: "Writer"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "director"
       name: "Daniel Mann"
@@ -321,10 +329,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -448,9 +456,7 @@ No orchestra credits recorded.
 | Assistant to Boris Aronson | Ming Cho Lee |
 | Assistant to Mr. Aronson | Lisa Jalowetz |
 | Music Edited | Robert Emmett Dolan |
-| Writer | William Inge |
 | assistant to boris aronson | Ming Cho Lee |
-| playwright | William Inge |
 
 ## Box Office
 

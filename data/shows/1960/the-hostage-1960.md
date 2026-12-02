@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brendan Behan"
+      person_id: "12732"
+    - department: "writing"
+      role: "Writer"
+      name: "Brendan Behan"
+      person_id: "12732"
     - department: "direction"
       role: "director"
       name: "Joan Littlewood"
@@ -437,8 +445,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
 | Production Supervisor | Bill Ross |
-| Writer | Brendan Behan |
-| playwright | Brendan Behan |
 | production assistant | Harriet Slaughter |
 
 ## Box Office

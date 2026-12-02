@@ -135,6 +135,22 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "writing"
+      role: "playwright"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Kanin"
+      person_id: "78832"
+    - department: "writing"
+      role: "Writer"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kanin"
+      person_id: "78832"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Glenville"
@@ -330,10 +346,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -456,9 +472,6 @@ No orchestra credits recorded.
 | --- | --- |
 | From stories by | Ryunosuke Akutagawa |
 | Produced by Arrangement With | Peter Cookson |
-| Writer | Fay Kanin, Michael Kanin |
-| bookwriter | Michael Kanin |
-| playwright | Fay Kanin |
 
 ## Box Office
 

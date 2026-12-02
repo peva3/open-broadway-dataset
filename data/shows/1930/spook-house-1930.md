@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Byron Totten"
+      person_id: "59453"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Byron Totten"
+      person_id: "59453"
     - department: "direction"
       role: "Director"
       name: "Philip Loeb"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Byron Totten |
-| playwright | Joseph Byron Totten |
+No other credits credits recorded.
 
 ## Box Office
 

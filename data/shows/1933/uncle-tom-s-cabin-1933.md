@@ -490,6 +490,18 @@ people:
       role: "Composer"
       name: "Edward T Emery"
       person_id: "28326"
+    - department: "writing"
+      role: "playwright"
+      name: "G L Aiken"
+      person_id: "37333"
+    - department: "writing"
+      role: "Writer"
+      name: "G L Aiken"
+      person_id: "37333"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Harriet Beecher Stowe"
+      person_id: "43509"
     - department: "direction"
       role: "director (staging)"
       name: "Earle Boothe"
@@ -724,9 +736,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Revision | AE Thomas |
-| Source Material (from the novel) | Harriet Beecher Stowe |
-| Writer | G L Aiken |
-| playwright | G L Aiken |
 
 ## Box Office
 

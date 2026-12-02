@@ -342,6 +342,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Kober"
+      person_id: "7117"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Kober"
+      person_id: "7117"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Connelly"
@@ -556,10 +564,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Kober |
-| playwright | Arthur Kober |
+No other credits credits recorded.
 
 ## Box Office
 

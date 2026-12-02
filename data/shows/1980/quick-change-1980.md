@@ -45,6 +45,22 @@ people:
       role: "lyricist"
       name: "Bruce Belland"
       person_id: "13126"
+    - department: "writing"
+      role: "playwright"
+      name: "Roy M Rogosin"
+      person_id: "96574"
+    - department: "writing"
+      role: "Writer"
+      name: "Bruce Belland"
+      person_id: "13126"
+    - department: "writing"
+      role: "Writer"
+      name: "Roy M Rogosin"
+      person_id: "96574"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael McGiveney"
+      person_id: "78967"
     - department: "direction"
       role: "director"
       name: "Roy Rogosin"
@@ -255,8 +271,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lyrics | Bruce Belland |
-| Writer | Bruce Belland, Michael McGiveney, Roy M Rogosin |
-| playwright | Roy M Rogosin |
 
 ## Box Office
 

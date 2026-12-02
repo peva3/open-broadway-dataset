@@ -208,6 +208,10 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -501,7 +505,6 @@ No orchestra credits recorded.
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Presenter | Friends in Deed, God's Love We Deliver |
-| bookwriter | James Lapine |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

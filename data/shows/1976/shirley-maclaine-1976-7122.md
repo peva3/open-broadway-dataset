@@ -73,6 +73,10 @@ people:
       role: "composer"
       name: "Cy Coleman"
       person_id: "20159"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Ebb"
+      person_id: "36386"
     - department: "direction"
       role: "Director"
       name: "Tony Charmoli"
@@ -241,7 +245,6 @@ No orchestra credits recorded.
 | Book | Fred Ebb |
 | Music | Cy Coleman |
 | Music Arrangements | Cy Coleman |
-| bookwriter | Fred Ebb |
 
 ## Box Office
 

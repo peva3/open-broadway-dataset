@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Wilmurt"
+      person_id: "7397"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Wilmurt"
+      person_id: "7397"
     - department: "direction"
       role: "Staging"
       name: "Martin Gabel"
@@ -292,8 +300,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced In Association with | Martin Gabel |
 | Produced in Association With | Carly Wharton |
-| Writer | Arthur Wilmurt |
-| playwright | Arthur Wilmurt |
 
 ## Box Office
 

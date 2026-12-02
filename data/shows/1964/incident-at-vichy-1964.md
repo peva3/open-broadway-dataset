@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -430,8 +438,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Manager | James Walsh |
 | Executive Consultant | Harold Clurman |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

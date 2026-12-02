@@ -357,6 +357,10 @@ people:
       role: "Incidental Music"
       name: "Kris Kukul"
       person_id: "64116"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Anthony King"
+      person_id: "6197"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -1826,7 +1830,6 @@ No guest appearances recorded.
 | Production Photographer | Matthew Murphy |
 | Puppet Design | Michael Curry |
 | Special Effects Design | Jeremy Chernick |
-| bookwriter | Anthony King |
 | illusions | Michael Weber |
 | physical movement coordinator | Lorenzo Pisoni |
 

@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marcel Pagnol"
+      person_id: "72089"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcel Pagnol"
+      person_id: "72089"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -401,11 +413,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Benn W Levy |
-| Writer | Marcel Pagnol |
-| playwright | Marcel Pagnol |
+No other credits credits recorded.
 
 ## Box Office
 

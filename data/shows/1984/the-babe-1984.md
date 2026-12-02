@@ -41,6 +41,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ann Acosta"
+      person_id: "5180"
+    - department: "writing"
+      role: "Writer"
+      name: "Bob Acosta"
+      person_id: "pbp-bobacosta"
+    - department: "writing"
+      role: "Writer"
+      name: "Ann Acosta"
+      person_id: "5180"
     - department: "direction"
       role: "director"
       name: "Noam Pitlik"
@@ -312,8 +324,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | Ann Acosta, Bob Acosta |
-| playwright | Ann Acosta |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ruetoo Management |
 

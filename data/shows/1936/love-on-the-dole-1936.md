@@ -153,6 +153,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Greenwood"
+      person_id: "109085"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Gow"
+      person_id: "95759"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Greenwood"
+      person_id: "109085"
+    - department: "writing"
+      role: "Source Material"
+      name: "Walter Greenwood"
+      person_id: "109085"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Bach"
@@ -337,11 +353,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Walter Greenwood |
-| Writer | Ronald Gow, Walter Greenwood |
-| playwright | Walter Greenwood |
+No other credits credits recorded.
 
 ## Box Office
 

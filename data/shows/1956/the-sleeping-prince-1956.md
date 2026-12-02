@@ -129,6 +129,14 @@ people:
       role: "composer"
       name: "Vivian Ellis"
       person_id: "108145"
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "director"
       name: "Michael Redgrave"
@@ -380,11 +388,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics for "The Coconut Girl" | Vivian Ellis |
 | Music for "The Coconut Girl" | Vivian Ellis |
-| Writer | Terence Rattigan |
 | assistant to mr. colt | Stanley Simmons |
 | assistant to mr. houghton | Klaus Holm |
 | assistant to mr. redgrave | Fred Sadoff |
-| playwright | Terence Rattigan |
 
 ## Box Office
 

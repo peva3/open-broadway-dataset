@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Miguel Unamuno"
+      person_id: "79557"
+    - department: "writing"
+      role: "Writer"
+      name: "Miguel Unamuno"
+      person_id: "79557"
   producers:
     - role: "producer"
       name: "Paulina Singerman"
@@ -173,10 +181,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Miguel Unamuno |
-| playwright | Miguel Unamuno |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Maddison Morton"
+      person_id: "58045"
+    - department: "writing"
+      role: "Writer"
+      name: "John Maddison Morton"
+      person_id: "58045"
   producers: []
   crew: []
   orchestra: []
@@ -161,10 +169,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Maddison Morton |
-| playwright | John Maddison Morton |
+No other credits credits recorded.
 
 ## Box Office
 

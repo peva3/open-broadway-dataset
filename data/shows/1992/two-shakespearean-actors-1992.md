@@ -348,6 +348,10 @@ people:
       role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Nelson"
+      person_id: "93005"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -719,10 +723,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -894,7 +898,6 @@ No orchestra credits recorded.
 | Fight Direction | Steve Rankin |
 | LCT Dramaturg | Anne Cattaneo |
 | Special Effects | Gregory Meeh |
-| Writer | Richard Nelson |
 | dialect coach | Tim Monich |
 | lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

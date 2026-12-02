@@ -454,6 +454,10 @@ people:
       role: "Music Orchestrations"
       name: "Torrie Zito"
       person_id: "106016"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Graciela Daniele"
@@ -1136,10 +1140,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1368,7 +1372,6 @@ No guest appearances recorded.
 | Musical Coordinator | Michael Keller |
 | Production Supervisor | Peter Lawrence |
 | Technical | Arthur P Siccardi, Pete Feller |
-| bookwriter | Neil Simon |
 | dance captain | Cynthia Onrubia |
 | production supervisor | Peter Lawrence |
 | technical supervisor | Peter Feller Sr. |

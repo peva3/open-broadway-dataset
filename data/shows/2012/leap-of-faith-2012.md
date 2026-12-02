@@ -585,6 +585,14 @@ people:
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Glenn Slater"
+      person_id: "40998"
+    - department: "writing"
+      role: "co-librettist"
+      name: "Janus Cercone"
+      person_id: "53043"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -1133,10 +1141,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1373,8 +1381,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Jeff Marder |
 | Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
 | Video Coordinator | Shawn Sagady |
-| bookwriter | Glenn Slater |
-| co-librettist | Janus Cercone |
 
 ## Box Office
 

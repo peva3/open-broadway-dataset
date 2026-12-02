@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "writing"
+      role: "Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "director"
       name: "Cyril Ritchard"
@@ -410,9 +418,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Seven Arts Productions |
-| Writer | John Patrick |
 | assistant to mr. taylor | George Sullivan |
-| playwright | John Patrick |
 | production assistant | Michael Mabry |
 | theatre owner / operator | The Shubert Organization |
 

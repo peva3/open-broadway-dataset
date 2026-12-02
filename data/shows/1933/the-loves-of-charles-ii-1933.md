@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
+    - department: "writing"
+      role: "Writer"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
     - department: "direction"
       role: "director (staging)"
       name: "Cornelia Otis Skinner"
@@ -181,10 +189,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Cornelia Otis Skinner |
-| playwright | Cornelia Otis Skinner |
+No other credits credits recorded.
 
 ## Box Office
 

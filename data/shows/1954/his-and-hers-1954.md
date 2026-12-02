@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Playwright"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Playwright"
+      name: "Michael Kanin"
+      person_id: "78832"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
@@ -321,8 +333,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Miss Holm's Clothes | Oleg Cassini |
-| Playwright | Fay Kanin, Michael Kanin |
-| playwright | Fay Kanin |
 
 ## Box Office
 

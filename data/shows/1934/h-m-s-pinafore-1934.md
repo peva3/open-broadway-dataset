@@ -99,6 +99,10 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Lee Daly"
@@ -258,9 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| librettist | W S Gilbert |
+No other credits credits recorded.
 
 ## Box Office
 

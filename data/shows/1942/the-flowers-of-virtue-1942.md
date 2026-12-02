@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "direction"
       role: "director"
       name: "Marc Connelly"
@@ -365,10 +373,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Marc Connelly |
-| playwright | Marc Connelly |
+No other credits credits recorded.
 
 ## Box Office
 

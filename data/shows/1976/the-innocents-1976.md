@@ -136,6 +136,14 @@ people:
       role: "Incidental Music"
       name: "Harrison Birtwistle"
       person_id: "43668"
+    - department: "writing"
+      role: "playwright"
+      name: "William Archibald"
+      person_id: "110185"
+    - department: "writing"
+      role: "Writer"
+      name: "William Archibald"
+      person_id: "110185"
     - department: "direction"
       role: "director"
       name: "Harold Pinter"
@@ -320,10 +328,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -450,10 +458,8 @@ No orchestra credits recorded.
 | Music Contractor | Abba Bogin |
 | Photographer | Sy Friedman |
 | Production Soundman | Jack Mann |
-| Writer | William Archibald |
 | costume supervisor | Mary McKinley |
 | music contractor | Abba Bogin |
-| playwright | William Archibald |
 | production photographer | Sy Friedman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

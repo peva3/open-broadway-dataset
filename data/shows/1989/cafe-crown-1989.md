@@ -249,6 +249,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "HS Kraft"
+      person_id: "42821"
     - department: "direction"
       role: "director"
       name: "Martin Charnin"
@@ -508,10 +512,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -659,7 +663,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Sound Consultant | Peter Fitzgerald |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | HS Kraft |
 | production photographer | Martha Swope |
 | sound consultant | Peter Fitzgerald |
 | technical supervisor | Jeremiah Harris Associates |

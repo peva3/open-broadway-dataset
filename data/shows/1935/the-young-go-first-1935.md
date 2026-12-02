@@ -202,6 +202,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Scudder"
+      person_id: "39384"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Martin"
+      person_id: "89319"
+    - department: "writing"
+      role: "Writer"
+      name: "George Scudder"
+      person_id: "39384"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "direction"
       role: "director (staging)"
       name: "Alfred Saxe"
@@ -389,10 +405,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Friedman, George Scudder, Peter Martin |
-| playwright | George Scudder |
+No other credits credits recorded.
 
 ## Box Office
 

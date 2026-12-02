@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Macdougal Axelson"
+      person_id: "76039"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Macdougal Axelson"
+      person_id: "76039"
     - department: "direction"
       role: "director (staging)"
       name: "Joseph Santley"
@@ -407,10 +415,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary Macdougal Axelson |
-| playwright | Mary Macdougal Axelson |
+No other credits credits recorded.
 
 ## Box Office
 

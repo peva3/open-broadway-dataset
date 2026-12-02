@@ -237,6 +237,38 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adam Rapp"
+      person_id: "817"
+    - department: "writing"
+      role: "Writer"
+      name: "Adam Bock"
+      person_id: "pbp-adambock"
+    - department: "writing"
+      role: "Writer"
+      name: "Julia Cho"
+      person_id: "pbp-juliacho"
+    - department: "writing"
+      role: "Writer"
+      name: "Tina Howe"
+      person_id: "pbp-tinahowe"
+    - department: "writing"
+      role: "Writer"
+      name: "David Ives"
+      person_id: "21876"
+    - department: "writing"
+      role: "Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
+      name: "Adam Rapp"
+      person_id: "817"
+    - department: "writing"
+      role: "Writer's Assistant"
+      name: "Margaret McCloskey"
+      person_id: "72560"
     - department: "direction"
       role: "assistant director (\"the blizzard\")"
       name: "Allison Talis"
@@ -595,9 +627,6 @@ No orchestra credits recorded.
 | Production Crew | Megan Wildebour |
 | Production Supervisor | Elisa Kuhar |
 | Technical Crew | Martin Perrin, Mike Mizell |
-| Writer | Adam Bock, Adam Rapp, David Ives, Julia Cho, Terrence McNally, Tina Howe |
-| Writer's Assistant | Margaret McCloskey |
-| playwright | Adam Rapp |
 | production assistant | Megan Wildebour |
 | production photographer | Rivka Katvan |
 | production supervisor | Elisa Kuhar |

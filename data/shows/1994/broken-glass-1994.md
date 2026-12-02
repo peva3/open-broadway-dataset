@@ -84,6 +84,14 @@ people:
       role: "Incidental Music"
       name: "William Bolcom"
       person_id: "110271"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "assistant director"
       name: "John Rando"
@@ -356,10 +364,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -484,8 +492,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Herb Alpert |
 | World Premiere Production presented | The Long Wharf Theatre |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

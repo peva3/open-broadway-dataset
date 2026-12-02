@@ -272,6 +272,10 @@ people:
       role: "Orchestrations"
       name: "Steve Sidwell"
       person_id: "101594"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Douglas McGrath"
+      person_id: "25712"
     - department: "direction"
       role: "associate choreographer"
       name: "Alison Solomon"
@@ -2884,10 +2888,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3174,7 +3178,6 @@ No guest appearances recorded.
 | Shirelle | Alysha Deslorieux, Ashley Blanchet, Carly Hughes, Rashidra Scott |
 | Vocal and Music Arrangements | Steve Sidwell |
 | Words and Music | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
-| bookwriter | Douglas McGrath |
 | dance captain | Sara Sheperd |
 | music licensing (by arrangement with) | SonyATV+Music+Publishing |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

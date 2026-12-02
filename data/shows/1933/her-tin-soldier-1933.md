@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Rath"
+      person_id: "37021"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Rath"
+      person_id: "37021"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Stiefel"
@@ -333,10 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Rath |
-| playwright | Frederick Rath |
+No other credits credits recorded.
 
 ## Box Office
 

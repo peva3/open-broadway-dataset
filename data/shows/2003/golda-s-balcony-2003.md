@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Gibson"
+      person_id: "110676"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "manhattan ensemble theater creative director"
       name: "Kevin J Gillespie"
@@ -761,10 +769,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -906,12 +914,10 @@ No orchestra credits recorded.
 | Additional Music | Mark Bennett |
 | Dramaturg | Aaron Leichter |
 | Photographer | Aaron Epstein |
-| Playwright | William Gibson |
 | Production Associate | Francesca Channing Secco |
 | Production Management | Aurora Productions, Gene O'Donovan |
 | Set Design | Anna Louizos |
 | dramaturg | Aaron Leichter |
-| playwright | William Gibson |
 | production associate | Francesca Channing Secco |
 | production photographer | Aaron Epstein |
 | production supervisor | Aurora Productions |

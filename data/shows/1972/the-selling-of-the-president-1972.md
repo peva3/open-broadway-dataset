@@ -293,6 +293,10 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "Writer"
+      name: "Stuart Hample"
+      person_id: "pbp-stuarthample"
     - department: "direction"
       role: "choreographer"
       name: "Ethel Martin"
@@ -561,7 +565,6 @@ No orchestra credits recorded.
 | Multimedia Design | Gary Youngman, Jim Sant'Andrea, Mort Kasman, William Claxton |
 | Music | Bob James |
 | Produced in association with | Franklin Roberts, Harold Hastings |
-| Writer | Stuart Hample |
 
 ## Box Office
 

@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward W Harris"
+      person_id: "28359"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward W Harris"
+      person_id: "28359"
     - department: "direction"
       role: "director (staging)"
       name: "Giuseppe Sterni"
@@ -275,10 +283,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward W Harris |
-| playwright | Edward W Harris |
+No other credits credits recorded.
 
 ## Box Office
 

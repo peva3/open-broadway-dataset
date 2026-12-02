@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -490,8 +498,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced for the New York City Theatre Company | Margaret Webster |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Anderson"
+      person_id: "93693"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Anderson"
+      person_id: "93693"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -481,11 +489,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Doris Vidor |
-| Writer | Robert Anderson |
 | assistant to alan schneider | Joy Small |
 | assistant to mr. mielziner | Leor C Warner |
 | assistant to theoni aldredge | Harry Curtis |
-| playwright | Robert Anderson |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

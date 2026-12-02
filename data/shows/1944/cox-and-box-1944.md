@@ -68,6 +68,22 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "bookwriter"
+      name: "FC Burnand"
+      person_id: "33316"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "J Madison Morton"
+      person_id: "49621"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "Director"
       name: "RH Burnside"
@@ -220,11 +236,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| bookwriter | FC Burnand |
-| librettist | W S Gilbert |
-| source material (based on play) | J Madison Morton |
 
 ## Box Office
 

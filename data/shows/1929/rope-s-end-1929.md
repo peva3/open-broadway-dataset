@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Hamilton"
+      person_id: "87188"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Hamilton"
+      person_id: "87189"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -246,10 +254,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Patrick Hamilton |
-| playwright | Patrick Hamilton |
+No other credits credits recorded.
 
 ## Box Office
 

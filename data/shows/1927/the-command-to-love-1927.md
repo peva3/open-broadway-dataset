@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rudolf Lothar"
+      person_id: "96778"
+    - department: "writing"
+      role: "Writer"
+      name: "Rudolf Lothar"
+      person_id: "96778"
+    - department: "writing"
+      role: "Writer"
+      name: "Fritz Gottwald"
+      person_id: "pbp-fritzgottwald"
     - department: "direction"
       role: "director (staging)"
       name: "Lester Lonergan"
@@ -289,8 +301,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Brian Marlow, Herman Bernstein |
 | Produced In Association with | John Tuerk |
-| Writer | Fritz Gottwald, Rudolf Lothar |
-| playwright | Rudolf Lothar |
 | theatre owner / operator | L Lawrence Weber |
 
 ## Box Office

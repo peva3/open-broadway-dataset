@@ -258,6 +258,22 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Michaels"
+      person_id: "100134"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Michaels"
+      person_id: "100134"
+    - department: "writing"
+      role: "Source Material from <i>Dylan Thomas in America</i>"
+      name: "John Malcolm Brinnin"
+      person_id: "pbp-johnmalcolmbrinnin"
+    - department: "writing"
+      role: "Source Material from <i>Leftover Life to Kill</i>"
+      name: "Caitlin Thomas"
+      person_id: "pbp-caitlinthomas"
     - department: "direction"
       role: "director"
       name: "Peter Glenville"
@@ -625,10 +641,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Wallace Litwin |
-| Source Material from <i>Dylan Thomas in America</i> | John Malcolm Brinnin |
-| Source Material from <i>Leftover Life to Kill</i> | Caitlin Thomas |
-| Writer | Sidney Michaels |
-| playwright | Sidney Michaels |
 | production photographer | Wallace Litwin |
 | theatre owner / operator | The Shubert Organization |
 

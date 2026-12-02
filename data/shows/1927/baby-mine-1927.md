@@ -103,7 +103,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margaret Mayo"
+      person_id: "72555"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Mayo"
+      person_id: "72555"
   producers:
     - role: "producer"
       name: "John Tuerk"
@@ -259,10 +267,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Margaret Mayo |
-| playwright | Margaret Mayo |
+No other credits credits recorded.
 
 ## Box Office
 

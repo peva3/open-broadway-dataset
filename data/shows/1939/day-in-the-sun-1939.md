@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward R Sammis"
+      person_id: "28233"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward R Sammis"
+      person_id: "28233"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest V. Heyn"
+      person_id: "pbp-ernestvheyn"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -327,10 +339,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward R Sammis, Ernest V. Heyn |
-| playwright | Edward R Sammis |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -196,6 +196,10 @@ people:
       role: "Music Orchestrations"
       name: "Michael Fauss"
       person_id: "78652"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Molly Newman"
+      person_id: "81553"
     - department: "direction"
       role: "assistant director"
       name: "Charles Otte"
@@ -582,7 +586,6 @@ No orchestra credits recorded.
 | Music | Barbara Damashek |
 | Originally developed and produced | The Denver Center Theatre Company |
 | Photographer | Martha Swope |
-| bookwriter | Molly Newman |
 | production photographer | Martha Swope |
 | theatre owner / operator | Jack Lawrence |
 

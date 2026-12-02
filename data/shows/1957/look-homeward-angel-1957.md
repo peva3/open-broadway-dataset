@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ketti Frings"
+      person_id: "63574"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ketti Frings"
+      person_id: "63574"
     - department: "direction"
       role: "director"
       name: "George Roy Hill"
@@ -619,10 +627,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -772,9 +780,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Thomas Wolfe |
-| Playwright | Ketti Frings |
 | assistant to motley | Betty Coe Armstrong |
-| playwright | Ketti Frings |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

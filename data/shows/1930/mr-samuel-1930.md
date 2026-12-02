@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Winthrop Ames"
+      person_id: "112050"
+    - department: "writing"
+      role: "Writer"
+      name: "Winthrop Ames"
+      person_id: "112050"
+    - department: "writing"
+      role: "Source Material"
+      name: "Edmond Fleg"
+      person_id: "pbp-edmondfleg"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brooke"
@@ -391,11 +403,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Edmond Fleg |
-| Writer | Winthrop Ames |
-| playwright | Winthrop Ames |
+No other credits credits recorded.
 
 ## Box Office
 

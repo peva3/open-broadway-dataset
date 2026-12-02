@@ -175,6 +175,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lezley Havard"
+      person_id: "67096"
+    - department: "writing"
+      role: "Writer"
+      name: "Lezley Havard"
+      person_id: "67096"
     - department: "direction"
       role: "director"
       name: "Melvin Bernhardt"
@@ -476,8 +484,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Theo Westenberger |
 | Produced in Association With | Susan Madden Samson |
-| Writer | Lezley Havard |
-| playwright | Lezley Havard |
 | production photographer | Theo Westenberger |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

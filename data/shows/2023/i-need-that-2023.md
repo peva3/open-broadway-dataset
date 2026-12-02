@@ -73,6 +73,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "Director"
       name: "Moritz von Stuelpnagel"
@@ -447,7 +451,6 @@ No orchestra credits recorded.
 | Equity, Diversity, Inclusion, and Anti-Racism Consultant | D.A.S.H. Consulting, Elizabeth Williams-Riley, Tammy Bormann, The TLB Collective |
 | Movement Consultant | Robert Westley |
 | Original Music | Fitz Patton |
-| Playwright | Theresa Rebeck |
 | President/CEO, Roundabout Theatre Company, in memorium | Todd Haimes |
 | Production Photographer | Joan Marcus |
 | Production Videographer | DominiRican Productions, Super Awesome Friends |

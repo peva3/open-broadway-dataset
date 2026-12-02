@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert G Miller"
+      person_id: "2084"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert G Miller"
+      person_id: "2084"
     - department: "direction"
       role: "director (staging)"
       name: "Ashley Miller"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert G Miller |
-| playwright | Albert G Miller |
+No other credits credits recorded.
 
 ## Box Office
 

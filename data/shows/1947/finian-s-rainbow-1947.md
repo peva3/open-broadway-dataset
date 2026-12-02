@@ -744,6 +744,10 @@ people:
       role: "Assistant Vocal Arrangements"
       name: "Ray Charles"
       person_id: "91480"
+    - department: "writing"
+      role: "adaptation"
+      name: "\"US\" Charlotte Moore"
+      person_id: "17353"
     - department: "direction"
       role: "director"
       name: "Bretaigne Windust"
@@ -1219,10 +1223,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1488,7 +1492,6 @@ No orchestra credits recorded.
 | Lyrics | EY Harburg |
 | Music | Burton Lane |
 | Musical Contractor | Philip Palmer |
-| adaptation | "US" Charlotte Moore |
 | assistant to mr. mielziner | John Harvey |
 | dance captain | Frank Neal |
 | music contractor | Philip Palmer |

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Avraham Inlender"
+      person_id: "7858"
+    - department: "writing"
+      role: "Writer"
+      name: "Avraham Inlender"
+      person_id: "7858"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Katselas"
@@ -320,8 +328,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | W Clement Stone |
-| Writer | Avraham Inlender |
-| playwright | Avraham Inlender |
 
 ## Box Office
 

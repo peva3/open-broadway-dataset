@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herman Wouk"
+      person_id: "46857"
+    - department: "writing"
+      role: "Writer"
+      name: "Herman Wouk"
+      person_id: "46857"
     - department: "direction"
       role: "director"
       name: "Charles Laughton"
@@ -456,8 +464,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel "The Caine Mutiny" | Herman Wouk |
-| Writer | Herman Wouk |
-| playwright | Herman Wouk |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 

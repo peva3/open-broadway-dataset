@@ -305,6 +305,14 @@ people:
       role: "conductor"
       name: "Morris Gedzel"
       person_id: "81855"
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Myerberg"
+      person_id: "79007"
     - department: "direction"
       role: "choreographer"
       name: "Esther Junger"
@@ -532,8 +540,6 @@ No orchestra credits recorded.
 | From The Work By | Robinson Jeffers |
 | Music | Johann Sebastian Bach |
 | Music Arrangements | Lehman Engel |
-| Writer | Michael Myerberg |
-| playwright | Michael Myerberg |
 
 ## Box Office
 

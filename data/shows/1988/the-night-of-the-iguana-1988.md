@@ -170,6 +170,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "assistant to the director"
       name: "Mina Yakim"
@@ -509,8 +517,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Vocal Coach | Nora Dunfee |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Nora Dunfee |
 

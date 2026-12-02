@@ -454,6 +454,14 @@ people:
       role: "Conductor"
       name: "Max Hirschfeld"
       person_id: "77348"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Charles Jones"
@@ -674,10 +682,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
 | Production Supervisor | Lawrence J Anhalt |
-| librettist | W S Gilbert |
 | production supervisor | Lawrence J Anhalt |
 
 ## Box Office

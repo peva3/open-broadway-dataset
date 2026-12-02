@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "director"
       name: "Patrick Garland"
@@ -322,10 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Christopher Hampton |
 | Production Supervisor | Michael Thoma |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 | production supervisor | Michael Thoma |
 
 ## Box Office

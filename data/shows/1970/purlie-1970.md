@@ -430,6 +430,10 @@ people:
       role: "Vocal Arrangements"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ossie Davis"
+      person_id: "86291"
     - department: "direction"
       role: "choreographer"
       name: "Louis Johnson"
@@ -725,10 +729,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -918,7 +922,6 @@ No orchestra credits recorded.
 | dance captain | Harold Pierson |
 | music contractor | Gary Chester |
 | rehearsal pianist | Patty Brown |
-| source material (based on play) | Ossie Davis |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

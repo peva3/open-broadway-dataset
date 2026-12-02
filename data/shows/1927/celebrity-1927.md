@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - department: "writing"
+      role: "Writer"
+      name: "Willard Keefe"
+      person_id: "110103"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Goodman"
@@ -303,10 +311,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Willard Keefe |
-| playwright | Willard Keefe |
+No other credits credits recorded.
 
 ## Box Office
 

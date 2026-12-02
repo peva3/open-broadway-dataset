@@ -516,6 +516,10 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Goldman"
+      person_id: "51569"
     - department: "direction"
       role: "choreographer"
       name: "Bob Herget"
@@ -872,7 +876,6 @@ No orchestra credits recorded.
 | assistant to john butler | Tom Abbott |
 | assistant to mr. lebowsky | Arthur Wagner |
 | assistant to robert fletcher | Frank Spencer |
-| bookwriter | James Goldman |
 | music contractor | Emory Davis |
 | production associate | Leonard Aldrich |
 

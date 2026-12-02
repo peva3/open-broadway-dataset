@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Chester De Vonde"
+      person_id: "17535"
+    - department: "writing"
+      role: "Writer"
+      name: "Chester De Vonde"
+      person_id: "17535"
+    - department: "writing"
+      role: "Writer"
+      name: "Kilbourn Gordon"
+      person_id: "63774"
     - department: "direction"
       role: "director (staging)"
       name: "Chester De Vonde"
@@ -326,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Chester De Vonde, Kilbourn Gordon |
-| playwright | Chester De Vonde |
+No other credits credits recorded.
 
 ## Box Office
 

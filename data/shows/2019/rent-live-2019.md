@@ -247,6 +247,14 @@ people:
       role: "music director and producer"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Billy Aronson"
+      person_id: "11450"
+    - department: "writing"
+      role: "television adaptation"
+      name: "Kristoffer Diaz"
+      person_id: "64187"
     - department: "direction"
       role: "television director"
       name: "Alex Rudzinski"
@@ -464,10 +472,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on concept) | Billy Aronson |
-| television adaptation | Kristoffer Diaz |
+No other credits credits recorded.
 
 ## Box Office
 

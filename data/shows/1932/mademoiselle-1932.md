@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Grace George"
+      person_id: "41514"
+    - department: "writing"
+      role: "Writer"
+      name: "Grace George"
+      person_id: "41514"
+    - department: "writing"
+      role: "Source Material (from a French play)"
+      name: "Jacques Deval"
+      person_id: "51016"
     - department: "direction"
       role: "director (staging)"
       name: "Jacques Deval"
@@ -304,9 +316,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material (from a French play) | Jacques Deval |
-| Writer | Grace George |
-| playwright | Grace George |
 | theatre owner / operator | Inc. Brady Enterprises |
 
 ## Box Office

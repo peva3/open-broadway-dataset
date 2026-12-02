@@ -107,6 +107,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ayad Akhtar"
+      person_id: "7869"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ayad Akhtar"
+      person_id: "7869"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -508,10 +516,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -647,10 +655,8 @@ No music credits recorded.
 | --- | --- |
 | Danny Ashok is appearing with the support of | Actors' Equity Association |
 | Fight Captain | Karen Pittman |
-| Playwright | Ayad Akhtar |
 | Production Photographer | Joan Marcus |
 | author | Ayad Akhtar |
-| playwright | Ayad Akhtar |
 | set design | John Lee Beatty |
 
 ## Box Office

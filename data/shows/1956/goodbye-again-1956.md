@@ -141,6 +141,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Allan Scott"
+      person_id: "3712"
+    - department: "writing"
+      role: "Writer"
+      name: "Allan Scott"
+      person_id: "3711"
+    - department: "writing"
+      role: "Writer"
+      name: "George Haight"
+      person_id: "38855"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -329,10 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allan Scott, George Haight |
-| playwright | "ii" Allan Scott |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Sher"
+      person_id: "9298"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Sher"
+      person_id: "9298"
     - department: "direction"
       role: "director"
       name: "Joseph A Fields"
@@ -420,10 +432,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben Sher, Joseph A Fields |
-| playwright | Ben Sher |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Finch"
+      person_id: "94096"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Finch"
+      person_id: "94096"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene O'Sullivan"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Finch |
-| playwright | Robert Finch |
+No other credits credits recorded.
 
 ## Box Office
 

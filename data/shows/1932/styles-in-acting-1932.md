@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Sands"
+      person_id: "25374"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Sands"
+      person_id: "25374"
   producers:
     - role: "producer"
       name: "James B Pond"
@@ -170,10 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Sands |
-| playwright | Dorothy Sands |
+No other credits credits recorded.
 
 ## Box Office
 

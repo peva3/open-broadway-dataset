@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Lithgow"
+      person_id: "57989"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -424,7 +428,6 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| playwright | John Lithgow |
 
 ## Box Office
 

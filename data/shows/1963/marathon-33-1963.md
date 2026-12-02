@@ -363,6 +363,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "June Havoc"
+      person_id: "61434"
+    - department: "writing"
+      role: "Writer"
+      name: "June Havoc"
+      person_id: "61434"
     - department: "direction"
       role: "director"
       name: "June Havoc"
@@ -554,10 +562,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -709,8 +717,6 @@ No orchestra credits recorded.
 | Based on the novel <i>Early Havoc</i> by | June Havoc |
 | Music | Conrad Janis |
 | Production Supervisor | Lee Strasberg |
-| Writer | June Havoc |
-| playwright | June Havoc |
 
 ## Box Office
 

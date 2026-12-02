@@ -292,6 +292,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -836,10 +848,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1005,10 +1017,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Drew McVety |
-| Playwright | Ben Hecht, Charles MacArthur |
 | Production Photographer | Julieta Cervantes |
 | Set Design | Douglas W Schmidt |
-| playwright | Charles MacArthur |
 
 ## Box Office
 

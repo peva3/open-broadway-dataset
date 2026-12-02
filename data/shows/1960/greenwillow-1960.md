@@ -566,6 +566,14 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "B J Chute"
+      person_id: "7930"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lesser Samuels"
+      person_id: "66800"
     - department: "direction"
       role: "director"
       name: "George Roy Hill"
@@ -829,10 +837,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1039,13 +1047,11 @@ No orchestra credits recorded.
 | Sound Consultant | C Robert Fine |
 | assistant to mr. colt | Stanley Simmons |
 | assistant to mr. feder | Blanche Roth |
-| bookwriter | Lesser Samuels |
 | copyist supervisor | Mathilde Pincus |
 | music contractor | Emory Davis |
 | orchestra manager | Jacques Rabiroff |
 | production assistant to mr. hill | Nora Ahern |
 | sound consultant | C Robert Fine |
-| source material (based on novel) | B J Chute |
 
 ## Box Office
 

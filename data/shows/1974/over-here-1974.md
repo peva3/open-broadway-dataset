@@ -345,6 +345,10 @@ people:
       role: "Vocal Arrangements"
       name: "Louis St Louis"
       person_id: "69275"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Will Holt"
+      person_id: "109980"
     - department: "direction"
       role: "choreographer"
       name: "Patricia Birch"
@@ -841,10 +845,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1053,7 +1057,6 @@ No guest appearances recorded.
 | Musical Supervision & Copying | Al Miller, Mathilde Pincus |
 | Photographer | Friedman-Abeles |
 | Production Crew | Linda Scoullar |
-| bookwriter | Will Holt |
 | dance captain | John Mineo |
 | lead saxaphone | Bernie Berger |
 | lead trompbone | Harry Di Vito |

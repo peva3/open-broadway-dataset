@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph L Estry"
+      person_id: "59740"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph L Estry"
+      person_id: "59740"
     - department: "direction"
       role: "director (staging)"
       name: "Don Appell"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph L Estry |
-| playwright | Joseph L Estry |
+No other credits credits recorded.
 
 ## Box Office
 

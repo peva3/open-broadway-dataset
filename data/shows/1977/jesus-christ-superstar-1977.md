@@ -276,6 +276,10 @@ people:
       role: "Musical Director"
       name: "Donald Rebic"
       person_id: "24357"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom O'Horgan"
+      person_id: "105542"
     - department: "direction"
       role: "choreographer"
       name: "Kelly Carrol"
@@ -542,7 +546,6 @@ No orchestra credits recorded.
 | Originally Produced On Broadway | MCA, Inc. |
 | Originally Produced On Broadway In Association | David Land |
 | Originally produced on Broadway | Robert Stigwood |
-| bookwriter | Tom O'Horgan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | wardobe supervisor | Joan Lucas |
 

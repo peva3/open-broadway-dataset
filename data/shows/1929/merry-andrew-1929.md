@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lewis Beach"
+      person_id: "66994"
+    - department: "writing"
+      role: "Writer"
+      name: "Lewis Beach"
+      person_id: "66994"
     - department: "direction"
       role: "director"
       name: "John Hayden"
@@ -299,10 +307,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lewis Beach |
-| playwright | Lewis Beach |
+No other credits credits recorded.
 
 ## Box Office
 

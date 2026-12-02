@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Bolt"
+      person_id: "93785"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Bolt"
+      person_id: "93785"
     - department: "direction"
       role: "director"
       name: "Frith Banbury"
@@ -325,8 +333,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Frith Banbury, H.M. Tennent, Ltd. |
 | Produced in Association With | Don Sharpe Enterprises |
-| Writer | Robert Bolt |
-| playwright | Robert Bolt |
 
 ## Box Office
 

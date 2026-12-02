@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "director"
       name: "Cyril Ritchard"
@@ -369,10 +377,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -497,11 +505,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Donald Oenslager |
-| Writer | Samuel Taylor |
 | Written In Collaboration With | Cornelia Otis Skinner |
 | assistant to mr. oenslager | Klaus Holm |
 | assistant to mr. samrock | Claire Nichtern |
-| playwright | Samuel Taylor |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

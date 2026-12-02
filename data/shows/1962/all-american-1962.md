@@ -638,6 +638,10 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Robert Lewis Taylor"
+      person_id: "94420"
     - department: "direction"
       role: "choreographer"
       name: "Danny Daniels"
@@ -1082,7 +1086,6 @@ No orchestra credits recorded.
 | production assistant | Joseph Wishy |
 | production associate | Dorian Granowski |
 | settings/lighting | Jo Mielziner |
-| source material (based on novel) | Robert Lewis Taylor |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Chase"
+      person_id: "75666"
+    - department: "writing"
+      role: "Playwright"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
@@ -750,10 +758,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Supervisor | Margaret Pemberton |
 | Music | Maurice Nitke Ensemble |
-| Playwright | Mary Chase |
 | Settings | John Root |
 | costume supervisor | Margaret Pemberton |
-| playwright | Mary Chase |
 | theatre owner / operator | William A Brady |
 
 ## Box Office

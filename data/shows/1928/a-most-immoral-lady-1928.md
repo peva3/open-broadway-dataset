@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Townsend Martin"
+      person_id: "106037"
+    - department: "writing"
+      role: "Writer"
+      name: "Townsend Martin"
+      person_id: "106037"
     - department: "direction"
       role: "Director"
       name: "Townsend Martin"
@@ -378,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Townsend Martin |
-| playwright | Townsend Martin |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -188,6 +188,26 @@ people:
       role: "music arranger"
       name: "Steve Parry"
       person_id: "101566"
+    - department: "writing"
+      role: "source material (inspired by the comedy of)"
+      name: "Ernie Wise"
+      person_id: "31658"
+    - department: "writing"
+      role: "playwright"
+      name: "Hamish McColl"
+      person_id: "43024"
+    - department: "writing"
+      role: "Writer"
+      name: "Hamish McColl"
+      person_id: "43024"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean Foley"
+      person_id: "99128"
+    - department: "writing"
+      role: "Writer"
+      name: "Eddie Braben"
+      person_id: "pbp-eddiebraben"
     - department: "direction"
       role: "choreographer"
       name: "Irving Davies"
@@ -674,12 +694,9 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions, Gene O'Donovan |
 | Production Staff | Actors' Equity Association |
 | Set Design | Alice Power |
-| Writer | Eddie Braben, Hamish McColl, Sean Foley |
 | assistant to stuart thompson | Caroline Prugh |
 | consultant | Gary Morecambe |
-| playwright | Hamish McColl |
 | production photographer | Joan Marcus |
-| source material (inspired by the comedy of) | Ernie Wise |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

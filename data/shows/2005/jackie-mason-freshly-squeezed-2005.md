@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "direction"
       role: "director"
       name: "Jackie Mason"
@@ -349,7 +353,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Jackie Mason |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

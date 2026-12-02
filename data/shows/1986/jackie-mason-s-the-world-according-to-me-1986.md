@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
+      role: "Writer"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "design"
       role: "sound designer"
       name: "Bruce D Cameron"
@@ -553,8 +561,6 @@ No orchestra credits recorded.
 | Artwork | Al Hirschfeld |
 | Conception | Jackie Mason |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | Jackie Mason |
-| playwright | Jackie Mason |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | The Messrs Nederlander |
 

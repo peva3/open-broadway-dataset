@@ -798,6 +798,22 @@ people:
       role: "Additional Arrangements/Vocal Arrangements"
       name: "Rori Coleman"
       person_id: "pbp-roricoleman"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "writing"
+      role: "Co-Book Writer"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "writing"
+      role: "Co-Book Writer"
+      name: "Glen Berger"
+      person_id: "pbp-glenberger"
+    - department: "writing"
+      role: "Co-Book Writer"
+      name: "Roberto Aguirre Sacasa"
+      person_id: "95091"
     - department: "direction"
       role: "choreographer"
       name: "Chase Brock"
@@ -2494,10 +2510,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2860,7 +2876,6 @@ No guest appearances recorded.
 | Assistant Original Direction | Dodd Loomis |
 | By Arrangement with | Marvel Entertainment, LLC |
 | Cityscape Graphics | Sergei Goloshapov |
-| Co-Book Writer | Glen Berger, Julie Taymor, Roberto Aguirre Sacasa |
 | Creative Consultant | Philip Wm. McKinley |
 | Dance Captain | Ari Loeb, Ashley Adamek, Dana Marie Ingraham, Erin Elliott, Natalie Lomonte |
 | Dialect Coach | Deborah Hecht |
@@ -2881,7 +2896,6 @@ No guest appearances recorded.
 | Production Staff | Actors' Equity Association |
 | Prosthetics Design | Louie Zakarian |
 | Vocal Coach | Don Lawrence |
-| bookwriter | Julie Taymor |
 | theatre owner / operator | Live Nation |
 
 ## Box Office

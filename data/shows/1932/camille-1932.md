@@ -181,6 +181,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fils Alexandre Dumas"
+      person_id: "2776"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandre Dumas"
+      person_id: "pbp-alexandredumas"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Edna Chappell"
+      person_id: "pbp-ednachappell"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Delos Chappell"
+      person_id: "22894"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Edmond Jones"
@@ -356,11 +376,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Delos Chappell, Edna Chappell, Robert Edmond Jones |
-| Writer | Alexandre Dumas |
-| playwright | Fils Alexandre Dumas |
+No other credits credits recorded.
 
 ## Box Office
 

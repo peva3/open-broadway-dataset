@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roger MacDougall"
+      person_id: "95418"
+    - department: "writing"
+      role: "Writer"
+      name: "Roger MacDougall"
+      person_id: "95418"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -278,9 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Roger MacDougall |
 | Written in Collaboration with | Otis Bigelow |
-| playwright | Roger MacDougall |
 
 ## Box Office
 

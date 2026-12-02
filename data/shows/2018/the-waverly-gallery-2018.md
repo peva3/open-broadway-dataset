@@ -91,6 +91,14 @@ people:
       role: "composer"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth Lonergan"
+      person_id: "63392"
+    - department: "writing"
+      role: "Playwright"
+      name: "Kenneth Lonergan"
+      person_id: "63392"
     - department: "direction"
       role: "director"
       name: "Lila Neugebaur"
@@ -614,10 +622,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -749,9 +757,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | Original Score Composed by | Gabriel Kahane |
-| Playwright | Kenneth Lonergan |
 | Production Photographer | Brigitte Lacombe |
-| playwright | Kenneth Lonergan |
 
 ## Box Office
 

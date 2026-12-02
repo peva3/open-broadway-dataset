@@ -33,6 +33,14 @@ people:
       role: "composer/lyricist (original)"
       name: "Don Pippin"
       person_id: "24069"
+    - department: "writing"
+      role: "bookwriter (special material)"
+      name: "Nan Mason"
+      person_id: "83368"
+    - department: "writing"
+      role: "bookwriter (dialogue)"
+      name: "Stan Hart"
+      person_id: "100791"
   producers: []
   crew: []
   orchestra: []
@@ -166,8 +174,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter (dialogue) | Stan Hart |
-| bookwriter (special material) | Nan Mason |
 | conceiver | Robert F Jani |
 
 ## Box Office

@@ -64,6 +64,10 @@ people:
       role: "Associate Music Director"
       name: "Felix Herbst"
       person_id: "pbp-felixherbst"
+    - department: "writing"
+      role: "Writer"
+      name: "Jeff Ross"
+      person_id: "pbp-jeffross"
     - department: "direction"
       role: "Director"
       name: "Stephen Kessler"
@@ -416,7 +420,6 @@ No guest appearances recorded.
 | Production Management | Sightline Productions |
 | Production Photographer | Emilio Madrid |
 | Vocal Coach | Amanda Flynn |
-| Writer | Jeff Ross |
 
 ## Box Office
 

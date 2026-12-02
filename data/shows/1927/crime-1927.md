@@ -293,6 +293,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Shipman"
+      person_id: "98422"
+    - department: "writing"
+      role: "Writer"
+      name: "John B Hymer"
+      person_id: "56807"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Shipman"
+      person_id: "98422"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -483,10 +495,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John B Hymer, Samuel Shipman |
-| playwright | Samuel Shipman |
+No other credits credits recorded.
 
 ## Box Office
 

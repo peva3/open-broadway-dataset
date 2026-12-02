@@ -111,6 +111,14 @@ people:
       role: "Musical Supervisor"
       name: "Deborah Grunfeld"
       person_id: "22683"
+    - department: "writing"
+      role: "playwright"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "writing"
+      role: "Writer"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -455,8 +463,6 @@ No orchestra credits recorded.
 | Fight Direction | David S Leong |
 | Produced in Association with | Normand Kurtz |
 | Technical Supervisor | Harris Production Services, Jeremiah J Harris |
-| Writer | Rupert Holmes |
-| playwright | Rupert Holmes |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

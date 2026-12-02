@@ -306,6 +306,22 @@ people:
       role: "Dance Music Arrangements"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Kopit"
+      person_id: "7119"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Turner Entertainment Co"
+      person_id: "106319"
+    - department: "writing"
+      role: "Playwright"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "assistant director"
       name: "Anders Cato"
@@ -1013,10 +1029,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1246,19 +1262,15 @@ No guest appearances recorded.
 | Music | Cole Porter |
 | Music Contractor | Ronald Sell |
 | Photographer | Joan Marcus |
-| Playwright | Philip Barry |
 | Production Supervisor | Steven Zweigbaum |
 | Rehearsal Pianist | Glen Kelly, Paul Ford |
 | Set Design | Loy Arcenas |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | Text and Dialect Coach | Robert Neff Williams |
-| bookwriter | Arthur Kopit |
 | concert master | Suzanne Ornstein |
 | dance captain | Vince Pesce |
 | music contractor | Ronald Sell |
 | production supervisor | Steven Zweigbaum |
-| source material (based on film) | Turner Entertainment Co |
-| source material (based on play) | Philip Barry |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

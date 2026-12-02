@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margaret Ayer Barnes"
+      person_id: "72281"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Ayer Barnes"
+      person_id: "72281"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Edith Wharton"
+      person_id: "27228"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -391,10 +403,7 @@ No orchestra credits recorded.
 | Ms. Cornell's Costumes Acts I,II and III | Barbier, Worth of Paris |
 | Production Crew | Carl Schultz |
 | Shoes | I Mitchell Miller |
-| Source Material (from the novel) | Edith Wharton |
 | Stockings | Van Raalte |
-| Writer | Margaret Ayer Barnes |
-| playwright | Margaret Ayer Barnes |
 
 ## Box Office
 

@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mignon McLaughlin"
+      person_id: "79536"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert McLaughlin"
+      person_id: "94523"
+    - department: "writing"
+      role: "Writer"
+      name: "Mignon McLaughlin"
+      person_id: "79536"
     - department: "direction"
       role: "director (staging)"
       name: "Lex Richards"
@@ -262,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mignon McLaughlin, Robert McLaughlin |
-| playwright | Mignon McLaughlin |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ivor Novello"
+      person_id: "49163"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivor Novello"
+      person_id: "49163"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -276,10 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ivor Novello |
-| playwright | Ivor Novello |
+No other credits credits recorded.
 
 ## Box Office
 

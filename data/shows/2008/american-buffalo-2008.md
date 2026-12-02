@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -540,13 +548,11 @@ No orchestra credits recorded.
 | Associate Sound Consultant | Wallace Flores |
 | Dialect Coach | Kate Wilson |
 | House Property Person | Laura Koch |
-| Playwright | David Mamet |
 | Production Photographer | Carol Rosegg |
 | Set Design | Santo Loquasto |
 | Sound Consultant | Carl Casella |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Larry Morley |
-| playwright | David Mamet |
 | production photographer | Carol Rosegg |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

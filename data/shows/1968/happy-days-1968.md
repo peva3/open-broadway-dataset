@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Beckett"
+      person_id: "98304"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Samuel Beckett |
-| playwright | Samuel Beckett |
+No other credits credits recorded.
 
 ## Box Office
 

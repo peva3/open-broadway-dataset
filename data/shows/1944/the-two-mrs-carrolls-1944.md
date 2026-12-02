@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Vale"
+      person_id: "75382"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Vale"
+      person_id: "75382"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -312,10 +320,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martin Vale |
-| playwright | Martin Vale |
+No other credits credits recorded.
 
 ## Box Office
 

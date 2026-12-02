@@ -301,6 +301,14 @@ people:
       role: "Choral Director"
       name: "Joshua Lee"
       person_id: "60362"
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Heyward"
+      person_id: "25141"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Heyward"
+      person_id: "25141"
     - department: "direction"
       role: "director (staging)"
       name: "Martin Ritt"
@@ -534,10 +542,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Heyward |
-| playwright | Dorothy Heyward |
+No other credits credits recorded.
 
 ## Box Office
 

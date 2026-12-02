@@ -477,6 +477,10 @@ people:
       role: "Music Supervisor"
       name: "Kristen Allen Blodgette"
       person_id: "pbp-kristenallenblodgette"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -1422,10 +1426,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1664,7 +1668,6 @@ No guest appearances recorded.
 | Production Photographer | Richard Termine |
 | Synthesizer Programmer | Stuart Andrews |
 | Technical Supervisor | Christopher C Smith |
-| bookwriter | Tim Rice |
 
 ## Box Office
 

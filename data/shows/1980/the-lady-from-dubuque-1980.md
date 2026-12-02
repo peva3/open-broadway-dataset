@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -474,8 +482,6 @@ No orchestra credits recorded.
 | Fight Direction | Erik Frederickson |
 | Miss Worth's Costume | Pauline Trigère |
 | Photographer | Martha Swope |
-| Writer | Edward Albee |
-| playwright | Edward Albee |
 | production photographer | Martha Swope |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

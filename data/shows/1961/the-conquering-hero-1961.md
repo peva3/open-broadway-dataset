@@ -490,6 +490,10 @@ people:
       role: "Vocal Arrangements"
       name: "Sherman Frank"
       person_id: "99788"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -794,7 +798,6 @@ No orchestra credits recorded.
 | Music | Mark Charlap |
 | Music Arrangements | Robert Ginzler, Sid Ramin |
 | Produced by Special Arrangement with | EMKA, Ltd. |
-| bookwriter | Larry Gelbart |
 
 ## Box Office
 

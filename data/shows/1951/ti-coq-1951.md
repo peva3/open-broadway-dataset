@@ -115,6 +115,10 @@ people:
       role: "composer"
       name: "Maurice Blackburn"
       person_id: "77103"
+    - department: "writing"
+      role: "Writer"
+      name: "Gratien Gélinas"
+      person_id: "pbp-gratiengelinas"
     - department: "direction"
       role: "director"
       name: "Fridolin"
@@ -303,7 +307,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Maurice Blackburn |
 | Produced in Association with | Messrs Shubert |
-| Writer | Gratien Gélinas |
 
 ## Box Office
 

@@ -234,6 +234,14 @@ people:
       role: "Conductor"
       name: "Bryan Hernandez-Luch"
       person_id: "pbp-bryanhernandezluch"
+    - department: "writing"
+      role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Stephen Karam"
+      person_id: "101307"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -692,7 +700,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Stephen Karam |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Fight Consultant | Thomas Schall |
 | Literal Translation | Allison Horsley |
@@ -700,7 +707,6 @@ No guest appearances recorded.
 | Movement | Jonathan Goddard |
 | Music Coordinator | John Miller |
 | Original Music | Nico Muhly |
-| Playwright | Anton Chekhov |
 | Production Management | Aurora Productions |
 | Set Design | Scott Pask |
 | Vocal Coach | Kate Wilson |

@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fils Alexandre Dumas"
+      person_id: "2776"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandre Dumas"
+      person_id: "pbp-alexandredumas"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -352,8 +360,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Henriette Metcalf |
-| Writer | Alexandre Dumas |
-| playwright | Fils Alexandre Dumas |
 
 ## Box Office
 

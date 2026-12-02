@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Reginald Simpson"
+      person_id: "92063"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Simpson"
+      person_id: "92063"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Gregory"
+      person_id: "35506"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -369,10 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Gregory, Reginald Simpson |
-| playwright | Reginald Simpson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Wagenheim"
+      person_id: "17109"
+    - department: "writing"
+      role: "Writer"
+      name: "T. Reginald Arkell"
+      person_id: "pbp-treginaldarkell"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Wagenheim"
+      person_id: "17109"
     - department: "direction"
       role: "director"
       name: "Lew Levenson"
@@ -333,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Wagenheim, T. Reginald Arkell |
-| playwright | Charles Wagenheim |
+No other credits credits recorded.
 
 ## Box Office
 

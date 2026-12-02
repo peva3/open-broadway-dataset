@@ -166,6 +166,18 @@ people:
       role: "Music Orchestrations"
       name: "Robby Merkin"
       person_id: "93654"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dan Sticco"
+      person_id: "20752"
+    - department: "writing"
+      role: "Writer"
+      name: "George H Gorham"
+      person_id: "38840"
+    - department: "writing"
+      role: "Writer"
+      name: "Dan Sticco"
+      person_id: "20752"
     - department: "direction"
       role: "choreographer"
       name: "David H Bell"
@@ -476,8 +488,6 @@ No orchestra credits recorded.
 | Music | Dan Sticco |
 | Synthesizer Programmer | Andrew Barrett |
 | World Premiere | New Tuners Theatre, Chicago |
-| Writer | Dan Sticco, George H Gorham |
-| bookwriter | Dan Sticco |
 | synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Edison Management Corporation |
 

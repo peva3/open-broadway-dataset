@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benjamin Feiner Jr."
+      person_id: "9393"
+    - department: "writing"
+      role: "Writer"
+      name: "Benjamin Feiner Jr."
+      person_id: "9393"
     - department: "direction"
       role: "director"
       name: "Henrietta Kiper Morse"
@@ -297,8 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Benjamin Feiner Jr. |
-| playwright | Benjamin Feiner Jr. |
 
 ## Box Office
 

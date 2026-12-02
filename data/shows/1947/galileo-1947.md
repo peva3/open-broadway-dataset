@@ -301,6 +301,14 @@ people:
       role: "composer"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director"
       name: "Joseph Losey"
@@ -526,8 +534,6 @@ No orchestra credits recorded.
 | Lyrics | Albert Brush |
 | Music | Hanns Eisler |
 | Translation | Charles Laughton |
-| Writer | Bertolt Brecht |
-| playwright | Bertolt Brecht |
 
 ## Box Office
 

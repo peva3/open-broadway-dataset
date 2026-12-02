@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Levin"
+      person_id: "50422"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Levin"
+      person_id: "50422"
     - department: "direction"
       role: "director"
       name: "Sinclair Lewis"
@@ -337,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jack Levin |
-| playwright | Jack Levin |
+No other credits credits recorded.
 
 ## Box Office
 

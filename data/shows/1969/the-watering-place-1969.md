@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lyle Kessler"
+      person_id: "70341"
+    - department: "writing"
+      role: "Writer"
+      name: "Lyle Kessler"
+      person_id: "70341"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -331,10 +339,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lyle Kessler |
-| playwright | Lyle Kessler |
+No other credits credits recorded.
 
 ## Box Office
 

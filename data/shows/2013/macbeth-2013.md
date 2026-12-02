@@ -447,6 +447,14 @@ people:
       role: "Associate Composer"
       name: "Curtis Moore"
       person_id: "20141"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -1040,13 +1048,11 @@ No guest appearances recorded.
 | Digital Outreach | Serino Coyne |
 | Dramaturg | Dakin Matthews |
 | Fight Captain | Derek Wilson |
-| Playwright | William Shakespeare |
 | Production Photographer | T Charles Erickson |
 | Set Design | Scott Pask |
 | Voice and Speech Consultant | Elizabeth Smith |
 | dramaturg | Dakin Matthews |
 | fight captain | Derek Wilson |
-| playwright | William Shakespeare |
 | production photographer | T Charles Erickson |
 | theatre owner / operator | Lincoln+Center+Theater+(AndrÃ©+Bishop:+Producing+A |
 | videographer | Fresh Produce Productions |

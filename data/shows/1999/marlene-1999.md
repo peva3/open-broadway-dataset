@@ -108,6 +108,14 @@ people:
       role: "Incidental Music"
       name: "Kevin Amos"
       person_id: "63580"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Pam Gems"
+      person_id: "86595"
+    - department: "writing"
+      role: "Playwright"
+      name: "Pam Gems"
+      person_id: "86595"
     - department: "direction"
       role: "director"
       name: "Sean Mathias"
@@ -402,10 +410,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -547,9 +555,7 @@ No guest appearances recorded.
 | English lyrics | Jimmy Phillips, Tommy Connor |
 | Musical Contractor | Michael Keller |
 | Photographer | Carol Rosegg |
-| Playwright | Pam Gems |
 | Technical Supervisor | Neil A Mazzella |
-| bookwriter | Pam Gems |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

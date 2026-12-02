@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Washburne"
+      person_id: "58792"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Kennell"
+      person_id: "pbp-ruthkennell"
+    - department: "writing"
+      role: "Writer"
+      name: "John Washburne"
+      person_id: "58792"
     - department: "direction"
       role: "director (staging)"
       name: "William J O'Neill"
@@ -353,10 +365,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Washburne, Ruth Kennell |
-| playwright | John Washburne |
+No other credits credits recorded.
 
 ## Box Office
 

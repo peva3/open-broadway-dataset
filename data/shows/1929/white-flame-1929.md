@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Lillard"
+      person_id: "94424"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Lillard"
+      person_id: "94424"
     - department: "direction"
       role: "director"
       name: "Karl Nielsen"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Lillard |
-| playwright | Robert Lillard |
+No other credits credits recorded.
 
 ## Box Office
 

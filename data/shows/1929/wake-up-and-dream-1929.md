@@ -178,6 +178,10 @@ people:
       role: "lyricist"
       name: "Cole Porter"
       person_id: "19271"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Hastings Turner"
+      person_id: "57672"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Collins"
@@ -386,7 +390,6 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Produced in Association with | Charles B Cochran |
-| bookwriter | John Hastings Turner |
 
 ## Box Office
 

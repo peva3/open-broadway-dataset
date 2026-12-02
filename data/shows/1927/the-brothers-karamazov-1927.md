@@ -265,6 +265,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Croue"
+      person_id: "53496"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacques Copeau"
+      person_id: "pbp-jacquescopeau"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Croue"
+      person_id: "53496"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Fyodor Mikhaylovitch Dostoyevsky"
+      person_id: "37249"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -448,10 +464,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material (from the novel) | Fyodor Mikhaylovitch Dostoyevsky |
 | Translator | Rosalind Ivan |
-| Writer | Jacques Copeau, Jean Croue |
-| playwright | Jean Croue |
 
 ## Box Office
 

@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -515,10 +523,8 @@ No orchestra credits recorded.
 | Adaptor | P G Wodehouse |
 | Dramaturg | Jonathan Bernstein |
 | Photographer | Carol Rosegg |
-| Playwright | Ferenc Molnár |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Roundabout Production Supervisor | Jay Adler |
-| playwright | Ferenc Molnár |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

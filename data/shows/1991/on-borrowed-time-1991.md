@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director (staging)"
       name: "George C Scott"
@@ -632,8 +640,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Lawrence Edward Watkin |
 | Literary Advisor | Nancy Bosco |
-| Writer | Paul Osborn |
-| playwright | Paul Osborn |
 
 ## Box Office
 

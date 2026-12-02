@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Chenery"
+      person_id: "47378"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Chenery"
+      person_id: "47378"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
@@ -266,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard Chenery |
-| playwright | Howard Chenery |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -33,7 +33,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Peppiatt"
+      person_id: "35847"
   producers: []
   crew: []
   orchestra: []
@@ -168,9 +172,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Frank Peppiatt |
+No other credits credits recorded.
 
 ## Box Office
 

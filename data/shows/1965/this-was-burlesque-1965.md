@@ -248,6 +248,10 @@ people:
       role: "composer/lyricist"
       name: "Sonny Lester"
       person_id: "100563"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Ann Corio"
+      person_id: "5227"
     - department: "direction"
       role: "director"
       name: "Ann Corio"
@@ -466,7 +470,6 @@ No orchestra credits recorded.
 | Lyrics | Bill Grundy, Sonny Lester |
 | Music | Bill Grundy, Sonny Lester |
 | conceiver | Joe Dimona |
-| source material (based on material) | Ann Corio |
 
 ## Box Office
 

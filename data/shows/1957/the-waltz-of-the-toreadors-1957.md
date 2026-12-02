@@ -133,6 +133,14 @@ people:
       role: "Incidental Music"
       name: "John Hotchkis"
       person_id: "57752"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -374,10 +382,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -498,9 +506,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | English Version | Lucienne Hill |
-| Writer | Jean Anouilh |
 | assistant to ben edwards | Richard Burns |
-| playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

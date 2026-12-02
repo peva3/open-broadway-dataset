@@ -119,6 +119,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
+    - department: "writing"
+      role: "Writer"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
     - department: "direction"
       role: "Director"
       name: "Joshua Logan"
@@ -475,10 +483,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Paddy Chayefsky |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Paddy Chayefsky |
 
 ## Box Office
 

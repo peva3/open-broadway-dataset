@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Seaton"
+      person_id: "39385"
+    - department: "writing"
+      role: "Writer"
+      name: "George Seaton"
+      person_id: "39385"
     - department: "direction"
       role: "director"
       name: "Richard Whorf"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Seaton |
-| playwright | George Seaton |
+No other credits credits recorded.
 
 ## Box Office
 

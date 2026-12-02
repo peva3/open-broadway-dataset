@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Richman"
+      person_id: "7258"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Richman"
+      person_id: "7258"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Milton"
@@ -253,10 +261,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Richman |
-| playwright | Arthur Richman |
+No other credits credits recorded.
 
 ## Box Office
 

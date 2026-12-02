@@ -145,6 +145,18 @@ people:
       role: "composer (incidental music)"
       name: "Peter Golub"
       person_id: "89178"
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
     - department: "direction"
       role: "director"
       name: "Nicholas Martin"
@@ -505,10 +517,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -654,13 +666,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Jon Robin Baitz |
 | East Coast Premiere | Bay Street Theatre, Huntington Theatre Company, The Williamstown Theatre Festival |
 | Original Music | Peter Golub |
-| Playwright | Henrik Ibsen |
 | Technical Supervisor | Tech Production Services, Inc. |
 | Translation | Anne Charlotte Hanes Harvey |
-| playwright | Henrik Ibsen |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -157,6 +157,22 @@ people:
       role: "composer"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "writing"
+      role: "playwright"
+      name: "Bob Whittington"
+      person_id: "12179"
+    - department: "writing"
+      role: "Writer"
+      name: "Eli Siegel"
+      person_id: "29302"
+    - department: "writing"
+      role: "Writer"
+      name: "Rolfe Humphries"
+      person_id: "pbp-rolfehumphries"
+    - department: "writing"
+      role: "Writer"
+      name: "Bob Whittington"
+      person_id: "12179"
     - department: "design"
       role: "costume designer"
       name: "Alexander Jones"
@@ -342,8 +358,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Genevieve Pitot |
-| Writer | Bob Whittington, Eli Siegel, Rolfe Humphries |
-| playwright | Bob Whittington |
 
 ## Box Office
 

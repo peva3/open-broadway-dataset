@@ -517,6 +517,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rowland Brown"
+      person_id: "96450"
+    - department: "writing"
+      role: "Writer"
+      name: "Rowland Brown"
+      person_id: "96450"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Brown"
@@ -745,10 +753,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rowland Brown |
-| playwright | Rowland Brown |
+No other credits credits recorded.
 
 ## Box Office
 

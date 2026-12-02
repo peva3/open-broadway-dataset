@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Wagstaff Gribble |
-| playwright | Harry Wagstaff Gribble |
+No other credits credits recorded.
 
 ## Box Office
 

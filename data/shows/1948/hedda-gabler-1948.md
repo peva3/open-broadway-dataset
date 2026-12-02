@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -280,8 +288,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | Margaret Webster |
 | Translation | Eva LeGallienne |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 | production supervisor | Margaret Webster |
 
 ## Box Office

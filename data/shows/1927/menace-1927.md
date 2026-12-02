@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur M Brilant"
+      person_id: "7159"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur M Brilant"
+      person_id: "7159"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hurley"
@@ -267,10 +275,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur M Brilant |
-| playwright | Arthur M Brilant |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clyde Fitch"
+      person_id: "19207"
+    - department: "writing"
+      role: "Writer"
+      name: "Clyde Fitch"
+      person_id: "19207"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Hopkins"
@@ -474,10 +482,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clyde Fitch |
-| playwright | Clyde Fitch |
+No other credits credits recorded.
 
 ## Box Office
 

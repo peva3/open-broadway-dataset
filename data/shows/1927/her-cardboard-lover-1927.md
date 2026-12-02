@@ -97,6 +97,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Valerie Wyngate"
+      person_id: "106638"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -270,11 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | P G Wodehouse, Valerie Wyngate |
-| Writer | Jacques Deval |
-| playwright | Jacques Deval |
+No other credits credits recorded.
 
 ## Box Office
 

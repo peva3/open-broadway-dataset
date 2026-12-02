@@ -170,6 +170,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Helen Edmundson"
+      person_id: "45159"
+    - department: "writing"
+      role: "writer"
+      name: "Helen Edmundson"
+      person_id: "45159"
+    - department: "writing"
+      role: "Playwright"
+      name: "Helen Edmundson"
+      person_id: "45159"
     - department: "direction"
       role: "director"
       name: "Evan Cabnet"
@@ -542,10 +554,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -693,13 +705,10 @@ No orchestra credits recorded.
 | Based on the novel | Emile Zola |
 | Dialect Coach | Kate Wilson |
 | Movement Consultant | Jim Calder |
-| Playwright | Helen Edmundson |
 | Set Design | Beowulf Boritt |
 | Technical Supervision | Hudson Theatrical Associates |
 | dialect coach | Kate Wilson |
-| playwright | Helen Edmundson |
 | set design | Beowulf Boritt |
-| writer | Helen Edmundson |
 
 ## Box Office
 

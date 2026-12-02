@@ -174,6 +174,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Gold"
+      person_id: "78706"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Massey"
@@ -334,9 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Michael Gold |
+No other credits credits recorded.
 
 ## Box Office
 

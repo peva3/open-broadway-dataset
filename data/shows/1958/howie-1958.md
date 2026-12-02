@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Phoebe Ephron"
+      person_id: "89967"
+    - department: "writing"
+      role: "Writer"
+      name: "Phoebe Ephron"
+      person_id: "89967"
     - department: "direction"
       role: "director"
       name: "John Gerstad"
@@ -459,10 +467,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Phoebe Ephron |
-| playwright | Phoebe Ephron |
+No other credits credits recorded.
 
 ## Box Office
 

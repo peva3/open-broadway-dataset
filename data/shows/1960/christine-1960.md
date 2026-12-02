@@ -545,6 +545,14 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles K. Peck Jr."
+      person_id: "16547"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Hilda Wernher"
+      person_id: "47036"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -877,8 +885,6 @@ No orchestra credits recorded.
 | Lyrics | Paul Francis Webster |
 | Music | Sammy Fain |
 | Produced in Association With | Walter Cohen |
-| bookwriter | Charles K. Peck Jr. |
-| source material (based on novel) | Hilda Wernher |
 
 ## Box Office
 

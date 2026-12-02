@@ -432,6 +432,10 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Richard Bissell"
+      person_id: "92528"
     - department: "direction"
       role: "choreographer"
       name: "Bob Fosse"
@@ -767,10 +771,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -976,7 +980,6 @@ No orchestra credits recorded.
 | assistant to mr. ayers (scenery) | Robert O'Hearn |
 | assistant to mr. fosse | Zoya Leporska |
 | music contractor | Sol Gusikoff |
-| source material (based on novel) | Richard Bissell |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

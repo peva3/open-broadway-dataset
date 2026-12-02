@@ -151,6 +151,10 @@ people:
       role: "Musical Director"
       name: "David Krivoshei"
       person_id: "21936"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Jacobs"
+      person_id: "44575"
     - department: "direction"
       role: "technical director"
       name: "Frank Treibig"
@@ -452,7 +456,6 @@ No orchestra credits recorded.
 | Musical Coordinator | Michael Tschudin |
 | Photographer | Martha Swope |
 | Production Supervisor | Sam Stickler |
-| bookwriter | Harvey Jacobs |
 | musical coordinator | Michael Tschudin |
 | production photographer | Martha Swope |
 | production supervisor | Sam Stickler |

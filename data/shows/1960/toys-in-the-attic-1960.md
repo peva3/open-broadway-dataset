@@ -163,6 +163,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -412,10 +420,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -554,10 +562,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | "French Lessons in Songs" and "Bernier Day" | Marc Blitzstein |
-| Writer | Lillian Hellman |
 | assistant to miss morley | Florence Klotz |
 | assistant to mr. bay | Ellen Myers |
-| playwright | Lillian Hellman |
 
 ## Box Office
 

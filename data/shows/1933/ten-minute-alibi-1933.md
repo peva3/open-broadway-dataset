@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anthony Armstrong"
+      person_id: "6118"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Armstrong"
+      person_id: "6118"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -260,10 +268,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anthony Armstrong |
-| playwright | Anthony Armstrong |
+No other credits credits recorded.
 
 ## Box Office
 

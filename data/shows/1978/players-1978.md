@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Williamson"
+      person_id: "22422"
+    - department: "writing"
+      role: "Writer"
+      name: "David Williamson"
+      person_id: "22422"
     - department: "direction"
       role: "director"
       name: "Michael Blakemore"
@@ -371,9 +379,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced for the Kennedy Center | Roger L Stevens |
 | Production Supervisor | Charles Vaughan III |
-| Writer | David Williamson |
 | assistant to roger l. stevens | Jean Bankier |
-| playwright | David Williamson |
 | production supervisor | Charles Vaughan III |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

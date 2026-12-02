@@ -114,6 +114,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "Director"
       name: "Anne Kauffman"
@@ -557,10 +561,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -682,7 +686,6 @@ No orchestra credits recorded.
 | EDI Consultant | Melle Powers, Powerful Communications |
 | General Management | Wagner Johnson Productions |
 | Movement Direction | Sonya Tayeh |
-| Playwright | Lorraine Hansberry |
 | President, Brooklyn Academy of Music | Gina Duncan |
 | Production Management | Juniper Street Productions |
 | Vocal Coach | Kate Wilson |

@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Young"
+      person_id: "100984"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Young"
+      person_id: "100984"
     - department: "direction"
       role: "director (staging)"
       name: "William Kilcullen"
@@ -375,10 +383,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Stanley Young |
-| playwright | Stanley Young |
+No other credits credits recorded.
 
 ## Box Office
 

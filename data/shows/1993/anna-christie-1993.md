@@ -122,6 +122,14 @@ people:
       role: "Incidental Music"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -501,10 +509,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -635,8 +643,6 @@ No orchestra credits recorded.
 | Fight Direction | Steve Rankin |
 | Roundabout Artistic Associate | Gloria Muzio |
 | Technical Supervisor | Sam Gossard |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Vosper"
+      person_id: "36054"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Vosper"
+      person_id: "36054"
     - department: "direction"
       role: "director"
       name: "William Mollison"
@@ -277,10 +285,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Vosper |
-| playwright | Frank Vosper |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Gearon"
+      person_id: "57540"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Bromfield"
+      person_id: "69006"
+    - department: "writing"
+      role: "Writer"
+      name: "John Gearon"
+      person_id: "57540"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -349,10 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Gearon, Louis Bromfield |
-| playwright | John Gearon |
+No other credits credits recorded.
 
 ## Box Office
 

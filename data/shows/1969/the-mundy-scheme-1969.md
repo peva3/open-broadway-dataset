@@ -124,6 +124,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Friel"
+      person_id: "12854"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director"
       name: "Donal Donnelly"
@@ -339,8 +347,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Olympia Productions |
-| Writer | Brian Friel |
-| playwright | Brian Friel |
 
 ## Box Office
 

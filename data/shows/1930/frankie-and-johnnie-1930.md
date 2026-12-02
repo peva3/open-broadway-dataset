@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John M Kirkland"
+      person_id: "58021"
+    - department: "writing"
+      role: "Writer"
+      name: "John M Kirkland"
+      person_id: "58021"
     - department: "direction"
       role: "director"
       name: "Lee Elmore"
@@ -414,10 +422,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John M Kirkland |
-| playwright | John M Kirkland |
+No other credits credits recorded.
 
 ## Box Office
 

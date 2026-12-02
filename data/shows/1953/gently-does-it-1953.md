@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Janet Green"
+      person_id: "52871"
+    - department: "writing"
+      role: "Writer"
+      name: "Janet Green"
+      person_id: "52871"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -274,8 +282,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Wauna Paul |
-| Writer | Janet Green |
-| playwright | Janet Green |
 
 ## Box Office
 

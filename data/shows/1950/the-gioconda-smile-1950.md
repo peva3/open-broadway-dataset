@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aldous Huxley"
+      person_id: "2374"
+    - department: "writing"
+      role: "Writer"
+      name: "Aldous Huxley"
+      person_id: "2374"
     - department: "direction"
       role: "director"
       name: "Shepard Traube"
@@ -283,10 +291,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aldous Huxley |
-| playwright | Aldous Huxley |
+No other credits credits recorded.
 
 ## Box Office
 

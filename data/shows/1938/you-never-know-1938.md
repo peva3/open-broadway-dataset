@@ -423,6 +423,26 @@ people:
       role: "Additional Orchestrations"
       name: "Minati Salta"
       person_id: "pbp-minatisalta"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Katscher"
+      person_id: "94330"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Siegfried Geyer"
+      person_id: "100201"
+    - department: "writing"
+      role: "Source Material (from the Play \"By Candlelight\")"
+      name: "Siegfried Geyer"
+      person_id: "100201"
+    - department: "writing"
+      role: "Source Material (from the Viennese Operetta \"Bei Kerzenleicht\")"
+      name: "Robert Katscher"
+      person_id: "94330"
+    - department: "writing"
+      role: "Source Material (from the Viennese Operetta \"Bei Kerzenleicht\")"
+      name: "Karl Farkas"
+      person_id: "61889"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -689,10 +709,6 @@ No orchestra credits recorded.
 | Book Direction | Rowland Leigh |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Source Material (from the Play "By Candlelight") | Siegfried Geyer |
-| Source Material (from the Viennese Operetta "Bei Kerzenleicht") | Karl Farkas, Robert Katscher |
-| playwright | Robert Katscher |
-| source material (based on play) | Siegfried Geyer |
 
 ## Box Office
 

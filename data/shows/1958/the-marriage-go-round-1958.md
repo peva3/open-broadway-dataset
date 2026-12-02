@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"iii\" Leslie Stevens"
+      person_id: "66773"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Stevens"
+      person_id: "66771"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -319,9 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Leslie Stevens |
 | assistant to mr. oenslager | Klaus Holm |
-| playwright | "iii" Leslie Stevens |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

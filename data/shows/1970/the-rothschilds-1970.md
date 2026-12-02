@@ -533,6 +533,10 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Frederic Morton"
+      person_id: "36822"
     - department: "direction"
       role: "assistant to the director"
       name: "Janet O'Morrison"
@@ -1244,7 +1248,6 @@ No orchestra credits recorded.
 | music preparation | Mathilde Pincus |
 | production assistant | Nicholas Gill |
 | production supervisor | Michael Thoma |
-| source material (based on book) | Frederic Morton |
 
 ## Box Office
 

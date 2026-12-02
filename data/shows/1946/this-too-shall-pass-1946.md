@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Appell"
+      person_id: "23902"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "direction"
       role: "director (staging)"
       name: "Don Appell"
@@ -236,10 +244,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Don Appell |
-| playwright | Don Appell |
+No other credits credits recorded.
 
 ## Box Office
 

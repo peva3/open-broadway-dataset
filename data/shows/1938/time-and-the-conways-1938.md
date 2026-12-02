@@ -115,6 +115,14 @@ people:
       role: "music arranger"
       name: "Frank Ventre"
       person_id: "36041"
+    - department: "writing"
+      role: "playwright"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "JB Priestley"
+      person_id: "49863"
     - department: "direction"
       role: "director"
       name: "Irene Hentschel"
@@ -335,8 +343,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Arrangements | Frank Ventre |
 | Produced in Association with | George Greening, Jean V Grombach |
-| Writer | JB Priestley |
-| playwright | JB Priestley |
 
 ## Box Office
 

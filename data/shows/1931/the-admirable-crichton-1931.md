@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James M Barrie"
+      person_id: "51833"
+    - department: "writing"
+      role: "Writer"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director (staging)"
       name: "William Postance"
@@ -398,10 +406,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James M Barrie |
-| playwright | James M Barrie |
+No other credits credits recorded.
 
 ## Box Office
 

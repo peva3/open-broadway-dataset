@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Melvin Levy"
+      person_id: "78175"
+    - department: "writing"
+      role: "Writer"
+      name: "Melvin Levy"
+      person_id: "78175"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Melvin Levy |
-| playwright | Melvin Levy |
+No other credits credits recorded.
 
 ## Box Office
 

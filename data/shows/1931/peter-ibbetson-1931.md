@@ -321,6 +321,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John N Raphael"
+      person_id: "58221"
+    - department: "writing"
+      role: "Writer"
+      name: "Constance Collier"
+      person_id: "19539"
+    - department: "writing"
+      role: "Writer"
+      name: "John N Raphael"
+      person_id: "58221"
     - department: "direction"
       role: "director (staging)"
       name: "Constance Collier"
@@ -518,10 +530,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Constance Collier, John N Raphael |
-| playwright | John N Raphael |
+No other credits credits recorded.
 
 ## Box Office
 

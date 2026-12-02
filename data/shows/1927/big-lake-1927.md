@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Riggs"
+      person_id: "70467"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "director"
       name: "George Auerbach"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lynn Riggs |
-| playwright | Lynn Riggs |
+No other credits credits recorded.
 
 ## Box Office
 

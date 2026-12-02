@@ -29,6 +29,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Seidler"
+      person_id: "22260"
     - department: "direction"
       role: "director"
       name: "Adrian Noble"
@@ -173,9 +177,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | David Seidler |
+No other credits credits recorded.
 
 ## Box Office
 

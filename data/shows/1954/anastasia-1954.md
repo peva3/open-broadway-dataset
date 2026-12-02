@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marcelle Maurette"
+      person_id: "72131"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcelle Maurette"
+      person_id: "72131"
+    - department: "writing"
+      role: "English Adaptation"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -440,12 +452,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| English Adaptation | Guy Bolton |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| Writer | Marcelle Maurette |
 | assistant to mr. edwards (costumes) | Ruth Morley |
 | assistant to mr. edwards (scenery) | Richard Burns |
-| playwright | Marcelle Maurette |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

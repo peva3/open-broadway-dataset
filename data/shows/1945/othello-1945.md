@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -424,11 +436,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Margaret Webster |
 | Music | Tom Bennett |
-| Playwright | William Shakespeare |
 | Produced In Association with | John Haggott |
-| playwright | William Shakespeare |
 
 ## Box Office
 

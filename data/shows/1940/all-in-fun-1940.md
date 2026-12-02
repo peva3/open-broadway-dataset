@@ -725,6 +725,22 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches"
+      name: "Virginia Faulkner"
+      person_id: "pbp-virginiafaulkner"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches"
+      name: "Everett Marcy"
+      person_id: "33068"
     - department: "direction"
       role: "director (stage director)"
       name: "Edward Mendelsohn"
@@ -1072,12 +1088,10 @@ No orchestra credits recorded.
 | Lyrics | John Rox, June Carroll |
 | Music | Baldwin Bergersen, John Rox, June Carroll |
 | Orchestral Arrangements | Charles L Cooke, Hilding Anderson |
-| Sketches | Charles Sherman, Everett Marcy, Virginia Faulkner |
 | Special Music | Glen Bacon |
 | assistant | "ii" Stuart Ross |
 | assistant to john murray anderson | Carlton Winckler |
 | assistant to mr. sillman | Jacqueline Adams |
-| bookwriter | Charles Sherman |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

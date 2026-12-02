@@ -267,6 +267,10 @@ people:
       role: "Orchestrations"
       name: "Ben Ludlow"
       person_id: "9247"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Van+Antwerp"
+      person_id: "58720"
     - department: "direction"
       role: "director (staging)"
       name: "Jerrold Krimsky"
@@ -487,7 +491,6 @@ No orchestra credits recorded.
 | Lyrics | Ted Fetter |
 | Music | Richard Lewine |
 | Special Effects | Kermit Love |
-| bookwriter | John Van+Antwerp |
 
 ## Box Office
 

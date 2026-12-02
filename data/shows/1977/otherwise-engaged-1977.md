@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Simon Gray"
+      person_id: "100283"
+    - department: "writing"
+      role: "Writer"
+      name: "Simon Gray"
+      person_id: "100283"
     - department: "direction"
       role: "director"
       name: "Harold Pinter"
@@ -455,10 +463,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -586,11 +594,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Management Assistant | Veronica Claypool |
-| Writer | Simon Gray |
 | assistant to miss greenwood | David Charles |
 | assistant to mr. jampolis | Carole Lee Carroll |
 | management assistant | Veronica Claypool |
-| playwright | Simon Gray |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

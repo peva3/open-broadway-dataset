@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "William Ball"
@@ -326,8 +334,6 @@ No orchestra credits recorded.
 | Mask Design | Bruce Harrow |
 | Men's costumes | Walter Watson |
 | Women's costumes | Ann Roth |
-| Writer | Edward Albee |
-| playwright | Edward Albee |
 
 ## Box Office
 

@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Belber"
+      person_id: "101199"
+    - department: "writing"
+      role: "Playwright"
+      name: "Stephen Belber"
+      person_id: "101199"
     - department: "direction"
       role: "assistant director"
       name: "Jessica Stone"
@@ -442,10 +450,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -582,14 +590,12 @@ No orchestra credits recorded.
 | Fight Captain | Karl Bury |
 | Fight Direction | Rick Sordelet |
 | Photographer | Joan Marcus |
-| Playwright | Stephen Belber |
 | Production Supervisor | Bridget Markov, Kai Brothers |
 | Set Design | James Noone |
 | Vocal Coach | Normi Noel |
 | assistant to nicholas martin | Henry Wishcamper |
 | dance consultant | Nancy Bannon |
 | fight captain | Karl Bury |
-| playwright | Stephen Belber |
 | production photographer | Joan Marcus |
 | production supervisor | Kai Brothers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "writing"
+      role: "Writer"
+      name: "Athol Fugard"
+      person_id: "7539"
     - department: "direction"
       role: "director"
       name: "Athol Fugard"
@@ -293,10 +301,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -422,8 +430,6 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein |
 | Produced in Association with | Yale Repertory Theatre |
 | Production Supervisor | Ray Cook |
-| Writer | Athol Fugard |
-| playwright | Athol Fugard |
 | production photographer | Gerry Goodstein |
 | production supervisor | Ray Cook |
 

@@ -245,6 +245,10 @@ people:
       role: "Musical Director"
       name: "Macklin Morrow"
       person_id: "71210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Eleanor Farjeon"
+      person_id: "29037"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Connelly"
@@ -453,7 +457,6 @@ No orchestra credits recorded.
 | Dances Staged | Leslie French |
 | Lyrics | Eleanor Farjeon, Herbert Farjeon |
 | Produced in Association with | Bela Blau |
-| bookwriter | Eleanor Farjeon |
 
 ## Box Office
 

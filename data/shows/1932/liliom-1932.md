@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Adaptation From the Novel"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -408,11 +420,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation From the Novel | Benjamin F Glazer |
-| Writer | Ferenc Molnár |
-| playwright | Ferenc Molnár |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -410,6 +410,26 @@ people:
       role: "Vocal Arrangements"
       name: "Dorothea Freitag"
       person_id: "24805"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "writing"
+      role: "sketches (addional material)"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Gower Champion"
@@ -665,10 +685,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -830,18 +850,14 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | George Bauer |
-| Additional Sketches | Joseph Stein, Will Glickman |
 | Book | Charles Gaynor |
 | Duo Pianist | Dorothea Freitag, George Bauer |
 | Lyrics | Charles Gaynor |
 | Music | Charles Gaynor |
 | Orchestra Personnel Manager | Gerald Rudy |
 | Production Coordinator | Frances Deitz |
-| Sketches | Charles Gaynor |
-| bookwriter | Charles Gaynor |
 | orchestra personnel manager | Gerald Rudy |
 | production coordinator | Frances Deitz |
-| sketches (addional material) | Joseph Stein |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

@@ -168,6 +168,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Steve Tesich"
+      person_id: "101603"
+    - department: "writing"
+      role: "Writer"
+      name: "Steve Tesich"
+      person_id: "101603"
     - department: "direction"
       role: "director"
       name: "Tom Moore"
@@ -456,8 +464,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Sound Consultant | Thomas Morse |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Steve Tesich |
-| playwright | Steve Tesich |
 | sound consultant | Thomas Morse |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

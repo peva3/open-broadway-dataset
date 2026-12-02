@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Merrill Rogers"
+      person_id: "78291"
+    - department: "writing"
+      role: "Writer"
+      name: "Merrill Rogers"
+      person_id: "78291"
     - department: "direction"
       role: "director"
       name: "Gustav Blum"
@@ -277,8 +285,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Merrill Rogers |
-| playwright | Merrill Rogers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

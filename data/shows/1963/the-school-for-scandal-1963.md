@@ -193,6 +193,14 @@ people:
       role: "Musical Supervisor"
       name: "Vincent Rifici"
       person_id: "107461"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -529,8 +537,6 @@ No orchestra credits recorded.
 | Music Arrangements | Leslie Bridgewater |
 | Produced in Association with | Gabriel Katzka |
 | Production Associate | Andre Goulston |
-| Writer | Richard Brinsley Sheridan |
-| playwright | Richard Brinsley Sheridan |
 | production associate | Andre Goulston |
 | theatre owner / operator | The Shubert Organization |
 

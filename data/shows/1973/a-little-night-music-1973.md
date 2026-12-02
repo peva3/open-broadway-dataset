@@ -220,6 +220,14 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "source material (suggested by film)"
+      name: "Ingmar Bergman"
+      person_id: "48293"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
@@ -750,10 +758,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -931,11 +939,9 @@ No orchestra credits recorded.
 | assistant to miss musser | R S Winkler |
 | assistant to mr. aronson | John Jay Moore |
 | assistant to mr. hastings | Arthur Wagner |
-| bookwriter | Hugh Wheeler |
 | music preparation supervisor | Mathilde Pincus |
 | production assistant | Harold Apter |
 | production supervisor | Ruth Mitchell |
-| source material (suggested by film) | Ingmar Bergman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -1121,6 +1121,14 @@ people:
       role: "Music Supervisor"
       name: "David Caddick"
       person_id: "21587"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "PL Travers"
+      person_id: "86517"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Walt Disney"
+      person_id: "108890"
     - department: "direction"
       role: "associate director"
       name: "Anthony Lyn"
@@ -4029,10 +4037,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4489,8 +4497,6 @@ No guest appearances recorded.
 | scenic assistant (u.k.) | Adam Wiltshire |
 | scenic assistant (u.s.) | Dan Kuchar |
 | senior publicist | Dennis Crowley |
-| source material (based on film) | Walt Disney |
-| source material (based on stories) | PL Travers |
 
 ## Box Office
 

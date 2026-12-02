@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "DeWitt Bodeen"
+      person_id: "22542"
+    - department: "writing"
+      role: "Writer"
+      name: "DeWitt Bodeen"
+      person_id: "22542"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur J Beckhard"
@@ -271,10 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | DeWitt Bodeen |
-| playwright | DeWitt Bodeen |
+No other credits credits recorded.
 
 ## Box Office
 

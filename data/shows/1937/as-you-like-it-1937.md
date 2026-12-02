@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Samuel Rosen"
@@ -384,9 +392,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | William Shakespeare |
 | Produced Under The Sponsorship Of | Dwight Deere Wiman |
-| playwright | William Shakespeare |
 
 ## Box Office
 

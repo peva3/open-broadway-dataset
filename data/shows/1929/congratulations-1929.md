@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Morgan Wallace"
+      person_id: "81815"
+    - department: "writing"
+      role: "Writer"
+      name: "Morgan Wallace"
+      person_id: "81815"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Morgan Wallace |
-| playwright | Morgan Wallace |
+No other credits credits recorded.
 
 ## Box Office
 

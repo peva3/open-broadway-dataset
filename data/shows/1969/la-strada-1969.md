@@ -385,6 +385,14 @@ people:
       role: "Music Orchestrations"
       name: "Eddie Sauter"
       person_id: "26814"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles K. Peck Jr."
+      person_id: "16547"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Federico Fellini"
+      person_id: "33569"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -667,8 +675,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Peter Howard |
 | Lyrics | Lionel Bart |
 | Music | Lionel Bart |
-| bookwriter | Charles K. Peck Jr. |
-| source material (based on film) | Federico Fellini |
 
 ## Box Office
 

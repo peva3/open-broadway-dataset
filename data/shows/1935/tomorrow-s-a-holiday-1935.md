@@ -300,6 +300,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Romney Brent"
+      person_id: "95589"
+    - department: "writing"
+      role: "German Source Material"
+      name: "Leo Perutz"
+      person_id: "pbp-leoperutz"
+    - department: "writing"
+      role: "German Source Material"
+      name: "Hans Adler"
+      person_id: "pbp-hansadler"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -506,10 +518,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Romney Brent |
-| German Source Material | Hans Adler, Leo Perutz |
+No other credits credits recorded.
 
 ## Box Office
 

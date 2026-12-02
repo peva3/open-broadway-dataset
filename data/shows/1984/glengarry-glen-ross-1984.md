@@ -130,6 +130,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Gregory Mosher"
@@ -443,10 +451,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -575,9 +583,7 @@ No orchestra credits recorded.
 | Associate to Mr. Harris | Nancy Simmons |
 | Photographer | Brigitte Lacombe |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | David Mamet |
 | associate to mr. harris | Nancy Simmons |
-| playwright | David Mamet |
 | poster design | Raymond Saunders |
 | production photographer | Brigitte Lacombe |
 | technical supervisor | Jeremiah J Harris |

@@ -412,6 +412,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dylan Thomas"
+      person_id: "26007"
+    - department: "writing"
+      role: "Writer"
+      name: "Dylan Thomas"
+      person_id: "26007"
     - department: "direction"
       role: "director (staging)"
       name: "Douglas Cleverdon"
@@ -689,10 +697,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dylan Thomas |
-| playwright | Dylan Thomas |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gurney Campbell"
+      person_id: "42171"
+    - department: "writing"
+      role: "Writer"
+      name: "Gurney Campbell"
+      person_id: "42171"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -432,10 +440,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gurney Campbell |
-| playwright | Gurney Campbell |
+No other credits credits recorded.
 
 ## Box Office
 

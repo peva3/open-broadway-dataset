@@ -48,6 +48,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Jackson"
+      person_id: "pbp-peterjackson"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director"
       name: "Robert Ross"
@@ -205,8 +225,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Prodcuer | American Theatre Wing War Service |
-| Writer | Harold J Rome, Howard Lindsay, John Van+Druten, Peter Jackson |
-| playwright | John Van+Druten |
 
 ## Box Office
 

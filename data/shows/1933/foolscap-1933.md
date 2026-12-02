@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gennaro Mario Curci"
+      person_id: "38157"
+    - department: "writing"
+      role: "Writer"
+      name: "Eduardo Ciannelli"
+      person_id: "27619"
+    - department: "writing"
+      role: "Writer"
+      name: "Gennaro Mario Curci"
+      person_id: "38157"
     - department: "direction"
       role: "director (staging)"
       name: "Geoffrey Kerr"
@@ -405,10 +417,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eduardo Ciannelli, Gennaro Mario Curci |
-| playwright | Gennaro Mario Curci |
+No other credits credits recorded.
 
 ## Box Office
 

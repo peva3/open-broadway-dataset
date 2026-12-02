@@ -87,6 +87,10 @@ people:
       role: "composer"
       name: "Clare Kummer"
       person_id: "18577"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Kummer"
+      person_id: "18577"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -301,7 +305,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics to "Only With You" | Clare Kummer |
 | Music to "Only With You" | Clare Kummer |
-| Writer | Clare Kummer |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

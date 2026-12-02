@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -750,10 +758,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -913,8 +921,6 @@ No orchestra credits recorded.
 | --- | --- |
 | LCT Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
-| Writer | Edward Albee |
-| playwright | Edward Albee |
 | production assistant | Shelley Bernstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

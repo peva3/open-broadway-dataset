@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -253,10 +261,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Philip Barry |
-| playwright | Philip Barry |
+No other credits credits recorded.
 
 ## Box Office
 

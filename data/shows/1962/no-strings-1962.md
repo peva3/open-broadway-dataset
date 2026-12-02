@@ -383,6 +383,10 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "associate choreographer"
       name: "Buddy Schwab"
@@ -783,10 +787,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -986,7 +990,6 @@ No guest appearances recorded.
 | Produced in Association with | Samuel Taylor |
 | Production Supervisor | Jerome Whyte |
 | assistant to fred voelpel | E Oliver Olsen |
-| bookwriter | Samuel Taylor |
 | dance captain | Wakefield Poole |
 | orchestra personnel manager | Sol Gusikoff |
 | production supervisor | Jerome Whyte |

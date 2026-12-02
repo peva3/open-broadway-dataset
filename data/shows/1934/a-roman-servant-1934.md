@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Larry O'Connor"
+      person_id: "64763"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry O'Connor"
+      person_id: "64763"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -250,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Larry O'Connor |
-| playwright | Larry O'Connor |
+No other credits credits recorded.
 
 ## Box Office
 

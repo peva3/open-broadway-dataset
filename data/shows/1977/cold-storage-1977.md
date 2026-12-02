@@ -88,6 +88,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Ribman"
+      person_id: "95803"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -395,7 +399,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Presented in April 1977 | American Place Theatre |
 | Produced in Association with | Irene Miller |
-| Writer | Ronald Ribman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

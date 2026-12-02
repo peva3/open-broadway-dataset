@@ -335,6 +335,10 @@ people:
       role: "Orchestrations"
       name: "Daryl Waters"
       person_id: "21371"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Todd Kreidler"
+      person_id: "105237"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -874,7 +878,6 @@ No guest appearances recorded.
 | Musical Supervision | Daryl Waters |
 | Production Photography | Joan Marcus |
 | Technical Supervision | Full Stage Productions, LLC |
-| bookwriter | Todd Kreidler |
 | theatre owner / operator | James L Nederlander |
 
 ## Box Office

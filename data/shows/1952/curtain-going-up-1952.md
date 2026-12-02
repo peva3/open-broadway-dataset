@@ -38,6 +38,10 @@ people:
       role: "composer/lyricist"
       name: "Charlotte Kent"
       person_id: "17325"
+    - department: "writing"
+      role: "sketches"
+      name: "Max Wilk"
+      person_id: "77439"
   producers: []
   crew: []
   orchestra: []
@@ -185,9 +189,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | Max Wilk |
+No other credits credits recorded.
 
 ## Box Office
 

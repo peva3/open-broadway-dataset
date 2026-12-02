@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Vale"
+      person_id: "32463"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Vale"
+      person_id: "32463"
     - department: "direction"
       role: "director"
       name: "Robert Perry"
@@ -315,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eugene Vale |
-| playwright | Eugene Vale |
+No other credits credits recorded.
 
 ## Box Office
 

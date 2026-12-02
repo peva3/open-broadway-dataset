@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harrison Owen"
+      person_id: "43687"
+    - department: "writing"
+      role: "Writer"
+      name: "Harrison Owen"
+      person_id: "43687"
     - department: "direction"
       role: "director"
       name: "A E Matthews"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harrison Owen |
-| playwright | Harrison Owen |
+No other credits credits recorded.
 
 ## Box Office
 

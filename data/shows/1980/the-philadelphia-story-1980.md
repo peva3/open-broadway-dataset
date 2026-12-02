@@ -214,6 +214,14 @@ people:
       role: "Incidental Music played by"
       name: "The Roslyn Artists String Quartet"
       person_id: "pbp-theroslynartistsstringquartet"
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -516,8 +524,6 @@ No orchestra credits recorded.
 | Poster Design | Gilbert Lesser |
 | Production Coordinator | Linda Strohmier |
 | Production Supervisor | Helaine Head |
-| Writer | Philip Barry |
-| playwright | Philip Barry |
 | production coordinator | Linda Strohmier |
 | production supervisor | Helaine Head |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alice Duer Miller"
+      person_id: "3234"
+    - department: "writing"
+      role: "Writer"
+      name: "Alice Duer Miller"
+      person_id: "3234"
     - department: "direction"
       role: "director (staging)"
       name: "Daniel Frawley"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alice Duer Miller |
-| playwright | Alice Duer Miller |
+No other credits credits recorded.
 
 ## Box Office
 

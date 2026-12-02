@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Torvald Liljencrantz"
+      person_id: "106018"
+    - department: "writing"
+      role: "Writer"
+      name: "Torvald Liljencrantz"
+      person_id: "106018"
     - department: "direction"
       role: "director (staging)"
       name: "Jerome Mayer"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Torvald Liljencrantz |
-| playwright | Torvald Liljencrantz |
+No other credits credits recorded.
 
 ## Box Office
 

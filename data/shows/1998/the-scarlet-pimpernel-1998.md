@@ -726,6 +726,10 @@ people:
       role: "Vocal Arrangements"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Baroness Orczy"
+      person_id: "8484"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -1587,10 +1591,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1884,7 +1888,6 @@ No guest appearances recorded.
 | Production Supervisor | Steven Beckler |
 | Special Effects | Jim Steinmeyer |
 | Technical Supervisor | Tech Production Services, Inc. |
-| source material (based on novel) | Baroness Orczy |
 
 ## Box Office
 

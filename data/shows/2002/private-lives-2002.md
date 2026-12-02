@@ -99,6 +99,14 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Howard Davies"
@@ -647,10 +655,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -786,8 +794,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced in England | Duncan C Weldon, Emanuel Azenberg, Ira Pittelman, James M Nederlander, Paul Elliott, Scott Nederlander, Triumph Entertainment Ltd. |
 | Technical Supervisor | Brian Lynch, Neil A Mazzella |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | production photographer | Joan Marcus |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry L Scott"
+      person_id: "46223"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry L Scott"
+      person_id: "46223"
     - department: "direction"
       role: "director (staging)"
       name: "Henry L Scott"
@@ -197,10 +205,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry L Scott |
-| playwright | Henry L Scott |
+No other credits credits recorded.
 
 ## Box Office
 

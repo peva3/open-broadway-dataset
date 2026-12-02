@@ -367,6 +367,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Rosten"
+      person_id: "85487"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Rosten"
+      person_id: "85487"
     - department: "direction"
       role: "assistant director"
       name: "Pearl Primus"
@@ -670,8 +678,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Joyce Cary |
-| Writer | Norman Rosten |
-| playwright | Norman Rosten |
 
 ## Box Office
 

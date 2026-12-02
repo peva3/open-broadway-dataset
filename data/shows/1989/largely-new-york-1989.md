@@ -198,6 +198,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Irwin"
+      person_id: "11166"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Irwin"
+      person_id: "11166"
     - department: "direction"
       role: "director"
       name: "Bill Irwin"
@@ -601,10 +609,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -745,9 +753,7 @@ No orchestra credits recorded.
 | Original Steps and Routines | Leon Chesney, Margaret Eginton, Steve Clemente |
 | Photographer | Bob Marshak, Joan Marcus |
 | Video Design | Dennis Diamond, Video Studios |
-| Writer | Bill Irwin |
 | dance captain | Lori Vadino |
-| playwright | Bill Irwin |
 | production associate | Susan West |
 | production photographer | Bob Marshak |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

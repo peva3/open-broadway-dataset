@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Carr"
+      person_id: "2594"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Carr"
+      person_id: "2594"
     - department: "direction"
       role: "director (staging)"
       name: "Victor Morley"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexander Carr |
-| playwright | Alexander Carr |
+No other credits credits recorded.
 
 ## Box Office
 

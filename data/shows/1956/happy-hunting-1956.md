@@ -743,6 +743,10 @@ people:
       role: "Additional Orchestrations"
       name: "Seymour Ginzler"
       person_id: "99373"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Alex Romero"
@@ -1335,7 +1339,6 @@ No orchestra credits recorded.
 | Orchestra Personnel | Sol Gusikoff |
 | Technical Assistant | Harry Kardeman, Ming Cho Lee |
 | assistant to irene sharaff | Patricia Zipprodt |
-| bookwriter | Howard Lindsay |
 | music copyist | Carl Pagano |
 | production assistant | Paul Libin |
 | theatre operator | Magoro Operating Corporation |

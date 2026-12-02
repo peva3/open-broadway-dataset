@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerrold Robert"
+      person_id: "54876"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerrold Robert"
+      person_id: "54876"
     - department: "direction"
       role: "director"
       name: "Maurice McRae"
@@ -263,10 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jerrold Robert |
-| playwright | Jerrold Robert |
+No other credits credits recorded.
 
 ## Box Office
 

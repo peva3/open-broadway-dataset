@@ -206,6 +206,10 @@ people:
       role: "composer/lyricist"
       name: "Robert B Sherman"
       person_id: "93720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "AJ Carothers"
+      person_id: "411"
   producers: []
   crew: []
   orchestra: []
@@ -373,9 +377,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | AJ Carothers |
+No other credits credits recorded.
 
 ## Box Office
 

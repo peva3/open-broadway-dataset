@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Chapman Ford"
+      person_id: "43833"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Chapman Ford"
+      person_id: "43833"
     - department: "direction"
       role: "director (staging)"
       name: "J Kent Thurber"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Chapman Ford |
-| playwright | Harry Chapman Ford |
+No other credits credits recorded.
 
 ## Box Office
 

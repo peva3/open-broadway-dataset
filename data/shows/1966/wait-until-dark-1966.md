@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Knott"
+      person_id: "36962"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Knott"
+      person_id: "36962"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -476,9 +484,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Hiller Productions Ltd. |
 | Production Supervisor | Porter Van Zandt |
-| Writer | Frederick Knott |
 | assistant to mr. jenkins | Beeb Salzer |
-| playwright | Frederick Knott |
 | production supervisor | Porter Van Zandt |
 | theatre owner / operator | The Shubert Organization |
 

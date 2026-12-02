@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sacha Guitry"
+      person_id: "97744"
+    - department: "writing"
+      role: "Writer"
+      name: "Sacha Guitry"
+      person_id: "97744"
     - department: "direction"
       role: "director (staging)"
       name: "Willard Stoker"
@@ -271,8 +279,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Stephen Powys |
-| Writer | Sacha Guitry |
-| playwright | Sacha Guitry |
 
 ## Box Office
 

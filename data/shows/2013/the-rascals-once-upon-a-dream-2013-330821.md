@@ -70,6 +70,10 @@ people:
       role: "Music Director"
       name: "Mark Prentice"
       person_id: "pbp-markprentice"
+    - department: "writing"
+      role: "Writer"
+      name: "Steven Van+Zandt"
+      person_id: "101725"
     - department: "direction"
       role: "Director"
       name: "Steven Van+Zandt"
@@ -314,7 +318,6 @@ No guest appearances recorded.
 | Music and Lyrics | Eddie Brigati, Felix Cavaliere |
 | NY Technical Supervisor | Neil A Mazzella |
 | Singer | Angela Clemmons, Dennis Collins, Sharon Bryant |
-| Writer | Steven Van+Zandt |
 | author | Steven Van+Zandt |
 
 ## Box Office

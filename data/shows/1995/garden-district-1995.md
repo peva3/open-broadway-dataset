@@ -33,7 +33,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
   producers: []
   crew: []
   orchestra: []
@@ -196,9 +200,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Tennessee Williams |
+No other credits credits recorded.
 
 ## Box Office
 

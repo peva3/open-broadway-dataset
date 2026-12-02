@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Austin Parker"
+      person_id: "7796"
+    - department: "writing"
+      role: "Writer"
+      name: "Austin Parker"
+      person_id: "7796"
     - department: "direction"
       role: "director (staging)"
       name: "Worthington Miner"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Austin Parker |
-| playwright | Austin Parker |
+No other credits credits recorded.
 
 ## Box Office
 

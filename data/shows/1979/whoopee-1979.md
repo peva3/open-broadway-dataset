@@ -323,6 +323,14 @@ people:
       role: "Music Orchestrator"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -568,10 +576,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -751,12 +759,10 @@ No orchestra credits recorded.
 | Music Research Consultant | Alfred Simon |
 | Photographer | Bert Andrews |
 | Production Supervisor | Ron Abbott |
-| bookwriter | William Anthony McGuire |
 | dance captain | Candy Darling |
 | production consultant | G William Oakley |
 | production photographer | Bert Andrews |
 | production supervisor | Ron Abbott |
-| source material (based on play) | Owen Davis |
 
 ## Box Office
 

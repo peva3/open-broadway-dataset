@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Claire Sifton"
+      person_id: "18409"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Sifton"
+      person_id: "87988"
+    - department: "writing"
+      role: "Writer"
+      name: "Claire Sifton"
+      person_id: "18409"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -382,10 +394,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Claire Sifton, Paul Sifton |
-| playwright | Claire Sifton |
+No other credits credits recorded.
 
 ## Box Office
 

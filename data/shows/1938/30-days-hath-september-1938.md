@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Sobell"
+      person_id: "50664"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Gaumont"
+      person_id: "48748"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Sobell"
+      person_id: "50664"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -345,10 +357,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irving Gaumont, Jack Sobell |
-| playwright | Jack Sobell |
+No other credits credits recorded.
 
 ## Box Office
 

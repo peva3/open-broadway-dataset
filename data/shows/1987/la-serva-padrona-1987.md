@@ -33,7 +33,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "libretto/music"
+      name: "Giovanni Battista Pergolesi"
+      person_id: "40660"
   producers: []
   crew: []
   orchestra: []
@@ -169,9 +173,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| libretto/music | Giovanni Battista Pergolesi |
+No other credits credits recorded.
 
 ## Box Office
 

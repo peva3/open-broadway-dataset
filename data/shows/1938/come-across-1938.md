@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Pertwee"
+      person_id: "79061"
+    - department: "writing"
+      role: "Writer"
+      name: "Guy Beauchamp"
+      person_id: "pbp-guybeauchamp"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Pertwee"
+      person_id: "79061"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
@@ -340,8 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | William A Brady |
-| Writer | Guy Beauchamp, Michael Pertwee |
-| playwright | Michael Pertwee |
 
 ## Box Office
 

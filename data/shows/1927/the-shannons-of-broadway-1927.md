@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Gleason"
+      person_id: "51565"
+    - department: "writing"
+      role: "Writer"
+      name: "James Gleason"
+      person_id: "51565"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Dickey"
@@ -394,10 +402,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Gleason |
-| playwright | James Gleason |
+No other credits credits recorded.
 
 ## Box Office
 

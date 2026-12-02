@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Le Roy Bailey"
+      person_id: "65440"
+    - department: "writing"
+      role: "Writer"
+      name: "LeRoy Bailey"
+      person_id: "65447"
     - department: "direction"
       role: "director (staging)"
       name: "Dickson Morgan"
@@ -350,10 +358,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | LeRoy Bailey |
-| playwright | Le Roy Bailey |
+No other credits credits recorded.
 
 ## Box Office
 

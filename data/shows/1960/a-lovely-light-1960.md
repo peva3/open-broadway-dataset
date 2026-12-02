@@ -41,6 +41,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (original author)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Stickney"
+      person_id: "25414"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Stickney"
+      person_id: "25414"
     - department: "direction"
       role: "director"
       name: "Howard Lindsay"
@@ -239,9 +251,6 @@ No orchestra credits recorded.
 | A dramatization of the poems and letters of | Edna St. Vincent Millay |
 | Miss Stickney's Gown Designed by | Helene Pons |
 | Produced by arrangement with | Norma Millay |
-| Writer | Dorothy Stickney |
-| playwright | Dorothy Stickney |
-| source material (original author) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

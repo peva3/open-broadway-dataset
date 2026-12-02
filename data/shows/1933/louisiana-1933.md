@@ -342,6 +342,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "J Augustus Smith"
+      person_id: "49264"
+    - department: "writing"
+      role: "Writer"
+      name: "J Augustus Smith"
+      person_id: "49264"
     - department: "direction"
       role: "director (staging)"
       name: "Samuel J Park"
@@ -537,10 +545,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J Augustus Smith |
-| playwright | J Augustus Smith |
+No other credits credits recorded.
 
 ## Box Office
 

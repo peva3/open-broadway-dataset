@@ -377,6 +377,10 @@ people:
       role: "Vocal Arrangements"
       name: "Steven Tyler"
       person_id: "101724"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Caird"
+      person_id: "57058"
     - department: "direction"
       role: "director"
       name: "Scott Schwartz"
@@ -1014,10 +1018,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1237,7 +1241,6 @@ No guest appearances recorded.
 | Musical Coordinator | Eugene Bianco |
 | Photographer | Joan Marcus |
 | Synthesizer Programmer | Music Arts Technologies |
-| bookwriter | John Caird |
 | concert master | Regis Iandiorio |
 | music contractor | Eugene Bianco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

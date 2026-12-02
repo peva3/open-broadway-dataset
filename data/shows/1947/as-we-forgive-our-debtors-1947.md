@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tillman Breiseth"
+      person_id: "104916"
+    - department: "writing"
+      role: "Writer"
+      name: "Tillman Breiseth"
+      person_id: "104916"
     - department: "direction"
       role: "Director"
       name: "José Ferrer"
@@ -326,8 +334,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | A Production Under the Sponsorship of | The American National Theatre and Academy |
-| Writer | Tillman Breiseth |
-| playwright | Tillman Breiseth |
 
 ## Box Office
 

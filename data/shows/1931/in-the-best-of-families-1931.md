@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anita Hart"
+      person_id: "5122"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice Braddell"
+      person_id: "77105"
+    - department: "writing"
+      role: "Writer"
+      name: "Anita Hart"
+      person_id: "5122"
     - department: "direction"
       role: "director (staging)"
       name: "Jo Graham"
@@ -307,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anita Hart, Maurice Braddell |
-| playwright | Anita Hart |
+No other credits credits recorded.
 
 ## Box Office
 

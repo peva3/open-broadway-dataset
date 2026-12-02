@@ -305,6 +305,10 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -703,10 +707,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -887,7 +891,6 @@ No orchestra credits recorded.
 | assistant to miss sharaff | Joseph E Miller |
 | assistant to mr. shevelove | Bill Schelble |
 | assistant to the eckarts | Richard Casler |
-| bookwriter | Arthur Laurents |
 | costumes | Irene Sharaff |
 | dance captain | Alan Weeks |
 | settings | Jean Eckart |

@@ -448,6 +448,10 @@ people:
       role: "Music Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -902,7 +906,6 @@ No orchestra credits recorded.
 | Music | Charles Strouse |
 | Music for Fight Ballet Assembled | Dorothea Freitag |
 | copyist | Scott Fisher |
-| source material (based on play) | Clifford Odets |
 
 ## Box Office
 

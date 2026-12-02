@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "artistic director"
       name: "Howard Bay"
@@ -333,8 +341,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Harriett Ames |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 
 ## Box Office
 

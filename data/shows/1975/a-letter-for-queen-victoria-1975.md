@@ -137,6 +137,10 @@ people:
       role: "Collaborating Lyricist"
       name: "Michael Galasso"
       person_id: "78684"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Wilson"
+      person_id: "95005"
     - department: "direction"
       role: "choreographer"
       name: "Andrew De Groat"
@@ -450,7 +454,6 @@ No guest appearances recorded.
 | Music in collaboration with | Michael Galasso |
 | Sundance Kid Speech | Christopher Knowles |
 | Verbal Tape Constructions | Christopher Knowles |
-| bookwriter | Robert Wilson |
 
 ## Box Office
 

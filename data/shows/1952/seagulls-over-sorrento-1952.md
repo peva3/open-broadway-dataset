@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Hastings"
+      person_id: "47674"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Hastings"
+      person_id: "47674"
     - department: "direction"
       role: "director (staging)"
       name: "Hugh Hastings"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hugh Hastings |
-| playwright | Hugh Hastings |
+No other credits credits recorded.
 
 ## Box Office
 

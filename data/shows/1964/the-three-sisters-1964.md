@@ -372,6 +372,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Lee Strasberg"
@@ -672,7 +676,6 @@ No orchestra credits recorded.
 | English adapatation of Russian Folk songs | Ben Ross Berenberg |
 | New English version | Randall Jarrell |
 | Production Coordinator | Richard Blofson |
-| Writer | Anton Chekhov |
 | production assistant | Keith Cuerden |
 | production coordinator | Richard Blofson |
 

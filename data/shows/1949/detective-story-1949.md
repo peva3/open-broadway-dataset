@@ -286,6 +286,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Kingsley"
@@ -782,7 +786,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Aronson | Lisa Jalowetz |
-| Writer | Sidney Kingsley |
 | assistant to mr. aronson | Lisa Jalowetz |
 | production assistant | Miriam Doyle |
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director (staging)"
       name: "Auriol Lee"
@@ -307,8 +315,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Theater Operator | 138 West 48th St. Theatre Co., Inc. |
-| Writer | John Van+Druten |
-| playwright | John Van+Druten |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 

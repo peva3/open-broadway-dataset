@@ -108,6 +108,10 @@ people:
       role: "composer (incidental music)"
       name: "Gary Yershon"
       person_id: "37789"
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "associate director"
       name: "Annabel Bolton"
@@ -472,7 +476,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | dialect consultant | Elizabeth A Smith |
-| playwright | Alan Ayckbourn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

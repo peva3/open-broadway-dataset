@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Childs Carpenter"
@@ -423,8 +431,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Play By | Walter Hackett |
-| Writer | Edward Childs Carpenter |
-| playwright | Edward Childs Carpenter |
 
 ## Box Office
 

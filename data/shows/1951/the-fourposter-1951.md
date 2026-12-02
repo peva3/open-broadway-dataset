@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jan De+Hartog"
+      person_id: "52385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jan De+Hartog"
+      person_id: "52385"
     - department: "direction"
       role: "director"
       name: "José Ferrer"
@@ -562,9 +570,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Jan De+Hartog |
 | assistant to mr. syrjala | Gage Spencer |
-| playwright | Jan De+Hartog |
 | production assistant | Malcolm Wells |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |

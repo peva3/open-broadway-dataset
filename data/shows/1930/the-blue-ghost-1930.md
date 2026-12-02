@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "J P Riewerts"
+      person_id: "49673"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard J McOwen"
+      person_id: "9620"
+    - department: "writing"
+      role: "Writer"
+      name: "J P Riewerts"
+      person_id: "49673"
     - department: "direction"
       role: "director"
       name: "\"ii\" Stephen Clark"
@@ -254,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard J McOwen, J P Riewerts |
-| playwright | J P Riewerts |
+No other credits credits recorded.
 
 ## Box Office
 

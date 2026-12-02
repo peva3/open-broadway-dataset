@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alfonso Paso"
+      person_id: "2847"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfonso Paso"
+      person_id: "2847"
     - department: "direction"
       role: "director"
       name: "Charles Bowden"
@@ -311,8 +319,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Augustin Penon, William Layton |
-| Writer | Alfonso Paso |
-| playwright | Alfonso Paso |
 
 ## Box Office
 

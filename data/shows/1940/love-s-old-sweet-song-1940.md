@@ -266,6 +266,14 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Writer"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "direction"
       role: "director (staging)"
       name: "William Saroyan"
@@ -468,8 +476,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Eddie Dowling |
 | Production Supervisor | Armina Marshall, Lawrence Langner, Theresa Helburn |
-| Writer | William Saroyan |
-| playwright | William Saroyan |
 
 ## Box Office
 

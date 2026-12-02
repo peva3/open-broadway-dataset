@@ -125,6 +125,14 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Marber"
+      person_id: "87223"
+    - department: "writing"
+      role: "Playwright"
+      name: "Patrick Marber"
+      person_id: "87223"
     - department: "direction"
       role: "director"
       name: "Patrick Marber"
@@ -682,10 +690,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -822,10 +830,8 @@ No orchestra credits recorded.
 | Fight | Thomas Schall |
 | Original Music | Paddy Cunneen |
 | Photographer | Joan Marcus |
-| Playwright | Patrick Marber |
 | Technical Supervisor | Aurora Productions |
 | Vocal Coach | Mark Enright |
-| playwright | Patrick Marber |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Irving Berlin |
 | vocal coach | Mark Enright |

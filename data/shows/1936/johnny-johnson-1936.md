@@ -410,6 +410,10 @@ people:
       role: "Musical Director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Green"
+      person_id: "87647"
     - department: "direction"
       role: "technical director"
       name: "Isaac Benesch"
@@ -714,7 +718,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Kurt Weill |
 | Theatre Owner/Operator | Nesca Realty Co., Inc. |
-| Writer | Paul Green |
 
 ## Box Office
 

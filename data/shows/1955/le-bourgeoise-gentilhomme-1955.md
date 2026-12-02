@@ -238,6 +238,10 @@ people:
       role: "conductor"
       name: "Samuel Antek"
       person_id: "98298"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Jean Meyer"
@@ -424,9 +428,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Molière |
+No other credits credits recorded.
 
 ## Box Office
 

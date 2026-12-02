@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -409,8 +417,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Collins' Evening Gown | Nolan Miller |
 | Produced by arrangement with / Originally produced in September, 1990 at the Aldwich Theatre by | Michael Codron |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

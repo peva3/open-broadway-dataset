@@ -110,6 +110,14 @@ people:
       role: "Incidental Music"
       name: "Jerry Bock"
       person_id: "54890"
+    - department: "writing"
+      role: "playwright"
+      name: "William Goodhart"
+      person_id: "110694"
+    - department: "writing"
+      role: "Writer"
+      name: "William Goodhart"
+      person_id: "110694"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -390,8 +398,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lyrics | William Goodhart |
-| Writer | William Goodhart |
-| playwright | William Goodhart |
 
 ## Box Office
 

@@ -240,6 +240,26 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dwight Taylor"
+      person_id: "25988"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "J Hartley Manners"
+      person_id: "49503"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Samuel Hoffenstein"
+      person_id: "pbp-samuelhoffenstein"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Kenneth Webb"
+      person_id: "63474"
+    - department: "writing"
+      role: "Source Material (unproduced play)"
+      name: "J Hartley Manners"
+      person_id: "49503"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -503,15 +523,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Kenneth Webb, Samuel Hoffenstein |
 | Book | Dwight Taylor |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Source Material (unproduced play) | J Hartley Manners |
-| bookwriter | Dwight Taylor |
 | costumes (supervision) | Raymond Sovey |
 | music arrangements | Kenneth Webb |
-| source material (based on play) | J Hartley Manners |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

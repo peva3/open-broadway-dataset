@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Rohman"
+      person_id: "93094"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Rohman"
+      person_id: "93094"
     - department: "direction"
       role: "director (staging)"
       name: "Marcel Strauss"
@@ -342,10 +350,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Richard Rohman |
-| playwright | Richard Rohman |
+No other credits credits recorded.
 
 ## Box Office
 

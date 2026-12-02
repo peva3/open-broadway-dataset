@@ -34,6 +34,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Yascha Yushny"
+      person_id: "112237"
     - department: "direction"
       role: "director"
       name: "Yascha Yushny"
@@ -184,7 +188,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Yascha Yushny |
-| bookwriter | Yascha Yushny |
 
 ## Box Office
 

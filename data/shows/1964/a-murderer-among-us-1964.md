@@ -144,6 +144,18 @@ people:
       role: "Incidental Music"
       name: "Paul Reif"
       person_id: "87935"
+    - department: "writing"
+      role: "playwright"
+      name: "Yves Jamiaque"
+      person_id: "112365"
+    - department: "writing"
+      role: "Writer"
+      name: "Yves Jamiaque"
+      person_id: "112365"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "George White"
+      person_id: "39604"
     - department: "direction"
       role: "director"
       name: "Sam Wanamaker"
@@ -370,10 +382,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | George White |
 | Produced in Association with | MJ Boyer, Nan Lawrence |
-| Writer | Yves Jamiaque |
-| playwright | Yves Jamiaque |
 
 ## Box Office
 

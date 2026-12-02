@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -617,10 +625,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Neil Simon |
 | Production Supervisor | Mitchell Erickson |
 | Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
-| playwright | Neil Simon |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

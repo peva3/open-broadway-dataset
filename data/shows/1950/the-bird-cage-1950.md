@@ -133,6 +133,14 @@ people:
       role: "Incidental Music"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Clurman"
@@ -342,10 +350,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Laurents |
-| playwright | Arthur Laurents |
+No other credits credits recorded.
 
 ## Box Office
 

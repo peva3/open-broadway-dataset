@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Humphrey Pearson"
+      person_id: "47798"
+    - department: "writing"
+      role: "Writer"
+      name: "Humphrey Pearson"
+      person_id: "47798"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Greenough"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Humphrey Pearson |
-| playwright | Humphrey Pearson |
+No other credits credits recorded.
 
 ## Box Office
 

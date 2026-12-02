@@ -141,6 +141,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Robert Moore"
@@ -331,10 +339,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -460,11 +468,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by | Footlight Productions, Inc., Nancy Enterprises, Inc. |
-| Writer | Neil Simon |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. hays | Marsha L Eck |
 | assistant to mr. thompson | Connie Wexler |
-| playwright | Neil Simon |
 
 ## Box Office
 

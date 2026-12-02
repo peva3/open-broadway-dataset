@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jay Doten"
+      person_id: "53264"
+    - department: "writing"
+      role: "Writer"
+      name: "Jay Doten"
+      person_id: "53264"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Donaldson"
@@ -256,10 +264,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jay Doten |
-| playwright | Jay Doten |
+No other credits credits recorded.
 
 ## Box Office
 

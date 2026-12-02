@@ -128,6 +128,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dario Fo"
+      person_id: "21272"
+    - department: "writing"
+      role: "Writer"
+      name: "Dario Fo"
+      person_id: "21272"
+    - department: "writing"
+      role: "This adaptation was originally produced by"
+      name: "Arena Stage"
+      person_id: "pbp-arenastage"
     - department: "direction"
       role: "director"
       name: "Douglas C Wager"
@@ -424,9 +436,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Richard Nelson |
 | Technical Supervisor | Arthur P Siccardi |
-| This adaptation was originally produced by | Arena Stage |
-| Writer | Dario Fo |
-| playwright | Dario Fo |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

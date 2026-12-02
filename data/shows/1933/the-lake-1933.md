@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Massingham"
+      person_id: "25271"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Massingham"
+      person_id: "25271"
+    - department: "writing"
+      role: "Writer"
+      name: "Murray MacDonald"
+      person_id: "83048"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -406,10 +418,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Massingham, Murray MacDonald |
-| playwright | Dorothy Massingham |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Davis Snow"
+      person_id: "22468"
+    - department: "writing"
+      role: "Writer"
+      name: "Davis Snow"
+      person_id: "22468"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -272,10 +280,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Davis Snow |
-| playwright | Davis Snow |
+No other credits credits recorded.
 
 ## Box Office
 

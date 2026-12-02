@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Mowbray"
+      person_id: "1889"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Mowbray"
+      person_id: "1889"
     - department: "direction"
       role: "director"
       name: "Alan Mowbray"
@@ -222,10 +230,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alan Mowbray |
-| playwright | Alan Mowbray |
+No other credits credits recorded.
 
 ## Box Office
 

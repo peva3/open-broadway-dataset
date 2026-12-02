@@ -136,6 +136,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Price"
+      person_id: "100935"
+    - department: "writing"
+      role: "Writer"
+      name: "Lee Minoff"
+      person_id: "pbp-leeminoff"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Price"
+      person_id: "100935"
     - department: "direction"
       role: "director"
       name: "Joshua Shelley"
@@ -352,10 +364,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lee Minoff, Stanley Price |
-| playwright | Stanley Price |
+No other credits credits recorded.
 
 ## Box Office
 

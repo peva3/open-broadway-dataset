@@ -451,6 +451,10 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Grover Dale"
@@ -948,10 +952,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1175,7 +1179,6 @@ No orchestra credits recorded.
 | assistant to mr. dale | Anita Morris |
 | assistant to mr. fisher | Maxine Glorsky |
 | assistant to mr. wagner | William Stabile |
-| bookwriter | Michael Stewart |
 | dance captain | Baayork Lee |
 | music preparation | John Mical |
 | orchestra contractor | Felix Giglio |

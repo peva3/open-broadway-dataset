@@ -499,6 +499,10 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "C Y Lee"
+      person_id: "13877"
     - department: "direction"
       role: "choreographer"
       name: "Carol Haney"
@@ -786,10 +790,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -998,7 +1002,6 @@ No orchestra credits recorded.
 | assistant to mr. smith | William Pitkin |
 | orchestra personnel manager | Sol Gusikoff |
 | production supervisor | Jerome Whyte |
-| source material (based on novel) | C Y Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

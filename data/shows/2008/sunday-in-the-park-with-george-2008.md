@@ -362,6 +362,14 @@ people:
       role: "Musical Supervisor"
       name: "Caroline Humphris"
       person_id: "14922"
+    - department: "writing"
+      role: "source material (suggested by painting)"
+      name: "Georges Seurat"
+      person_id: "39667"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Christopher Gattelli"
@@ -1228,10 +1236,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1465,7 +1473,6 @@ No guest appearances recorded.
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | David Farley |
 | Synthesizer Programmer | Bruce Samuels |
-| bookwriter | James Lapine |
 | dance captain | Hayley Podschun |
 | dialect coach | Kate Wilson |
 | moving light programmer | David Arch |
@@ -1473,7 +1480,6 @@ No guest appearances recorded.
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
-| source material (suggested by painting) | Georges Seurat |
 
 ## Box Office
 

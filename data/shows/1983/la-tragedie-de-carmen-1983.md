@@ -359,6 +359,10 @@ people:
       role: "Conductor"
       name: "Roger Cantrell"
       person_id: "95363"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Marius Constant"
+      person_id: "74290"
     - department: "direction"
       role: "associate director"
       name: "Maurice Benichou"
@@ -687,7 +691,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Advisor | Bernard Lefort |
-| Book Adaptation | Marius Constant |
 | Book Adaptor | Jean Claude Carrière, Peter Brook |
 | Lyrics | Georges Bizet |
 | Music | Georges Bizet |

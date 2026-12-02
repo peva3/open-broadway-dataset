@@ -38,6 +38,10 @@ people:
       role: "composer/lyricist"
       name: "Wilson Stone"
       person_id: "111899"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Ennis Turoff"
+      person_id: "94064"
   producers: []
   crew: []
   orchestra: []
@@ -174,9 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Robert Ennis Turoff |
+No other credits credits recorded.
 
 ## Box Office
 

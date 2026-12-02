@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Kleiner"
+      person_id: "44129"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Kleiner"
+      person_id: "44129"
     - department: "direction"
       role: "director (staging)"
       name: "Roy Hargrave"
@@ -350,10 +358,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Kleiner |
-| playwright | Harry Kleiner |
+No other credits credits recorded.
 
 ## Box Office
 

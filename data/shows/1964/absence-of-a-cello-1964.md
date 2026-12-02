@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Wallach"
+      person_id: "48376"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Wallach"
+      person_id: "48376"
     - department: "direction"
       role: "director"
       name: "James Hammerstein"
@@ -370,10 +378,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ira Wallach |
-| playwright | Ira Wallach |
+No other credits credits recorded.
 
 ## Box Office
 

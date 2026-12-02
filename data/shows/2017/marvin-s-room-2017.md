@@ -134,6 +134,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Scott McPherson"
+      person_id: "99023"
+    - department: "writing"
+      role: "Playwright"
+      name: "Scott McPherson"
+      person_id: "99023"
     - department: "direction"
       role: "director"
       name: "Anne Kauffman"
@@ -551,13 +559,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Movement Consultant | Thomas Schall |
-| Playwright | Scott McPherson |
 | Produced in association with | David Binder, Sharon Karmazin |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Lee Jellinek |
 | Vocal Consultant | Kate Wilson |
-| playwright | Scott McPherson |
 
 ## Box Office
 

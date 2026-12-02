@@ -505,6 +505,10 @@ people:
       role: "Music Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "assistant choreographer"
       name: "Michael Shawn"
@@ -737,10 +741,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -949,7 +953,6 @@ No orchestra credits recorded.
 | musical coordinator | Dorothea Freitag |
 | production associate | Henry Honeckman |
 | settings | James Trittipo |
-| source material (based on idea) | Jerome Robbins |
 
 ## Box Office
 

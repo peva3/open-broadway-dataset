@@ -77,6 +77,14 @@ people:
       role: "Incidental Music"
       name: "Peter Link"
       person_id: "89299"
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
@@ -388,8 +396,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted and suggested from stories by | Anton Chekhov |
 | Additional lyrics | Neil Simon |
-| Writer | Neil Simon |
-| playwright | Neil Simon |
 
 ## Box Office
 

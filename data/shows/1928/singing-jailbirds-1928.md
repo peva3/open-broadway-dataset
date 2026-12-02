@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Upton Sinclair"
+      person_id: "106446"
+    - department: "writing"
+      role: "Writer"
+      name: "Upton Sinclair"
+      person_id: "106446"
     - department: "direction"
       role: "director"
       name: "Emjo Basshe"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Upton Sinclair |
-| playwright | Upton Sinclair |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis D'Alton"
+      person_id: "69032"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis D'Alton"
+      person_id: "69032"
     - department: "direction"
       role: "director"
       name: "Arthur Shields"
@@ -260,10 +268,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis D'Alton |
-| playwright | Louis D'Alton |
+No other credits credits recorded.
 
 ## Box Office
 

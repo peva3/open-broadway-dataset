@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Kramm"
+      person_id: "59738"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Kramm"
+      person_id: "59738"
     - department: "direction"
       role: "director"
       name: "Joseph Kramm"
@@ -472,10 +480,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Kramm |
-| playwright | Joseph Kramm |
+No other credits credits recorded.
 
 ## Box Office
 

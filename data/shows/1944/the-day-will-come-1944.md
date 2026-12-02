@@ -370,6 +370,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leo Birinski"
+      person_id: "66038"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Birinski"
+      person_id: "66038"
     - department: "direction"
       role: "director"
       name: "Lee Elmore"
@@ -577,10 +585,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leo Birinski |
-| playwright | Leo Birinski |
+No other credits credits recorded.
 
 ## Box Office
 

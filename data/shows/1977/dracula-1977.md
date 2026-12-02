@@ -198,6 +198,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Bram Stoker"
+      person_id: "12632"
+    - department: "writing"
+      role: "adaptation"
+      name: "Hamilton Deane"
+      person_id: "43013"
     - department: "direction"
       role: "director"
       name: "Dennis Rosa"
@@ -549,10 +557,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -711,13 +719,11 @@ No music credits recorded.
 | Production Supervisor | Ben Janney |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Special Effects | Chic Silber |
-| adaptation | Hamilton Deane |
 | costumes supervisor | John David Ridge |
 | management assistant | Victoria Heslin |
 | production photographer | Martha Swope |
 | production supervisor | Ben Janney |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on novel) | Bram Stoker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

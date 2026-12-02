@@ -324,6 +324,18 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bill Heyer"
+      person_id: "11153"
+    - department: "writing"
+      role: "bookwriter (doctored)"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on format)"
+      name: "Ole Olsen"
+      person_id: "85708"
     - department: "direction"
       role: "director"
       name: "Abe Burrows"
@@ -564,10 +576,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Bill Heyer |
-| bookwriter (doctored) | Joseph Stein |
 | scenery/lighting | Robert Randolph |
-| source material (based on format) | Ole Olsen |
 
 ## Box Office
 

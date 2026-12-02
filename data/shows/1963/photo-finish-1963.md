@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Ustinov"
+      person_id: "89452"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Ustinov"
+      person_id: "89452"
     - department: "direction"
       role: "director"
       name: "Peter Ustinov"
@@ -425,9 +433,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Frank Thompson |
-| Writer | Peter Ustinov |
 | costume supervisor | Frank Thompson |
-| playwright | Peter Ustinov |
 | theatre owner / operator | Michael Myerberg |
 
 ## Box Office

@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Garson"
+      person_id: "46141"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Beloin"
+      person_id: "pbp-edmondbeloin"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Garson"
+      person_id: "46141"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -443,8 +455,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Story By | Henry Garson |
-| Writer | Edmond Beloin, Henry Garson |
-| playwright | Henry Garson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

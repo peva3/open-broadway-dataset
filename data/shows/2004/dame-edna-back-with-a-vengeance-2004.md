@@ -104,6 +104,14 @@ people:
       role: "music arranger"
       name: "Wayne Barker"
       person_id: "109587"
+    - department: "writing"
+      role: "playwright"
+      name: "Barry Humphries"
+      person_id: "8542"
+    - department: "writing"
+      role: "Deviser and Writer"
+      name: "Barry Humphries"
+      person_id: "8542"
     - department: "direction"
       role: "choreographer"
       name: "Jason Gilkison"
@@ -566,7 +574,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Material | Andrew Ross |
 | Dance Captain | Teri DiGianfelice |
-| Deviser and Writer | Barry Humphries |
 | Lyrics | Barry Humphries, Wayne Barker |
 | Music | Wayne Barker |
 | Musical Arrangements | Wayne Barker |
@@ -575,7 +582,6 @@ No orchestra credits recorded.
 | Production Design | Brian Thomson |
 | additional material | Andrew Ross |
 | dance captain | Teri DiGianfelice |
-| playwright | Barry Humphries |
 | production photographer | Greg Gorman |
 | theatre owner / operator | Irving Berlin |
 

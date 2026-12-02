@@ -86,6 +86,10 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Jan De+Hartog"
+      person_id: "52385"
     - department: "direction"
       role: "director"
       name: "Gower Champion"
@@ -531,7 +535,6 @@ No guest appearances recorded.
 | assistant to mr. smith | David Guthrie |
 | assistant to mr. wittop | Albert Wolsky |
 | music copyist | Tom Brown |
-| source material (based on play) | Jan De+Hartog |
 | staff associate | Juliet Taylor |
 | theatre owner / operator | The Shubert Organization |
 

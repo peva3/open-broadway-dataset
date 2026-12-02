@@ -378,6 +378,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -698,10 +710,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -876,8 +888,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featuring "What Am I To Do" | Cole Porter |
 | Technical Supervisor | Unitech II, Corp |
-| Writer | George S Kaufman, Moss Hart |
-| playwright | George S Kaufman |
 | technical supervisor | Unitech |
 
 ## Box Office

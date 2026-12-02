@@ -89,7 +89,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leslie Howard"
+      person_id: "66701"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Howard"
+      person_id: "66701"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -237,8 +245,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Leslie Howard |
-| playwright | Leslie Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

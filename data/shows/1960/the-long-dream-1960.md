@@ -247,6 +247,14 @@ people:
       role: "Incidental Music"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "writing"
+      role: "playwright"
+      name: "Ketti Frings"
+      person_id: "63574"
+    - department: "writing"
+      role: "Writer"
+      name: "Ketti Frings"
+      person_id: "63574"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -523,8 +531,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Richard Wright |
 | Produced In Association With | October Productions Inc. |
-| Writer | Ketti Frings |
-| playwright | Ketti Frings |
 
 ## Box Office
 

@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Norcross"
+      person_id: "93011"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kallesser"
+      person_id: "78829"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Norcross"
+      person_id: "93011"
     - department: "direction"
       role: "director"
       name: "Charles Davenport"
@@ -289,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Kallesser, Richard Norcross |
-| playwright | Richard Norcross |
+No other credits credits recorded.
 
 ## Box Office
 

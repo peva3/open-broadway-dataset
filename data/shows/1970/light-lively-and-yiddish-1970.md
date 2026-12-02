@@ -232,6 +232,14 @@ people:
       role: "Composer"
       name: "Eli Rubinstein"
       person_id: "29301"
+    - department: "writing"
+      role: "adaptation"
+      name: "Ben Bonus"
+      person_id: "9146"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Ben Bonus"
+      person_id: "9146"
     - department: "direction"
       role: "choreographer"
       name: "Felix Fibich"
@@ -469,11 +477,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Text by | Ch. Cheffer, Ch. N. Bialik, M Gershenson, Mina Bern |
-| Book Adaptation | Ben Bonus |
 | Conducted | Renee Solomon |
 | Lyrics | A. Shulman, Sylvia Younin, Wolf Younin |
 | Text | A. Shulman, Sylvia Younin, Wolf Younin |
-| adaptation | Ben Bonus |
 | additional material | M Gershenson |
 | settings | Josef Ijaky |
 

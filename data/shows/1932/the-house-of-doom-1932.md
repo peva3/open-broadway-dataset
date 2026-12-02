@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles K Champlin"
+      person_id: "16541"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles K Champlin"
+      person_id: "16541"
     - department: "direction"
       role: "director (staging)"
       name: "George L Graves"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles K Champlin |
-| playwright | Charles K Champlin |
+No other credits credits recorded.
 
 ## Box Office
 

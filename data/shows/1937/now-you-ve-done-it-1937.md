@@ -146,6 +146,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -316,9 +320,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary Chase |
+No other credits credits recorded.
 
 ## Box Office
 

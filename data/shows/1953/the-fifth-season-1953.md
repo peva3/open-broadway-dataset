@@ -190,6 +190,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sylvia Regan"
+      person_id: "102710"
+    - department: "writing"
+      role: "Writer"
+      name: "Sylvia Regan"
+      person_id: "102710"
     - department: "direction"
       role: "director"
       name: "Gregory Ratoff"
@@ -468,9 +476,7 @@ No orchestra credits recorded.
 | Costume Supervisor | Edythe Gilfond |
 | Production Assistant | Berrilla Kerr |
 | Production Coordinator | Arlyn Roberts |
-| Writer | Sylvia Regan |
 | costume supervisor | Edythe Gilfond |
-| playwright | Sylvia Regan |
 | production assistant | Berrilla Kerr |
 | production coordinator | Arlyn Roberts |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

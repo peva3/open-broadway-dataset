@@ -82,7 +82,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Austin Strong"
+      person_id: "7801"
+    - department: "writing"
+      role: "Writer"
+      name: "Austin Strong"
+      person_id: "7801"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -230,10 +238,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Austin Strong |
-| playwright | Austin Strong |
+No other credits credits recorded.
 
 ## Box Office
 

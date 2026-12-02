@@ -33,7 +33,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Draper"
+      person_id: "97131"
   producers: []
   crew: []
   orchestra: []
@@ -161,9 +165,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Ruth Draper |
+No other credits credits recorded.
 
 ## Box Office
 

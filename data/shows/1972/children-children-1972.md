@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Horrigan"
+      person_id: "50341"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Horrigan"
+      person_id: "50341"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -429,9 +437,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Ben Gerard |
-| Writer | Jack Horrigan |
 | assistant to miss roth | Robert Pusilo |
-| playwright | Jack Horrigan |
 | theatre owner | Richard Scott Smith |
 
 ## Box Office

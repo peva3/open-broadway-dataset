@@ -254,6 +254,18 @@ people:
       role: "Musical Director"
       name: "Rudolph Thomas"
       person_id: "96803"
+    - department: "writing"
+      role: "librettist"
+      name: "Carl Haffner"
+      person_id: "14285"
+    - department: "writing"
+      role: "libretto"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Martin"
+      person_id: "104632"
     - department: "direction"
       role: "director"
       name: "Monty Woolley"
@@ -474,9 +486,6 @@ No orchestra credits recorded.
 | Lyrics | Robert A Simon |
 | Music | Johann Strauss Jr. |
 | Produced in Association with | Westport Country Playhouse |
-| bookwriter | Thomas Martin |
-| librettist | Carl Haffner |
-| libretto | Gladys Unger |
 
 ## Box Office
 

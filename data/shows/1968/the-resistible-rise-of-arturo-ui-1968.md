@@ -220,6 +220,10 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Pilhofer"
       person_id: "46688"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director"
       name: "Edward Payson Call"
@@ -419,9 +423,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Bertolt Brecht |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -505,6 +505,10 @@ people:
       role: "Incidental Music"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -968,7 +972,6 @@ No orchestra credits recorded.
 | Music | Mark Charlap |
 | Music Contractor | Sol Gusikoff |
 | assistant to motley | Terrie Youngerman |
-| bookwriter | James M Barrie |
 | flying effects | Joseph Kirby |
 | flying effects (supervision) | Peter Foy |
 | music contractor | Sol Gusikoff |

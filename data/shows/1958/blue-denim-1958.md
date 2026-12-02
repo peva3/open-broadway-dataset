@@ -122,6 +122,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Noble"
+      person_id: "111242"
+    - department: "writing"
+      role: "Writer"
+      name: "James Leo Herlihy"
+      person_id: "pbp-jamesleoherlihy"
+    - department: "writing"
+      role: "Writer"
+      name: "William Noble"
+      person_id: "111242"
     - department: "direction"
       role: "assistant to the director"
       name: "Joseph Curtis"
@@ -297,10 +309,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -418,8 +430,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | James Leo Herlihy, William Noble |
-| playwright | William Noble |
 | theatre owner / operator | Inc. Playhouse Theatre |
 
 ## Box Office

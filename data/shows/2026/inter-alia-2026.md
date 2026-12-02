@@ -131,6 +131,10 @@ people:
       role: "Associate Music Supervisor"
       name: "Rona Siddiqui"
       person_id: "pbp-ronasiddiqui"
+    - department: "writing"
+      role: "Writer"
+      name: "Suzie Miller"
+      person_id: "pbp-suziemiller"
     - department: "direction"
       role: "Director"
       name: "Justin Martin"
@@ -591,7 +595,6 @@ No guest appearances recorded.
 | Special Effects/Pyro Consultant | Markus Maurette |
 | U.K. Production Management | Patrick Malony |
 | U.S. Voice & Dialect | Kate Wilson |
-| Writer | Suzie Miller |
 
 ## Box Office
 

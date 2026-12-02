@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Caroline North"
+      person_id: "14941"
+    - department: "writing"
+      role: "Writer"
+      name: "Caroline North"
+      person_id: "14941"
+    - department: "writing"
+      role: "Writer"
+      name: "Earl Blackwell"
+      person_id: "pbp-earlblackwell"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -380,10 +392,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Caroline North, Earl Blackwell |
-| playwright | Caroline North |
+No other credits credits recorded.
 
 ## Box Office
 

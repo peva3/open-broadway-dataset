@@ -246,6 +246,10 @@ people:
       role: "Musical Director"
       name: "Charles J Gebest"
       person_id: "16518"
+    - department: "writing"
+      role: "Source Material (from the farce \"Broadway Jones\")"
+      name: "George M Cohan"
+      person_id: "39064"
     - department: "direction"
       role: "director"
       name: "Edward Royce"
@@ -469,7 +473,6 @@ No orchestra credits recorded.
 | Lyrics | George M Cohan |
 | Music | George M Cohan |
 | Music Arrangements | Mike Lake |
-| Source Material (from the farce "Broadway Jones") | George M Cohan |
 
 ## Box Office
 

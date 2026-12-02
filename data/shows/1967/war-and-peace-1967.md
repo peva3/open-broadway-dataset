@@ -174,6 +174,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Guntram Prufer"
+      person_id: "42168"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Neumann"
+      person_id: "pbp-alfredneumann"
+    - department: "writing"
+      role: "Writer"
+      name: "Erwin Piscator"
+      person_id: "31694"
+    - department: "writing"
+      role: "Writer"
+      name: "Guntram Prufer"
+      person_id: "42168"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -396,8 +412,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Robert David MacDonald |
-| Writer | Alfred Neumann, Erwin Piscator, Guntram Prufer |
-| playwright | Guntram Prufer |
 
 ## Box Office
 

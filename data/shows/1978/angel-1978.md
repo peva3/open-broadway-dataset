@@ -273,6 +273,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ketti Frings"
+      person_id: "63574"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Thomas Wolfe"
+      person_id: "104823"
     - department: "direction"
       role: "director"
       name: "Philip Rose"
@@ -478,10 +490,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -648,11 +660,8 @@ No orchestra credits recorded.
 | Originally Presented | Northstage |
 | Shoe Coordinator | Pat Gefke |
 | Technical Advisor | Mitch Miller |
-| bookwriter | Peter Udell |
 | dance captain | Rebecca Seay |
 | musical coordinator | Earl Shendell |
-| source material (based on novel) | Thomas Wolfe |
-| source material (based on play) | Ketti Frings |
 | technical advisor | Mitch Miller |
 | theatre owner / operator | Minskoff Organization |
 

@@ -185,6 +185,14 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -352,10 +360,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -487,8 +495,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literary Advisor | Penelope Hirsch |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

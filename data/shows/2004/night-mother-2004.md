@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marsha Norman"
+      person_id: "74954"
+    - department: "writing"
+      role: "Playwright"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -493,9 +501,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | Photographer | Joan Marcus |
-| Playwright | Marsha Norman |
 | dialect coach | Deborah Hecht |
-| playwright | Marsha Norman |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

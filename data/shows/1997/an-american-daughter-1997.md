@@ -294,6 +294,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
+    - department: "writing"
+      role: "Playwright"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -635,10 +643,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -802,10 +810,8 @@ No orchestra credits recorded.
 | Dialect Coach | Robert Williams |
 | LCT Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
-| Playwright | Wendy Wasserstein |
 | Vocal Coach | Robert Williams |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Wendy Wasserstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

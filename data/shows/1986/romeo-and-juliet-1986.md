@@ -45,6 +45,14 @@ people:
       role: "composer"
       name: "Michael Friedman"
       person_id: "78676"
+    - department: "writing"
+      role: "adaptation"
+      name: "Rob Barron"
+      person_id: "93580"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Estelle Parsons"
@@ -238,8 +246,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Shakespeare |
-| adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

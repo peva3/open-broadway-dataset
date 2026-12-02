@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Aldis"
+      person_id: "75511"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Aldis"
+      person_id: "75511"
     - department: "direction"
       role: "director"
       name: "MP Wamboldt"
@@ -320,8 +328,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Mary Aldis |
-| playwright | Mary Aldis |
 
 ## Box Office
 

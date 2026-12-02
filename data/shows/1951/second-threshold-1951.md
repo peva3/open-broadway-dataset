@@ -97,6 +97,14 @@ people:
       role: "Music Orchestrator"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,9 +370,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Alexander Haas |
-| Writer | Philip Barry |
 | assistant to mr. oenslager | Eldon Elder |
-| playwright | Philip Barry |
 
 ## Box Office
 

@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -398,8 +406,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Lillian Hellman |
-| playwright | Lillian Hellman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

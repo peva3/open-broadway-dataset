@@ -475,6 +475,10 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Julian F Thompson"
+      person_id: "61070"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -747,7 +751,6 @@ No orchestra credits recorded.
 | Music Arrangement | Don Walker |
 | Produced in Association with | Richard Kollmar |
 | additional material | Fred Ebb |
-| source material (based on play) | Julian F Thompson |
 
 ## Box Office
 

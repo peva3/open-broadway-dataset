@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank B Elser"
+      person_id: "35187"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank B Elser"
+      person_id: "35187"
+    - department: "writing"
+      role: "Source Material (from the novel Rome Haul)"
+      name: "Walter D. Edmonds"
+      person_id: "pbp-walterdedmonds"
     - department: "direction"
       role: "director (staging)"
       name: "William J O'Neill"
@@ -294,11 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel Rome Haul) | Walter D. Edmonds |
-| Writer | Frank B Elser |
-| playwright | Frank B Elser |
+No other credits credits recorded.
 
 ## Box Office
 

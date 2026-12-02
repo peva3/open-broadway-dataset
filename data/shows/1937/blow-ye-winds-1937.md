@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Valentine Davies"
+      person_id: "106558"
+    - department: "writing"
+      role: "Writer"
+      name: "Valentine Davies"
+      person_id: "106558"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -293,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Valentine Davies |
-| playwright | Valentine Davies |
+No other credits credits recorded.
 
 ## Box Office
 

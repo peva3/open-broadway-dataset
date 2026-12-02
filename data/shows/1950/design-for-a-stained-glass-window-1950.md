@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Richardson"
+      person_id: "47519"
+    - department: "writing"
+      role: "Writer"
+      name: "William Berney"
+      person_id: "pbp-williamberney"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Richardson"
+      person_id: "47519"
     - department: "direction"
       role: "director (staging)"
       name: "Ella Gerber"
@@ -394,8 +406,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | OBS Prods |
-| Writer | Howard Richardson, William Berney |
-| playwright | Howard Richardson |
 
 ## Box Office
 

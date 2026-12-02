@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bertrand Robinson"
+      person_id: "10104"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertrand Robinson"
+      person_id: "10104"
     - department: "direction"
       role: "director (staging)"
       name: "Bertrand Robinson"
@@ -383,8 +395,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Bertrand Robinson, Howard Lindsay |
-| playwright | Bertrand Robinson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

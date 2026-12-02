@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Lawrence"
+      person_id: "57960"
+    - department: "writing"
+      role: "Writer"
+      name: "John Lawrence"
+      person_id: "57960"
     - department: "direction"
       role: "director (staging)"
       name: "Wallace House"
@@ -313,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Lawrence |
-| playwright | John Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

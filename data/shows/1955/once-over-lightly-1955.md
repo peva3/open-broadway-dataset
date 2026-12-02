@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "writing"
+      role: "sketches"
+      name: "Ira Wallach"
+      person_id: "48376"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Louis Garden"
+      person_id: "69086"
   producers: []
   crew: []
   orchestra: []
@@ -168,10 +176,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Louis Garden |
-| sketches | Ira Wallach |
+No other credits credits recorded.
 
 ## Box Office
 

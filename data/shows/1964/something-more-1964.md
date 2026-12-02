@@ -445,6 +445,14 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Gerald Green"
+      person_id: "39883"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nate Monaster"
+      person_id: "83891"
     - department: "direction"
       role: "choreographer"
       name: "Bob Herget"
@@ -730,8 +738,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Robert Prince |
 | Lyrics | Alan Bergman, Marilyn Bergman |
 | Music | Sammy Fain |
-| bookwriter | Nate Monaster |
-| source material (based on novel) | Gerald Green |
 
 ## Box Office
 

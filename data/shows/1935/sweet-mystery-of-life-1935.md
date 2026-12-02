@@ -174,6 +174,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Wallach"
+      person_id: "79274"
+    - department: "writing"
+      role: "Writer"
+      name: "George Haight"
+      person_id: "38855"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Maibaum"
+      person_id: "92943"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Wallach"
+      person_id: "79274"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -349,10 +365,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Haight, Michael Wallach, Richard Maibaum |
-| playwright | Michael Wallach |
+No other credits credits recorded.
 
 ## Box Office
 

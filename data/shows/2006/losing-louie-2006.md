@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Playwright"
+      name: "Simon Mendes da Costa"
+      person_id: "pbp-simonmendesdacosta"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -571,10 +579,8 @@ No orchestra credits recorded.
 | Dramaturg | Aaron Leichter |
 | First Presented at | The Hampstead Theatre |
 | First Presented in Association with | Michael Codron |
-| Playwright | Simon Mendes da Costa |
 | Production Photographer | Joan Marcus |
 | dramaturg | Aaron Leichter |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
 
 ## Box Office

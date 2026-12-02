@@ -167,6 +167,14 @@ people:
       role: "composer (original music)"
       name: "Branford Marsalis"
       person_id: "12688"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -770,10 +778,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,11 +935,9 @@ No orchestra credits recorded.
 | General Management | David Turner, Stuart Thompson Productions |
 | Original Music | Branford Marsalis |
 | Photographer | Joan Marcus |
-| Playwright | August Wilson |
 | Production Management | Aurora Productions |
 | Set Design | Santo Loquasto |
 | fight captain | Chris Chalk |
-| playwright | August Wilson |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

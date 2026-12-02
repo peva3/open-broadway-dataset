@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ayn Rand"
+      person_id: "7877"
+    - department: "writing"
+      role: "Writer"
+      name: "Ayn Rand"
+      person_id: "7877"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -376,8 +384,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from "We the Living" | Ayn Rand |
-| Writer | Ayn Rand |
-| playwright | Ayn Rand |
 
 ## Box Office
 

@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jason Miller"
+      person_id: "53164"
+    - department: "writing"
+      role: "Writer"
+      name: "Jason Miller"
+      person_id: "53164"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
@@ -587,10 +595,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -732,10 +740,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Musical Coordinator | Herbert Harris |
 | Photographer | George E Joseph |
-| Writer | Jason Miller |
 | assistant to mr. loquasto | William Mickley |
 | musical coordinator | Herbert Harris |
-| playwright | Jason Miller |
 | production photographer | George E Joseph |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

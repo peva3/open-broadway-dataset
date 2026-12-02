@@ -272,6 +272,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anton Scibilia"
+      person_id: "6331"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Scibilia"
+      person_id: "6331"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -454,10 +462,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anton Scibilia |
-| playwright | Anton Scibilia |
+No other credits credits recorded.
 
 ## Box Office
 

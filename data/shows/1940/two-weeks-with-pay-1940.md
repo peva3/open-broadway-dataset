@@ -28,7 +28,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Sherman"
+      person_id: "16977"
   producers: []
   crew: []
   orchestra: []
@@ -159,9 +163,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Charles Sherman |
+No other credits credits recorded.
 
 ## Box Office
 

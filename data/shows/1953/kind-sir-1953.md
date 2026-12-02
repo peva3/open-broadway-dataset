@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -319,9 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Norman Krasna |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Norman Krasna |
 
 ## Box Office
 

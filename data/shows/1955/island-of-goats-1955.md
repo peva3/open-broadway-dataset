@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ugo Betti"
+      person_id: "106386"
+    - department: "writing"
+      role: "Writer"
+      name: "Ugo Betti"
+      person_id: "106386"
     - department: "direction"
       role: "director"
       name: "Peter Glenville"
@@ -310,8 +318,6 @@ No orchestra credits recorded.
 | --- | --- |
 | English Version | Henry Reed |
 | Music | Norman Dello Joio |
-| Writer | Ugo Betti |
-| playwright | Ugo Betti |
 | production assistant | Malcolm Wells |
 
 ## Box Office

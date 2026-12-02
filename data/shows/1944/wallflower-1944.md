@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Orr"
+      person_id: "76157"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Orr"
+      person_id: "76157"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -347,10 +359,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary Orr, Reginald Denham |
-| playwright | Mary Orr |
+No other credits credits recorded.
 
 ## Box Office
 

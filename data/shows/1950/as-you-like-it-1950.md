@@ -288,6 +288,14 @@ people:
       role: "Incidental Music"
       name: "Robert Irving"
       person_id: "94283"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "publicity director"
       name: "Joseph Heidt"
@@ -605,11 +613,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Michael Benthall |
 | Costumes Execution | Edith Lutyens |
-| Playwright | William Shakespeare |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Traditional Song Arrangements | Robert Irving |
 | assistant to miss lutyens | Evelyn Erb |
-| playwright | William Shakespeare |
 | production supervisor | Lawrence Langner |
 | theatre owner / operator | The Shubert Organization |
 

@@ -168,6 +168,10 @@ people:
       role: "lyricist"
       name: "Howard Dietz"
       person_id: "47391"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
     - department: "direction"
       role: "director"
       name: "Monty Woolley"
@@ -361,7 +365,6 @@ No orchestra credits recorded.
 | Book | Dwight Deere Wiman |
 | Lyrics | Howard Dietz |
 | Music | Arthur Schwartz |
-| bookwriter | Dwight Deere Wiman |
 
 ## Box Office
 

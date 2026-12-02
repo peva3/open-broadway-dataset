@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Doty Hobart"
+      person_id: "25568"
+    - department: "writing"
+      role: "Writer"
+      name: "Doty Hobart"
+      person_id: "25568"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore Viehman"
@@ -260,10 +268,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Doty Hobart |
-| playwright | Doty Hobart |
+No other credits credits recorded.
 
 ## Box Office
 

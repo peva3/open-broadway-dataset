@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "director"
       name: "John Crowley"
@@ -502,10 +510,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -649,12 +657,10 @@ No music credits recorded.
 | --- | --- |
 | General Management | Maggie Brohn, Nina Lannan Associates |
 | Photographer | Joan Marcus |
-| Playwright | Martin McDonagh |
 | Presented in Association with | Atlantic Theater Company |
 | Produced in Association with | Jamie deRoy, Lorraine Kirke, Rachel Neuburger, Robert G Bartner |
 | Production Management | Christopher C Smith, Full Stage Productions, LLC |
 | Prosthetic Effects Design | Prosthetic Renaissance, Inc. |
-| playwright | Martin McDonagh |
 | production photographer | Joan Marcus |
 | technical supervisor | Inc. Theatersmith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

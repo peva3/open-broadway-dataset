@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Basil Rathbone"
+      person_id: "8678"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Ferris"
+      person_id: "109052"
+    - department: "writing"
+      role: "Writer"
+      name: "Basil Rathbone"
+      person_id: "8678"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Boleslavsky"
@@ -354,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Basil Rathbone, Walter Ferris |
-| playwright | Basil Rathbone |
+No other credits credits recorded.
 
 ## Box Office
 

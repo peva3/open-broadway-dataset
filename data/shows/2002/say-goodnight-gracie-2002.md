@@ -87,6 +87,18 @@ people:
       role: "Musical Supervisor"
       name: "Teressa Jennings"
       person_id: "pbp-teressajennings"
+    - department: "writing"
+      role: "source material (portions adapted from reminiscences)"
+      name: "George Burns"
+      person_id: "38441"
+    - department: "writing"
+      role: "playwright"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "writing"
+      role: "Writer"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -572,10 +584,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -711,11 +723,8 @@ No orchestra credits recorded.
 | Promotions | Leanne Schanzer Promotions |
 | Scenic Consultant | John Lee Beatty |
 | Technical Supervisor | Larry Morley |
-| Writer | Rupert Holmes |
-| playwright | Rupert Holmes |
 | production photographer | Carol Rosegg |
 | scenic consultant | John Lee Beatty |
-| source material (portions adapted from reminiscences) | George Burns |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Donald Tick |
 

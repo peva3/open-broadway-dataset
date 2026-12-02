@@ -575,6 +575,14 @@ people:
       role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Seuss"
+      person_id: "25795"
+    - department: "writing"
+      role: "source material (original author)"
+      name: "Theodor Seuss Geisel"
+      person_id: "104095"
     - department: "direction"
       role: "associate choreographer"
       name: "Joey Pizzi"
@@ -1197,10 +1205,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1469,8 +1477,6 @@ No guest appearances recorded.
 | dance supervisor | Joyce Chittick |
 | music preparation | Emily Grishman Music Preparation |
 | production supervisor | Bonnie Panson |
-| source material (based on material) | Seuss |
-| source material (original author) | Theodor Seuss Geisel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

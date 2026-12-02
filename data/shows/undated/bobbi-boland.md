@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nancy Hasty"
+      person_id: "83495"
+    - department: "writing"
+      role: "Writer"
+      name: "Nancy Hasty"
+      person_id: "83495"
     - department: "direction"
       role: "director"
       name: "David Esbjornson"
@@ -473,10 +481,8 @@ No orchestra credits recorded.
 | Dialect Coach | Deborah Hecht |
 | Pageant Consultant | Ann Willis Ratray |
 | Photographer | Joan Marcus |
-| Writer | Nancy Hasty |
 | dialect coach | Deborah Hecht |
 | pageant consultant | Ann Willis Ratray |
-| playwright | Nancy Hasty |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

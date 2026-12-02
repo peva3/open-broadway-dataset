@@ -153,6 +153,10 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -516,10 +520,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -673,7 +677,6 @@ No orchestra credits recorded.
 | Assistant Technical Supervisor | Elisa Kuhar |
 | Dialect Coach | Stephen Gabis |
 | Original Music | John Gromada |
-| Playwright | George Bernard Shaw |
 | Production Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
 | dialect coach | Stephen Gabis |

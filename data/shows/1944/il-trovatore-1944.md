@@ -127,6 +127,18 @@ people:
       role: "Conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "writing"
+      role: "librettist"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
+    - department: "writing"
+      role: "Libretto"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
+    - department: "writing"
+      role: "Source Material"
+      name: "Antonio García Gutiérrez"
+      person_id: "pbp-antoniogarciagutierrez"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -315,10 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Salvatore Cammarano |
 | Music | Giuseppe Verdi |
-| Source Material | Antonio García Gutiérrez |
-| librettist | Salvatore Cammarano |
 
 ## Box Office
 

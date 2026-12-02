@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "director"
       name: "Frith Banbury"
@@ -359,8 +367,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | William Clow |
-| Writer | Terence Rattigan |
-| playwright | Terence Rattigan |
 | production assistant | William Clow |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

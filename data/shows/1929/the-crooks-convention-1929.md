@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Somers Roche"
+      person_id: "7312"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Somers Roche"
+      person_id: "7312"
     - department: "direction"
       role: "director"
       name: "Leo Donnelly"
@@ -414,10 +422,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Somers Roche |
-| playwright | Arthur Somers Roche |
+No other credits credits recorded.
 
 ## Box Office
 

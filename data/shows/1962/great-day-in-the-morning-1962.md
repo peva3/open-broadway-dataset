@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alice Cannon"
+      person_id: "3185"
+    - department: "writing"
+      role: "Writer"
+      name: "Alice Cannon"
+      person_id: "3185"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -389,10 +397,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alice Cannon |
-| playwright | Alice Cannon |
+No other credits credits recorded.
 
 ## Box Office
 

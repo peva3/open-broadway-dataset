@@ -385,6 +385,10 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Mandel"
+      person_id: "35716"
     - department: "direction"
       role: "choreographer"
       name: "David Nillo"
@@ -667,7 +671,6 @@ No orchestra credits recorded.
 | Lyrics | Frank Mandel, Oscar Hammerstein II, Otto Harbach |
 | Music | Sigmund Romberg |
 | Produced in association with | Jack L Wolgin, Victor Potamkin |
-| bookwriter | Frank Mandel |
 
 ## Box Office
 

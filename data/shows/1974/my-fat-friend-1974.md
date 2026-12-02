@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Laurence"
+      person_id: "16625"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Laurence"
+      person_id: "16625"
     - department: "direction"
       role: "director"
       name: "Robert Moore"
@@ -303,10 +311,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -432,11 +440,9 @@ No orchestra credits recorded.
 | Produced by arrangement with | Michael Codron |
 | Production Associate | Richard Lehmann |
 | Production Propertyman | Barry-Robert Molitch |
-| Writer | Charles Laurence |
 | assistant to mr. ritman | Carole Lee Carroll |
 | assistant to ms. nugent | Susan Gustafson |
 | associate to mr. aronstein | Lawrence Metzler |
-| playwright | Charles Laurence |
 | production associate | Richard Lehmann |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |

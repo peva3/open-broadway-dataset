@@ -521,6 +521,10 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "Musical Adaptation for Dances"
+      name: "Alan Morand"
+      person_id: "1886"
     - department: "direction"
       role: "director"
       name: "John Murray Anderson"
@@ -791,7 +795,6 @@ No orchestra credits recorded.
 | Lyrics | Barry Trivers |
 | Music | Jay Gorney |
 | Music Arrangements | Don Walker, Robert Russell Bennett |
-| Musical Adaptation for Dances | Alan Morand |
 | Production Supervisor | Eddie Dowling |
 | music arrangements | Don Walker |
 | scenery/costumes | Raoul Pène+Du+Bois |

@@ -266,6 +266,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director (staging)"
       name: "H C Potter"
@@ -656,9 +664,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Mielziner | John Harvey |
-| Writer | Maxwell Anderson |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Maxwell Anderson |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

@@ -293,6 +293,14 @@ people:
       role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Aaron Sorkin"
+      person_id: "503"
+    - department: "writing"
+      role: "Writer"
+      name: "Aaron Sorkin"
+      person_id: "503"
     - department: "direction"
       role: "director"
       name: "Don Scardino"
@@ -869,10 +877,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1029,7 +1037,6 @@ No orchestra credits recorded.
 | In Association with | The John F. Kennedy Center for the Performing Arts |
 | Originally Presented | Heritage Repertory Theatre of The University of Virginia, Dept. of Drama |
 | Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
-| Writer | Aaron Sorkin |
 | assistant to mr. allen | Jane Roth |
 | assistant to mr. brown | Grace O'Reilly |
 | assistant to mr. edwards | B Patricia Woodbridge |
@@ -1037,7 +1044,6 @@ No orchestra credits recorded.
 | assistant to mr. skelton | Jeffrey Whitsett |
 | assistant to mr. whitehead | Doris Blum |
 | assistant to mr. woolard | Daniele Hollywood |
-| playwright | Aaron Sorkin |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Irving Berlin |
 

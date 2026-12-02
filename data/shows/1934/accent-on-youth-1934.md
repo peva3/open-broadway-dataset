@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samson Raphaelson"
+      person_id: "98291"
+    - department: "writing"
+      role: "Writer"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "direction"
       role: "director (staging)"
       name: "Benn W Levy"
@@ -285,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Samson Raphaelson |
-| playwright | Samson Raphaelson |
+No other credits credits recorded.
 
 ## Box Office
 

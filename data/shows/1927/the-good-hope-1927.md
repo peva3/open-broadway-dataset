@@ -166,7 +166,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hermann Heijermans"
+      person_id: "46862"
+    - department: "writing"
+      role: "Writer"
+      name: "Hermann Heijermans"
+      person_id: "46862"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -332,8 +340,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Caroline Heijermans-Houwink, Lillian Saunders |
-| Writer | Hermann Heijermans |
-| playwright | Hermann Heijermans |
 
 ## Box Office
 

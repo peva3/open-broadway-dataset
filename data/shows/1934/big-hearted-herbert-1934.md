@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anna Steese Richardson"
+      person_id: "5705"
     - department: "direction"
       role: "director (staging)"
       name: "Dan Jarrett"
@@ -293,7 +297,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Sophie Kerr |
 | From a Story by | Sophie Kerr |
-| Writer | Anna Steese Richardson |
 
 ## Box Office
 

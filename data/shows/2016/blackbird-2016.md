@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Harrower"
+      person_id: "21821"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Harrower"
+      person_id: "21821"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -516,10 +524,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -641,9 +649,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Playwright | David Harrower |
 | Production Photographer | Brigitte Lacombe |
-| playwright | David Harrower |
 
 ## Box Office
 

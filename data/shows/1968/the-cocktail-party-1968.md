@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "TS Eliot"
+      person_id: "102902"
+    - department: "writing"
+      role: "Writer"
+      name: "TS Eliot"
+      person_id: "102902"
     - department: "direction"
       role: "assistant director"
       name: "Jack O'Brien"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | TS Eliot |
-| playwright | TS Eliot |
+No other credits credits recorded.
 
 ## Box Office
 

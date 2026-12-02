@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Ives"
+      person_id: "21876"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Ives"
+      person_id: "21876"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra Waxman Pilla"
@@ -604,11 +612,9 @@ No orchestra credits recorded.
 | Hugh Dancy is appearing with the permission of | Actors' Equity Association |
 | Originally Produced in January 2010 by | Classic Stage Company |
 | Photographer | Joan Marcus |
-| Playwright | David Ives |
 | Produced by Special Arrangement with | Classic Stage Company, Jon B Platt, Scott Landis |
 | Technical Supervision | Hudson Theatrical Associates |
 | Vocal Coach | Deborah Hecht |
-| playwright | David Ives |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

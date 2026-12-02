@@ -366,6 +366,14 @@ people:
       role: "Music Orchestrations"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Phillip Oesterman"
+      person_id: "89924"
     - department: "direction"
       role: "assistant choreographer"
       name: "Joey Pizzi"
@@ -837,10 +845,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1062,7 +1070,6 @@ No guest appearances recorded.
 | Production Photography | Paul Kolnik |
 | Production Supervisor | Jeffrey M Markowitz |
 | Technical Supervisor | Arthur P Siccardi |
-| bookwriter | Phillip Oesterman |
 | dance captain | Chad L Schiro |
 | fiddle | Antoine Silverman |
 | fight captain | Justin Greer |
@@ -1071,7 +1078,6 @@ No guest appearances recorded.
 | production photographer | Paul Kolnik |
 | production supervisor | Jeffrey M Markowitz |
 | settings | James Noone |
-| source material (based on film) | Paramount Pictures Corporation |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

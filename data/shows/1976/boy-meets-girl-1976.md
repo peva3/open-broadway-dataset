@@ -232,6 +232,18 @@ people:
       role: "Musical Director"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "playwright"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "direction"
       role: "director"
       name: "John Lithgow"
@@ -534,8 +546,6 @@ No orchestra credits recorded.
 | Film Sequences Filmed and Edited | Steve Brand |
 | Film Sequences Produced In Association | Fluke Productions |
 | Film Sequences produced | David Fallon |
-| Writer | Bella Spewack, Sam Spewack |
-| playwright | Bella Spewack |
 
 ## Box Office
 

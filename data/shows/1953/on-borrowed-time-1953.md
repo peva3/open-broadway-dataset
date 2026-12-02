@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director (staging)"
       name: "Marshall Jamison"
@@ -345,8 +353,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On The Novel By | Lawrence Edward Watkin |
 | Produced In Association with | William G. Costin, Jr. |
-| Writer | Paul Osborn |
-| playwright | Paul Osborn |
 
 ## Box Office
 

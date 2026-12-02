@@ -215,6 +215,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "writing"
+      role: "Writer"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "direction"
       role: "Director"
       name: "Dore Schary"
@@ -584,9 +592,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Morris L West |
-| Writer | Dore Schary |
 | assistant to miss aldredge | Domingo Rodriguez |
-| playwright | Dore Schary |
 
 ## Box Office
 

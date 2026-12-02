@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sharr White"
+      person_id: "99565"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sharr White"
+      person_id: "99565"
     - department: "direction"
       role: "producer (artistic director, mcc theater)"
       name: "Bernard Telsey"
@@ -568,12 +576,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | <i>The Other Place</i> was Initially Developed in Association with | Matt Olin |
-| Playwright | Sharr White |
 | Produced by Special Arrangement with | MCC Theater |
 | Production Photographer | Joan Marcus |
 | Production Support Provided by | Alfred P. Sloan Foundation |
 | World Premiere on March 11, 2011 at | MCC Theater |
-| playwright | Sharr White |
 
 ## Box Office
 

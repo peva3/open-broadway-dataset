@@ -340,6 +340,18 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "Stan Silverman"
+      person_id: "100812"
+    - department: "writing"
+      role: "Writer"
+      name: "Budd Schulberg"
+      person_id: "13399"
+    - department: "writing"
+      role: "Writer"
+      name: "Stan Silverman"
+      person_id: "100812"
     - department: "direction"
       role: "director"
       name: "Adrian Hall"
@@ -752,9 +764,7 @@ No orchestra credits recorded.
 | Production Supervisor | Maureen F Gibson |
 | Stunt and Fight Coordinator | Michael Giansanti |
 | Technical Supervisor | Christopher C Smith |
-| Writer | Budd Schulberg, Stan Silverman |
 | musical coordinator | William Meade |
-| playwright | Stan Silverman |
 | production supervisor | Maureen F Gibson |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

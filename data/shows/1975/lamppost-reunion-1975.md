@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis LaRusso II"
+      person_id: "pbp-louislarussoii"
     - department: "direction"
       role: "director"
       name: "Tom Signorelli"
@@ -355,10 +363,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -474,8 +482,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Mr. Garofalo's evening clothes designed | Jacques Bellini |
-| Writer | Louis LaRusso II |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

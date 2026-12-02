@@ -513,6 +513,14 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Jean Poiret"
+      person_id: "53708"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -1793,10 +1801,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2033,7 +2041,6 @@ No orchestra credits recorded.
 | Rehearsal Pianist | Patrick Holland |
 | assistant to mr. laurents | Robert Schear |
 | assistant to mr. pippin | Nick Archer |
-| bookwriter | Harvey Fierstein |
 | dance captain | Dennis Callahan |
 | management assistant | Jeff Capitola |
 | management associate | Joey Parnes |
@@ -2041,7 +2048,6 @@ No orchestra credits recorded.
 | production assistant | Trey Hunt |
 | production photographer | Martha Swope |
 | rehearsal pianist | Patrick Holland |
-| source material (based on play) | Jean Poiret |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

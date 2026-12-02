@@ -176,6 +176,14 @@ people:
       role: "Incidental Music"
       name: "Jacques Urbont"
       person_id: "51044"
+    - department: "writing"
+      role: "playwright"
+      name: "Irene Kamp"
+      person_id: "48482"
+    - department: "writing"
+      role: "Writer"
+      name: "Irene Kamp"
+      person_id: "48482"
     - department: "direction"
       role: "director"
       name: "George Schaefer"
@@ -406,10 +414,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irene Kamp |
-| playwright | Irene Kamp |
+No other credits credits recorded.
 
 ## Box Office
 

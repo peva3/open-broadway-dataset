@@ -141,6 +141,10 @@ people:
       role: "Musical Director"
       name: "Ben M Jerome"
       person_id: "9250"
+    - department: "writing"
+      role: "Source Material (from a story)"
+      name: "Frederic S. Isham"
+      person_id: "pbp-fredericsisham"
     - department: "direction"
       role: "director (staging)"
       name: "H H Frazee"
@@ -347,7 +351,6 @@ No orchestra credits recorded.
 | Featured Songs | Frank Crumit |
 | Lyrics | Irving Caesar |
 | Music | Ben M Jerome, Philip Charig |
-| Source Material (from a story) | Frederic S. Isham |
 
 ## Box Office
 

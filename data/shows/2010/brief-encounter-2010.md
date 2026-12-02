@@ -131,6 +131,14 @@ people:
       role: "U.S. Musical Director"
       name: "Andy Einhorn"
       person_id: "4862"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -551,10 +559,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -711,13 +719,11 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Original Music | Stu Barker |
 | Photographer | Carol Rosegg |
-| Playwright | Noel Coward |
 | Produced in Association with | Cineworld, Dafydd Rogers, David Pugh |
 | Roundabout Literary Manager | Jill Rafson |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Neil Murray |
 | adaptor | Emma Rice |
-| playwright | Noel Coward |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

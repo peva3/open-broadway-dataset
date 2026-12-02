@@ -129,6 +129,14 @@ people:
       role: "Orchestration"
       name: "Michael Patterson"
       person_id: "79053"
+    - department: "writing"
+      role: "playwright"
+      name: "Elaine May"
+      person_id: "28908"
+    - department: "writing"
+      role: "Playwright"
+      name: "Elaine May"
+      person_id: "28908"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -641,12 +649,10 @@ No orchestra credits recorded.
 | Mel | Brian Kerwin |
 | Mitzi Grade | J Smith Cameron |
 | Photographer | Joan Marcus |
-| Playwright | Elaine May |
 | Produced by Special Arrangement with | Julian Schlossberg, Roy Furman |
 | Ron | Brian Kerwin |
 | Sherman | Jere Burns |
 | fight consultant | Brent Langdon |
-| playwright | Elaine May |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

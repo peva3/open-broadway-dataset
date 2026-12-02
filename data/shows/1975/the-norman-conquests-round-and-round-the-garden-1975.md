@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "director"
       name: "Eric Thompson"
@@ -464,8 +472,6 @@ No orchestra credits recorded.
 | Original London Production Presenter | Michael Codron |
 | Produced in Association with | Martin Richards, Victor D'Arc |
 | Production Associate | Robert Linden |
-| Writer | Alan Ayckbourn |
-| playwright | Alan Ayckbourn |
 | production associate | Robert Linden |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

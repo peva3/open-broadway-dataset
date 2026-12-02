@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Winifred Lenihan"
+      person_id: "111966"
+    - department: "writing"
+      role: "Writer"
+      name: "Vera Caspary"
+      person_id: "pbp-veracaspary"
+    - department: "writing"
+      role: "Writer"
+      name: "Winifred Lenihan"
+      person_id: "111966"
     - department: "direction"
       role: "director (staging)"
       name: "Winifred Lenihan"
@@ -335,10 +347,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vera Caspary, Winifred Lenihan |
-| playwright | Winifred Lenihan |
+No other credits credits recorded.
 
 ## Box Office
 

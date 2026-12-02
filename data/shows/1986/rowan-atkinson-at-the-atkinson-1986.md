@@ -64,6 +64,22 @@ people:
       role: "Incidental Music"
       name: "Howard Goodall"
       person_id: "47415"
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Elton"
+      person_id: "9170"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Curtis"
+      person_id: "92637"
+    - department: "writing"
+      role: "Writer"
+      name: "Rowan Atkinson"
+      person_id: "96438"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Elton"
+      person_id: "9170"
     - department: "direction"
       role: "director"
       name: "Mike Ockrent"
@@ -329,8 +345,6 @@ No guest appearances recorded.
 | Production Supervisor | Mitchell Erickson |
 | Technical Supervisor | Peter Fulbright |
 | The "Schoolmaster" monologue was written by | Richard Sparks |
-| Writer | Ben Elton, Richard Curtis, Rowan Atkinson |
-| playwright | Ben Elton |
 | production supervisor | Mitchell Erickson |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | The Messrs Nederlander |

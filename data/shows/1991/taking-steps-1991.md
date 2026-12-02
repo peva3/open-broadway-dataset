@@ -123,6 +123,14 @@ people:
       role: "Incidental Music"
       name: "John Pattison"
       person_id: "58314"
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "director"
       name: "Alan Strachan"
@@ -423,10 +431,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alan Ayckbourn |
-| playwright | Alan Ayckbourn |
+No other credits credits recorded.
 
 ## Box Office
 

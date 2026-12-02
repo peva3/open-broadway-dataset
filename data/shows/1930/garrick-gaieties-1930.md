@@ -402,6 +402,10 @@ people:
       role: "musical director"
       name: "\"ii\" Tom Jones"
       person_id: "105460"
+    - department: "writing"
+      role: "sketches"
+      name: "\"ii\" Arthur Sullivan"
+      person_id: "7334"
     - department: "direction"
       role: "choreographer"
       name: "Olin Howard"
@@ -625,9 +629,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | "ii" Arthur Sullivan |
+No other credits credits recorded.
 
 ## Box Office
 

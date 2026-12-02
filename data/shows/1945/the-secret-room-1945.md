@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Turney"
+      person_id: "94913"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Turney"
+      person_id: "94913"
     - department: "direction"
       role: "director"
       name: "Moss Hart"
@@ -293,8 +301,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Haila Stoddard |
-| Writer | Robert Turney |
-| playwright | Robert Turney |
 
 ## Box Office
 

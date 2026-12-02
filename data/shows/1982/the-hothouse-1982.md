@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "Director"
       name: "Adrian Hall"
@@ -262,10 +270,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -377,8 +385,6 @@ No orchestra credits recorded.
 | --- | --- |
 | American Premiere in March 1982 | Trinity Square Repertory Company |
 | Produced in Association with | Adrian Hall |
-| Writer | Harold Pinter |
-| playwright | Harold Pinter |
 
 ## Box Office
 

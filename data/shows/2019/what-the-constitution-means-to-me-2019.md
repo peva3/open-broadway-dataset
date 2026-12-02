@@ -82,6 +82,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Heidi Schreck"
+      person_id: "44935"
     - department: "direction"
       role: "director"
       name: "Oliver Butler"
@@ -555,10 +559,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -681,7 +685,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dramaturg | Sarah Lunnie |
 | General Management | 321 Theatrical Management |
-| Playwright | Heidi Schreck |
 | Production Management | Bethany Weinstein Stewert |
 | Vocal Coach | Dawn-Elin Fraser |
 

@@ -297,6 +297,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aeschylus"
+      person_id: "1245"
+    - department: "writing"
+      role: "Writer"
+      name: "Aeschylus"
+      person_id: "1245"
     - department: "direction"
       role: "director"
       name: "Andrei Serban"
@@ -651,12 +659,10 @@ No orchestra credits recorded.
 | NYSF Production Supervisor | Jason Steven Cohen |
 | Photographer | George E Joseph |
 | Using fragments of the original Greek and the translation | Edith Hamilton |
-| Writer | Aeschylus |
 | assistant to miss tipton | Tom Rowe |
 | assistant to mr. loquasto | Hilary Rosenfeld |
 | assistant to mr. schmidt | Woods Mackintosh |
 | nysf production supervisor | Jason Steven Cohen |
-| playwright | Aeschylus |
 | production photographer | George E Joseph |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

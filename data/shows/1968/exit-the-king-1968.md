@@ -91,6 +91,14 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Ionesco"
+      person_id: "32366"
     - department: "direction"
       role: "Director"
       name: "Ellis Rabb"
@@ -295,8 +303,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Donald Watson |
-| Writer | Eugene Ionesco |
-| playwright | Eugene Ionesco |
 
 ## Box Office
 

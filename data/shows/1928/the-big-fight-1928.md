@@ -335,6 +335,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Max Marcin"
+      person_id: "77366"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Herbert Gropper"
+      person_id: "80082"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Marcin"
+      person_id: "77366"
     - department: "direction"
       role: "director (staging)"
       name: "David Belasco"
@@ -529,10 +541,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Max Marcin, Milton Herbert Gropper |
-| playwright | Max Marcin |
+No other credits credits recorded.
 
 ## Box Office
 

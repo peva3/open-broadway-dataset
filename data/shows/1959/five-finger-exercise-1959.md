@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Shaffer"
+      person_id: "89429"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Shaffer"
+      person_id: "89429"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -263,10 +271,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -384,9 +392,7 @@ No orchestra credits recorded.
 | Assistant to Mr. Smith | William Pitkin |
 | Miss Tandy\'s clothes executed | Ray Diffen |
 | Produced by Arrangement with | H.M. Tennent, Ltd. |
-| Writer | Peter Shaffer |
 | assistant to mr. smith | William Pitkin |
-| playwright | Peter Shaffer |
 | production assistant | Michael Mabry |
 | theatre owner / operator | Irving Berlin |
 

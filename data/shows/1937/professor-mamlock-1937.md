@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Wolf"
+      person_id: "37184"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Wolf"
+      person_id: "37184"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Bolton"
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | German Translator | Anne Bromberger |
-| Writer | Friedrich Wolf |
-| playwright | Friedrich Wolf |
 
 ## Box Office
 

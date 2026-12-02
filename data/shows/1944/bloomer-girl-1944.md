@@ -636,6 +636,14 @@ people:
       role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Saidy"
+      person_id: "36625"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lilith James"
+      person_id: "67252"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -1031,9 +1039,7 @@ No orchestra credits recorded.
 | Music | Harold Arlen |
 | Produced in Association With | Nat Goldstone |
 | Production Supervisor | Martin Manulis |
-| bookwriter | Fred Saidy |
 | production supervisor | Martin Manulis |
-| source material (based on play) | Lilith James |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

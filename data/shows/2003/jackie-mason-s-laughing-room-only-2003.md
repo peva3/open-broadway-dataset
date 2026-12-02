@@ -142,6 +142,10 @@ people:
       role: "Vocal Arrangements"
       name: "Joseph Baker"
       person_id: "59403"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Digby Wolfe"
+      person_id: "23575"
     - department: "direction"
       role: "assistant director"
       name: "Jayme McDaniel"
@@ -570,7 +574,6 @@ No guest appearances recorded.
 | Personal Assistant to Jackie Mason and Jyll Rosenfeld | Melissa Flores |
 | Photographer | Bill Milne |
 | Technical Supervisor | Michael W Kelly |
-| bookwriter | Digby Wolfe |
 | dance captain | Danette Holden |
 | music copyist | David Wolfson |
 | production assistant | Jennifer Marik |

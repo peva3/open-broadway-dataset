@@ -85,6 +85,14 @@ people:
       role: "music arranger"
       name: "Walter Marks"
       person_id: "109190"
+    - department: "writing"
+      role: "playwright"
+      name: "Enid Rudd"
+      person_id: "31042"
+    - department: "writing"
+      role: "Writer"
+      name: "Enid Rudd"
+      person_id: "31042"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -329,8 +337,6 @@ No guest appearances recorded.
 | --- | --- |
 | Featured Songs | Walter Marks |
 | Music Arrangements | Walter Marks |
-| Writer | Enid Rudd |
-| playwright | Enid Rudd |
 
 ## Box Office
 

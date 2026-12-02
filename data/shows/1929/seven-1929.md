@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank J Collins"
+      person_id: "35594"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank J Collins"
+      person_id: "35594"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Atwill"
@@ -279,10 +287,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank J Collins |
-| playwright | Frank J Collins |
+No other credits credits recorded.
 
 ## Box Office
 

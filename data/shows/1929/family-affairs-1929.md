@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "writing"
+      role: "Writer"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "writing"
+      role: "Writer"
+      name: "Lowell Brentano"
+      person_id: "pbp-lowellbrentano"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -265,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Earle Crooker, Lowell Brentano |
-| playwright | Earle Crooker |
+No other credits credits recorded.
 
 ## Box Office
 

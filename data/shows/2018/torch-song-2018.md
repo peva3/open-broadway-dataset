@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Playwright"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "producer (founder & artistic director, second stage theater)"
       name: "Carole Rothman"
@@ -529,10 +537,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -679,9 +687,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Captain | Claybourne Elder |
-| Playwright | Harvey Fierstein |
 | Production Photographer | Matthew Murphy |
-| playwright | Kenyon Nicholson |
 
 ## Box Office
 

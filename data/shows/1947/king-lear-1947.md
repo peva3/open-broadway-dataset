@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Donald Wolfit"
@@ -379,8 +387,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs with Lyrics | Marc Blitzstein |
 | Produced by Arrangement with | Advance Players Association, Ltd. |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

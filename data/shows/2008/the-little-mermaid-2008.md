@@ -579,6 +579,14 @@ people:
       role: "Dance Music Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Hans Christian Andersen"
+      person_id: "43094"
+    - department: "writing"
+      role: "source material (based on motion picture)"
+      name: "Walt Disney Pictures"
+      person_id: "108891"
     - department: "direction"
       role: "associate director"
       name: "Brian Hill"
@@ -1746,10 +1754,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2085,8 +2093,6 @@ No guest appearances recorded.
 | reed 1 | Steven Kenyon |
 | reed 2 | David Young |
 | reed 3 | Marc Phanuef |
-| source material (based on motion picture) | Walt Disney Pictures |
-| source material (based on story) | Hans Christian Andersen |
 
 ## Box Office
 

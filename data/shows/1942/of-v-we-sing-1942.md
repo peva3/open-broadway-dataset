@@ -199,6 +199,10 @@ people:
       role: "Composer"
       name: "Toby Sacher"
       person_id: "pbp-tobysacher"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mel Tolkin"
+      person_id: "78027"
     - department: "direction"
       role: "director (staging)"
       name: "Perry Bruskin"
@@ -399,7 +403,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Al Geto, Mel Tolkin, Sam Locke |
 | Lyrics | Alfred Hayes, Arthur Zipser, Bea Goldsmith, Joe Barian, Mike Stratton, Roslyn Harvey |
-| bookwriter | Mel Tolkin |
 
 ## Box Office
 

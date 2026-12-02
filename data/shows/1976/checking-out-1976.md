@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allen Swift"
+      person_id: "3822"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen Swift"
+      person_id: "3822"
     - department: "direction"
       role: "director"
       name: "Jerry Adler"
@@ -394,8 +402,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Paintings | Robert Yodice |
 | Technical Supervisor | Sander Hacker |
-| Writer | Allen Swift |
-| playwright | Allen Swift |
 | technical supervisor | Sander Hacker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -284,6 +284,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
+    - department: "writing"
+      role: "Playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director"
       name: "James Naughton"
@@ -566,10 +574,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -733,12 +741,10 @@ No music credits recorded.
 | Associate Production Supervisor | Patrick Sullivan |
 | Dialect Coach | Ralph Zito, Tim Monich |
 | Photographer | Joan Marcus |
-| Playwright | Thornton Wilder |
 | Production Supervisor | Arthur P Siccardi |
 | Technical Supervisor | Arthur P Siccardi |
 | associate production supervisor | Pat Sullivan |
 | dialect coach | Ralph Zito |
-| playwright | Thornton Wilder |
 | production photographer | Joan Marcus |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -349,10 +357,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -477,8 +485,6 @@ No orchestra credits recorded.
 | Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Gloria Muzio |
 | Technical Supervisor | Sam Gossard |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Sam Gossard |

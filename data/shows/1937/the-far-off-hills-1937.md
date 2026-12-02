@@ -103,7 +103,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lennox Robinson"
+      person_id: "65975"
+    - department: "writing"
+      role: "Writer"
+      name: "Lennox Robinson"
+      person_id: "65975"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -258,8 +266,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Messrs Shubert |
-| Writer | Lennox Robinson |
-| playwright | Lennox Robinson |
 
 ## Box Office
 

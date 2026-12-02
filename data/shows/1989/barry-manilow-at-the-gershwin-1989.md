@@ -53,6 +53,10 @@ people:
       role: "Musical Director"
       name: "Ron Pedley"
       person_id: "95671"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mitzi Welch"
+      person_id: "81241"
     - department: "direction"
       role: "director"
       name: "Kevin Carlisle"
@@ -357,7 +361,6 @@ No guest appearances recorded.
 | Tour Manager | Les Joyce |
 | Video Design | Transformedia , Inc. |
 | Vocals | Debra Byrd |
-| bookwriter | Mitzi Welch |
 | production associate | Randy Doney |
 | sound consultant | Michael DeLugg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

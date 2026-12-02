@@ -181,6 +181,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Adaptation"
+      name: "Abram Hill"
+      person_id: "pbp-abramhill"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Weiss"
@@ -372,7 +376,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Abram Hill |
 | Adapted from the Novel "Walk Hard-Talk Aloud" | Len Zinberg |
 
 ## Box Office

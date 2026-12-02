@@ -329,6 +329,10 @@ people:
       role: "Musical Director"
       name: "Howard Shanet"
       person_id: "47534"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Marc Blitzstein"
+      person_id: "71981"
     - department: "direction"
       role: "director"
       name: "Howard Da Silva"
@@ -551,7 +555,6 @@ No orchestra credits recorded.
 | Book | Marc Blitzstein |
 | Lyrics | Marc Blitzstein |
 | Music | Marc Blitzstein |
-| bookwriter | Marc Blitzstein |
 
 ## Box Office
 

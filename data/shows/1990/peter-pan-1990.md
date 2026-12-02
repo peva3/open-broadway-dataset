@@ -427,6 +427,10 @@ people:
       role: "Musical Supervisor"
       name: "Kevin Farrell"
       person_id: "63636"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director"
       name: "Fran Soeder"
@@ -870,7 +874,6 @@ No orchestra credits recorded.
 | Presented | Arthur Rubin, James M Nederlander |
 | Produced in Association with | Jon B Platt, P. P. Investments, Inc |
 | Tour Direction | Irving Siders, Marvin A Krauss |
-| bookwriter | James M Barrie |
 | dance captain | Bill Bateman |
 | flying effects | By Foy |
 | presenter | Arthur Rubin |

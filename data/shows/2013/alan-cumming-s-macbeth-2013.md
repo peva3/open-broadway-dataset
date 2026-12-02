@@ -65,6 +65,14 @@ people:
       role: "composer"
       name: "Max Richter"
       person_id: "77390"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "co-director"
       name: "John Tiffany"
@@ -425,12 +433,10 @@ No orchestra credits recorded.
 | General Management | Bespoke Theatricals |
 | Movement | Christine Devaney |
 | Music | Max Richter |
-| Playwright | William Shakespeare |
 | Production Management | Juniper Street Productions |
 | Production Photography | Jeremy Daniel |
 | Video Design | Ian William Galloway |
 | Voice | Ros Steen |
-| playwright | William Shakespeare |
 
 ## Box Office
 

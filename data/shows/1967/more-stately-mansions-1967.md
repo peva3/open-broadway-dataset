@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -471,8 +479,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | Quinto Productions, Inc. |
 | Produced in association with | Center Theatre Group |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 | production associate | Marjorie Martin |
 | theatre owner / operator | The Shubert Organization |
 

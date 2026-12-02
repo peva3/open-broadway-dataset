@@ -122,6 +122,14 @@ people:
       role: "Music Director of Theatre National Populaire"
       name: "Maurice Jarre"
       person_id: "77171"
+    - department: "writing"
+      role: "playwright"
+      name: "Pierre Corneille"
+      person_id: "90157"
+    - department: "writing"
+      role: "Writer"
+      name: "Pierre Corneille"
+      person_id: "90157"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Vilar"
@@ -379,8 +387,6 @@ No orchestra credits recorded.
 | General Administrator of Theatre National Populaire | Jean Rouvet |
 | Produced in Association with | Government of the French Republic |
 | Secretary of Administration of Theatre National Populaire | Rejane Bansard |
-| Writer | Pierre Corneille |
-| playwright | Pierre Corneille |
 
 ## Box Office
 

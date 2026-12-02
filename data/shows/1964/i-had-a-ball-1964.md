@@ -462,6 +462,10 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -693,10 +697,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -891,7 +895,6 @@ No orchestra credits recorded.
 | Music | Jack Lawrence, Stan Freeman |
 | Orchestra Personnel Manager | Morris Stonzek |
 | Technical Consultant | Jules Fischer |
-| bookwriter | Jerome Chodorov |
 | dance captain | Marty Allen |
 | orchestra personnel manager | Morris Stonzek |
 | technical consultant | Jules Fischer |

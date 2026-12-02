@@ -272,6 +272,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Hopkins"
@@ -485,8 +493,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Acting version | Charles Hopkins |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

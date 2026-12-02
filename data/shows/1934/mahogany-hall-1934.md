@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Robinson"
+      person_id: "16905"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Robinson"
+      person_id: "16905"
     - department: "direction"
       role: "director (staging)"
       name: "Eduardo Ciannelli"
@@ -393,10 +401,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Robinson |
-| playwright | Charles Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

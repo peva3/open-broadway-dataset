@@ -772,14 +772,58 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "writing"
+      role: "sketches"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "director (sketches director)"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "writing"
+      role: "sketches (addional material)"
+      name: "Oliver Wakefield"
+      person_id: "86001"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches"
+      name: "Peter DeVries"
+      person_id: "89107"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Lee Rogow"
+      person_id: "pbp-leerogow"
+    - department: "writing"
+      role: "Additional Sketch"
+      name: "Mort Green"
+      person_id: "pbp-mortgreen"
+    - department: "writing"
+      role: "Additional Sketch"
+      name: "Nat Hiken"
+      person_id: "pbp-nathiken"
+    - department: "writing"
+      role: "Additional Sketch"
+      name: "George Foster"
+      person_id: "38739"
+    - department: "writing"
+      role: "Additional Sketch"
+      name: "William Friedberg"
+      person_id: "pbp-williamfriedberg"
+    - department: "writing"
+      role: "Sketch Director"
+      name: "Jules Dassin"
+      person_id: "60849"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
-    - department: "direction"
-      role: "director (sketches director)"
-      name: "Jules Dassin"
-      person_id: "60849"
     - department: "direction"
       role: "publicity director"
       name: "Samuel J Friedman"
@@ -788,10 +832,6 @@ people:
       role: "Staging of Dances and Musical Numbers"
       name: "Jerome Robbins"
       person_id: "54836"
-    - department: "direction"
-      role: "Sketch Director"
-      name: "Jules Dassin"
-      person_id: "60849"
     - department: "direction"
       role: "Publicity Director"
       name: "Samuel J Friedman"
@@ -975,10 +1015,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1156,10 +1196,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Publicity Director | Samuel J Friedman |
-| Sketch Director | Jules Dassin |
 | Staging of Dances and Musical Numbers | Jerome Robbins |
 | choreographer | Jerome Robbins |
-| director (sketches director) | Jules Dassin |
 | publicity director | Samuel J Friedman |
 
 ## Design
@@ -1203,8 +1241,6 @@ No orchestra credits recorded.
 | --- | --- |
 | "The Voice of Inexperience" | Oliver Wakefield |
 | Additional Lyrics | Sammy Cahn |
-| Additional Sketch | George Foster, Mort Green, Nat Hiken, William Friedberg |
-| Additional Sketches | Arnold B Horwitt, Lee Rogow |
 | Ballet Music | David Baker, Genevieve Pitot |
 | Featured Songs | Sheldon Harnick |
 | Lyrics | Ogden Nash |
@@ -1212,13 +1248,10 @@ No orchestra credits recorded.
 | Orchestra Contractor | Philip Palmer |
 | Production Supervisor | John Murray Anderson |
 | Scenario for "Roundabout" | Horton Foote, Jerome Robbins |
-| Sketches | Charles Sherman, Peter DeVries |
 | assistant to mr. robbins | June Graham |
 | assistant to mr. white | Elinor Robbins |
 | orchestra contractor | Phil Palmer |
 | production supervisor | John Murray Anderson |
-| sketches | Charles Sherman |
-| sketches (addional material) | Oliver Wakefield |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

@@ -303,6 +303,14 @@ people:
       role: "Musical Director"
       name: "Robert Brandzel"
       person_id: "93792"
+    - department: "writing"
+      role: "source material (suggested by life and works)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "director/choreographer"
       name: "Albert Marre"
@@ -613,10 +621,8 @@ No guest appearances recorded.
 | Music | Mitch Leigh |
 | Music Arrangements | Music Makers, Inc. |
 | Musical Coordinator | Earl Shendell |
-| Writer | Dale Wasserman |
 | musical coordinator | Earl Shendell |
 | settings/lighting | Howard Bay |
-| source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -293,6 +293,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Kingsley"
@@ -488,8 +496,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel "The Outward Room" | Millen Brand |
-| Writer | Sidney Kingsley |
-| playwright | Sidney Kingsley |
 
 ## Box Office
 

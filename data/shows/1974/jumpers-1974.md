@@ -256,6 +256,14 @@ people:
       role: "Lyricist"
       name: "Mort Goode"
       person_id: "pbp-mortgoode"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "choreographer"
       name: "Dennis Nahat"
@@ -551,8 +559,6 @@ No orchestra credits recorded.
 | Miss Clayburgh\'s special bedroom costumes | Fernando Sanchez |
 | Music Arrangements | Claus Ogerman |
 | Original lyrics | Tom Stoppard |
-| Writer | Tom Stoppard |
-| playwright | Tom Stoppard |
 
 ## Box Office
 

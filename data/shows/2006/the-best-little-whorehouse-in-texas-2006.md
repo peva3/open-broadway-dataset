@@ -628,6 +628,10 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -1153,7 +1157,6 @@ No guest appearances recorded.
 | Lyrics | Carol Hall |
 | Music | Carol Hall |
 | Photographer | Jay Brady |
-| bookwriter | Peter Masterson |
 | production photographer | Jay Brady |
 
 ## Box Office

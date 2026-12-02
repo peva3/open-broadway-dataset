@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kevin Heelan"
+      person_id: "63645"
+    - department: "writing"
+      role: "Writer"
+      name: "Kevin Heelan"
+      person_id: "63645"
     - department: "direction"
       role: "director"
       name: "Art Wolff"
@@ -307,8 +315,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | Boyd Ralph, Ken Cotthoff |
 | Special Visual and Audio Effects | Tom Brumberger |
-| Writer | Kevin Heelan |
-| playwright | Kevin Heelan |
 | production photographer | Martha Swope |
 
 ## Box Office

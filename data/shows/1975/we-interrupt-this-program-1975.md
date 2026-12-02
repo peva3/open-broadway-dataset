@@ -317,6 +317,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "direction"
       role: "director"
       name: "Jerry Adler"
@@ -610,9 +618,7 @@ No orchestra credits recorded.
 | Produced in association with | ABC Entertainment |
 | Production Associate | Hildy Parks |
 | Project Development | Richard Hummler |
-| Writer | Norman Krasna |
 | assistant to mr. weiss | Judith Binus |
-| playwright | Norman Krasna |
 | production associate | Hildy Parks |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

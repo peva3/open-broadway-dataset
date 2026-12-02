@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Denker"
+      person_id: "46084"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Denker"
+      person_id: "46084"
     - department: "direction"
       role: "director"
       name: "Alfred Ryder"
@@ -454,9 +462,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Henry Denker |
 | assistant to mr. oenslager | Klaus Holm |
-| playwright | Henry Denker |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

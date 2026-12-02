@@ -150,6 +150,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mel Tolkin"
+      person_id: "78027"
+    - department: "writing"
+      role: "Writer"
+      name: "Mel Tolkin"
+      person_id: "78027"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucille Kallen"
+      person_id: "pbp-lucillekallen"
     - department: "direction"
       role: "director"
       name: "Elliot Silverstein"
@@ -375,10 +387,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lucille Kallen, Mel Tolkin |
-| playwright | Mel Tolkin |
+No other credits credits recorded.
 
 ## Box Office
 

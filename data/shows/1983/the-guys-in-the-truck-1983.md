@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Reifsnyder"
+      person_id: "47517"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Reifsnyder"
+      person_id: "47517"
     - department: "direction"
       role: "director"
       name: "David Black"
@@ -369,8 +377,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Production Property Person | Laura Koch |
 | Production Supervisor | Jeremiah J Harris |
-| Writer | Howard Reifsnyder |
-| playwright | Howard Reifsnyder |
 | production photographer | Carol Rosegg |
 | production supervisor | Jeremiah Harris |
 | theatre operator | Midtown Theatre Corporation |

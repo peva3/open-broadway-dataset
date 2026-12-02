@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Bill Irwin"
+      person_id: "11166"
     - department: "direction"
       role: "Director"
       name: "Brandon J Dirden"
@@ -515,12 +523,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Bill Irwin |
 | Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
 | Creative Consultant | David Bruin |
 | Fight Captain | Brandon Dial |
 | Movement Direction | Lorenzo Pisoni |
-| Playwright | Molière |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Videographers | Super Awesome Friends |

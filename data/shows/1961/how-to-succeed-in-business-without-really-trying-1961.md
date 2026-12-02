@@ -493,6 +493,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Shepherd Mead"
+      person_id: "99751"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Fosse"
@@ -1025,10 +1033,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1257,11 +1265,9 @@ No orchestra credits recorded.
 | Orchestra Personnel Manager | Henry Topper |
 | Produced in Association with | Frank Productions, Inc. |
 | Production Supervisor | Phil Friedman |
-| bookwriter | Jack Weinstock |
 | dance captain | Dale Moreda |
 | orchestra personnel manager | Henry Topper |
 | production supervisor | Phil Friedman |
-| source material (based on book) | Shepherd Mead |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

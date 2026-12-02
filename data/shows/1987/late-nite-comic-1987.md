@@ -279,6 +279,10 @@ people:
       role: "Vocal Arrangements"
       name: "James Raitt"
       person_id: "52064"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Allan Knee"
+      person_id: "3685"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Danielle P Connell"
@@ -641,7 +645,6 @@ No orchestra credits recorded.
 | Music Contractor | Bill Meade |
 | Originally Presented at | American Musical Theatre, Inc. |
 | Photographer | Martha Swope and Associates |
-| bookwriter | Allan Knee |
 | music contractor | Bill Meade |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

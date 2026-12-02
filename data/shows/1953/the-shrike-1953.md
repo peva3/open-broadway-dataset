@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Kramm"
+      person_id: "59738"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Kramm"
+      person_id: "59738"
     - department: "direction"
       role: "director (staging)"
       name: "Joseph Kramm"
@@ -462,8 +470,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In charge of the production | Jean Dalrymple |
-| Writer | Joseph Kramm |
-| playwright | Joseph Kramm |
 
 ## Box Office
 

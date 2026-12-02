@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
@@ -270,8 +278,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association With | William R Katzell |
 | Production Staff | Richard McMurray |
-| Writer | Arthur Laurents |
-| playwright | Arthur Laurents |
 
 ## Box Office
 

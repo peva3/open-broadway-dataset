@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elsie Schauffler"
+      person_id: "30427"
+    - department: "writing"
+      role: "Writer"
+      name: "Elsie Schauffler"
+      person_id: "30427"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -356,10 +364,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elsie Schauffler |
-| playwright | Elsie Schauffler |
+No other credits credits recorded.
 
 ## Box Office
 

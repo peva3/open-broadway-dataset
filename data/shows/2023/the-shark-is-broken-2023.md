@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Co-Writer"
+      name: "Ian Shaw"
+      person_id: "pbp-ianshaw"
+    - department: "writing"
+      role: "Co-Writer"
+      name: "Joseph Nixon"
+      person_id: "pbp-josephnixon"
     - department: "direction"
       role: "Director"
       name: "Guy Masterson"
@@ -569,7 +577,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Co-Writer | Ian Shaw, Joseph Nixon |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Coby Getzug |
 | General Management | TT Partners |

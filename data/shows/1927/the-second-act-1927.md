@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maurice C Tull"
+      person_id: "77112"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice C Tull"
+      person_id: "77112"
     - department: "direction"
       role: "director"
       name: "Maurice C Tull"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Maurice C Tull |
-| playwright | Maurice C Tull |
+No other credits credits recorded.
 
 ## Box Office
 

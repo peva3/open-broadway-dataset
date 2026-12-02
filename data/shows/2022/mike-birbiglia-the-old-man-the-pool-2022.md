@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Mike Birbiglia"
+      person_id: "79570"
     - department: "direction"
       role: "Director"
       name: "Seth Barrish"
@@ -471,7 +475,6 @@ No orchestra credits recorded.
 | Photography | Emilio Madrid |
 | Production Management | Juniper Street Productions |
 | Story Consultant | Ira Glass |
-| Writer | Mike Birbiglia |
 
 ## Box Office
 

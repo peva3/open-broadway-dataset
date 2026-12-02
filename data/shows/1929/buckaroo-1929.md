@@ -237,6 +237,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Beahan"
+      person_id: "15962"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin L. Barker"
+      person_id: "pbp-edwinlbarker"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Wineman Barker"
+      person_id: "2290"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Beahan"
+      person_id: "15962"
     - department: "direction"
       role: "director (staging)"
       name: "Hamilton MacFadden"
@@ -410,10 +426,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Wineman Barker, Charles Beahan, Edwin L. Barker |
-| playwright | Charles Beahan |
+No other credits credits recorded.
 
 ## Box Office
 

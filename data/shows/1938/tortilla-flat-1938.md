@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Kirkland"
+      person_id: "50385"
     - department: "direction"
       role: "director (staging)"
       name: "Jack Kirkland"
@@ -291,8 +299,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel by | John Steinbeck |
-| Writer | Jack Kirkland |
-| playwright | Jack Kirkland |
 
 ## Box Office
 

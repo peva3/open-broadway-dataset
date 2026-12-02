@@ -76,6 +76,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "Lynne Meadow"
@@ -446,7 +450,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Consultant | Nathan Peck |
-| Playwright | Richard Greenberg |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Deborah Hecht |
 | author | Richard Greenberg |

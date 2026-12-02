@@ -442,6 +442,42 @@ people:
       role: "Musical Director"
       name: "Sherry Magee"
       person_id: "99825"
+    - department: "writing"
+      role: "playwright"
+      name: "EB White"
+      person_id: "26266"
+    - department: "writing"
+      role: "Writer"
+      name: "Florence Calkins"
+      person_id: "pbp-florencecalkins"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Ruskin"
+      person_id: "44359"
+    - department: "writing"
+      role: "Writer"
+      name: "EB White"
+      person_id: "26266"
+    - department: "writing"
+      role: "\"Majestic Hotel\" Writer"
+      name: "Richie Craig Jr."
+      person_id: "93293"
+    - department: "writing"
+      role: "\"Majestic Hotel\" Writer"
+      name: "Jerry Norris"
+      person_id: "54998"
+    - department: "writing"
+      role: "\"Majestic Hotel\" Writer"
+      name: "Erik Rhodes"
+      person_id: "31349"
+    - department: "writing"
+      role: "\"Majestic Hotel\" Writer"
+      name: "Ralph Sanford"
+      person_id: "91172"
+    - department: "writing"
+      role: "\"Majestic Hotel\" Writer"
+      name: "Mildred Tolle"
+      person_id: "79909"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -695,13 +731,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| "Majestic Hotel" Writer | Erik Rhodes, Jerry Norris, Mildred Tolle, Ralph Sanford, Richie Craig Jr. |
 | Book | Michael H Cleary, Ogden Nash |
 | Conception | Florence Calkins |
 | Lyrics | Herman Hupfeld, Malcolm McComb, Mann Holiner, Max Lief, Nathaniel Lief, Ogden Nash |
 | Music | Alberta Nichols, Herman Hupfeld, Michael H Cleary, Will Irwin |
-| Writer | EB White, Florence Calkins, Harry Ruskin |
-| playwright | EB White |
 
 ## Box Office
 

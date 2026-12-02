@@ -102,6 +102,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Hamilton"
+      person_id: "87189"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Hamilton"
+      person_id: "87189"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -360,9 +368,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Supervisor | Douglas W Schmidt |
-| Writer | Patrick Hamilton |
 | lighting supervisor | Douglas W Schmidt |
-| playwright | Patrick Hamilton |
 
 ## Box Office
 

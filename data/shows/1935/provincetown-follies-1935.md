@@ -108,6 +108,10 @@ people:
       role: "composer"
       name: "Dave Stamper"
       person_id: "21451"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Barrie Oliver"
+      person_id: "8499"
     - department: "direction"
       role: "director"
       name: "Lee Morrison"
@@ -282,7 +286,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Barrie Oliver, Frederick Herendeen, George K. Arthur, Gwynn Langdon |
 | Music | Arthur Jones, Dave Stamper, Mary Schaeffer, Sylvan Green, Trevor Jones |
-| bookwriter | Barrie Oliver |
 
 ## Box Office
 

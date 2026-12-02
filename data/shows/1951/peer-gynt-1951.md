@@ -413,6 +413,18 @@ people:
       role: "Incidental Music"
       name: "Lan Adomian"
       person_id: "64542"
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Paul Green"
+      person_id: "87647"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -663,11 +675,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Paul Green |
 | Near East Music | Aviva, Hillel |
 | Produced in association with | Roger L Stevens, The American National Theatre and Academy |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 
 ## Box Office
 

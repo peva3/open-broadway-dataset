@@ -461,6 +461,10 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Weidman"
+      person_id: "58806"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
@@ -951,10 +955,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1159,7 +1163,6 @@ No guest appearances recorded.
 | additional material | Hugh Wheeler |
 | assistant to miss klotz | Domingo Rodriguez |
 | assistant to miss musser | Marilyn Rennagel |
-| bookwriter | John Weidman |
 | dance captain | Haruki Fujimoto |
 | technical supervisor | John Jay Moore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

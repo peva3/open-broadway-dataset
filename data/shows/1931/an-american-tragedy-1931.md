@@ -279,6 +279,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Kearney"
+      person_id: "87208"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Kearney"
+      person_id: "87208"
+    - department: "writing"
+      role: "Source Material"
+      name: "Theodore Dreiser"
+      person_id: "104131"
     - department: "direction"
       role: "director"
       name: "George Greenberg"
@@ -462,11 +474,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Theodore Dreiser |
-| Writer | Patrick Kearney |
-| playwright | Patrick Kearney |
+No other credits credits recorded.
 
 ## Box Office
 

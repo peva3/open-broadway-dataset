@@ -604,6 +604,10 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "choreographer"
       name: "George Hale"
@@ -881,7 +885,6 @@ No orchestra credits recorded.
 | Book | George S Kaufman, Morrie Ryskind |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | Morrie Ryskind |
 
 ## Box Office
 

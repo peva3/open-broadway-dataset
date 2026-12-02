@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Mullally"
+      person_id: "24051"
+    - department: "writing"
+      role: "Writer"
+      name: "H. A. Archibald"
+      person_id: "pbp-haarchibald"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Mullally"
+      person_id: "24051"
     - department: "direction"
       role: "director (staging)"
       name: "Don Mullally"
@@ -254,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Don Mullally, H. A. Archibald |
-| playwright | Don Mullally |
+No other credits credits recorded.
 
 ## Box Office
 

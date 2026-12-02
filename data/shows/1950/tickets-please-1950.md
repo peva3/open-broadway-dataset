@@ -301,6 +301,26 @@ people:
       role: "Incidental Music"
       name: "Harold Hastings"
       person_id: "43306"
+    - department: "writing"
+      role: "sketches"
+      name: "Jack Roche"
+      person_id: "50609"
+    - department: "writing"
+      role: "Sketches"
+      name: "Harry Herrmann"
+      person_id: "pbp-harryherrmann"
+    - department: "writing"
+      role: "Sketches"
+      name: "Edmund Rice"
+      person_id: "pbp-edmundrice"
+    - department: "writing"
+      role: "Sketches"
+      name: "Jack Roche"
+      person_id: "50609"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ted Luce"
+      person_id: "103241"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bob Scheerer"
@@ -703,9 +723,7 @@ No orchestra credits recorded.
 | Lyrics | H Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
 | Music | H Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
 | Orchestra Personnel Manager | Harold Hastings |
-| Sketches | Edmund Rice, Harry Herrmann, Jack Roche, Ted Luce |
 | orchestra personnel manager | Hal Hastings |
-| sketches | Jack Roche |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

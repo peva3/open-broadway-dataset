@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Miles"
+      person_id: "46281"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Hoerner"
+      person_id: "pbp-charleshoerner"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Miles"
+      person_id: "46281"
     - department: "direction"
       role: "director (staging)"
       name: "Al Moritz"
@@ -303,10 +315,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Hoerner, Henry Miles |
-| playwright | Henry Miles |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "director"
       name: "Alfred Lunt"
@@ -562,9 +570,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted From "Auprès de Ma Blonde" | Marcel Achard |
-| Writer | SN Behrman |
 | assistant to mr. chaney | Tricia Broham |
-| playwright | SN Behrman |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

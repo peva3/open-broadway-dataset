@@ -126,6 +126,14 @@ people:
       role: "composer (incidental music)"
       name: "George Fenton"
       person_id: "38714"
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "Richard Eyre"
@@ -511,10 +519,8 @@ No orchestra credits recorded.
 | General Management Associate | Lisa Patterson |
 | Music | George Fenton |
 | Photographer | Ivan Kyncl |
-| Playwright | David Hare |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | Vocal Coach | Joan Washington |
-| playwright | David Hare |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

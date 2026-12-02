@@ -545,6 +545,10 @@ people:
       role: "New Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "assistant choreographer"
       name: "Lisa Shriver"
@@ -1677,10 +1681,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1974,7 +1978,6 @@ No guest appearances recorded.
 | production supervisor | Mitchell Lemsky |
 | promotions | Hugh Hysell Communications |
 | rehearsal pianist | Matthew Sklar |
-| source material (based on play) | Lynn Riggs |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

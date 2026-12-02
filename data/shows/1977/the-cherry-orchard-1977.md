@@ -355,6 +355,10 @@ people:
       role: "Incidental Music"
       name: "Elizabeth Swados"
       person_id: "29770"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Andrei Serban"
@@ -704,10 +708,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -874,7 +878,6 @@ No orchestra credits recorded.
 | Photographer | George E Joseph |
 | Poster Artist | Paul Davis |
 | Translator | Jean-Claude van Itallie |
-| Writer | Anton Chekhov |
 | nysf production supervisor | Jason Steven Cohen |
 | production photographer | George E Joseph |
 

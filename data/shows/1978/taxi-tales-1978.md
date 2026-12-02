@@ -144,6 +144,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard Melfi"
+      person_id: "66414"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard Melfi"
+      person_id: "66414"
     - department: "direction"
       role: "director"
       name: "Edward Berkeley"
@@ -380,8 +388,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Song "Taxi" | Jonathan Hogan |
-| Writer | Leonard Melfi |
-| playwright | Leonard Melfi |
 
 ## Box Office
 

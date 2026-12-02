@@ -333,6 +333,18 @@ people:
       role: "Conductor"
       name: "Sid Sayre"
       person_id: "100042"
+    - department: "writing"
+      role: "playwright"
+      name: "Dolph Singer"
+      person_id: "23847"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Linder"
+      person_id: "74709"
+    - department: "writing"
+      role: "Writer"
+      name: "Dolph Singer"
+      person_id: "23847"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -546,8 +558,6 @@ No orchestra credits recorded.
 | Lyrics ("Us on a Bus") | Tot Seymour |
 | Music | Sam Morrison |
 | Music ("Us on a Bus") | Vee Lawnhurst |
-| Writer | Dolph Singer, Mark Linder |
-| playwright | Dolph Singer |
 
 ## Box Office
 

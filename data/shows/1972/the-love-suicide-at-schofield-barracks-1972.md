@@ -233,6 +233,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Romulus Linney"
+      person_id: "95594"
+    - department: "writing"
+      role: "Writer"
+      name: "Romulus Linney"
+      person_id: "95594"
     - department: "direction"
       role: "director"
       name: "\"i\" John Berry"
@@ -487,8 +495,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Electronic Sound | Paul Earls |
 | Produced in association with | The American National Theatre and Academy |
-| Writer | Romulus Linney |
-| playwright | Romulus Linney |
 
 ## Box Office
 

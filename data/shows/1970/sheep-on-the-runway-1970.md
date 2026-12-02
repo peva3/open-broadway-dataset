@@ -153,6 +153,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Art Buchwald"
+      person_id: "6778"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -363,7 +367,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Art Buchwald |
 | production assistant | Doris Blum |
 | production photographer | Leo Friedman |
 

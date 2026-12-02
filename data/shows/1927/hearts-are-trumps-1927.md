@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Felix Gandera"
+      person_id: "33615"
+    - department: "writing"
+      role: "Writer"
+      name: "Felix Gandera"
+      person_id: "33615"
     - department: "direction"
       role: "director (staging)"
       name: "J Clifford Brooke"
@@ -339,10 +347,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Felix Gandera |
-| playwright | Felix Gandera |
+No other credits credits recorded.
 
 ## Box Office
 

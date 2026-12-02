@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Anderson"
+      person_id: "93693"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Anderson"
+      person_id: "93693"
     - department: "direction"
       role: "director"
       name: "Peter Glenville"
@@ -329,9 +337,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate to Mr. Mielziner | John Harvey |
-| Writer | Robert Anderson |
 | associate to mr. mielziner | John Harvey |
-| playwright | Robert Anderson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

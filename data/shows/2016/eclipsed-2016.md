@@ -129,6 +129,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Danai Gurira"
+      person_id: "20825"
     - department: "direction"
       role: "associate director"
       name: "Kyle Brown"
@@ -668,10 +672,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -807,7 +811,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Captain | Adeola Role |
 | Original Production | The Public Theater |
-| Playwright | Danai Gurira |
 | Produced in association with | Randolph Sturrup |
 | Production Management | Aurora Productions, Tech Production Services, Inc. |
 | Production Photographer | Joan Marcus |

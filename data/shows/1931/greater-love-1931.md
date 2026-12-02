@@ -111,6 +111,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nella Steward"
+      person_id: "84243"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Baird"
+      person_id: "pbp-anthonybaird"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Hay"
+      person_id: "75849"
+    - department: "writing"
+      role: "Writer"
+      name: "Bruce Spaulding"
+      person_id: "pbp-brucespaulding"
+    - department: "writing"
+      role: "Writer"
+      name: "Nella Steward"
+      person_id: "84243"
     - department: "direction"
       role: "director (staging)"
       name: "Gabriel Beer Hoffman"
@@ -270,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anthony Baird, Bruce Spaulding, Mary Hay, Nella Steward |
-| playwright | Nella Steward |
+No other credits credits recorded.
 
 ## Box Office
 

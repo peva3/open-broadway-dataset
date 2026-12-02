@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Lane"
+      person_id: "94386"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Lane"
+      person_id: "94386"
     - department: "direction"
       role: "director"
       name: "Nicholas Rock"
@@ -260,8 +268,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by | Sweet Alice, Ltd. |
-| Writer | Robert Lane |
-| playwright | Robert Lane |
 
 ## Box Office
 

@@ -272,6 +272,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lajos Zilahy"
+      person_id: "64522"
+    - department: "writing"
+      role: "Writer"
+      name: "Lajos Zilahy"
+      person_id: "64522"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Jeffrey Dell"
+      person_id: "pbp-jeffreydell"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -461,11 +473,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Jeffrey Dell |
-| Writer | Lajos Zilahy |
-| playwright | Lajos Zilahy |
+No other credits credits recorded.
 
 ## Box Office
 

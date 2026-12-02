@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Woody Allen"
+      person_id: "112112"
+    - department: "writing"
+      role: "Writer"
+      name: "Woody Allen"
+      person_id: "112112"
     - department: "direction"
       role: "casting director"
       name: "Linda Otto"
@@ -613,11 +621,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Charles Joffe, Jack Rollins |
-| Writer | Woody Allen |
 | assistant to mr. merrick | Helen Nickerson |
 | assistant to mr. mielziner | Leor C Warner |
 | assistant to mr. schlissel | Robert Greenwald |
-| playwright | Woody Allen |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | The Shubert Organization |
 

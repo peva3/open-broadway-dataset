@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Will Piper"
+      person_id: "110032"
+    - department: "writing"
+      role: "Writer"
+      name: "Lois Howell"
+      person_id: "68335"
+    - department: "writing"
+      role: "Writer"
+      name: "Will Piper"
+      person_id: "110032"
     - department: "direction"
       role: "director (staging)"
       name: "Roy Walling"
@@ -323,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lois Howell, Will Piper |
-| playwright | Will Piper |
+No other credits credits recorded.
 
 ## Box Office
 

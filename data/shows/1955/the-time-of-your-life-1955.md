@@ -255,6 +255,14 @@ people:
       role: "music arranger"
       name: "Max Marlin"
       person_id: "77367"
+    - department: "writing"
+      role: "playwright"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Writer"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "direction"
       role: "director (staging)"
       name: "Sanford Meisner"
@@ -497,8 +505,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Eddie Barefield, Max Marlin |
 | Music Arrangements | Eddie Barefield, Max Marlin |
-| Writer | William Saroyan |
-| playwright | William Saroyan |
 
 ## Box Office
 

@@ -332,6 +332,14 @@ people:
       role: "Incidental Music"
       name: "Willard Straight"
       person_id: "110129"
+    - department: "writing"
+      role: "playwright"
+      name: "Reginald Lawrence"
+      person_id: "92049"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Lawrence"
+      person_id: "92049"
     - department: "direction"
       role: "Director"
       name: "Hartney Arthur"
@@ -595,10 +603,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Reginald Lawrence |
-| playwright | Reginald Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

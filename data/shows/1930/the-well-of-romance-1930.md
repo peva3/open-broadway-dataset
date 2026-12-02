@@ -578,6 +578,10 @@ people:
       role: "Musical Director"
       name: "H Maurice Jacquet"
       person_id: "42666"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Preston Sturges"
+      person_id: "90392"
     - department: "direction"
       role: "director (staging)"
       name: "Benrimo"
@@ -866,7 +870,6 @@ No orchestra credits recorded.
 | Book | Preston Sturges |
 | Lyrics | Preston Sturges |
 | Music | H Maurice Jacquet |
-| bookwriter | Preston Sturges |
 
 ## Box Office
 

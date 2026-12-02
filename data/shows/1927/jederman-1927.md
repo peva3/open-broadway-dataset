@@ -234,6 +234,14 @@ people:
       role: "composer"
       name: "Einar Nilson"
       person_id: "28825"
+    - department: "writing"
+      role: "playwright"
+      name: "Hugo Von Hofmannstahl"
+      person_id: "47782"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugo Von Hofmannstahl"
+      person_id: "47782"
   producers:
     - role: "producer"
       name: "Max Reinhardt"
@@ -407,8 +415,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Einar Nilson |
-| Writer | Hugo Von Hofmannstahl |
-| playwright | Hugo Von Hofmannstahl |
 
 ## Box Office
 

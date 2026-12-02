@@ -481,6 +481,14 @@ people:
       role: "Additional Orchestrations"
       name: "Richard Bellis"
       person_id: "92512"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Tullio Pinelli"
+      person_id: "106309"
     - department: "direction"
       role: "choreographer"
       name: "Bob Fosse"
@@ -1204,10 +1212,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1421,12 +1429,10 @@ No guest appearances recorded.
 | Musician | Craig Snyder |
 | Technical Supervisor | Jeremiah Harris Associates |
 | assistant to mr. fosse | Gwen Verdon |
-| bookwriter | Neil Simon |
 | conceiver | Bob Fosse |
 | dance captain | Mimi Quillin |
 | music contractor | John Miller |
 | musician | Craig Snyder |
-| source material (based on screenplay) | Tullio Pinelli |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Organization |

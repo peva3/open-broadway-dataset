@@ -502,6 +502,10 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "Director"
       name: "George Abbott"
@@ -887,7 +891,6 @@ No orchestra credits recorded.
 | Music | Bob Merrill |
 | Production Design | Rouben Ter Arutunian |
 | production | Rouben Ter Arutunian |
-| source material (based on play) | Eugene O'Neill |
 
 ## Box Office
 

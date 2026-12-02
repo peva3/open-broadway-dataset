@@ -325,6 +325,18 @@ people:
       role: "music arranger"
       name: "Edward Thomas"
       person_id: "28339"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -631,10 +643,8 @@ No orchestra credits recorded.
 | Featured Songs | Ben G. Allen, Jerry Teifer, Joe Hornsby |
 | Music Arrangements | Edward Thomas |
 | Suggested by the novel "The Homecoming Game" by | Howard Nemerov |
-| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. jenkins | William Wallace Bellin |
 | assistant to mr. taylor | George Sullivan |
-| playwright | Howard Lindsay |
 
 ## Box Office
 

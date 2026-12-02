@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Levin"
+      person_id: "48363"
     - department: "direction"
       role: "director"
       name: "Ira Levin"
@@ -374,10 +382,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Ira Levin |
 | assistant to mr. hays | John Gleason |
 | assistant to mr. scott | Nancy Meckler |
-| playwright | Ira Levin |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

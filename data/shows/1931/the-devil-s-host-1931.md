@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Glick"
+      person_id: "14277"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Glick"
+      person_id: "14277"
     - department: "direction"
       role: "director (staging)"
       name: "Bernard Steele"
@@ -285,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carl Glick |
-| playwright | Carl Glick |
+No other credits credits recorded.
 
 ## Box Office
 

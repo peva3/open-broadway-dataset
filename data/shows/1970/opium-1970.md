@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roc Brynner"
+      person_id: "95222"
+    - department: "writing"
+      role: "Writer"
+      name: "Roc Brynner"
+      person_id: "95222"
     - department: "direction"
       role: "director"
       name: "Ronald Graham"
@@ -252,8 +260,6 @@ No orchestra credits recorded.
 | Conception | Ronald Graham |
 | From Opium - Journal of a Cure | Jean Cocteau |
 | Produced arrangement with | Marc Princi, Ltd. |
-| Writer | Roc Brynner |
-| playwright | Roc Brynner |
 
 ## Box Office
 

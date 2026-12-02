@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Rann Kennedy"
+      person_id: "16879"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Rann Kennedy"
+      person_id: "16879"
     - department: "direction"
       role: "director"
       name: "Charles Rann Kennedy"
@@ -265,8 +273,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Jean Rosenthal |
-| Writer | Charles Rann Kennedy |
-| playwright | Charles Rann Kennedy |
 | production supervisor | Jean Rosenthal |
 
 ## Box Office

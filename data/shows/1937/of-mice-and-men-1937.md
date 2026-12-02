@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Steinbeck"
+      person_id: "58604"
+    - department: "writing"
+      role: "Writer"
+      name: "John Steinbeck"
+      person_id: "58604"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -352,8 +360,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Production | John Hambleton |
 | Sound Effects | C. J. Straight |
-| Writer | John Steinbeck |
-| playwright | John Steinbeck |
 
 ## Box Office
 

@@ -112,6 +112,14 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
+    - department: "writing"
+      role: "Playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "mtc acting artistic director (2007-08 season)"
       name: "Daniel Sullivan"
@@ -623,11 +631,9 @@ No orchestra credits recorded.
 | Assistant to Mr. Gallo | Travis Sawyer |
 | Fight Direction | Rick Sordelet |
 | Original Music | David Van+Tieghem |
-| Playwright | Theresa Rebeck |
 | Production Photographer | Bruce Glikas, Joan Marcus |
 | Production Supervisor | Bridget Markov |
 | Research Dramaturg | Ilana M. Brownstein |
-| playwright | Theresa Rebeck |
 | production supervisor | Bridget Markov |
 
 ## Box Office

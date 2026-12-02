@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Preston Sturges"
+      person_id: "90392"
+    - department: "writing"
+      role: "Writer"
+      name: "Preston Sturges"
+      person_id: "90392"
     - department: "direction"
       role: "director (staging)"
       name: "Howard Lindsay"
@@ -438,10 +446,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Preston Sturges |
-| playwright | Preston Sturges |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -109,6 +109,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -547,10 +555,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | RichardsCliman Inc |
-| Playwright | David Mamet |
 | Production Photographer | Scott Landis |
 | Technical Supervision | Hudson Theatrical Associates |
-| playwright | David Mamet |
 
 ## Box Office
 

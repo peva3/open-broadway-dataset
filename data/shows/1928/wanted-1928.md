@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Don Mullally"
+      person_id: "24051"
     - department: "direction"
       role: "director"
       name: "Don Mullally"
@@ -280,7 +284,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Don Mullally |
-| bookwriter | Don Mullally |
 
 ## Box Office
 

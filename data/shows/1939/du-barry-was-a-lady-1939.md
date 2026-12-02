@@ -806,6 +806,10 @@ people:
       role: "Choral Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar McGregor"
@@ -1196,7 +1200,6 @@ No orchestra credits recorded.
 | Orchestra Arrangements | Hans Spialek |
 | assistant to hugh martin | Ralph Blanc |
 | assistant to robert alton | Charles Millang |
-| bookwriter | Herbert Fields |
 | music contractor | Sol Gusikoff |
 
 ## Box Office

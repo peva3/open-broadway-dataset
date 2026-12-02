@@ -290,6 +290,14 @@ people:
       role: "composer"
       name: "Anthony Bernard"
       person_id: "6127"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "B Iden Payne"
@@ -517,8 +525,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Anthony Bernard, Leo Russotto |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

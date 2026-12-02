@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Reilly Raine"
+      person_id: "85477"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Butler"
+      person_id: "35263"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Reilly Raine"
+      person_id: "85477"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Bell"
@@ -300,10 +312,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Butler, Norman Reilly Raine |
-| playwright | Norman Reilly Raine |
+No other credits credits recorded.
 
 ## Box Office
 

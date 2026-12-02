@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Source Material (from the French)"
+      name: "René Fauchois"
+      person_id: "92262"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Sidney Howard |
-| Source Material (from the French) | René Fauchois |
+No other credits credits recorded.
 
 ## Box Office
 

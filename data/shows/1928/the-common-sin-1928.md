@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willard Mack"
+      person_id: "110109"
+    - department: "writing"
+      role: "Writer"
+      name: "Willard Mack"
+      person_id: "110109"
     - department: "direction"
       role: "director (staging)"
       name: "Willard Mack"
@@ -274,10 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Willard Mack |
-| playwright | Willard Mack |
+No other credits credits recorded.
 
 ## Box Office
 

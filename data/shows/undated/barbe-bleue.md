@@ -33,6 +33,10 @@ people:
       role: "composer"
       name: "Jacques Offenbach"
       person_id: "51033"
+    - department: "writing"
+      role: "libretto"
+      name: "Henri Meilhac"
+      person_id: "45914"
   producers: []
   crew: []
   orchestra: []
@@ -168,9 +172,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| libretto | Henri Meilhac |
+No other credits credits recorded.
 
 ## Box Office
 

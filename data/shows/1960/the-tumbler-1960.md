@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Writer"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "direction"
       role: "director"
       name: "Laurence Olivier"
@@ -288,8 +296,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Laurence Olivier |
-| Writer | Benn W Levy |
-| playwright | Benn W Levy |
 
 ## Box Office
 

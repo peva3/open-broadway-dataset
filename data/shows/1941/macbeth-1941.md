@@ -315,6 +315,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -577,8 +585,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fencing Arrangement | George Santelli |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

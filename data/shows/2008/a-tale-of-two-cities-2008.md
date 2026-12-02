@@ -521,6 +521,10 @@ people:
       role: "Musical Supervisor"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "assistant director"
       name: "Michael Arden"
@@ -1456,7 +1460,6 @@ No guest appearances recorded.
 | production photographer | Carol Rosegg |
 | production supervisor | Christopher C Smith |
 | promotions | Margery Singer Company |
-| source material (based on novel) | Charles Dickens |
 | synthesizer programmer | David Rosenthal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Deborah Hecht |

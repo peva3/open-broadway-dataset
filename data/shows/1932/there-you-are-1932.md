@@ -415,6 +415,10 @@ people:
       role: "Orchestration"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Carl Bartfield"
+      person_id: "14224"
     - department: "direction"
       role: "director"
       name: "Horace Sinclair"
@@ -676,7 +680,6 @@ No orchestra credits recorded.
 | Lyrics | Tom Connell, William Heagney |
 | Music | William Heagney |
 | Production Supervisor | Hyman Adler |
-| bookwriter | Carl Bartfield |
 
 ## Box Office
 

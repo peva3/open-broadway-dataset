@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Andre Gide"
+      person_id: "4532"
+    - department: "writing"
+      role: "Writer"
+      name: "Andre Gide"
+      person_id: "4532"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Louis Barrault"
@@ -370,8 +382,6 @@ No orchestra credits recorded.
 | Based On The Novel By | Franz Kafka |
 | Produced Under the Auspices Of | L'Association Francaise D'Action Artistique |
 | Produced by Arrangement with | Ministry of Foreign Affairs of the French Government |
-| Writer | Andre Gide, Jean Louis Barrault |
-| playwright | Andre Gide |
 
 ## Box Office
 

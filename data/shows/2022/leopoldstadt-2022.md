@@ -431,6 +431,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "Director"
       name: "Patrick Marber"
@@ -1186,10 +1190,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1371,7 +1375,6 @@ No orchestra credits recorded.
 | Associate Movement | Ashley Elizabeth Hale |
 | Dialect Coach | Kate Wilson |
 | Movement | Emily Jane Boyle |
-| Playwright | Tom Stoppard |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | UK General Management | Diane Benjamin, Ros Brooke-Taylor |

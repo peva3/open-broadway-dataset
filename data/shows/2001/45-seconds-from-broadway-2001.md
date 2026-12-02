@@ -243,6 +243,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -668,11 +676,9 @@ No orchestra credits recorded.
 | Associate Set Design | Eric Renschler |
 | Media Advisor | Alan Bernhard |
 | Photographer | Carol Rosegg |
-| Playwright | Neil Simon |
 | Production Supervisor | Steven Beckler |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Brian Lynch, Neil A Mazzella |
-| playwright | Neil Simon |
 | production photographer | Carol Rosegg |
 | production supervisor | Steven Beckler |
 | technical supervisor | Neil A Mazzella |

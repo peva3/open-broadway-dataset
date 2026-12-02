@@ -184,6 +184,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Dan Gordon"
+      person_id: "20654"
+    - department: "writing"
+      role: "Playwright"
+      name: "Dan Gordon"
+      person_id: "pbp-dangordon"
     - department: "direction"
       role: "assistant director"
       name: "Katherine Heberling"
@@ -665,11 +673,9 @@ No orchestra credits recorded.
 | Dialect Coach | Ralph Zito |
 | Inspired by the Life of | Irena Gut Opdyke |
 | Original Music | Quentin Chiappetta |
-| Playwright | Dan Gordon |
 | Production Photographer | Carol Rosegg |
 | Production Supervisor | Theatrical Services, Inc. |
 | Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
-| playwright | "ii" Dan Gordon |
 | technical supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

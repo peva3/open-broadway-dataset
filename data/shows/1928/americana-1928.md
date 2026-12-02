@@ -168,6 +168,10 @@ people:
       role: "lyricist"
       name: "Irving Caesar"
       person_id: "48728"
+    - department: "writing"
+      role: "bookwriter"
+      name: "J P McEvoy"
+      person_id: "49670"
     - department: "direction"
       role: "director"
       name: "J P McEvoy"
@@ -348,7 +352,6 @@ No orchestra credits recorded.
 | Lyrics | Irving Caesar, JP McEvoy |
 | Music | Roger Wolfe Kahn |
 | Orchestra | Roger Kahn Orchestra |
-| bookwriter | J P McEvoy |
 
 ## Box Office
 

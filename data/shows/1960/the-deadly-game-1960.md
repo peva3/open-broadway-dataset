@@ -109,6 +109,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Yaffe"
+      person_id: "52315"
+    - department: "writing"
+      role: "Writer"
+      name: "James Yaffe"
+      person_id: "52315"
     - department: "direction"
       role: "director"
       name: "William Gaskill"
@@ -377,9 +385,7 @@ No orchestra credits recorded.
 | Based on a novel by | Friedrich Duerrenmatt |
 | Photographer | Lester Pfeffer |
 | Produced in association with | Emil Coleman |
-| Writer | James Yaffe |
 | assistant to wolfgang roth | Richard Mason |
-| playwright | James Yaffe |
 | production photographer | Lester Pfeffer |
 | theatre owner / operator | The Shubert Organization |
 

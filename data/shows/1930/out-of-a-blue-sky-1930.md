@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leslie Howard"
+      person_id: "66701"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Howard"
+      person_id: "66701"
     - department: "direction"
       role: "director"
       name: "Leslie Howard"
@@ -338,8 +346,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the German of | Hans Chlumberg |
-| Writer | Leslie Howard |
-| playwright | Leslie Howard |
 
 ## Box Office
 

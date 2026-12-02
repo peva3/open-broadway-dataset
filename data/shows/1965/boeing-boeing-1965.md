@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marc Camoletti"
+      person_id: "71989"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Camoletti"
+      person_id: "71989"
     - department: "direction"
       role: "director"
       name: "Jack Minster"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted | Beverley Cross |
 | Produced By Arrangement With | Hal Wallis, John Gale |
-| Writer | Marc Camoletti |
-| playwright | Marc Camoletti |
 
 ## Box Office
 

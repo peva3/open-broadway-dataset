@@ -729,6 +729,10 @@ people:
       role: "Orchestrations"
       name: "Charles Levy"
       person_id: "pbp-charleslevy"
+    - department: "writing"
+      role: "Lyrics Adaptation"
+      name: "Harry Minturn"
+      person_id: "44247"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Minturn"
@@ -1075,7 +1079,6 @@ No orchestra credits recorded.
 | Book | W S Gilbert |
 | Conception | Harry Minturn |
 | Lyrics | W S Gilbert |
-| Lyrics Adaptation | Harry Minturn |
 | Music | Sir Arthur Sullivan |
 
 ## Box Office

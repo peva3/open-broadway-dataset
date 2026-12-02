@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Cora Dick Gantt"
+      person_id: "19679"
+    - department: "writing"
+      role: "Writer"
+      name: "Cora Dick Gantt"
+      person_id: "19679"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -387,10 +395,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Cora Dick Gantt |
-| playwright | Cora Dick Gantt |
+No other credits credits recorded.
 
 ## Box Office
 

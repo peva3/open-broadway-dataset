@@ -117,6 +117,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "John Cecil Holm"
+      person_id: "57104"
     - department: "direction"
       role: "director"
       name: "Arthur O'Connell"
@@ -287,10 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Cecil Holm |
-| playwright | John Cecil Holm |
+No other credits credits recorded.
 
 ## Box Office
 

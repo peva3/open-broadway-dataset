@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Maltz"
+      person_id: "2155"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Maltz"
+      person_id: "2155"
     - department: "direction"
       role: "director (staging)"
       name: "Irving Gordon"
@@ -385,10 +393,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Maltz |
-| playwright | Albert Maltz |
+No other credits credits recorded.
 
 ## Box Office
 

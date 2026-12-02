@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Perkins"
+      person_id: "39238"
+    - department: "writing"
+      role: "Writer"
+      name: "Fulton Oursler"
+      person_id: "37238"
+    - department: "writing"
+      role: "Writer"
+      name: "George Perkins"
+      person_id: "39238"
     - department: "direction"
       role: "director (staging)"
       name: "Marion Gering"
@@ -369,10 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fulton Oursler, George Perkins |
-| playwright | George Perkins |
+No other credits credits recorded.
 
 ## Box Office
 

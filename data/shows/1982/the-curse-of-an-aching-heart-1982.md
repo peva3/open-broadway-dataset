@@ -206,6 +206,14 @@ people:
       role: "Incidental Music"
       name: "Claibe Richardson"
       person_id: "18307"
+    - department: "writing"
+      role: "playwright"
+      name: "William Alfred"
+      person_id: "110172"
+    - department: "writing"
+      role: "Writer"
+      name: "William Alfred"
+      person_id: "110172"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -510,8 +518,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Terry O'Neill |
 | Speech Consultant | Robert Neff Williams |
-| Writer | William Alfred |
-| playwright | William Alfred |
 | production photographer | Terry O'Neill |
 | speech consultant | Robert Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

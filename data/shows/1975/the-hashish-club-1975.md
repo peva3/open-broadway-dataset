@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lance Larsen"
+      person_id: "64559"
+    - department: "writing"
+      role: "Writer"
+      name: "Lance Larsen"
+      person_id: "64559"
     - department: "direction"
       role: "director"
       name: "Jerome Guardino"
@@ -305,8 +313,6 @@ No orchestra credits recorded.
 | Lighting Supervisor | Ken Billington |
 | Production and Special Effects | Russell Pyle |
 | Scenery Supervisor | Stuart Wurtzel |
-| Writer | Lance Larsen |
-| playwright | Lance Larsen |
 
 ## Box Office
 

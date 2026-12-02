@@ -87,6 +87,14 @@ people:
       role: "composer"
       name: "Benjamin Britten"
       person_id: "9378"
+    - department: "writing"
+      role: "playwright"
+      name: "Max Catto"
+      person_id: "77308"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Catto"
+      person_id: "77308"
     - department: "direction"
       role: "director"
       name: "Berthold Viertel"
@@ -266,8 +274,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Benjamin Britten |
-| Writer | Max Catto |
-| playwright | Max Catto |
 
 ## Box Office
 

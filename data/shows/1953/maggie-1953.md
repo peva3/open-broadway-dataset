@@ -367,6 +367,10 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "James Matthew Barrie"
+      person_id: "51876"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
@@ -606,7 +610,6 @@ No orchestra credits recorded.
 | Production Associate | Harry Zevin |
 | production associate | Harry Zevin |
 | settings/costumes | Raoul Pène+Du+Bois |
-| source material (based on play) | James Matthew Barrie |
 
 ## Box Office
 

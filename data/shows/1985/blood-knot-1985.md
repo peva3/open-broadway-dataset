@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "writing"
+      role: "Writer"
+      name: "Athol Fugard"
+      person_id: "7539"
     - department: "direction"
       role: "director"
       name: "Athol Fugard"
@@ -457,8 +465,6 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein |
 | Produced in association with | F. W. M. Producing Group |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Athol Fugard |
-| playwright | Athol Fugard |
 | production photographer | Gerry Goodstein |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

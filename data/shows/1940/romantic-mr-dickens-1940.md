@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H H Harper"
+      person_id: "42606"
+    - department: "writing"
+      role: "Writer"
+      name: "H H Harper"
+      person_id: "42606"
+    - department: "writing"
+      role: "Writer"
+      name: "Marguerite Harper"
+      person_id: "pbp-margueriteharper"
     - department: "direction"
       role: "director"
       name: "Arthur Sircom"
@@ -323,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | H H Harper, Marguerite Harper |
-| playwright | H H Harper |
+No other credits credits recorded.
 
 ## Box Office
 

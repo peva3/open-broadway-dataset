@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sharr White"
+      person_id: "99565"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sharr White"
+      person_id: "99565"
     - department: "direction"
       role: "producer (artistic director, mcc theater)"
       name: "Bernard Telsey"
@@ -706,12 +714,10 @@ No orchestra credits recorded.
 | Dance Captain | Victoria Clark |
 | Dances | Mimi Lieber |
 | Dialect Coach | Charlotte Fleck |
-| Playwright | Sharr White |
 | Production Photographer | Joan Marcus |
 | dance captain | Victoria Clark |
 | dialect coach | Charlotte Fleck |
 | lighting programmer | John Wilson |
-| playwright | Sharr White |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

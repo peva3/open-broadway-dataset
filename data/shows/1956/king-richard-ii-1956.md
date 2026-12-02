@@ -379,6 +379,14 @@ people:
       role: "Incidental Music"
       name: "Christopher Whelen"
       person_id: "18175"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (stage director)"
       name: "John Murphy"
@@ -686,13 +694,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Elizabeth Montgomery |
-| Playwright | William Shakespeare |
 | Produced under the management of | S Hurok |
 | Scenic Supervisor | Mordecai Gorelik |
 | This production first presented on January 18, 1955 | The Old Vic Theatre |
 | Tour Manager | Douglas Morris |
 | costume supervisor | Elizabeth Montgomery |
-| playwright | William Shakespeare |
 | scenic supervisor | Mordecai Gorelik |
 | theatre owner / operator | The Shubert Organization |
 

@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aimee Stuart"
+      person_id: "1499"
+    - department: "writing"
+      role: "Writer"
+      name: "Aimee Stuart"
+      person_id: "1499"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Stuart"
+      person_id: "pbp-philipstuart"
     - department: "direction"
       role: "director"
       name: "Rollo Wayne"
@@ -249,10 +261,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aimee Stuart, Philip Stuart |
-| playwright | Aimee Stuart |
+No other credits credits recorded.
 
 ## Box Office
 

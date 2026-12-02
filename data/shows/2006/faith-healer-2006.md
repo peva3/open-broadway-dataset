@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Friel"
+      person_id: "12854"
+    - department: "writing"
+      role: "Playwright"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
@@ -504,10 +512,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -636,13 +644,11 @@ No orchestra credits recorded.
 | Dialect Coach for Ms. Jones | Stephen Gabis |
 | General Management | James Triner, Stuart Thompson Productions |
 | Original Production | The Dublin Gate Theatre |
-| Playwright | Brian Friel |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Ralph Fiennes and Ian McDiarmid appeared with the permission of | Actors' Equity Association |
 | dialect coach (for ms. jones) | Stephen Gabis |
 | general management associate | Caroline Prugh |
-| playwright | Brian Friel |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

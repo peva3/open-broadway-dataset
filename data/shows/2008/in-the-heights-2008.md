@@ -550,6 +550,10 @@ people:
       role: "Music Orchestrator"
       name: "Bill Sherman"
       person_id: "11274"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Quiara Alegría Hudes"
+      person_id: "90596"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -2099,10 +2103,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2396,7 +2400,6 @@ No guest appearances recorded.
 | Set Design | Anna Louizos |
 | Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | assistant dance captain | Alejandra Reyes |
-| bookwriter | Quiara Alegría Hudes |
 | fight captain | Michael Balderrama |
 | moving light programmer | David Arch |
 | music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |

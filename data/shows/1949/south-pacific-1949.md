@@ -635,6 +635,14 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on book \"tales of the south pacific\")"
+      name: "James A Michener"
+      person_id: "51135"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "Director"
       name: "Joshua Logan"
@@ -1886,10 +1894,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2151,10 +2159,8 @@ No orchestra credits recorded.
 | assistant to mr. logan | James Awe |
 | assistant to mr. mielziner | Furth Ullman |
 | assistant to mr. rodgers | Trude Rittman |
-| bookwriter | Joshua Logan |
 | orchestra personnel manager | Sol Gusikoff |
 | settings/lighting | Jo Mielziner |
-| source material (based on book "tales of the south pacific") | James A Michener |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mercedes De Acosta"
+      person_id: "78201"
+    - department: "writing"
+      role: "Writer"
+      name: "Mercedes De Acosta"
+      person_id: "78201"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -266,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mercedes De Acosta |
-| playwright | Mercedes De Acosta |
+No other credits credits recorded.
 
 ## Box Office
 

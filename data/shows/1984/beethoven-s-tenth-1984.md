@@ -168,6 +168,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Ustinov"
+      person_id: "89452"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Ustinov"
+      person_id: "89452"
     - department: "direction"
       role: "director"
       name: "Robert Chetwyn"
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 | Originally Produced in the U.S. | Center Theatre Group |
 | Photographer | Martha Swope |
 | Produced in Association with | The Baltimore Center for the Performing Arts, Inc. |
-| Writer | Peter Ustinov |
-| playwright | Peter Ustinov |
 | production associate | Karen Leahy |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |

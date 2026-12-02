@@ -204,6 +204,10 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Magruder"
+      person_id: "51855"
     - department: "direction"
       role: "choreographer"
       name: "Doug Varone"
@@ -725,10 +729,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -935,7 +939,6 @@ No guest appearances recorded.
 | Promotion | Keith Hurd |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | Tech Production Services, Inc. |
-| bookwriter | James Magruder |
 | concert master | Rick Dolan |
 | moving light programmer | Kim Grethen |
 | music preparation | Emily Grishman Music Preparation |

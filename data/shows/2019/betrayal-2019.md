@@ -80,6 +80,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "director"
       name: "Jamie Lloyd"
@@ -481,10 +489,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -607,10 +615,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Harold Pinter |
 | Production Management | Aurora Productions |
 | Production Photographer | Marc Brenner |
-| playwright | Harold Pinter |
 
 ## Box Office
 

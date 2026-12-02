@@ -157,6 +157,14 @@ people:
       role: "Musical Director"
       name: "Manuel Morao"
       person_id: "71924"
+    - department: "writing"
+      role: "playwright"
+      name: "Tomas Rodriquez Pantoja"
+      person_id: "105691"
+    - department: "writing"
+      role: "Writer"
+      name: "Tomas Rodriquez Pantoja"
+      person_id: "105691"
     - department: "direction"
       role: "choreographer"
       name: "Gitanos de Jerez"
@@ -467,8 +475,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Carlos Gorbea |
-| Writer | Tomas Rodriquez Pantoja |
-| playwright | Tomas Rodriquez Pantoja |
 | production supervisor | Carlos Gorbea |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

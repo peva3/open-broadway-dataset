@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -480,8 +488,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Richard Wilbur |
-| Writer | Molière |
-| playwright | Molière |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

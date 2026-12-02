@@ -649,6 +649,38 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stuart"
+      person_id: "79216"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "writing"
+      role: "Sketches"
+      name: "I.A.L. Diamond"
+      person_id: "pbp-ialdiamond"
+    - department: "writing"
+      role: "Sketches"
+      name: "Henry Morgan"
+      person_id: "pbp-henrymorgan"
+    - department: "writing"
+      role: "Sketches"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Sketches"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Sketches"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
+    - department: "writing"
+      role: "Sketches"
+      name: "Michael Stuart"
+      person_id: "79216"
     - department: "direction"
       role: "choreographer"
       name: "Jack Cole"
@@ -950,8 +982,6 @@ No orchestra credits recorded.
 | Additional Numbers | Lucille Kallen, Max Liebman, Mickey Deems |
 | Lyrics | Harold J Rome, Paul Francis Webster, Ray Golden |
 | Music | Hal Borne, Harold J Rome, Hoagy Carmichael, Irma Jurist, Sammy Fain |
-| Sketches | Henry Morgan, I.A.L. Diamond, Jerome Chodorov, Joseph Stein, Michael Stuart, Ray Golden, Will Glickman |
-| bookwriter | Michael Stuart |
 
 ## Box Office
 

@@ -204,6 +204,10 @@ people:
       role: "Musical Director"
       name: "Macklin Morrow"
       person_id: "71210"
+    - department: "writing"
+      role: "Writer"
+      name: "Clemence Dane"
+      person_id: "18957"
     - department: "direction"
       role: "director (staging)"
       name: "Clemence Dane"
@@ -395,7 +399,6 @@ No orchestra credits recorded.
 | Lyrics | Clemence Dane |
 | Music | Richard Addinsell |
 | Pianist | Bert Shefter, Morton Gould |
-| Writer | Clemence Dane |
 | pianist | Bert Shefter |
 
 ## Box Office

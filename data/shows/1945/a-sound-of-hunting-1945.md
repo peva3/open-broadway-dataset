@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Brown"
+      person_id: "43795"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Brown"
+      person_id: "43795"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Brown"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Brown |
-| playwright | Harry Brown |
+No other credits credits recorded.
 
 ## Box Office
 

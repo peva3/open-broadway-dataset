@@ -240,6 +240,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julius J Epstein"
+      person_id: "61347"
+    - department: "writing"
+      role: "Writer"
+      name: "Julius J Epstein"
+      person_id: "61347"
     - department: "direction"
       role: "director"
       name: "John Allen"
@@ -483,8 +491,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Gerald Oestreicher |
-| Writer | Julius J Epstein |
-| playwright | Julius J Epstein |
 
 ## Box Office
 

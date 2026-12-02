@@ -597,6 +597,10 @@ people:
       role: "Orchestration"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -907,7 +911,6 @@ No orchestra credits recorded.
 | Rodney St. Clair | Joseph Macauley |
 | Sheriff | Clyde Fillmore |
 | Stage Doorman | Charles Burrows |
-| bookwriter | Moss Hart |
 
 ## Box Office
 

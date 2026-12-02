@@ -98,6 +98,10 @@ people:
       role: "Conductor"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "direction"
       role: "director (staging)"
       name: "Gian Carlo Menotti"
@@ -368,7 +372,6 @@ No orchestra credits recorded.
 | Produced In Association With | Byron Goldman |
 | Production Coordinator | Louis B Ames |
 | Production Supervisor | Samuel Chotzinoff |
-| bookwriter | Gian Carlo Menotti |
 | production coordinator | Louis B Ames |
 
 ## Box Office

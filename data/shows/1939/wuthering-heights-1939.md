@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Randolph Carter"
+      person_id: "91321"
+    - department: "writing"
+      role: "Writer"
+      name: "Randolph Carter"
+      person_id: "91321"
     - department: "direction"
       role: "director (staging)"
       name: "Stewart Chaney"
@@ -260,8 +268,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel by | Emily Brontë |
-| Writer | Randolph Carter |
-| playwright | Randolph Carter |
 
 ## Box Office
 

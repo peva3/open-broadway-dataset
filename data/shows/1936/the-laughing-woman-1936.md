@@ -209,6 +209,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Elizabeth Mackintosh"
+      person_id: "pbp-elizabethmackintosh"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Dean"
@@ -414,9 +418,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elizabeth Mackintosh |
+No other credits credits recorded.
 
 ## Box Office
 

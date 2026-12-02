@@ -420,6 +420,18 @@ people:
       role: "composer (incidental music)"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Dakin Matthews"
+      person_id: "20504"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -1008,10 +1020,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1205,7 +1217,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Dakin Matthews |
 | Dramaturg | Dakin Matthews |
 | Fight Direction | Steve Rankin |
 | LCT Dramaturg | Anne Cattaneo |
@@ -1214,10 +1225,8 @@ No orchestra credits recorded.
 | Special Effects | Gregory Meeh |
 | Special Effects Design Associate | Patrick Boyd |
 | Vocal Consultant | Elizabeth Smith |
-| Writer | William Shakespeare |
 | dramaturg | Dakin Matthews |
 | moving light programmer | Victor Seastone |
-| playwright | William Shakespeare |
 | production photographer | Paul Kolnik |
 
 ## Box Office

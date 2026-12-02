@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gregorio Martinez Sierra"
+      person_id: "41942"
+    - department: "writing"
+      role: "Writer"
+      name: "Gregorio Martinez Sierra"
+      person_id: "41942"
     - department: "direction"
       role: "director"
       name: "E M Blyth"
@@ -441,8 +449,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Harley Granville Barker, Helen Granville-Barker |
-| Writer | Gregorio Martinez Sierra |
-| playwright | Gregorio Martinez Sierra |
 
 ## Box Office
 

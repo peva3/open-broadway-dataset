@@ -346,6 +346,14 @@ people:
       role: "Additional Dance Music"
       name: "Betty Walberg"
       person_id: "10844"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "source material (based on plays)"
+      name: "Plautus"
+      person_id: "90243"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -690,10 +698,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -877,10 +885,8 @@ No orchestra credits recorded.
 | Music | Stephen Sondheim |
 | Music Preparation Supervisor | Mathilde Pincus |
 | assistant to mr. prince | Annette Brafman Meyers |
-| bookwriter | Burt Shevelove |
 | music preparation supervisor | Mathilde Pincus |
 | production assistant to jean rosenthal | Marian Kinsella |
-| source material (based on plays) | Plautus |
 
 ## Box Office
 

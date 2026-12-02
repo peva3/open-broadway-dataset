@@ -533,6 +533,10 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Frances Hodgson Burnett"
+      person_id: "34670"
     - department: "direction"
       role: "choreographer"
       name: "Michael Lichtefeld"
@@ -1844,10 +1848,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2099,7 +2103,6 @@ No guest appearances recorded.
 | concert master | Dale Stuckenbruck |
 | musical coordinator | John Miller |
 | rehearsal pianist | Paul Ford |
-| source material (based on novel) | Frances Hodgson Burnett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

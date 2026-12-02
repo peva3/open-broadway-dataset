@@ -221,6 +221,10 @@ people:
       role: "Assistant Music Director"
       name: "Daniel Green"
       person_id: "pbp-danielgreen"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sara Wordsworth"
+      person_id: "98675"
     - department: "direction"
       role: "director and choreographer"
       name: "Kathleen Marshall"
@@ -769,7 +773,6 @@ No orchestra credits recorded.
 | Musical Supervision | Rick Hip Flores |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
-| bookwriter | Sara Wordsworth |
 
 ## Box Office
 

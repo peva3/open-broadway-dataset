@@ -127,6 +127,22 @@ people:
       role: "Composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "writing"
+      role: "librettist"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Victorien Sardou"
+      person_id: "107328"
+    - department: "writing"
+      role: "Libretto"
+      name: "Victorien Sardou"
+      person_id: "107328"
+    - department: "writing"
+      role: "Libretto"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
     - department: "direction"
       role: "director (staging)"
       name: "Leopold Sachse"
@@ -290,11 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Libretto | Giuseppe Giacosa, Victorien Sardou |
-| bookwriter | Victorien Sardou |
-| librettist | Luigi Illica |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -577,11 +585,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management Assistant | Megan Curren |
-| Playwright | David Hare |
 | Production Photographer | Michal Daniel |
 | Production Staff | Actors' Equity Association |
 | Set Design | Scott Pask |
-| playwright | David Hare |
 | production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
 

@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Julian L McDonald"
+      person_id: "61085"
     - department: "direction"
       role: "director"
       name: "Anatol Bendukov"
@@ -280,7 +284,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Julian L McDonald |
-| bookwriter | Julian L McDonald |
 
 ## Box Office
 

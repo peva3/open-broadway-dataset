@@ -393,6 +393,18 @@ people:
       role: "Incidental Music"
       name: "Deems Taylor"
       person_id: "22783"
+    - department: "writing"
+      role: "playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
     - department: "direction"
       role: "director (staging)"
       name: "Benno Schneider"
@@ -657,11 +669,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Benjamin F Glazer |
-| Writer | Ferenc Molnár |
-| playwright | Ferenc Molnár |
+No other credits credits recorded.
 
 ## Box Office
 

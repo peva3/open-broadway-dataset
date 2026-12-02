@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sheldon Rosen"
+      person_id: "99690"
+    - department: "writing"
+      role: "Writer"
+      name: "Sheldon Rosen"
+      person_id: "99690"
     - department: "direction"
       role: "casting director"
       name: "Bonnie G Timmermann"
@@ -389,9 +397,7 @@ No orchestra credits recorded.
 | Original New York Production | The Hudson Guild Theatre |
 | Photographer | Martha Swope |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Sheldon Rosen |
 | associate to mr. harris | Nancy Simmons |
-| playwright | Sheldon Rosen |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

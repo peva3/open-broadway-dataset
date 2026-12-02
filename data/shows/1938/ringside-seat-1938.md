@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard Ide"
+      person_id: "66393"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard Ide"
+      person_id: "66393"
     - department: "direction"
       role: "director (staging)"
       name: "Rufus Phillips"
@@ -397,10 +405,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leonard Ide |
-| playwright | Leonard Ide |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -127,6 +127,18 @@ people:
       role: "Music Orchestrations"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leopold Jacobson"
+      person_id: "66563"
+    - department: "writing"
+      role: "Source Material (from \"Arms and the Man\")"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director (staging)"
       name: "Felix Brentano"
@@ -271,10 +283,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -388,10 +400,7 @@ No orchestra credits recorded.
 | Music | Jay Blackton, Oscar Strauss |
 | Revised and Additional Lyrics | Bernard Hanighen |
 | Revision | Guy Bolton |
-| Source Material (from "Arms and the Man") | George Bernard Shaw |
-| bookwriter | Leopold Jacobson |
 | music (additional) | Jay Blackton |
-| source material (based on play) | George Bernard Shaw |
 
 ## Box Office
 

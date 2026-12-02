@@ -129,6 +129,10 @@ people:
       role: "composer"
       name: "Arthur Brander"
       person_id: "6873"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sarah Ellis Hyman"
+      person_id: "98716"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -326,7 +330,6 @@ No orchestra credits recorded.
 | Book | Sarah Ellis Hyman |
 | Lyrics | Arthur Brander |
 | Music | Arthur Brander |
-| bookwriter | Sarah Ellis Hyman |
 | theatre owner / operator | William J Perlman |
 
 ## Box Office

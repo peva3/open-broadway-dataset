@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edmund Wilson"
+      person_id: "27360"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmund Wilson"
+      person_id: "27360"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -274,10 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edmund Wilson |
-| playwright | Edmund Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

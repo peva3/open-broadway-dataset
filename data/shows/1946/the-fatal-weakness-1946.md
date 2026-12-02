@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "writing"
+      role: "Writer"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "direction"
       role: "director"
       name: "George Kelly"
@@ -259,8 +267,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | George Kelly |
-| playwright | George Kelly |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gore Vidal"
+      person_id: "41374"
+    - department: "writing"
+      role: "Writer"
+      name: "Gore Vidal"
+      person_id: "41374"
     - department: "direction"
       role: "director"
       name: "Cyril Ritchard"
@@ -478,10 +486,8 @@ No orchestra credits recorded.
 | Assistant to Oliver Smith | Robert O'Hearn |
 | Costume Supervisor | Patricia Zipprodt |
 | The Emotional and Rather Alarming Vibrations Electronically Created | Bebe Barron, Louis Barron |
-| Writer | Gore Vidal |
 | assistant to oliver smith | Robert O'Hearn |
 | costume supervisor | Patricia Zipprodt |
-| playwright | Gore Vidal |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

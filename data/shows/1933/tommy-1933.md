@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bertrand Robinson"
+      person_id: "10104"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertrand Robinson"
+      person_id: "10104"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Bunce"
@@ -260,10 +272,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertrand Robinson, Howard Lindsay |
-| playwright | Bertrand Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -185,6 +185,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Warren Leight"
+      person_id: "109523"
+    - department: "writing"
+      role: "Playwright"
+      name: "Warren Leight"
+      person_id: "109523"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David Steffen"
@@ -902,10 +910,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1069,11 +1077,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Produced in Association with | RJK Productions |
 | Photographer | Carol Rosegg |
-| Playwright | Warren Leight |
 | Production Supervisor | Aurora Productions, Jay Adler |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Technical Supervisor | Gene O'Donovan |
-| playwright | Warren Leight |
 | production supervisor | Aurora Productions |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -177,6 +177,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Marasco"
+      person_id: "94493"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Marasco"
+      person_id: "94493"
     - department: "direction"
       role: "assistant to the director"
       name: "Ben Gerard"
@@ -498,10 +506,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -638,8 +646,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Created | Gary Harris |
-| Writer | Robert Marasco |
-| playwright | Robert Marasco |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

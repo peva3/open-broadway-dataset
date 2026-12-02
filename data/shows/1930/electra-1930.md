@@ -122,6 +122,18 @@ people:
       role: "composer"
       name: "Dimitri Mitropoulos"
       person_id: "23589"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Hugo Von Hofmannstahl"
+      person_id: "47782"
     - department: "direction"
       role: "director"
       name: "Marika Cotopouli"
@@ -293,11 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Hugo Von Hofmannstahl |
-| Writer | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

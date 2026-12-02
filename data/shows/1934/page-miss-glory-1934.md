@@ -272,6 +272,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Schrank"
+      person_id: "60001"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Schrank"
+      person_id: "60001"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -480,10 +492,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Schrank, Philip Dunning |
-| playwright | Joseph Schrank |
+No other credits credits recorded.
 
 ## Box Office
 

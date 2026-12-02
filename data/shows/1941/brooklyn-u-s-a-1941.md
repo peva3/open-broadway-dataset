@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Bright"
+      person_id: "56966"
+    - department: "writing"
+      role: "Writer"
+      name: "Asa Bordages"
+      person_id: "pbp-asabordages"
+    - department: "writing"
+      role: "Writer"
+      name: "John Bright"
+      person_id: "56966"
     - department: "direction"
       role: "director"
       name: "Lem Ward"
@@ -316,10 +328,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Asa Bordages, John Bright |
-| playwright | John Bright |
+No other credits credits recorded.
 
 ## Box Office
 

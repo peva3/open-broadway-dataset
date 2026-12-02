@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Grattan"
+      person_id: "65302"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Grattan"
+      person_id: "65302"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lawrence Grattan |
-| playwright | Lawrence Grattan |
+No other credits credits recorded.
 
 ## Box Office
 

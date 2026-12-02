@@ -1733,6 +1733,14 @@ people:
       role: "Associate Music Director"
       name: "Dan Micciche"
       person_id: "pbp-danmicciche"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Gregory Maguire"
+      person_id: "41988"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Winnie Holzman"
+      person_id: "112005"
     - department: "direction"
       role: "assistant choreographer"
       name: "Corinne McFadden"
@@ -9839,10 +9847,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -10577,14 +10585,12 @@ No guest appearances recorded.
 | Technical Supervisor | Jake Bell |
 | author of original novel | Gregory Maguire |
 | book | Winnie Holzman |
-| bookwriter | Winnie Holzman |
 | concert master | Christian Hebel |
 | dance captain | Jonathan Warren |
 | draftsman | Edmund A. Lefevre Jr. |
 | flying effects | Paul Rubin |
 | music preparation supervisor | Miller Music Services |
 | musical coordinator | Michael Keller |
-| source material (based on novel) | Gregory Maguire |
 | special effects associate | Aaron Waitz |
 | synthesizer programming | Andrew Barrett |
 

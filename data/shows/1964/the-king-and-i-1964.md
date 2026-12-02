@@ -485,6 +485,10 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Margaret Landon"
+      person_id: "72510"
     - department: "direction"
       role: "director"
       name: "Edward Greenberg"
@@ -713,7 +717,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | costumes | Irene Sharaff |
-| source material (based on novel) | Margaret Landon |
 
 ## Box Office
 

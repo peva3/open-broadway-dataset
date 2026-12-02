@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Marchant"
+      person_id: "111122"
+    - department: "writing"
+      role: "Writer"
+      name: "William Marchant"
+      person_id: "111122"
     - department: "direction"
       role: "director"
       name: "Joseph Fields"
@@ -438,9 +446,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Marchant |
 | assistant to mr. jenkins | Hazel Arnett |
-| playwright | William Marchant |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

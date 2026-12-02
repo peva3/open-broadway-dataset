@@ -35,7 +35,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Harding Davis"
+      person_id: "92794"
   producers: []
   crew: []
   orchestra: []
@@ -168,9 +172,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Richard Harding Davis |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore Reeves"
+      person_id: "104183"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore Reeves"
+      person_id: "104183"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Clurman"
@@ -360,10 +368,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Theodore Reeves |
-| playwright | Theodore Reeves |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -55,6 +55,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "design"
       role: "scenic designer"
       name: "Sven Fahlstedt"
@@ -208,9 +212,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | August Strindberg |
+No other credits credits recorded.
 
 ## Box Office
 

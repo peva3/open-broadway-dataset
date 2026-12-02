@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Miguel Pinero"
+      person_id: "79556"
+    - department: "writing"
+      role: "Writer"
+      name: "Miguel Pinero"
+      person_id: "79556"
     - department: "direction"
       role: "director"
       name: "Marvin Felix Camillo"
@@ -433,10 +441,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -574,11 +582,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Consultant | Herbert Harris |
-| Writer | Miguel Pinero |
 | assistant to mr. camillo | Ife Shippe |
 | assistant to mr. mitchell | Bil Mikulewizc |
 | assistant to mr. mosse | Arden Fingerhut |
-| playwright | Miguel Pinero |
 
 ## Box Office
 

@@ -186,6 +186,18 @@ people:
       role: "Music Orchestrations"
       name: "Gary William Friedman"
       person_id: "37785"
+    - department: "writing"
+      role: "playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Charlotte Zaltzberg"
+      person_id: "17404"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -455,15 +467,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Charlotte Zaltzberg |
 | Book Adaptor | Robert Nemiroff |
 | Featured Songs | Gary William Friedman |
 | Featured Songs with Lyrics | Ray Errol Fox |
 | Music Arrangements | Gary William Friedman |
 | Musical Coordinator | Rhoda Levine |
-| Writer | Lorraine Hansberry |
 | musical coordinator | Rhoda Levine |
-| playwright | Lorraine Hansberry |
 
 ## Box Office
 

@@ -658,6 +658,10 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "writing"
+      role: "bookwriter (addional material)"
+      name: "Leon Tokatyan"
+      person_id: "66281"
     - department: "direction"
       role: "director"
       name: "Billy Matthews"
@@ -1008,7 +1012,6 @@ No orchestra credits recorded.
 | Lyrics | Eaton Magoon Jr. |
 | Music | Eaton Magoon Jr. |
 | Production Supervisor | Carl Sawyer |
-| bookwriter (addional material) | Leon Tokatyan |
 | production supervisor | Carl Sawyer |
 | settings/lighting | George Jenkins |
 

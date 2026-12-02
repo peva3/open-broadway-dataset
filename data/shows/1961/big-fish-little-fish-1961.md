@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -366,10 +374,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -497,9 +505,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Mr. Allen is producing for | Allen-Hodgdon, Inc. |
 | Produced in Association with | Joseph I Levine |
-| Writer | Hugh Wheeler |
 | assistant to mr. edwards | Robin Wagner |
-| playwright | Hugh Wheeler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

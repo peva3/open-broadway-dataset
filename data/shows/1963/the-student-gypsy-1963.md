@@ -306,6 +306,10 @@ people:
       role: "Music Orchestrations"
       name: "Arnold Goland"
       person_id: "6709"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rick Besoyan"
+      person_id: "93312"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ray Harrison"
@@ -573,7 +577,6 @@ No orchestra credits recorded.
 | Lyrics | Rick Besoyan |
 | Music | Rick Besoyan |
 | Music Arrangements | Arnold Goland |
-| bookwriter | Rick Besoyan |
 
 ## Box Office
 

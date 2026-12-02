@@ -1168,6 +1168,30 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on original)"
+      name: "AM Willner"
+      person_id: "425"
+    - department: "writing"
+      role: "Book based on the libretto"
+      name: "Ernst Marischka"
+      person_id: "pbp-ernstmarischka"
+    - department: "writing"
+      role: "Book based on the libretto"
+      name: "Desmond Carter"
+      person_id: "pbp-desmondcarter"
+    - department: "writing"
+      role: "Book based on the libretto"
+      name: "Dr. A. M. Willner"
+      person_id: "pbp-dramwillner"
+    - department: "writing"
+      role: "Book based on the libretto"
+      name: "Heinz Reichert"
+      person_id: "44953"
+    - department: "writing"
+      role: "Book based on the libretto"
+      name: "Caswell Garth"
+      person_id: "pbp-caswellgarth"
     - department: "direction"
       role: "Director"
       name: "Hassard Short"
@@ -1545,7 +1569,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Caswell Garth, Dr. A. M. Willner, Ernst Marischka, Heinz Reichert, Moss Hart |
-| Book based on the libretto | Caswell Garth, Desmond Carter, Dr. A. M. Willner, Ernst Marischka, Heinz Reichert |
 | Conception | Hassard Short |
 | Concert Master | Fredric Fradkin |
 | Dances and Ballet | Albertina Rasch |
@@ -1558,7 +1581,6 @@ No orchestra credits recorded.
 | conceiver | Hassard Short |
 | costumes (original) | Irene Sharaff |
 | settings/lighting | Hassard Short |
-| source material (based on original) | AM Willner |
 
 ## Box Office
 

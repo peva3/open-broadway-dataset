@@ -147,6 +147,10 @@ people:
       role: "Incidental Music"
       name: "Jim Dale"
       person_id: "55467"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Frank Dunlop"
@@ -528,7 +532,6 @@ No orchestra credits recorded.
 | Adapted from the 1671 Commedia dell'Arte play <i>Les Fourberies de Scapin</i> by | Molière |
 | Book Adaptor | Frank Dunlop, Jim Dale |
 | Photographer | Martha Swope |
-| playwright | Molière |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

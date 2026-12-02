@@ -477,6 +477,10 @@ people:
       role: "Musical Director"
       name: "Paul Breisach"
       person_id: "87475"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Torloff"
+      person_id: "36022"
     - department: "direction"
       role: "director"
       name: "Felix Brentano"
@@ -715,7 +719,6 @@ No orchestra credits recorded.
 | Music | Jacques Offenbach |
 | New English Book | Felix Brentano, Louis Verneuil |
 | New Lyrics | Marian Farquhar |
-| bookwriter | Frank Torloff |
 
 ## Box Office
 

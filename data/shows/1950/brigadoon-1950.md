@@ -395,6 +395,10 @@ people:
       role: "composer"
       name: "Frederick Loewe"
       person_id: "36975"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -664,7 +668,6 @@ No orchestra credits recorded.
 | Book | Alan Jay Lerner |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| bookwriter | Alan Jay Lerner |
 
 ## Box Office
 

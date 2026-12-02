@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Windham"
+      person_id: "24407"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Windham"
+      person_id: "24407"
     - department: "direction"
       role: "Director"
       name: "Guthrie McClintic"
@@ -302,8 +314,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Story By | D. H. Lawrence |
-| Writer | Donald Windham, Tennessee Williams |
-| playwright | Donald Windham |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

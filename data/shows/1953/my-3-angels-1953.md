@@ -156,6 +156,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
     - department: "direction"
       role: "assistant to the director"
       name: "Edward Moser"
@@ -409,10 +421,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "La Cuisine des Anges" | Albert Husson |
-| Writer | Bella Spewack, Sam Spewack |
 | assistant to miss ballard | Florence Klotz |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | Bella Spewack |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

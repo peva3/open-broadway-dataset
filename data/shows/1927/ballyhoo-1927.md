@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kate Horton"
+      person_id: "62055"
+    - department: "writing"
+      role: "Writer"
+      name: "Kate Horton"
+      person_id: "62055"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Boleslavsky"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kate Horton |
-| playwright | Kate Horton |
+No other credits credits recorded.
 
 ## Box Office
 

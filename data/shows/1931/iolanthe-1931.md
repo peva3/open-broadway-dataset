@@ -393,6 +393,18 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "libretto"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "art director"
       name: "John C Baatz"
@@ -618,10 +630,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Art Direction | John C Baatz |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| librettist | W S Gilbert |
-| libretto | William S Gilbert |
 
 ## Box Office
 

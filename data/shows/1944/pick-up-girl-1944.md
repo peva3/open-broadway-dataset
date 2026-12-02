@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elsa Shelley"
+      person_id: "30270"
+    - department: "writing"
+      role: "Writer"
+      name: "Elsa Shelley"
+      person_id: "30270"
     - department: "direction"
       role: "director (staging)"
       name: "Roy Hargrave"
@@ -395,8 +403,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Harriet Kaplan, Harry Bloomfield, James Colligan |
-| Writer | Elsa Shelley |
-| playwright | Elsa Shelley |
 | production supervisor | Harriet Kaplan |
 
 ## Box Office

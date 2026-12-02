@@ -323,6 +323,14 @@ people:
       role: "Incidental Music"
       name: "Tom O'Horgan"
       person_id: "105542"
+    - department: "writing"
+      role: "playwright"
+      name: "Julian Barry"
+      person_id: "61052"
+    - department: "writing"
+      role: "Writer"
+      name: "Julian Barry"
+      person_id: "61052"
     - department: "direction"
       role: "Director"
       name: "Tom O'Horgan"
@@ -633,10 +641,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -812,10 +820,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based on the life and works of | Lenny Bruce |
-| Writer | Julian Barry |
 | assistant to mr. fisher | Marc B Weiss |
 | assistant to mr. wagner | Robert Yodice |
-| playwright | Julian Barry |
 | production assistant | Robyn Watson |
 | theatre owner / operator | The Nederlander Organization |
 

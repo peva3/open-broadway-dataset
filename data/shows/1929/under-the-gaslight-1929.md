@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Augustin Daly"
+      person_id: "7711"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustin Daly"
+      person_id: "7711"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Hatch"
@@ -410,10 +418,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Augustin Daly |
-| playwright | Augustin Daly |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -592,6 +592,14 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Seuss"
+      person_id: "25795"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodor Seuss Geisel"
+      person_id: "104095"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Bob Richard"
@@ -1370,13 +1378,11 @@ No guest appearances recorded.
 | Puppet Design | Michael Curry |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | Don S Gilmore |
-| Writer | Theodor Seuss Geisel |
 | conceiver (original) | Jack O'Brien |
 | dance captain | Kurt Kelly |
 | moving light programmer | David Arch |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | "Red" Seymour Press |
-| source material (based on book) | Seuss |
 | synthesizer programmer | Bruce Samuels |
 | technical supervisor | Don S Gilmore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

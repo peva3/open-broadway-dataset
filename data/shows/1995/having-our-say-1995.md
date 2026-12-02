@@ -82,6 +82,14 @@ people:
       role: "Incidental Music"
       name: "Baikida Carroll"
       person_id: "8078"
+    - department: "writing"
+      role: "playwright"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "writing"
+      role: "Writer"
+      name: "Emily Mann"
+      person_id: "30739"
     - department: "direction"
       role: "director"
       name: "Emily Mann"
@@ -520,10 +528,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -653,8 +661,6 @@ No orchestra credits recorded.
 | In Association with | Dreyfuss/James Productions, Inc. |
 | Slides Produced by | Eriksson Design, Inc |
 | Technical Supervisor | Gene O'Donovan |
-| Writer | Emily Mann |
-| playwright | Emily Mann |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -166,6 +166,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -631,10 +639,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -775,10 +783,8 @@ No orchestra credits recorded.
 | Fight Direction | Rick Sordelet |
 | General Management | Joey Parnes |
 | Music Curation | Branford Marsalis |
-| Playwright | Lorraine Hansberry |
 | Production Photographer | Brigitte Lacombe |
 | Set Design | Mark Thompson |
-| playwright | Lorraine Hansberry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

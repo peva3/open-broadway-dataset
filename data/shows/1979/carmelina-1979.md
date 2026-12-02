@@ -412,6 +412,10 @@ people:
       role: "Vocal Arrangements"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director"
       name: "José Ferrer"
@@ -605,10 +609,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -787,7 +791,6 @@ No guest appearances recorded.
 | Lyrics | Alan Jay Lerner |
 | Music | Burton Lane |
 | Music Contractor | Harvey Estrin |
-| bookwriter | Joseph Stein |
 | dance captain | Liza Gennaro |
 | music contractor | Harvey Estrin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

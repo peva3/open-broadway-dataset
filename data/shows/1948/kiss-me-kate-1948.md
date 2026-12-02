@@ -552,6 +552,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -1180,10 +1188,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1395,11 +1403,9 @@ No orchestra credits recorded.
 | Music Contractor | Morris Stonzek |
 | assistant to mr. ayers (costumes) | Forrest Thayer |
 | assistant to mr. ayers (scenery) | Peter Wolf |
-| bookwriter | Sam Spewack |
 | dance arrangements (ballet) | Genevieve Pitot |
 | dance captain | Glen Tetley |
 | music contractor | Morris Stonzek |
-| source material (based on play) | William Shakespeare |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

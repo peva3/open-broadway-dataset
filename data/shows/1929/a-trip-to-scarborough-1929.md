@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
     - department: "direction"
       role: "director"
       name: "Bushnell Cheney"
@@ -286,9 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Richard Brinsley Sheridan |
+No other credits credits recorded.
 
 ## Box Office
 

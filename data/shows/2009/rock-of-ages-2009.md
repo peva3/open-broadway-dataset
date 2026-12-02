@@ -614,6 +614,10 @@ people:
       role: "Musical Supervisor"
       name: "Ethan Popp"
       person_id: "31920"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Chris D'Arienzo"
+      person_id: "17692"
     - department: "direction"
       role: "choreographer"
       name: "Kelly Devine"
@@ -2852,10 +2856,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3165,7 +3169,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | Vocal Coach | Liz Caplan |
-| bookwriter | Chris D'Arienzo |
 | creative advisor | Wendy C Goldberg |
 | dance captain | Bahiyah Sayyed Gaines |
 | music copyist | Firefly Music Service |

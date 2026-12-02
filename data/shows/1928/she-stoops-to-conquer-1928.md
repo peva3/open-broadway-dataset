@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Oliver Goldsmith"
+      person_id: "85964"
+    - department: "writing"
+      role: "Writer"
+      name: "Oliver Goldsmith"
+      person_id: "85965"
     - department: "direction"
       role: "director (staging)"
       name: "William Seymour"
@@ -334,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Oliver Goldsmith |
-| playwright | Oliver Goldsmith |
+No other credits credits recorded.
 
 ## Box Office
 

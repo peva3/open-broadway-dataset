@@ -231,6 +231,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Larry Gelbart"
+      person_id: "64702"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "director"
       name: "Michael Engler"
@@ -638,8 +646,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Video Design | Dennis Diamond |
 | Video Music | Glen Roven |
-| Writer | Larry Gelbart |
-| playwright | Larry Gelbart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

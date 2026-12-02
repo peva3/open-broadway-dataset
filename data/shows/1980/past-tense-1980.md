@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Zeman"
+      person_id: "50774"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Zeman"
+      person_id: "50774"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -296,8 +304,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Jack Zeman |
-| playwright | Jack Zeman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

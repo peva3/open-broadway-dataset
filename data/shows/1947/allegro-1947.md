@@ -941,6 +941,10 @@ people:
       role: "Director Of Choral Speech"
       name: "Josephine Callan"
       person_id: "pbp-josephinecallan"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director"
       name: "Agnes De Mille"
@@ -1450,7 +1454,6 @@ No orchestra credits recorded.
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | assistant to miss de mille | Dania Krupska |
 | assistant to mr. rodgers | Margot Hopkins |
-| bookwriter | Oscar Hammerstein II |
 | music contractor | Sol Gusikoff |
 | production supervisor | Lawrence Langner |
 | theatre operator | Magoro Operating Corporation |

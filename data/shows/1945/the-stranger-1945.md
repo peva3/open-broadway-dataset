@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leslie Reade"
+      person_id: "66758"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Reade"
+      person_id: "66758"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -292,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leslie Reade |
-| playwright | Leslie Reade |
+No other credits credits recorded.
 
 ## Box Office
 

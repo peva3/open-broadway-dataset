@@ -638,6 +638,10 @@ people:
       role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -932,7 +936,6 @@ No stage crew credits recorded.
 | Book | Fred Thompson, Vincent Lawrence |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | Fred Thompson |
 
 ## Box Office
 

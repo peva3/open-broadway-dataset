@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director"
       name: "Howard Lindsay"
@@ -456,9 +468,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Oenslager | Klaus Holm |
 | Photographs from United Nations curtains by | Slim Aarons |
-| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. oenslager | Klaus Holm |
-| playwright | Howard Lindsay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

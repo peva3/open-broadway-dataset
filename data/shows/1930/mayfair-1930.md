@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laurence Eyre"
+      person_id: "65115"
+    - department: "writing"
+      role: "Writer"
+      name: "Laurence Eyre"
+      person_id: "65115"
     - department: "direction"
       role: "director (staging)"
       name: "Laurence Eyre"
@@ -239,10 +247,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Laurence Eyre |
-| playwright | Laurence Eyre |
+No other credits credits recorded.
 
 ## Box Office
 

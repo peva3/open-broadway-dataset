@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Strawn"
+      person_id: "7329"
+    - department: "writing"
+      role: "Writer"
+      name: "Lee Loeb"
+      person_id: "pbp-leeloeb"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Strawn"
+      person_id: "7329"
     - department: "direction"
       role: "director"
       name: "Cledge Roberts"
@@ -345,10 +357,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Strawn, Lee Loeb |
-| playwright | Arthur Strawn |
+No other credits credits recorded.
 
 ## Box Office
 

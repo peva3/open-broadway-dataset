@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Phillips Britton"
+      person_id: "63420"
+    - department: "writing"
+      role: "Writer"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -417,10 +429,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenneth Phillips Britton, Roy Hargrave |
-| playwright | Roy Hargrave |
+No other credits credits recorded.
 
 ## Box Office
 

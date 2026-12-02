@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Bullock"
+      person_id: "108958"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Bullock"
+      person_id: "108958"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Archer"
+      person_id: "pbp-danielarcher"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Perry"
@@ -330,9 +342,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Margaret Pemberton |
-| Writer | Daniel Archer, Walter Bullock |
 | costume supervisor | Margaret Pemberton |
-| playwright | Walter Bullock |
 | production assistant | Archer King |
 
 ## Box Office

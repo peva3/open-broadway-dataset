@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lydia R Diamond"
+      person_id: "70312"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lydia R Diamond"
+      person_id: "70312"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -461,10 +469,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -592,7 +600,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Alicia Keys |
-| Playwright | Lydia R Diamond |
 | Produced in Association with | Cato and Nicole June, Eric Falkenstein, Howard Kagan, Kenneth Teaton, Matthew and Shawna Watley |
 | Production Management | Aurora Productions |
 | Production Photography | Richard Termine |
@@ -600,7 +607,6 @@ No orchestra credits recorded.
 | Special Promotions | Jeffrey Solis |
 | Voice Coach | Kate Wilson |
 | Website & Social Media | Bay+Bridge+Productions |
-| playwright | Lydia R Diamond |
 
 ## Box Office
 

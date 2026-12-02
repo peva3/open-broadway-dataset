@@ -61,7 +61,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rob Becker"
+      person_id: "93583"
+    - department: "writing"
+      role: "Writer"
+      name: "Rob Becker"
+      person_id: "93583"
   producers:
     - role: "producer"
       name: "Inc. Contemporary Productions"
@@ -816,8 +824,6 @@ No orchestra credits recorded.
 | Opening Video Written and Produced | Rob Becker |
 | Photographer | Joan Marcus |
 | Technical Consultant | Kenny Phillips |
-| Writer | Rob Becker |
-| playwright | Rob Becker |
 | technical consultant | Kenny Phillips |
 | theatre owner / operator | Donald Tick |
 

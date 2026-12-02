@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Beth Henley"
+      person_id: "10306"
+    - department: "writing"
+      role: "Writer"
+      name: "Beth Henley"
+      person_id: "10306"
     - department: "direction"
       role: "assistant to the director"
       name: "John Gilliss"
@@ -416,8 +424,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | World Premiere | Hartford Stage |
-| Writer | Beth Henley |
-| playwright | Beth Henley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

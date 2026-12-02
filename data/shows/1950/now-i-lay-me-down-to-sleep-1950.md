@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elaine Ryan"
+      person_id: "28922"
+    - department: "writing"
+      role: "Writer"
+      name: "Elaine Ryan"
+      person_id: "28922"
     - department: "direction"
       role: "director (staging)"
       name: "Hume Cronyn"
@@ -632,8 +640,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Novel By | Ludwig Bemelmans |
-| Writer | Elaine Ryan |
-| playwright | Elaine Ryan |
 | production assistant | Marjorie Winfield |
 
 ## Box Office

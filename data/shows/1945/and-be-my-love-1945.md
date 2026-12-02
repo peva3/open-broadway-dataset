@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Caulfield"
+      person_id: "27756"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Caulfield"
+      person_id: "27756"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur J Beckhard"
@@ -284,8 +292,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | Victor Hugo Vidal |
-| Writer | Edward Caulfield |
-| playwright | Edward Caulfield |
 
 ## Box Office
 

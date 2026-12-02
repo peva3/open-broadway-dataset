@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nathaniel Davis"
+      person_id: "83961"
+    - department: "writing"
+      role: "Writer"
+      name: "Nathaniel Davis"
+      person_id: "83961"
     - department: "direction"
       role: "director"
       name: "Harry McRae Webster"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nathaniel Davis |
-| playwright | Nathaniel Davis |
+No other credits credits recorded.
 
 ## Box Office
 

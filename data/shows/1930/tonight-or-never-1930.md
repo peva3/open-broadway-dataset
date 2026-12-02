@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lili Hatvany"
+      person_id: "67223"
+    - department: "writing"
+      role: "Writer"
+      name: "Lili Hatvany"
+      person_id: "67223"
     - department: "direction"
       role: "director (staging)"
       name: "David Belasco"
@@ -258,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lili Hatvany |
-| playwright | Lili Hatvany |
+No other credits credits recorded.
 
 ## Box Office
 

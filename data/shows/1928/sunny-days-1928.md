@@ -386,6 +386,14 @@ people:
       role: "Musical Director"
       name: "John L McManus"
       person_id: "57928"
+    - department: "writing"
+      role: "Source Material (from the French)"
+      name: "Maurice Hennequin"
+      person_id: "77161"
+    - department: "writing"
+      role: "Source Material (from the French)"
+      name: "Pierre Veber"
+      person_id: "90189"
     - department: "direction"
       role: "choreographer"
       name: "Ralph Reader"
@@ -616,7 +624,6 @@ No orchestra credits recorded.
 | Book | Clifford Grey, William Carey Duncan |
 | Lyrics | Clifford Grey, William Carey Duncan |
 | Music | Jean Schwartz |
-| Source Material (from the French) | Maurice Hennequin, Pierre Veber |
 
 ## Box Office
 

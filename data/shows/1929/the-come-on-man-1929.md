@@ -118,6 +118,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Ashton"
+      person_id: "46518"
     - department: "direction"
       role: "director"
       name: "Herbert Ashton"
@@ -278,9 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert Ashton |
+No other credits credits recorded.
 
 ## Box Office
 

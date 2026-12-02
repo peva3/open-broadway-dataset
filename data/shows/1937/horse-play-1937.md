@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Hailparn"
+      person_id: "25123"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Hailparn"
+      person_id: "25123"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -179,10 +187,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Hailparn |
-| playwright | Dorothy Hailparn |
+No other credits credits recorded.
 
 ## Box Office
 

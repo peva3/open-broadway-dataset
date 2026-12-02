@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adelaide Phillpotts"
+      person_id: "932"
+    - department: "writing"
+      role: "Writer"
+      name: "Eden Phillpotts"
+      person_id: "26863"
+    - department: "writing"
+      role: "Writer"
+      name: "Adelaide Phillpotts"
+      person_id: "932"
     - department: "direction"
       role: "director"
       name: "H K Ayliff"
@@ -280,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Adelaide Phillpotts, Eden Phillpotts |
-| playwright | Adelaide Phillpotts |
+No other credits credits recorded.
 
 ## Box Office
 

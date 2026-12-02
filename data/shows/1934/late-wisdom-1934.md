@@ -76,6 +76,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Jor Marcy"
+      person_id: "pbp-jormarcy"
     - department: "direction"
       role: "director (staging)"
       name: "Nathan Sherman"
@@ -246,9 +250,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jor Marcy |
+No other credits credits recorded.
 
 ## Box Office
 

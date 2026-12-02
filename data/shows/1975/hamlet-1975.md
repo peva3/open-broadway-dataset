@@ -478,6 +478,14 @@ people:
       role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "Erik Fredricksen"
@@ -804,8 +812,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Direction | Erik Fredricksen |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

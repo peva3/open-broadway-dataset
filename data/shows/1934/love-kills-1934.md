@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ida Lublenski Ehrlich"
+      person_id: "48046"
+    - department: "writing"
+      role: "Writer"
+      name: "Ida Lublenski Ehrlich"
+      person_id: "48046"
     - department: "direction"
       role: "director (staging)"
       name: "Percival Vivian"
@@ -230,10 +238,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ida Lublenski Ehrlich |
-| playwright | Ida Lublenski Ehrlich |
+No other credits credits recorded.
 
 ## Box Office
 

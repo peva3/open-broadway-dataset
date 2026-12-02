@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conrad S Smith"
+      person_id: "19509"
+    - department: "writing"
+      role: "Writer"
+      name: "Conrad S Smith"
+      person_id: "19509"
     - department: "direction"
       role: "director"
       name: "Edward Ludlum"
@@ -300,10 +308,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Conrad S Smith |
-| playwright | Conrad S Smith |
+No other credits credits recorded.
 
 ## Box Office
 

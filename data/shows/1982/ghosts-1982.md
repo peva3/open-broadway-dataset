@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director"
       name: "John Neville"
@@ -389,8 +397,6 @@ No orchestra credits recorded.
 | Book Adaptor | Arthur Kopit |
 | Produced for the John F. Kennedy Center | Ralph G. Allen, Roger L Stevens |
 | Production Coordinator | Chic Silber |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 | production coordinator | Chic Silber |
 | theatre owner / operator | The Messrs Nederlander |
 

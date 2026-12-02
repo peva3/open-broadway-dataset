@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose Simon Kohn"
+      person_id: "96223"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose Simon Kohn"
+      person_id: "96223"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
@@ -398,10 +406,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rose Simon Kohn |
-| playwright | Rose Simon Kohn |
+No other credits credits recorded.
 
 ## Box Office
 

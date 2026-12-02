@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Karel Capek"
+      person_id: "61746"
+    - department: "writing"
+      role: "Writer"
+      name: "Karel Capek"
+      person_id: "61746"
     - department: "direction"
       role: "director"
       name: "Miles Malleson"
@@ -301,8 +309,6 @@ No orchestra credits recorded.
 | --- | --- |
 | English Version | Miles Malleson, Paul Selver |
 | Produced in Association with | Kathleen Robinson |
-| Writer | Karel Capek |
-| playwright | Karel Capek |
 
 ## Box Office
 

@@ -187,6 +187,10 @@ people:
       role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
     - department: "direction"
       role: "director"
       name: "George Hale"
@@ -389,7 +393,6 @@ No orchestra credits recorded.
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
 | Music Arrangements | Robert Russell Bennett |
-| bookwriter | Paul Gerard Smith |
 
 ## Box Office
 

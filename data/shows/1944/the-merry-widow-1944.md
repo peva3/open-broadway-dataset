@@ -457,6 +457,26 @@ people:
       role: "Conductor"
       name: "Fritz Zweig"
       person_id: "37222"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Stein"
+      person_id: "66143"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Sidney Sheldon"
+      person_id: "100169"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Ben Roberts"
+      person_id: "9279"
+    - department: "writing"
+      role: "Original Viennese Libretto to \"Die Lustige Witwe\""
+      name: "Victor Leon"
+      person_id: "pbp-victorleon"
+    - department: "writing"
+      role: "Original Viennese Libretto to \"Die Lustige Witwe\""
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "direction"
       role: "director"
       name: "Felix Brentano"
@@ -717,12 +737,9 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Ben Roberts, Sidney Sheldon |
 | Lyrics | Adrian Ross |
 | Music | Franz Lehár, Robert Stoltz |
-| Original Viennese Libretto to "Die Lustige Witwe" | Leo Stein, Victor Leon |
 | Special Lyrics | Edward Gilbert |
-| bookwriter | Leo Stein |
 
 ## Box Office
 

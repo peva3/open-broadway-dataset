@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "F R Pryor"
+      person_id: "33252"
+    - department: "writing"
+      role: "Writer"
+      name: "L. Allen Harker"
+      person_id: "pbp-lallenharker"
+    - department: "writing"
+      role: "Writer"
+      name: "F R Pryor"
+      person_id: "33252"
     - department: "direction"
       role: "director"
       name: "Norman Page"
@@ -295,10 +307,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | F R Pryor, L. Allen Harker |
-| playwright | F R Pryor |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -91,6 +91,14 @@ people:
       role: "Incidental Music"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Anderson"
+      person_id: "93693"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Anderson"
+      person_id: "93693"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Schneider"
@@ -296,8 +304,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Novel By | Donald Wetzel |
-| Writer | Robert Anderson |
-| playwright | Robert Anderson |
 
 ## Box Office
 

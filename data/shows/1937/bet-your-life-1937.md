@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willie Howard"
+      person_id: "111763"
+    - department: "writing"
+      role: "Writer"
+      name: "Fritz Blocki"
+      person_id: "37190"
+    - department: "writing"
+      role: "Writer"
+      name: "Willie Howard"
+      person_id: "111763"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -289,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fritz Blocki, Willie Howard |
-| playwright | Willie Howard |
+No other credits credits recorded.
 
 ## Box Office
 

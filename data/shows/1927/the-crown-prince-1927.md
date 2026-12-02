@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Zoe Akins"
+      person_id: "112611"
+    - department: "writing"
+      role: "Writer"
+      name: "Zoe Akins"
+      person_id: "112611"
+    - department: "writing"
+      role: "Source Material (from the Hungarian)"
+      name: "Ernest Vajda"
+      person_id: "31598"
     - department: "direction"
       role: "director (staging)"
       name: "Lawrence Marston"
@@ -278,11 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the Hungarian) | Ernest Vajda |
-| Writer | Zoe Akins |
-| playwright | Zoe Akins |
+No other credits credits recorded.
 
 ## Box Office
 

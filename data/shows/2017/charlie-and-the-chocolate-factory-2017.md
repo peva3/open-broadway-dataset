@@ -503,6 +503,14 @@ people:
       role: "Additional Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Greig"
+      person_id: "21795"
+    - department: "writing"
+      role: "author (source material)"
+      name: "Roald Dahl"
+      person_id: "93575"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -1380,8 +1388,6 @@ No guest appearances recorded.
 | Puppetry | Basil Twist |
 | Songs from the Motion Picture by | Anthony Newley, Leslie Bricusse |
 | Special Effects Design Consultant | Jeremy Chernick |
-| author (source material) | Roald Dahl |
-| bookwriter | David Greig |
 
 ## Box Office
 

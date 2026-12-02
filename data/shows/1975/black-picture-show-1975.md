@@ -184,6 +184,10 @@ people:
       role: "composer/lyricist"
       name: "Sam Waymon"
       person_id: "98228"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Gunn"
+      person_id: "11139"
     - department: "direction"
       role: "director"
       name: "Bill Gunn"
@@ -365,10 +369,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -497,7 +501,6 @@ No guest appearances recorded.
 | Conducted | Sam Waymon |
 | Featured Songs | Sam Waymon |
 | Featured Songs with Lyrics | Sam Waymon |
-| Writer | Bill Gunn |
 | play | Bill Gunn |
 
 ## Box Office

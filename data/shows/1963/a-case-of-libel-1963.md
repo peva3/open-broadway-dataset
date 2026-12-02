@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Denker"
+      person_id: "46084"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Denker"
+      person_id: "46084"
     - department: "direction"
       role: "director"
       name: "Sam Wanamaker"
@@ -503,10 +511,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Book "My Life in Court" | Louis Nizer |
-| Writer | Henry Denker |
 | assistant to donald oenslager | Klaus Holm |
 | assistant to miss roth | Albert Wolsky |
-| playwright | Henry Denker |
 
 ## Box Office
 

@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Baer"
+      person_id: "92487"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Baer"
+      person_id: "92487"
     - department: "direction"
       role: "director"
       name: "Tony Giordano"
@@ -388,8 +396,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | The Broadway Alliance |
 | Ms. Helmond's Fur | Goldin-Feldman Furriers |
-| Writer | Richard Baer |
-| playwright | Richard Baer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

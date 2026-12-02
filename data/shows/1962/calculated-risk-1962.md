@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Hayes"
+      person_id: "59661"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Hayes"
+      person_id: "59661"
     - department: "direction"
       role: "director"
       name: "Robert Montgomery"
@@ -447,8 +455,6 @@ No orchestra credits recorded.
 | Based on a play by | Campbell Singer, George Ross |
 | Produced by Arrangement with | Peter Bridge |
 | Produced in Association with | Lyn Austin |
-| Writer | Joseph Hayes |
-| playwright | Joseph Hayes |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

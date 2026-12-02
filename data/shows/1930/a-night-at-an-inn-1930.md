@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dunsany"
+      person_id: "68526"
     - department: "direction"
       role: "director"
       name: "HP Cooper"
@@ -261,7 +265,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| playwright | Dunsany |
 
 ## Box Office
 

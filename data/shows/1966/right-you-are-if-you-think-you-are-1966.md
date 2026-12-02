@@ -322,6 +322,14 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "writing"
+      role: "playwright"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "Luigi Pirandello"
+      person_id: "70114"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
@@ -539,10 +547,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Luigi Pirandello |
-| playwright | Luigi Pirandello |
+No other credits credits recorded.
 
 ## Box Office
 

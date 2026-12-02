@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Burnet Hershey"
+      person_id: "13512"
+    - department: "writing"
+      role: "Writer"
+      name: "Burnet Hershey"
+      person_id: "13512"
     - department: "direction"
       role: "director (staging)"
       name: "George Somnes"
@@ -417,10 +425,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Burnet Hershey |
-| playwright | Burnet Hershey |
+No other credits credits recorded.
 
 ## Box Office
 

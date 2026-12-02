@@ -564,6 +564,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (suggested by memoirs)"
+      name: "Gypsy Rose Lee"
+      person_id: "42489"
     - department: "direction"
       role: "assistant to the director"
       name: "Gerald Freedman"
@@ -1169,11 +1177,9 @@ No orchestra credits recorded.
 | Rehearsal Pianist | John Kander |
 | assistant to mr. du bois | Willa Kim |
 | associate to mr. mielziner | John Harvey |
-| bookwriter | Arthur Laurents |
 | music contractor | Morris Stonzek |
 | production associate | Michael Mindlin Jr. |
 | rehearsal pianist | John Kander |
-| source material (suggested by memoirs) | Gypsy Rose Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

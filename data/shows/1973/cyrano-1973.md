@@ -467,6 +467,10 @@ people:
       role: "Incidental Music"
       name: "Clay Fullum"
       person_id: "18899"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "direction"
       role: "assistant to the director"
       name: "Gary Menteer"
@@ -641,10 +645,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -817,7 +821,6 @@ No orchestra credits recorded.
 | From the novel | Edmond Rostand |
 | Lyrics | Anthony Burgess |
 | settings | John Jensen |
-| source material (based on novel) | Edmond Rostand |
 
 ## Box Office
 

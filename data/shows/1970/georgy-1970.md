@@ -517,6 +517,18 @@ people:
       role: "Vocal Arrangements"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Margaret Forster"
+      person_id: "72416"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Peter Nichols"
+      person_id: "89357"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom Mankiewicz"
+      person_id: "105497"
     - department: "direction"
       role: "choreographer"
       name: "Howard Jeffrey"
@@ -930,13 +942,10 @@ No orchestra credits recorded.
 | assistant to howard jeffrey | Michael Shawn |
 | assistant to miss zipprodt | Sarah Gifft |
 | assistant to peter hunt | Marjorie Suisman |
-| bookwriter | Tom Mankiewicz |
 | dance captain | Tony Stevens |
 | music preparation | Arthur De Cenzo |
 | production assistant | Regina Lynn |
 | settings/lighting | Jo Mielziner |
-| source material (based on novel) | Margaret Forster |
-| source material (based on screenplay) | Peter Nichols |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

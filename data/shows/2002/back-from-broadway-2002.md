@@ -48,6 +48,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hershey Felder"
+      person_id: "46899"
     - department: "direction"
       role: "director"
       name: "Joel Zwick"
@@ -206,7 +210,6 @@ No orchestra credits recorded.
 | Book | Hershey Felder, James Barbour |
 | Featured Songs | Frederick Loewe, Frédéric Chopin, George Gershwin, Jerry Bock, Ludwig van+Beethoven, Richard Rodgers |
 | Featured Songs with Lyrics | Alan Jay Lerner, Oscar Hammerstein II, Sheldon Harnick |
-| bookwriter | Hershey Felder |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

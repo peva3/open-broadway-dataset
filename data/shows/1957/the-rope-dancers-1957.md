@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Morton Wishengrad"
+      person_id: "81955"
+    - department: "writing"
+      role: "Writer"
+      name: "Morton Wishengrad"
+      person_id: "81955"
     - department: "direction"
       role: "director"
       name: "Peter Hall"
@@ -465,9 +473,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Morton Wishengrad |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | Morton Wishengrad |
 | production assistant | Edward H Davis |
 | production associate | George Banyai |
 

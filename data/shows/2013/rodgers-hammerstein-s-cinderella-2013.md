@@ -544,6 +544,18 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "bookwriter ((new book))"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
+    - department: "writing"
+      role: "bookwriter ((original book))"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "producer (producing director, center theatre group)"
       name: "Douglas C Baker"
@@ -1620,10 +1632,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1920,7 +1932,6 @@ No guest appearances recorded.
 | Dance Captain | Drew Franklin, Kirstin Tucker |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Music Adaptation | David Chase |
 | Music Assistant | Brendan Whiting |
 | Music Coordinator | Howard Joines |
 | Music Copying | Anixter Rice Music Services |
@@ -1930,8 +1941,6 @@ No guest appearances recorded.
 | Production Photographer | Carol Rosegg |
 | Synthesizer Programming | Jeff Marder |
 | Technical Supervision | Hudson Theatrical Associates |
-| bookwriter ((new book)) | Douglas Carter Beane |
-| bookwriter ((original book)) | Oscar Hammerstein II |
 | dance captain | Kirstin Tucker |
 | musical coordinator | Howard Joines |
 | synthesizer programmer | Jeff Marder |

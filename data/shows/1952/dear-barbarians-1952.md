@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lexford Richards"
+      person_id: "67084"
+    - department: "writing"
+      role: "Writer"
+      name: "Lexford Richards"
+      person_id: "67084"
     - department: "direction"
       role: "director (staging)"
       name: "Gant Gaither"
@@ -251,9 +259,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Cy Coleman and Trio |
-| Writer | Lexford Richards |
 | musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| playwright | Lexford Richards |
 
 ## Box Office
 

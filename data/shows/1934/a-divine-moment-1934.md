@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Hare Powel"
+      person_id: "94209"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Hare Powel"
+      person_id: "94209"
     - department: "direction"
       role: "director (staging)"
       name: "Rowland Leigh"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Hare Powel |
-| playwright | Robert Hare Powel |
+No other credits credits recorded.
 
 ## Box Office
 

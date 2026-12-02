@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sarah Jones"
+      person_id: "98748"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sarah Jones"
+      person_id: "98748"
     - department: "direction"
       role: "assistant director"
       name: "Steve Colman"
@@ -497,10 +505,8 @@ No orchestra credits recorded.
 | Developed at | Berkeley Repertory Theatre |
 | General Management | RichardsCliman Inc |
 | Music | Asa Taccone, DJ Rekha |
-| Playwright | Sarah Jones |
 | Production Photography | Paul Kolnik |
 | Technical Supervision | Aurora Productions |
-| playwright | Sarah Jones |
 | production photographer | Paul Kolnik |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Donald Tick |

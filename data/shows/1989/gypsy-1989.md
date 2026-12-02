@@ -454,6 +454,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (suggested by memoirs)"
+      name: "Gypsy Rose Lee"
+      person_id: "42489"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -1506,10 +1514,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1762,11 +1770,9 @@ No guest appearances recorded.
 | Technical Supervisor | Arthur P Siccardi |
 | assistant to ms. katz | Ted Mather |
 | associate to ms. aldredge | Suzy Benzinger |
-| bookwriter | Arthur Laurents |
 | dance captain | Bonnie Walker |
 | musical coordinator | John Monaco |
 | production supervisor | James Pentecost |
-| source material (suggested by memoirs) | Gypsy Rose Lee |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

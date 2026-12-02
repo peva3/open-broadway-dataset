@@ -117,7 +117,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bryant"
+      person_id: "38433"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bryant"
+      person_id: "38433"
   producers:
     - role: "producer"
       name: "Jerome H Wallace"
@@ -267,10 +275,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Bryant |
-| playwright | George Bryant |
+No other credits credits recorded.
 
 ## Box Office
 

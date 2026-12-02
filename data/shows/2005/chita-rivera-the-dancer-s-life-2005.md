@@ -230,6 +230,14 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "choreographer (recreation - robbins)"
       name: "Alan Johnson"
@@ -939,13 +947,11 @@ No guest appearances recorded.
 | Musical Concepts | Mark Hummel |
 | Musical Direction | Mark Hummel |
 | Original Songs | Lynn Ahrens, Stephen Flaherty |
-| Playwright | Terrence McNally |
 | Production Photographer | Paul Kolnik |
 | Regional Production | The Old Globe Theatre |
 | Synthesizer Programmer | Andrew Barrett |
 | assistant dance captain | Cleve Asbury |
 | biographical research | Patrick Pacheco |
-| bookwriter | Terrence McNally |
 | dance captain | Madeleine Kelly |
 | moving light programmer | Thomas Celner |
 | music copyist | Kaye Houston Music |

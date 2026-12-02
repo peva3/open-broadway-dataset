@@ -159,6 +159,10 @@ people:
       role: "Associate Musical Director"
       name: "Armin Hoffman"
       person_id: "6661"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bob Rodgers"
+      person_id: "12134"
     - department: "direction"
       role: "director"
       name: "Bob Rodgers"
@@ -384,7 +388,6 @@ No orchestra credits recorded.
 | Music | Billy Barnes |
 | Musician | Virginia de Luce |
 | Produced in Association With | Bob Reese |
-| bookwriter | Bob Rodgers |
 | costume supervisor | Peggy Morrison |
 
 ## Box Office

@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Trevor Griffiths"
+      person_id: "106139"
+    - department: "writing"
+      role: "Writer"
+      name: "Trevor Griffiths"
+      person_id: "106139"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -522,10 +530,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -660,11 +668,9 @@ No orchestra credits recorded.
 | Pianist | Woody Kessler |
 | Produced in Association with | Edward L Schuman, Gabriel Katzka |
 | Scenery Supervisor | James Tilton |
-| Writer | Trevor Griffiths |
 | assistant to miss parks | Shelley Nadell |
 | costume supervisor | James Tilton |
 | pianist | Woody Kessler |
-| playwright | Trevor Griffiths |
 | theatre owner | Select Theatres Corporation |
 
 ## Box Office

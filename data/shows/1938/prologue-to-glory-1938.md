@@ -469,6 +469,14 @@ people:
       role: "Incidental Music"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "writing"
+      role: "playwright"
+      name: "Ellsworth Prouty Conkle"
+      person_id: "30118"
+    - department: "writing"
+      role: "Writer"
+      name: "Ellsworth Prouty Conkle"
+      person_id: "30118"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -710,8 +718,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Morris Ankrum |
-| Writer | Ellsworth Prouty Conkle |
-| playwright | Ellsworth Prouty Conkle |
 | production supervisor | Morris Ankrum |
 
 ## Box Office

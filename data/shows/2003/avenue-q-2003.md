@@ -421,6 +421,10 @@ people:
       role: "Incidental Music"
       name: "Gary Adler"
       person_id: "37668"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeff Whitty"
+      person_id: "54242"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -2723,10 +2727,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2969,7 +2973,6 @@ No guest appearances recorded.
 | Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Web Design | Situation Interactive |
 | book | Jeff Whitty |
-| bookwriter | Jeff Whitty |
 | music copyist | Alex Lacamoire |
 | musical coordinator | Michael Keller |
 | production photographer | Carol Rosegg |

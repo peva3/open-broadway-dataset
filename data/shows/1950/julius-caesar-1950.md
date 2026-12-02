@@ -283,6 +283,14 @@ people:
       role: "Incidental Music and Songs"
       name: "Hall Overton"
       person_id: "pbp-halloverton"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Dan Levin"
@@ -523,9 +531,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Beulah Frankel |
-| Writer | William Shakespeare |
 | costume supervisor | Beulah Frankel |
-| playwright | William Shakespeare |
 
 ## Box Office
 

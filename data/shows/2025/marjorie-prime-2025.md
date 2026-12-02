@@ -86,6 +86,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Jordan Harrison"
+      person_id: "pbp-jordanharrison"
     - department: "direction"
       role: "Director"
       name: "Anne Kauffman"
@@ -460,10 +464,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -585,7 +589,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Chief Development Officer, Second Stage Theater | Lindsey Forden |
 | General Manger, Second Stage Theater | Chris McGinnis |
-| Playwright | Jordan Harrison |
 
 ## Box Office
 

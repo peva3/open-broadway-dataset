@@ -130,6 +130,14 @@ people:
       role: "Music Orchestrations"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "writing"
+      role: "playwright"
+      name: "Archibald MacLeish"
+      person_id: "6452"
+    - department: "writing"
+      role: "Writer"
+      name: "Archibald MacLeish"
+      person_id: "6452"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -334,8 +342,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Nicolas Nabokoff |
-| Writer | Archibald MacLeish |
-| playwright | Archibald MacLeish |
 
 ## Box Office
 

@@ -347,6 +347,10 @@ people:
       role: "Vocal Arrangements"
       name: "Stephen Reinhardt"
       person_id: "101386"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Studs Terkel"
+      person_id: "101891"
     - department: "direction"
       role: "associate director"
       name: "Nina Faso"
@@ -748,10 +752,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -939,7 +943,6 @@ No orchestra credits recorded.
 | dance captain | Steven Boockvor |
 | musical coordinator | Earl Shendell |
 | production photographer | Roger Greenawalt |
-| source material (based on book) | Studs Terkel |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

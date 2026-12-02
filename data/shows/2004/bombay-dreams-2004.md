@@ -652,6 +652,14 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Meera Syal"
+      person_id: "77938"
     - department: "direction"
       role: "fight director"
       name: "J Steven White"
@@ -1528,10 +1536,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1825,7 +1833,6 @@ No guest appearances recorded.
 | Technical Supervisor | Tech Production Services, Inc. |
 | assistant to farah khan | Geeta Kapur |
 | book revisions | Thomas Meehan |
-| bookwriter | Meera Syal |
 | concert master | Sylvia D'Avanzo |
 | fight captain | Rommy Sandhu |
 | lyrics (additional) | David Yazbek |
@@ -1833,7 +1840,6 @@ No guest appearances recorded.
 | musical coordinator | Michael Keller |
 | production assistant | Kelly Stillwell |
 | production photographer | Joan Marcus |
-| source material (based on idea) | Andrew Lloyd+Webber |
 | synthesizer programmer | Andrew Barrett |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

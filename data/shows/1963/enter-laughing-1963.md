@@ -183,6 +183,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -378,10 +386,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -522,8 +530,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Carl Reiner |
 | Production Design | Ed Wittstein |
-| Writer | Joseph Stein |
-| playwright | Joseph Stein |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

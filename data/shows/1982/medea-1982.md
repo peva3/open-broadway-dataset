@@ -203,6 +203,10 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
     - department: "direction"
       role: "director"
       name: "Robert Whitehead"
@@ -478,10 +482,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -625,7 +629,6 @@ No orchestra credits recorded.
 | Freely Adapted | Robinson Jeffers |
 | Photographer | Jack Buxbaum |
 | Produced by Arrangement with | Bunny Austin, The John F. Kennedy Center for the Performing Arts, Warren Austin |
-| Writer | Euripides |
 | production photographer | Jack Buxbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

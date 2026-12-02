@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -474,10 +482,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from "Mama's Bank Account" | Kathryn Forbes |
-| Writer | John Van+Druten |
 | assistant to george jenkins | Chase Adams |
 | assistant to lucinda ballard | Anna Hill Johnstone |
-| playwright | John Van+Druten |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

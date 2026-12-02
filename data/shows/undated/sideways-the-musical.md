@@ -33,6 +33,10 @@ people:
       role: "composer"
       name: "Anthony Adams"
       person_id: "6112"
+    - department: "writing"
+      role: "novelist/librettist"
+      name: "Rex Pickett"
+      person_id: "92331"
   producers: []
   crew: []
   orchestra: []
@@ -168,9 +172,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| novelist/librettist | Rex Pickett |
+No other credits credits recorded.
 
 ## Box Office
 

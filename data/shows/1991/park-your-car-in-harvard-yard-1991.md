@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Israel Horovitz"
+      person_id: "49060"
+    - department: "writing"
+      role: "Writer"
+      name: "Israel Horovitz"
+      person_id: "49060"
     - department: "direction"
       role: "director"
       name: "Zoe Caldwell"
@@ -442,8 +450,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | The Baltimore Center for the Performing Arts, Inc. |
-| Writer | Israel Horovitz |
-| playwright | Israel Horovitz |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

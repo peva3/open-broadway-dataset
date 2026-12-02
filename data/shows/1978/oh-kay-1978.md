@@ -122,6 +122,10 @@ people:
       role: "composer"
       name: "George Gershwin"
       person_id: "38779"
+    - department: "writing"
+      role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director/choreographer"
       name: "Donald Saddler"
@@ -293,7 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | book revisions | Thomas Meehan |
-| bookwriter | P G Wodehouse |
 
 ## Box Office
 

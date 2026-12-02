@@ -153,6 +153,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "William Ball"
@@ -379,7 +383,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dances | Ed Mock |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

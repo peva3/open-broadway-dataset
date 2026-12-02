@@ -329,6 +329,14 @@ people:
       role: "Music Orchestrations"
       name: "Jim Tyler"
       person_id: "55579"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Bellwood"
+      person_id: "89021"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Sinclair Lewis"
+      person_id: "100328"
     - department: "direction"
       role: "associate director"
       name: "Martin Allen"
@@ -623,8 +631,6 @@ No orchestra credits recorded.
 | Music | Stanley Lebowsky |
 | Production Supervisor | Robert Weiner |
 | assistant to ms. roth | Robert Pusilo |
-| bookwriter | Peter Bellwood |
-| source material (based on novel) | Sinclair Lewis |
 
 ## Box Office
 

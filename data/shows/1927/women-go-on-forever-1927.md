@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Daniel N Rubin"
+      person_id: "21018"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel N Rubin"
+      person_id: "21018"
     - department: "direction"
       role: "Staging"
       name: "John Cromwell"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | John Cromwell |
-| Writer | Daniel N Rubin |
-| playwright | Daniel N Rubin |
 
 ## Box Office
 

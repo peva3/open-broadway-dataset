@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Haliwell"
+      person_id: "21814"
+    - department: "writing"
+      role: "Writer"
+      name: "David Haliwell"
+      person_id: "21814"
     - department: "direction"
       role: "director"
       name: "Alan Arkin"
@@ -323,8 +331,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | Michael Codron |
 | Produced in association with | Gil Garfield, Jerry Lieber, Mike Stoller |
-| Writer | David Haliwell |
-| playwright | David Haliwell |
 
 ## Box Office
 

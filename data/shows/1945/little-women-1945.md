@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marian De Forest"
+      person_id: "73194"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Marian De Forest"
+      person_id: "73194"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCoy"
@@ -284,9 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Marian De Forest |
 | Based on the Novel | Louisa May Alcott |
-| playwright | Marian De Forest |
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gertrude Tokonogy"
+      person_id: "40380"
+    - department: "writing"
+      role: "Writer"
+      name: "Gertrude Tokonogy"
+      person_id: "40380"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -283,10 +291,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gertrude Tokonogy |
-| playwright | Gertrude Tokonogy |
+No other credits credits recorded.
 
 ## Box Office
 

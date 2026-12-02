@@ -502,6 +502,10 @@ people:
       role: "Lyricist"
       name: "Graham John"
       person_id: "41778"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Cyrus Wood"
+      person_id: "20291"
     - department: "direction"
       role: "Director"
       name: "Busby Berkeley"
@@ -755,7 +759,6 @@ No orchestra credits recorded.
 | Featured Songs | Richard Meyers |
 | Featured Songs with Lyrics | Edward Eliscu |
 | Music | John Gilbert, Nicholas Kempner, Sam Timberg |
-| bookwriter | Cyrus Wood |
 
 ## Box Office
 

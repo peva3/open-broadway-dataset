@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mordaunt Shairp"
+      person_id: "81775"
+    - department: "writing"
+      role: "Writer"
+      name: "Mordaunt Shairp"
+      person_id: "81775"
     - department: "direction"
       role: "director"
       name: "Shepard Traube"
@@ -299,10 +307,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mordaunt Shairp |
-| playwright | Mordaunt Shairp |
+No other credits credits recorded.
 
 ## Box Office
 

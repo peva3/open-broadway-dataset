@@ -761,6 +761,10 @@ people:
       role: "Musical Director"
       name: "William Daly"
       person_id: "110464"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bobby Connolly"
@@ -1070,7 +1074,6 @@ No orchestra credits recorded.
 | Lyrics | Gus Kahn, Ira Gershwin |
 | Music | George Gershwin |
 | Production Supervisor | Florenz Ziegfeld Jr. |
-| bookwriter | William Anthony McGuire |
 | production supervisor | Florenz Ziegfeld Jr. |
 
 ## Box Office

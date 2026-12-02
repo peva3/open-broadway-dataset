@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lucille S Prumbs"
+      person_id: "69946"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucille S Prumbs"
+      person_id: "69946"
     - department: "direction"
       role: "director"
       name: "Sanford Meisner"
@@ -406,10 +414,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lucille S Prumbs |
-| playwright | Lucille S Prumbs |
+No other credits credits recorded.
 
 ## Box Office
 

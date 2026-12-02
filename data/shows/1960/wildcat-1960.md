@@ -373,6 +373,10 @@ people:
       role: "Dance and Vocal Arrangements"
       name: "John Morris"
       person_id: "58197"
+    - department: "writing"
+      role: "bookwriter"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -694,7 +698,6 @@ No orchestra credits recorded.
 | Lyrics | Carolyn Leigh |
 | Music | Cy Coleman |
 | Music Arrangements | Robert Ginzler, Sid Ramin |
-| bookwriter | N Richard Nash |
 | music arrangements | Sid Ramin |
 
 ## Box Office

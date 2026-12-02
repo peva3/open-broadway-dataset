@@ -782,6 +782,10 @@ people:
       role: "Music Orchestrations"
       name: "Joe Jordan"
       person_id: "56356"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Salem Whitney"
+      person_id: "97844"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Creamer"
@@ -1066,7 +1070,6 @@ No orchestra credits recorded.
 | Book | J Homer Tutt, Salem Whitney |
 | Lyrics | Henry Creamer, J Homer Tutt |
 | Music | Joe Jordan |
-| bookwriter | Salem Whitney |
 
 ## Box Office
 

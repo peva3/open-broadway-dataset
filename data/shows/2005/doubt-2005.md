@@ -126,6 +126,14 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick Shanley"
+      person_id: "58311"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Patrick Shanley"
+      person_id: "58311"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -1069,10 +1077,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1223,11 +1231,9 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | John Patrick Shanley |
 | Set Design | John Lee Beatty |
 | assistant to scott rudin | Aaron Janus |
 | dialect coach | Stephen Gabis |
-| playwright | John Patrick Shanley |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

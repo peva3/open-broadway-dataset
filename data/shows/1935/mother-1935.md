@@ -220,6 +220,14 @@ people:
       role: "composer"
       name: "Alex North"
       person_id: "2530"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director (staging)"
       name: "Victor Wolfson"
@@ -422,8 +430,6 @@ No orchestra credits recorded.
 | From a Novel by | Maxim Gorky |
 | Music | Alex North, Hanns Eisler, Jerome Moross |
 | Translator | Paul Peters |
-| Writer | Bertolt Brecht |
-| playwright | Bertolt Brecht |
 
 ## Box Office
 

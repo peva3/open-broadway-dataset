@@ -392,6 +392,10 @@ people:
       role: "Music Orchestrations"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ivan Menchell"
+      person_id: "49120"
     - department: "direction"
       role: "assistant director"
       name: "J Scott Lapp"
@@ -941,10 +945,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1152,7 +1156,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | World Premiere Produced by | LaJolla Playhouse |
-| bookwriter | Ivan Menchell |
 
 ## Box Office
 

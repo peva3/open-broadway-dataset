@@ -328,6 +328,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Levin"
+      person_id: "48363"
     - department: "direction"
       role: "director"
       name: "Morton Da Costa"
@@ -528,10 +536,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -680,8 +688,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted From The Novel by | Mac Hyman |
 | Produced In Association with | Emmett Rogers |
-| Writer | Ira Levin |
-| playwright | Ira Levin |
 
 ## Box Office
 

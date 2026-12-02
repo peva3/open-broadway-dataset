@@ -81,6 +81,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Murrell"
+      person_id: "22091"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jeremy Kareken"
+      person_id: "pbp-jeremykareken"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Murrell"
+      person_id: "22091"
+    - department: "writing"
+      role: "Playwright"
+      name: "Gordon Farrell"
+      person_id: "pbp-gordonfarrell"
     - department: "direction"
       role: "director"
       name: "Leigh Silverman"
@@ -579,10 +595,8 @@ No orchestra credits recorded.
 | Based on the Essay/Book by | Jim Fingal, John D'Agata |
 | Dramaturg | John Dias |
 | General Management | Allan Williams, Foresight Theatrical |
-| Playwright | David Murrell, Gordon Farrell, Jeremy Kareken |
 | Production Photographer | Peter Cunningham |
 | Technical Supervision | Hudson Theatrical Associates |
-| playwright | David Murrell |
 
 ## Box Office
 

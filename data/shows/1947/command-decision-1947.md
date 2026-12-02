@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Wister Haines"
+      person_id: "111720"
+    - department: "writing"
+      role: "Writer"
+      name: "William Wister Haines"
+      person_id: "111720"
     - department: "direction"
       role: "director"
       name: "John O'Shaughnessy"
@@ -388,10 +396,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -515,9 +523,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Wister Haines |
 | assistant to mr. mielziner | Arthur H Ross |
-| playwright | William Wister Haines |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

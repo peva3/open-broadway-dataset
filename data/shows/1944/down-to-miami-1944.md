@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conrad Westervelt"
+      person_id: "19515"
+    - department: "writing"
+      role: "Writer"
+      name: "Conrad Westervelt"
+      person_id: "19515"
     - department: "direction"
       role: "director (staging)"
       name: "JB Daniels"
@@ -297,8 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Macurdy Hilliard |
-| Writer | Conrad Westervelt |
-| playwright | Conrad Westervelt |
 | production supervisor | Macurdy Hilliard |
 
 ## Box Office

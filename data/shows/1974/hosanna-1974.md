@@ -48,6 +48,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michel Tremblay"
+      person_id: "79368"
+    - department: "writing"
+      role: "Writer"
+      name: "Michel Tremblay"
+      person_id: "79368"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van Burek"
+      person_id: "pbp-johnvanburek"
     - department: "direction"
       role: "director"
       name: "Bill Glassco"
@@ -280,8 +292,6 @@ No orchestra credits recorded.
 | New York scenery supervision | Stuart Wurtzel |
 | Produced in Association with | John C Goodwin, Tarragon Theatre of Toronto |
 | Translator | Bill Glassco |
-| Writer | John Van Burek, Michel Tremblay |
-| playwright | Michel Tremblay |
 
 ## Box Office
 

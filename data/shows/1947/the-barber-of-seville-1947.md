@@ -113,6 +113,14 @@ people:
       role: "Musical Director"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "writing"
+      role: "librettist"
+      name: "Cesare Sterbini"
+      person_id: "15755"
+    - department: "writing"
+      role: "Libretto"
+      name: "Cesare Sterbini"
+      person_id: "15755"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -299,9 +307,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Le Barbier de Séville" by | Pierre Augustin Beaumarchais |
-| Libretto | Cesare Sterbini |
 | Music | Gioacchino Rossini |
-| librettist | Cesare Sterbini |
 
 ## Box Office
 

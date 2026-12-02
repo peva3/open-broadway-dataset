@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -880,10 +888,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
-| Playwright | Lillian Hellman |
 | Production Photographer | Joan Marcus |
 | lighting programmer | Brad Gray |
-| playwright | Lillian Hellman |
 
 ## Box Office
 

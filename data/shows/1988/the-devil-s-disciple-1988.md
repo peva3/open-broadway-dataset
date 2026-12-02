@@ -263,6 +263,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
@@ -656,7 +660,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Vocal Coach | Nora Dunfee |
-| Writer | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Nora Dunfee |
 

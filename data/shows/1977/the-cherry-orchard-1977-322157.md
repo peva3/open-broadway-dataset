@@ -327,6 +327,10 @@ people:
       role: "Incidental Music"
       name: "Elizabeth Swados"
       person_id: "29770"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Andrei Serban"
@@ -739,7 +743,6 @@ No orchestra credits recorded.
 | Photographer | George E Joseph |
 | Poster Artist | Paul Davis |
 | Translator | Jean-Claude van Itallie |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

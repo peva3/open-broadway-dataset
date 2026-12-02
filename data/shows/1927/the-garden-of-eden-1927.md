@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Avery Hopwood"
+      person_id: "7831"
+    - department: "writing"
+      role: "Writer"
+      name: "Avery Hopwood"
+      person_id: "7831"
     - department: "direction"
       role: "director"
       name: "Edwin H Knopf"
@@ -361,8 +369,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From The German Of | Rudolph Bernauer, Rudolph Oesterreicher |
-| Writer | Avery Hopwood |
-| playwright | Avery Hopwood |
 
 ## Box Office
 

@@ -196,6 +196,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Nicholson"
+      person_id: "111239"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Nicholson"
+      person_id: "111240"
     - department: "direction"
       role: "director"
       name: "Elijah Moshinsky"
@@ -514,10 +522,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -646,9 +654,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | William Nicholson |
 | Produced by Arrangement with | Armada Productions Limited, Brian Eastman, The Plymouth Theatre Royal |
-| playwright | William Nicholson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

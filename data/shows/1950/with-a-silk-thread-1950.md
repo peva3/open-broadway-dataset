@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elsa Shelley"
+      person_id: "30270"
+    - department: "writing"
+      role: "Writer"
+      name: "Elsa Shelley"
+      person_id: "30270"
     - department: "direction"
       role: "director (staging)"
       name: "Elsa Shelley"
@@ -332,8 +340,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Elsa Shelley |
-| playwright | Elsa Shelley |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

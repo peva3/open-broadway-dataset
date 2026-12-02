@@ -96,7 +96,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Stayton"
+      person_id: "35981"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Stayton"
+      person_id: "35981"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -255,10 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Stayton |
-| playwright | Frank Stayton |
+No other credits credits recorded.
 
 ## Box Office
 

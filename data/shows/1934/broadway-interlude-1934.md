@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Almon Wolff"
+      person_id: "110175"
+    - department: "writing"
+      role: "Writer"
+      name: "Achmed Abdullah"
+      person_id: "pbp-achmedabdullah"
+    - department: "writing"
+      role: "Writer"
+      name: "William Almon Wolff"
+      person_id: "110175"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore J Hammerstein"
@@ -297,8 +309,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a Novel by | Achmed Abdullah, Faith Baldwin |
-| Writer | Achmed Abdullah, William Almon Wolff |
-| playwright | William Almon Wolff |
 
 ## Box Office
 

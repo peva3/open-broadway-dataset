@@ -772,6 +772,10 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "assistant choreographer"
       name: "Boots McKenna"
@@ -1093,7 +1097,6 @@ No orchestra credits recorded.
 | Book | Morrie Ryskind, Oscar Hammerstein II, Russel Crouse |
 | Lyrics | Owen Murphy, Robert A Simon |
 | Music | Lewis E Gensler |
-| bookwriter | Morrie Ryskind |
 
 ## Box Office
 

@@ -395,6 +395,10 @@ people:
       role: "Vocal Arrangements"
       name: "Henry Aronson"
       person_id: "45987"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard O'Brien"
+      person_id: "93015"
     - department: "direction"
       role: "assistant choreographer"
       name: "Angie Schworer"
@@ -1207,10 +1211,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1434,7 +1438,6 @@ No guest appearances recorded.
 | Video Design | batwin + robin productions |
 | assistant to mr. woolard | Andrea Varga |
 | automated lighting programmer | David Arch |
-| bookwriter | Richard O'Brien |
 | dance captain | Mark Price |
 | musical coordinator | John Miller |
 | production photographer | Carol Rosegg |

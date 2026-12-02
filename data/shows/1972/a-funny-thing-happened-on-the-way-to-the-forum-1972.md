@@ -257,6 +257,18 @@ people:
       role: "Music Orchestrations"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "source material (based on plays)"
+      name: "Plautus"
+      person_id: "90243"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -669,12 +681,9 @@ No orchestra credits recorded.
 | Produced in association with | Henry Honeckman, Seymour Vall |
 | Production Assistant | Richard Pardy |
 | Production Associate | Jose Véga |
-| Writer | Larry Gelbart |
-| bookwriter | Burt Shevelove |
 | production assistant | Richard Pardy |
 | production associate | Jose Véga |
 | production photographer | Steven Keull |
-| source material (based on plays) | Plautus |
 
 ## Box Office
 

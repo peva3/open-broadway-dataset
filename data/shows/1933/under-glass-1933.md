@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eva Kay Flint"
+      person_id: "32614"
+    - department: "writing"
+      role: "Writer"
+      name: "Eva Kay Flint"
+      person_id: "32614"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bradshaw"
+      person_id: "pbp-georgebradshaw"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -248,10 +260,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eva Kay Flint, George Bradshaw |
-| playwright | Eva Kay Flint |
+No other credits credits recorded.
 
 ## Box Office
 

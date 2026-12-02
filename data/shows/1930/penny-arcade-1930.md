@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marie Baumer"
+      person_id: "73337"
+    - department: "writing"
+      role: "Writer"
+      name: "Marie Baumer"
+      person_id: "73337"
     - department: "direction"
       role: "director"
       name: "William Keighley"
@@ -393,10 +401,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Marie Baumer |
-| playwright | Marie Baumer |
+No other credits credits recorded.
 
 ## Box Office
 

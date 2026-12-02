@@ -296,6 +296,10 @@ people:
       role: "Music Orchestration"
       name: "David Raksin"
       person_id: "22177"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Ross"
+      person_id: "7268"
     - department: "direction"
       role: "director (staging)"
       name: "Danny Dare"
@@ -520,7 +524,6 @@ No orchestra credits recorded.
 | Lyrics | Edward Eliscu, Henry Myers |
 | Miss Colby's Arrangements | Arthur Wilson |
 | Music | Jay Gorney |
-| bookwriter | Arthur Ross |
 
 ## Box Office
 

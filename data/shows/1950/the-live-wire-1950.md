@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Writer"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -374,8 +382,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Kip Good |
-| Writer | Garson Kanin |
-| playwright | Garson Kanin |
 | production supervisor | Kip Good |
 
 ## Box Office

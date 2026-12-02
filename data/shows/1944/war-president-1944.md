@@ -174,6 +174,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Nat Sherman"
+      person_id: "pbp-natsherman"
     - department: "direction"
       role: "director"
       name: "Wendell K Phillips"
@@ -371,9 +375,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nat Sherman |
+No other credits credits recorded.
 
 ## Box Office
 

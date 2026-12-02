@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "writing"
+      role: "Produced by The Playwrights' Company (Maxwell Anderson; S.N. Behrman; Elmer Rice; Robert E. Sherwood; Sidney Howard)"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "direction"
       role: "director"
       name: "Elmer Rice"
@@ -338,9 +350,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Produced by The Playwrights' Company (Maxwell Anderson; S.N. Behrman; Elmer Rice; Robert E. Sherwood; Sidney Howard) | Elmer Rice |
-| Writer | Elmer Rice |
-| playwright | Elmer Rice |
 | production assistant | Malcolm Wells |
 
 ## Box Office

@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy De Jagers"
+      person_id: "25002"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy De Jagers"
+      person_id: "25002"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Heyward"
+      person_id: "25141"
     - department: "direction"
       role: "director"
       name: "Herschel Cropper"
@@ -250,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy De Jagers, Dorothy Heyward |
-| playwright | Dorothy De Jagers |
+No other credits credits recorded.
 
 ## Box Office
 

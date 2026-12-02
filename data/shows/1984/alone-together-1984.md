@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Roman"
+      person_id: "65376"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Roman"
+      person_id: "65376"
     - department: "direction"
       role: "Director"
       name: "Arnold Mittelman"
@@ -385,8 +393,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope and Associates |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Lawrence Roman |
-| playwright | Lawrence Roman |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Shubert Organization |

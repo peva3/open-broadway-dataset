@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ladislaus Bush Fekete"
+      person_id: "64495"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislaus Bush Fekete"
+      person_id: "64495"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Edward Roberts"
+      person_id: "28251"
     - department: "direction"
       role: "director (staging)"
       name: "Rufus Phillips"
@@ -280,11 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Edward Roberts |
-| Writer | Ladislaus Bush Fekete |
-| playwright | Ladislaus Bush Fekete |
+No other credits credits recorded.
 
 ## Box Office
 

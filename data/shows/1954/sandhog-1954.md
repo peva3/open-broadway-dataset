@@ -239,6 +239,18 @@ people:
       role: "Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "playwright"
+      name: "Waldo Salt"
+      person_id: "108785"
+    - department: "writing"
+      role: "Writer"
+      name: "Earl Robinson"
+      person_id: "26429"
+    - department: "writing"
+      role: "Writer"
+      name: "Waldo Salt"
+      person_id: "108785"
     - department: "direction"
       role: "director"
       name: "Howard Da Silva"
@@ -492,8 +504,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "St. Columba and the River" by | Theodore Dreiser |
 | Produced by Special Arrangement with | Rachel Productions |
-| Writer | Earl Robinson, Waldo Salt |
-| playwright | Waldo Salt |
 
 ## Box Office
 

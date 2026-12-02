@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Morley"
+      person_id: "94567"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Morley"
+      person_id: "94567"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Langley"
+      person_id: "85100"
     - department: "direction"
       role: "director"
       name: "Peter Ashmore"
@@ -368,8 +380,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Noel Langley, Robert Morley |
-| playwright | Robert Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

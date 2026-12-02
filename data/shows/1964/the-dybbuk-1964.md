@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "S Ansky"
+      person_id: "97585"
+    - department: "writing"
+      role: "Writer"
+      name: "S Ansky"
+      person_id: "97585"
     - department: "direction"
       role: "choreographer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -518,8 +526,6 @@ No orchestra credits recorded.
 | Music | I. Engel |
 | Production Supervisor | Zvi Friedland |
 | Translation | H. N. Bialik |
-| Writer | S Ansky |
-| playwright | S Ansky |
 | production supervisor | Zvi Friedland |
 
 ## Box Office

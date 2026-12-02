@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E McEnroe"
+      person_id: "94030"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E McEnroe"
+      person_id: "94030"
     - department: "direction"
       role: "publicity director"
       name: "Joseph Heidt"
@@ -484,8 +492,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | Robert E McEnroe |
-| playwright | Robert E McEnroe |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

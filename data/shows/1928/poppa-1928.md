@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -310,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bella Spewack, Sam Spewack |
-| playwright | Bella Spewack |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elsa Shelley"
+      person_id: "30270"
+    - department: "writing"
+      role: "Writer"
+      name: "Elsa Shelley"
+      person_id: "30270"
     - department: "direction"
       role: "director (staging)"
       name: "John Haggott"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elsa Shelley |
-| playwright | Elsa Shelley |
+No other credits credits recorded.
 
 ## Box Office
 

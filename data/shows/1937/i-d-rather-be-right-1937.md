@@ -721,6 +721,10 @@ people:
       role: "Conductor"
       name: "David Allman"
       person_id: "21490"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -1014,7 +1018,6 @@ No orchestra credits recorded.
 | Lyrics | Lorenz Hart |
 | Modern Clothing | John Hambleton |
 | Music | Richard Rodgers |
-| bookwriter | George S Kaufman |
 | costumes | Irene Sharaff |
 
 ## Box Office

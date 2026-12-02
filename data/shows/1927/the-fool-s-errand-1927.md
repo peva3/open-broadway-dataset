@@ -138,7 +138,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eulalie Spence"
+      person_id: "32527"
+    - department: "writing"
+      role: "Writer"
+      name: "Eulalie Spence"
+      person_id: "32527"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eulalie Spence |
-| playwright | Eulalie Spence |
+No other credits credits recorded.
 
 ## Box Office
 

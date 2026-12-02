@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Brian Murray"
@@ -584,8 +592,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope and Associates |
 | Produced in association with | MBS Company |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound consultant | Brian Lynch |
 | technical supervisor | Inc. Theatrical Services |

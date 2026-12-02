@@ -212,6 +212,10 @@ people:
       role: "Orchestrations"
       name: "Ben Ludlow"
       person_id: "9247"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Van+Antwerp"
+      person_id: "58720"
     - department: "direction"
       role: "director"
       name: "Morgan Lewis"
@@ -413,7 +417,6 @@ No orchestra credits recorded.
 | Book | John Van+Antwerp |
 | Lyrics | Ted Fetter |
 | Music | Richard Lewine |
-| bookwriter | John Van+Antwerp |
 
 ## Box Office
 

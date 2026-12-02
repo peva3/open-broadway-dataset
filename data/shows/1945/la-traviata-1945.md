@@ -169,6 +169,14 @@ people:
       role: "Musical Director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "writing"
+      role: "librettist"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
+    - department: "writing"
+      role: "Libretto"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
     - department: "direction"
       role: "choreographer"
       name: "Igor Schwezoff"
@@ -365,9 +373,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Alexandre Dumas |
-| Libretto | Francesco Maria Piave |
 | Music | Giuseppe Verdi |
-| librettist | Francesco Maria Piave |
 
 ## Box Office
 

@@ -248,6 +248,10 @@ people:
       role: "composer"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "source material (based on novella)"
+      name: "Eudora Welty"
+      person_id: "32300"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -660,7 +664,6 @@ No guest appearances recorded.
 | Voice Consultant | Elizabeth Smith |
 | fiddle | Richard Shulberg |
 | music arrangements | Robert Waldman |
-| source material (based on novella) | Eudora Welty |
 | theatre owner / operator | Rebekah Harkness |
 
 ## Box Office

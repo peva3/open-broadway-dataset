@@ -457,6 +457,10 @@ people:
       role: "Choral Director"
       name: "Irving Landau"
       person_id: "48774"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Torloff"
+      person_id: "36022"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -705,7 +709,6 @@ No orchestra credits recorded.
 | Lyrics | Felix Brentano, Louis Verneuil |
 | Music | Jacques Offenbach |
 | Musical Version | Antal Dorati, Marian Farquhar |
-| bookwriter | Frank Torloff |
 
 ## Box Office
 

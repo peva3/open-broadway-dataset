@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Hayes"
+      person_id: "2962"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Hayes"
+      person_id: "2962"
+    - department: "writing"
+      role: "Writer"
+      name: "Leon Alexander"
+      person_id: "pbp-leonalexander"
     - department: "direction"
       role: "director (staging)"
       name: "J Edward Shugrue"
@@ -368,8 +380,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel by | Erskine Caldwell |
-| Writer | Alfred Hayes, Leon Alexander |
-| playwright | Alfred Hayes |
 
 ## Box Office
 

@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Writer"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "assistant director"
       name: "Diane Camp"
@@ -479,10 +487,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -610,9 +618,7 @@ No orchestra credits recorded.
 | Dialect Coach | Tim Monich |
 | Photographer | Henry Grossman |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | George Furth |
 | dialect coach | Timothy Monich |
-| playwright | George Furth |
 | production photographer | Henry Grossman |
 | technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

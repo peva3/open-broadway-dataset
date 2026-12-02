@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore Reeves"
+      person_id: "104183"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore Reeves"
+      person_id: "104183"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -252,9 +260,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to William and Jean Eckart | Klaus Holm |
 | Production Supervisor | Del Hughes |
-| Writer | Theodore Reeves |
 | assistant to william and jean eckart | Klaus Holm |
-| playwright | Theodore Reeves |
 | production supervisor | Del Hughes |
 
 ## Box Office

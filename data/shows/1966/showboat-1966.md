@@ -609,6 +609,10 @@ people:
       role: "orchestrator (new orchestrations)"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "director"
       name: "Lawrence Kasha"
@@ -864,9 +868,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on novel) | Edna Ferber |
+No other credits credits recorded.
 
 ## Box Office
 

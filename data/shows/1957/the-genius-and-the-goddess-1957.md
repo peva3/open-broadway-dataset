@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aldous Huxley"
+      person_id: "2374"
+    - department: "writing"
+      role: "Writer"
+      name: "Aldous Huxley"
+      person_id: "2374"
+    - department: "writing"
+      role: "Writer"
+      name: "Beth Hendel"
+      person_id: "pbp-bethhendel"
     - department: "direction"
       role: "director"
       name: "Richard Whorf"
@@ -290,9 +302,7 @@ No orchestra credits recorded.
 | Based on the Novel | Aldous Huxley |
 | Produced arrangement with | Malcolm L Pearson |
 | Produced in association with | Liska March |
-| Writer | Aldous Huxley, Beth Hendel |
 | Written in Collaboration with | Alec Coppel |
-| playwright | Aldous Huxley |
 
 ## Box Office
 

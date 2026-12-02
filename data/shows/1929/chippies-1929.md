@@ -103,7 +103,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luther Yantis"
+      person_id: "70262"
+    - department: "writing"
+      role: "Writer"
+      name: "Luther Yantis"
+      person_id: "70262"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -251,10 +259,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Luther Yantis |
-| playwright | Luther Yantis |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -28,7 +28,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Thomas"
+      person_id: "93194"
   producers: []
   crew: []
   orchestra: []
@@ -168,9 +172,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Richard Thomas |
+No other credits credits recorded.
 
 ## Box Office
 

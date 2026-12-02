@@ -689,6 +689,10 @@ people:
       role: "Orchestration"
       name: "Emil Gerstenberger"
       person_id: "30584"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harold Atteridge"
+      person_id: "43205"
     - department: "direction"
       role: "choreographer"
       name: "John Boyle"
@@ -979,7 +983,6 @@ No orchestra credits recorded.
 | Book | Harold Atteridge |
 | Lyrics | Harold Atteridge, Max Leif, Moe Jaffe, Nathaniel Lief, Sidney Clare |
 | Music | Muriel Pollock |
-| bookwriter | Harold Atteridge |
 
 ## Box Office
 

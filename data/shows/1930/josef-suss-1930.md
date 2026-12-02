@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ashley Dukes"
+      person_id: "7475"
+    - department: "writing"
+      role: "Writer"
+      name: "Ashley Dukes"
+      person_id: "7475"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -334,8 +342,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted from the novel "Power" | Lion Feuchtwanger |
 | Produced in Association with | JC Williamson |
-| Writer | Ashley Dukes |
-| playwright | Ashley Dukes |
 
 ## Box Office
 

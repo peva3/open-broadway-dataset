@@ -249,6 +249,14 @@ people:
       role: "musical supervisor"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Douglas McGrath"
+      person_id: "25712"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Glen Kelly"
+      person_id: "40925"
     - department: "direction"
       role: "associate director"
       name: "Jeff Whiting"
@@ -587,8 +595,6 @@ No orchestra credits recorded.
 | --- | --- |
 | animal trainer | William Berloni |
 | book | Woody Allen |
-| bookwriter | Glen Kelly |
-| source material (based on screenplay) | Douglas McGrath |
 | theatre owner / operator | Jujamcyn Theaters (jordan Roth President; Rocco L Emeri |
 
 ## Box Office

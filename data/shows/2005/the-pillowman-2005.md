@@ -143,6 +143,14 @@ people:
       role: "Composer"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "writing"
+      role: "playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "fight director"
       name: "J Steven White"
@@ -810,10 +818,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -965,10 +973,8 @@ No orchestra credits recorded.
 | Fight Captain | Rick Holmes |
 | Fight Direction | J Steven White |
 | Photographer | Joan Marcus |
-| Playwright | Martin McDonagh |
 | Technical Supervisor | Arthur P Siccardi |
 | fight captain | Rick Holmes |
-| playwright | Martin McDonagh |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

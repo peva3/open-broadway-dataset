@@ -189,6 +189,10 @@ people:
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Henry Myers"
+      person_id: "46296"
     - department: "direction"
       role: "choreographer"
       name: "Aida Broadbent"
@@ -416,7 +420,6 @@ No orchestra credits recorded.
 | Book | Henry Myers |
 | Lyrics | George Forrest, Robert Wright |
 | Music | Victor Herbert |
-| bookwriter | Henry Myers |
 
 ## Box Office
 

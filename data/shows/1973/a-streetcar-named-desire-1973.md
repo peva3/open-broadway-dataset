@@ -278,6 +278,14 @@ people:
       role: "Incidental Music"
       name: "Cathy MacDonald"
       person_id: "15523"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -642,12 +650,10 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Supervisor | Frank Bayer |
 | Speech Consultant | Edith Skinner |
-| Writer | Tennessee Williams |
 | assistant to mr. schmidt | Paul Zalon |
 | assistant to ms. potts | Steve Atha |
 | lincoln center public relations assistant | Norman J F Lombino |
 | lincoln center public relations associate | William Schelble |
-| playwright | Tennessee Williams |
 | production assistant to mr. gleason | Judy Binus |
 | production photographer | Martha Swope |
 | production supervisor | Frank Bayer |

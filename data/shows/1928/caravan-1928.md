@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Pember"
+      person_id: "19105"
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Cullinan"
+      person_id: "91036"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Pember"
+      person_id: "19105"
     - department: "direction"
       role: "director (staging)"
       name: "Rollo Lloyd"
@@ -326,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clifford Pember, Ralph Cullinan |
-| playwright | Clifford Pember |
+No other credits credits recorded.
 
 ## Box Office
 

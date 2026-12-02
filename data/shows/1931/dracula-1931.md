@@ -90,6 +90,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Bram Stoker"
+      person_id: "12632"
+    - department: "writing"
+      role: "adaptation"
+      name: "Hamilton Deane"
+      person_id: "43013"
+    - department: "writing"
+      role: "Writer"
+      name: "John L Balderston"
+      person_id: "57919"
+    - department: "writing"
+      role: "Writer"
+      name: "Hamilton Deane"
+      person_id: "43013"
+    - department: "writing"
+      role: "Source Material"
+      name: "Bram Stoker"
+      person_id: "12632"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -245,12 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Bram Stoker |
-| Writer | Hamilton Deane, John L Balderston |
-| adaptation | Hamilton Deane |
-| source material (based on novel) | Bram Stoker |
+No other credits credits recorded.
 
 ## Box Office
 

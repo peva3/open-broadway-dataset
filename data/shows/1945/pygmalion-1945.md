@@ -168,6 +168,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director (staging)"
       name: "Cedric Hardwicke"
@@ -438,10 +446,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | George Bernard Shaw |
 | assistant to donald oenslager | Charles Elson |
 | assistant to robert woods | Dorothy Willard |
-| playwright | George Bernard Shaw |
 | theatre operator | Barrymore Theatre Corporation |
 
 ## Box Office

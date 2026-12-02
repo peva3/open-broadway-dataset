@@ -408,6 +408,10 @@ people:
       role: "Music Supervisor"
       name: "Kevin Farrell"
       person_id: "63636"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director"
       name: "Fran Soeder"
@@ -669,10 +673,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -865,7 +869,6 @@ No orchestra credits recorded.
 | Original Production Conception | Jerome Robbins |
 | Produced in association with | Jon B Platt, P. P. Investments, Inc |
 | Re-staged | Bill Bateman |
-| bookwriter | James M Barrie |
 | dance captain | Bill Bateman |
 | fight captain | Jim Alexander |
 | flying effects | By Foy |

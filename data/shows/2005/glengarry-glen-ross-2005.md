@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -765,10 +773,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -904,14 +912,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Sam Chwat |
-| Playwright | David Mamet |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Herbert Goldsmith |
 | Production Photographer | Scott Landis |
 | Set Design | Santo Loquasto |
 | Technical Supervisor | Neil A Mazzella |
 | dialect coach | Sam Chwat |
-| playwright | David Mamet |
 | production photographer | Scott Landis |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

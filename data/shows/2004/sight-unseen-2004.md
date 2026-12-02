@@ -105,6 +105,14 @@ people:
       role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "mtc director of development"
       name: "Andrew D Hamingson"
@@ -460,10 +468,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -612,8 +620,6 @@ No orchestra credits recorded.
 | Commissioned and Originally Produced in September 1991 | South Coast Repertory |
 | MTC Literary Manager | Elizabeth Bennett |
 | Photographer | Joan Marcus |
-| Writer | Donald Margulies |
-| playwright | Donald Margulies |
 | production assistant | Gregory Covert |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

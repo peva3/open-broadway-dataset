@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Sher"
+      person_id: "50652"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Sher"
+      person_id: "50652"
     - department: "direction"
       role: "director (staging)"
       name: "Lamont Johnson"
@@ -312,8 +320,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Selma Tamber |
-| Writer | Jack Sher |
-| playwright | Jack Sher |
 
 ## Box Office
 

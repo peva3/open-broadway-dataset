@@ -210,6 +210,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -440,10 +448,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -577,8 +585,6 @@ No orchestra credits recorded.
 | Costumes | Virginia Volland |
 | Designed | Ralph Alswang |
 | Lighted | Ralph Alswang |
-| Writer | Lorraine Hansberry |
-| playwright | Lorraine Hansberry |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

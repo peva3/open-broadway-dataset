@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerry Devine"
+      person_id: "54915"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerry Devine"
+      person_id: "54915"
     - department: "direction"
       role: "director"
       name: "Shepard Traube"
@@ -309,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jerry Devine |
-| playwright | Jerry Devine |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director (stage director)"
       name: "Gerard Clifton"
@@ -319,8 +327,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Lawrence's Gowns | Molyneux |
 | Set Decoration | Gladys E Calthrop |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 
 ## Box Office
 

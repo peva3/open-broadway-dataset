@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adolf Philipp"
+      person_id: "1107"
+    - department: "writing"
+      role: "Writer"
+      name: "Adolf Philipp"
+      person_id: "1107"
     - department: "direction"
       role: "director (staging)"
       name: "J J Vincent"
@@ -293,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Adolf Philipp |
-| playwright | Adolf Philipp |
+No other credits credits recorded.
 
 ## Box Office
 

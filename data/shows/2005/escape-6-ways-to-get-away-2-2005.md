@@ -98,6 +98,38 @@ people:
       role: "composer"
       name: "Jack Feldman"
       person_id: "50237"
+    - department: "writing"
+      role: "playwright"
+      name: "Tim Blake Nelson"
+      person_id: "104922"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
+    - department: "writing"
+      role: "\"My Beautiful Goddamn City\" Writer"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
+    - department: "writing"
+      role: "\"Madagascar\" Writer"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "\"A New Kind of George\" Writer"
+      name: "Peter Hedges"
+      person_id: "pbp-peterhedges"
+    - department: "writing"
+      role: "\"Stand Up\" Writer"
+      name: "Neil LaBute"
+      person_id: "84138"
+    - department: "writing"
+      role: "\"and the will becomes a garden\" Writer"
+      name: "Tim Blake Nelson"
+      person_id: "104922"
+    - department: "writing"
+      role: "Excerpt from \"Miami\" Writer"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
     - department: "direction"
       role: "\"A New Kind of George\" Director"
       name: "Peter Hedges"
@@ -288,16 +320,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| "A New Kind of George" Writer | Peter Hedges |
-| "Madagascar" Writer | John Guare |
-| "My Beautiful Goddamn City" Writer | Jon Robin Baitz |
-| "Stand Up" Writer | Neil LaBute |
-| "and the will becomes a garden" Writer | Tim Blake Nelson |
-| Excerpt from "Miami" Writer | Wendy Wasserstein |
 | Lyrics for "Miami" | Bruce Sussman, Jack Feldman |
 | Music for "Miami" | Jack Feldman |
-| bookwriter | Wendy Wasserstein |
-| playwright | Tim Blake Nelson |
 
 ## Box Office
 

@@ -277,6 +277,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director of marketing"
       name: "David Steffen"
@@ -708,7 +712,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Kaczorowski | Amy Appleyard |
 | Assistant to Mr. McLane | Antje Ellermann |
-| Playwright | Anton Chekhov |
 | Production Photographer | Joan Marcus |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Translation Commissioned by | Hartford Stage |

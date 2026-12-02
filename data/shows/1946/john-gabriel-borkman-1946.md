@@ -120,6 +120,14 @@ people:
       role: "Conductor"
       name: "Max Marlin"
       person_id: "77367"
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -359,9 +367,7 @@ No orchestra credits recorded.
 | Music Arrangements | Lehman Engel |
 | Orchestra Manager | Sol Gusikoff |
 | Translation | Eva LeGallienne |
-| Writer | Henrik Ibsen |
 | orchestra manager | Sol Gusikoff |
-| playwright | Henrik Ibsen |
 
 ## Box Office
 

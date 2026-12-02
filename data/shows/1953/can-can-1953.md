@@ -594,6 +594,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -865,10 +869,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1092,7 +1096,6 @@ No orchestra credits recorded.
 | Music | Cole Porter |
 | Music Contractor | Henry Topper |
 | assistant to mr. mielziner | John Harvey |
-| bookwriter | Abe Burrows |
 | music contractor | Henry Topper |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

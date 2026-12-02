@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "mtc director of development"
       name: "Andrew D Hamingson"
@@ -585,13 +593,11 @@ No orchestra credits recorded.
 | Cover Photography | Hugh Kretschmer |
 | MTC Literary Manager | Elizabeth Bennett |
 | Photographer | Joan Marcus |
-| Playwright | Richard Greenberg |
 | Set Design | Chris Barreca |
 | Special Effects | Gregory Meeh |
 | Vocal Coach | Walton Wilson |
 | associate special effects | Patrick M Boyd |
 | playbill cover photography | Hugh Kretschmer |
-| playwright | Richard Greenberg |
 | production photographer | Joan Marcus |
 | special effects | Gregory Meeh |
 | vocal coach | Walton Wilson |

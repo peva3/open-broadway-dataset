@@ -846,6 +846,18 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Donald Johnston"
       person_id: "24285"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Bradford Ropes"
+      person_id: "12603"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Musical Adaptation and Arrangements"
+      name: "Donald Johnston"
+      person_id: "24285"
     - department: "direction"
       role: "assistant choreographer"
       name: "Kelli Barclay"
@@ -2913,10 +2925,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3274,19 +3286,16 @@ No guest appearances recorded.
 | Management Associate | Myra Bowie, Robert C Strickstein, Robert Pullen, Sally Campbell Morse, Staci Levine |
 | Music | Harry Warren |
 | Music Preparation | Miller Music Services |
-| Musical Adaptation and Arrangements | Donald Johnston |
 | Musical Coordinator | John Miller |
 | Original Direction and Dances | Gower Champion |
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Craig Baldwin |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | assistant dance captain | Sara Brians |
-| bookwriter | Michael Stewart |
 | management associate | Robert C Strickstein |
 | music preparation | Miller Music Services |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
-| source material (based on novel) | Bradford Ropes |
 | technical supervisor | Peter Fulbright |
 
 ## Box Office

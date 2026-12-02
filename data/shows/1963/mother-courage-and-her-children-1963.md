@@ -268,6 +268,14 @@ people:
       role: "Musical Director"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director (staging)"
       name: "Jerome Robbins"
@@ -581,8 +589,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Paul Dessau |
 | Translation | Eric Bentley |
-| Writer | Bertolt Brecht |
-| playwright | Bertolt Brecht |
 
 ## Box Office
 

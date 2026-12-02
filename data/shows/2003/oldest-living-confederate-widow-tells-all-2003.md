@@ -41,6 +41,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Allan Gurganus"
+      person_id: "3673"
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Tahse"
+      person_id: "75375"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Tahse"
+      person_id: "75375"
+    - department: "writing"
+      role: "Source Material"
+      name: "Allan Gurganus"
+      person_id: "3673"
     - department: "direction"
       role: "director"
       name: "Don Scardino"
@@ -422,12 +438,8 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Soloway/Levy Productions, Inc. |
 | Photographer | Joan Marcus |
-| Source Material | Allan Gurganus |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Martin Tahse |
-| playwright | Martin Tahse |
 | production photographer | Joan Marcus |
-| source material (based on novel) | Allan Gurganus |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

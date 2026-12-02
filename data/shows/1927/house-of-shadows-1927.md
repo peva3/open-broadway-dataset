@@ -124,7 +124,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leigh Hutty"
+      person_id: "65806"
+    - department: "writing"
+      role: "Writer"
+      name: "Leigh Hutty"
+      person_id: "65806"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leigh Hutty |
-| playwright | Leigh Hutty |
+No other credits credits recorded.
 
 ## Box Office
 

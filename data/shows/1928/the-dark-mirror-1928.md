@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Stone"
+      person_id: "48808"
     - department: "direction"
       role: "director"
       name: "Adele Gutman Nathan"
@@ -286,9 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Irving Stone |
+No other credits credits recorded.
 
 ## Box Office
 

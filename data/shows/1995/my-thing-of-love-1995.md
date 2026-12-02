@@ -108,6 +108,14 @@ people:
       role: "Incidental Music"
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
+    - department: "writing"
+      role: "playwright"
+      name: "Alexandra Gersten"
+      person_id: "2747"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandra Gersten"
+      person_id: "2747"
     - department: "direction"
       role: "director"
       name: "Michael Maggio"
@@ -411,8 +419,6 @@ No orchestra credits recorded.
 | In Association with | PACE Theatrical Group, Inc. |
 | Technical Supervisor | Arthur P Siccardi |
 | World Premiere | Steppenwolf Theatre Company |
-| Writer | Alexandra Gersten |
-| playwright | Alexandra Gersten |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -122,6 +122,18 @@ people:
       role: "composer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "writing"
+      role: "playwright"
+      name: "Lili Hatvany"
+      person_id: "67223"
+    - department: "writing"
+      role: "Writer"
+      name: "Lili Hatvany"
+      person_id: "67223"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Zoe Akins"
+      person_id: "112611"
     - department: "direction"
       role: "director (staging)"
       name: "E M Blyth"
@@ -321,10 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Zoe Akins |
 | Music | Maurice Nitke Quartette |
-| Writer | Lili Hatvany |
-| playwright | Lili Hatvany |
 
 ## Box Office
 

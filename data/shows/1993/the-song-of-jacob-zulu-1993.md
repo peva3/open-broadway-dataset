@@ -393,6 +393,10 @@ people:
       role: "composer"
       name: "Ladysmith Black Mambazo"
       person_id: "64504"
+    - department: "writing"
+      role: "Writer"
+      name: "Tug Yourgrau"
+      person_id: "106304"
     - department: "direction"
       role: "director"
       name: "Eric Simonson"
@@ -752,10 +756,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,7 +931,6 @@ No orchestra credits recorded.
 | Music | Ladysmith Black Mambazo |
 | Produced in Association with | Maurice Rosenfield |
 | Production Supervisor | Aurora Productions |
-| Writer | Tug Yourgrau |
 | dialect coach | Gillian Lane Plescia |
 | play | Tug Yourgrau |
 | production supervisor | Aurora Productions |

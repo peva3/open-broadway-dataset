@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Mitchell"
+      person_id: "85457"
+    - department: "writing"
+      role: "Writer"
+      name: "John Harris"
+      person_id: "pbp-johnharris"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Mitchell"
+      person_id: "85457"
     - department: "direction"
       role: "director"
       name: "Ronald T Hammond"
@@ -262,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Harris, Norman Mitchell |
-| playwright | Norman Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

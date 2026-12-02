@@ -360,6 +360,10 @@ people:
       role: "Orchestrations"
       name: "Lynne Shankel"
       person_id: "70517"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lorenzon Thione"
+      person_id: "68575"
     - department: "direction"
       role: "choreographer"
       name: "Andrew Palermo"
@@ -1060,7 +1064,6 @@ No guest appearances recorded.
 | Reed 1 | Harry Hassell |
 | Reed 2 | Rick Heckman |
 | Reed 3 | Dan Sullivan |
-| bookwriter | Lorenzon Thione |
 | music and lyrics | Jay Kuo |
 
 ## Box Office

@@ -107,6 +107,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "Director"
       name: "Leigh Silverman"
@@ -454,10 +458,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -579,7 +583,6 @@ No orchestra credits recorded.
 | Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
 | Digital Strategy | Situation Interactive |
 | Equity, Diversity, Inclusion and Anti-Racism Consultant | D.A.S.H. Consulting, Elizabeth Williams-Riley, Tammy Bormann, The TLB Collective |
-| Playwright | David Henry Hwang |
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |

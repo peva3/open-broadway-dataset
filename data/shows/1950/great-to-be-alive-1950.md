@@ -381,6 +381,10 @@ people:
       role: "Vocal Arrangements"
       name: "Crane Calder"
       person_id: "20015"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sylvia Regan"
+      person_id: "102710"
     - department: "direction"
       role: "director"
       name: "Mary Hunter"
@@ -716,7 +720,6 @@ No orchestra credits recorded.
 | assistant to miss hunter | Ruth Bedford |
 | assistant to miss tamaris | Rod Alexander |
 | assistant to mr. chaney | Robert Davison |
-| bookwriter | Sylvia Regan |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

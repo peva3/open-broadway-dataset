@@ -33,6 +33,10 @@ people:
       role: "composer/lyricist"
       name: "Mark Vieha"
       person_id: "74831"
+    - department: "writing"
+      role: "bookwriter (dialogue/narration)"
+      name: "Stanley Hart"
+      person_id: "100889"
   producers: []
   crew: []
   orchestra: []
@@ -164,9 +168,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter (dialogue/narration) | Stanley Hart |
+No other credits credits recorded.
 
 ## Box Office
 

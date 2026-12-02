@@ -211,6 +211,10 @@ people:
       role: "musical director"
       name: "Skip Redwine"
       person_id: "100388"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Nina Savo"
+      person_id: "84973"
     - department: "direction"
       role: "director"
       name: "June Havoc"
@@ -404,7 +408,6 @@ No orchestra credits recorded.
 | production associate | Mary Jean Parson |
 | production supervisor | Robert Linden |
 | settings/costumes | Raoul Pène+Du+Bois |
-| source material (based on novel) | Nina Savo |
 
 ## Box Office
 

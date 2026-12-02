@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Richards"
+      person_id: "100941"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Richards"
+      person_id: "100941"
     - department: "direction"
       role: "director"
       name: "Stanley Logan"
@@ -300,10 +308,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Stanley Richards |
-| playwright | Stanley Richards |
+No other credits credits recorded.
 
 ## Box Office
 

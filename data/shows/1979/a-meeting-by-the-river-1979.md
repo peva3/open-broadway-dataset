@@ -200,6 +200,18 @@ people:
       role: "Incidental Music Arrangements"
       name: "Glen Roven"
       person_id: "40935"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Isherwood"
+      person_id: "18094"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Isherwood"
+      person_id: "18094"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Bachardy"
+      person_id: "pbp-donbachardy"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -491,8 +503,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Presented In Association | The Clarence Brown Company |
 | Sound Effects | Aquarius Sounds |
-| Writer | Christopher Isherwood, Don Bachardy |
-| playwright | Christopher Isherwood |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

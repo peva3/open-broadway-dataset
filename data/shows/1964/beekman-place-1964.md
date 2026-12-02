@@ -171,6 +171,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "assistant to the director"
       name: "Fred Hebert"
@@ -396,10 +404,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Samuel Taylor |
-| playwright | Samuel Taylor |
+No other credits credits recorded.
 
 ## Box Office
 

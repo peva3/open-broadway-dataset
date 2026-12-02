@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Siegfried Geyer"
+      person_id: "100201"
+    - department: "writing"
+      role: "Writer"
+      name: "Siegfried Geyer"
+      person_id: "100201"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -243,11 +255,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | P G Wodehouse |
-| Writer | Siegfried Geyer |
-| playwright | Siegfried Geyer |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rachel Crothers"
+      person_id: "90835"
+    - department: "writing"
+      role: "Writer"
+      name: "Rachel Crothers"
+      person_id: "90835"
     - department: "direction"
       role: "director (staging)"
       name: "Rachel Crothers"
@@ -250,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rachel Crothers |
-| playwright | Rachel Crothers |
+No other credits credits recorded.
 
 ## Box Office
 

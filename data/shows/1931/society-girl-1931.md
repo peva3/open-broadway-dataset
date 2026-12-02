@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Larkin Jr."
+      person_id: "57948"
+    - department: "writing"
+      role: "Writer"
+      name: "John Larkin Jr."
+      person_id: "57948"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -271,10 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Larkin Jr. |
-| playwright | John Larkin Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

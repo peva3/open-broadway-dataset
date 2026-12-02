@@ -276,6 +276,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright's assistant"
+      name: "Ben Pesner"
+      person_id: "9269"
+    - department: "writing"
+      role: "playwright"
+      name: "Craig Lucas"
+      person_id: "19977"
+    - department: "writing"
+      role: "Writer"
+      name: "Craig Lucas"
+      person_id: "19977"
     - department: "direction"
       role: "director"
       name: "Norman René"
@@ -853,10 +865,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1016,10 +1028,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Commissioned and Originally Produced by | South Coast Repertory |
 | Photographer | Bob Marshak, Gerry Goodstein |
-| Writer | Craig Lucas |
 | original production | The Circle Repertory |
-| playwright | Craig Lucas |
-| playwright's assistant | Ben Pesner |
 | production photographer | Bob Marshak |
 | theatre owner / operator | Donald Tick |
 

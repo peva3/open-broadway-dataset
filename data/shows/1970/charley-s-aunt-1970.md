@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brandon Thomas"
+      person_id: "12672"
+    - department: "writing"
+      role: "Writer"
+      name: "Brandon Thomas"
+      person_id: "12672"
     - department: "direction"
       role: "director"
       name: "Harold Stone"
@@ -370,8 +378,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | John Murray |
-| Writer | Brandon Thomas |
-| playwright | Brandon Thomas |
 
 ## Box Office
 

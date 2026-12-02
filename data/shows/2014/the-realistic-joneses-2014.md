@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Will Eno"
+      person_id: "109949"
+    - department: "writing"
+      role: "Playwright"
+      name: "Will Eno"
+      person_id: "109949"
     - department: "direction"
       role: "producer (artistic director, yale repertory theatre)"
       name: "James Bundy"
@@ -652,12 +660,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Commissioned by and Premiered at | Yale Repertory Theatre |
 | General Management | Bespoke Theatricals |
-| Playwright | Will Eno |
 | Produced in Association with | Yale Repertory Theatre |
 | Production Photographer | Joan Marcus |
 | Prop Supervisor | Kathy FabianPropstar |
 | Technical Supervisor | Hudson Theatrical Associates |
-| playwright | Will Eno |
 
 ## Box Office
 

@@ -193,6 +193,10 @@ people:
       role: "Composer"
       name: "Jonathan Girling"
       person_id: "pbp-jonathangirling"
+    - department: "writing"
+      role: "Playwright"
+      name: "Matthew Spangler"
+      person_id: "pbp-matthewspangler"
     - department: "direction"
       role: "Director"
       name: "Giles Croft"
@@ -712,7 +716,6 @@ No orchestra credits recorded.
 | General Management | Adam Hess, DR Theatrical Management, Grant A Rice |
 | Language Consultant | Yass Alizadeh |
 | Original Book Author | Khaled Hosseini |
-| Playwright | Matthew Spangler |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Tabla | Salar Nader |

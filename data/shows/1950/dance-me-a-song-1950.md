@@ -505,6 +505,38 @@ people:
       role: "Musical Director"
       name: "Tony Cabot"
       person_id: "pbp-tonycabot"
+    - department: "writing"
+      role: "Sketches"
+      name: "James Kirkwood"
+      person_id: "51756"
+    - department: "writing"
+      role: "Sketches"
+      name: "George Oppenheimer"
+      person_id: "39206"
+    - department: "writing"
+      role: "Sketches"
+      name: "Lee Goodman"
+      person_id: "65616"
+    - department: "writing"
+      role: "Sketches"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "writing"
+      role: "Sketches"
+      name: "Marya Mannes"
+      person_id: "76370"
+    - department: "writing"
+      role: "Sketches"
+      name: "Robert Anderson"
+      person_id: "93693"
+    - department: "writing"
+      role: "Sketches"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "writing"
+      role: "Sketches"
+      name: "Wally Cox"
+      person_id: "108869"
     - department: "direction"
       role: "director"
       name: "James Shelton"
@@ -848,7 +880,6 @@ No orchestra credits recorded.
 | Music | James Shelton |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Produced In Association With | Robert Ross |
-| Sketches | George Oppenheimer, James Kirkwood, James Shelton, Lee Goodman, Marya Mannes, Robert Anderson, Vincente Minnelli, Wally Cox |
 | orchestra personnel manager | Sol Gusikoff |
 
 ## Box Office

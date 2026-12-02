@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter B Lister"
+      person_id: "108925"
+    - department: "writing"
+      role: "Writer"
+      name: "George S. Brooks"
+      person_id: "pbp-georgesbrooks"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter B Lister"
+      person_id: "108925"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -334,10 +346,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George S. Brooks, Walter B Lister |
-| playwright | Walter B Lister |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Gregory Mosher"
@@ -571,10 +579,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -714,9 +722,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Consultant | Michael Barrett |
-| Writer | Tennessee Williams |
 | music consultant | Michael Barrett |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

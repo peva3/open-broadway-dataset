@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ian Hay"
+      person_id: "47920"
+    - department: "writing"
+      role: "Writer"
+      name: "Ian Hay"
+      person_id: "47920"
     - department: "direction"
       role: "director (staging)"
       name: "Frederick Leister"
@@ -421,8 +429,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Ian Hay |
-| playwright | Ian Hay |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -144,6 +144,18 @@ people:
       role: "Conductor"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Ettore Scola"
+      person_id: "32296"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "I U Tarchetti"
+      person_id: "47878"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "Director"
       name: "James Lapine"
@@ -327,9 +339,6 @@ No orchestra credits recorded.
 | Friends In Deed President | Cynthia O'Neal |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| bookwriter | James Lapine |
-| source material (based on film) | Ettore Scola |
-| source material (based on novel) | I U Tarchetti |
 
 ## Box Office
 

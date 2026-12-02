@@ -189,6 +189,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard Spigelgass"
+      person_id: "66455"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard Spigelgass"
+      person_id: "66455"
     - department: "direction"
       role: "Director"
       name: "Dore Schary"
@@ -414,10 +422,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -550,10 +558,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Leonard Spigelgass |
 | assistant to mr. oenslager | Klaus Holm |
 | assistant to mr. schary | Jean Barrere |
-| playwright | Leonard Spigelgass |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

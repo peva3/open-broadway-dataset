@@ -48,6 +48,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Winston Ntshona"
+      person_id: "112044"
+    - department: "writing"
+      role: "Writer"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "writing"
+      role: "Writer"
+      name: "John Kani"
+      person_id: "57859"
+    - department: "writing"
+      role: "Writer"
+      name: "Winston Ntshona"
+      person_id: "112044"
     - department: "direction"
       role: "director"
       name: "Athol Fugard"
@@ -339,10 +355,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Athol Fugard, John Kani, Winston Ntshona |
-| playwright | Winston Ntshona |
+No other credits credits recorded.
 
 ## Box Office
 

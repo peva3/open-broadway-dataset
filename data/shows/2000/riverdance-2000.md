@@ -913,6 +913,10 @@ people:
       role: "Musical Supervisor"
       name: "Madeleine Cartwright"
       person_id: "pbp-madeleinecartwright"
+    - department: "writing"
+      role: "source material (poetry excerpts)"
+      name: "WB Yeats"
+      person_id: "108655"
     - department: "direction"
       role: "choreographer (original)"
       name: "Andrei Kisselev"
@@ -1888,7 +1892,6 @@ No guest appearances recorded.
 | dance captain (tappers) | Karen Callaway Williams |
 | musical coordinator | David Lai |
 | production photographer | Joan Marcus |
-| source material (poetry excerpts) | WB Yeats |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

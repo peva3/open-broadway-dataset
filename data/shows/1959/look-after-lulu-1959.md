@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director (staging)"
       name: "Cyril Ritchard"
@@ -500,8 +508,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on Occupe-toi d'Amelie | Georges Feydeau |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 
 ## Box Office
 

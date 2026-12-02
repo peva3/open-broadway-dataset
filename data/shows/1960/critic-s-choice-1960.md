@@ -109,6 +109,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Levin"
+      person_id: "48363"
     - department: "direction"
       role: "Director"
       name: "Otto Preminger"
@@ -343,9 +351,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | George Jenkins |
-| Writer | Ira Levin |
 | assistant to mr. preminger | Max Slater |
-| playwright | Ira Levin |
 | production assistant | Ida Martucci |
 | theatre owner / operator | The Shubert Organization |
 

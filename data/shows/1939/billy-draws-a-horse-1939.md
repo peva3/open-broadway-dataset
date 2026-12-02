@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lesley Storm"
+      person_id: "66630"
+    - department: "writing"
+      role: "Writer"
+      name: "Lesley Storm"
+      person_id: "66630"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -317,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lesley Storm |
-| playwright | Lesley Storm |
+No other credits credits recorded.
 
 ## Box Office
 

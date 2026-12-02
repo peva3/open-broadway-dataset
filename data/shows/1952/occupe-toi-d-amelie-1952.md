@@ -174,6 +174,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Georges Feydeau"
+      person_id: "pbp-georgesfeydeau"
     - department: "direction"
       role: "director"
       name: "Jean Louis Barrault"
@@ -416,7 +420,6 @@ No orchestra credits recorded.
 | Scenic Consultant | Wolfgang Roth |
 | Simone Valere's Gowns | Manguin |
 | Tour Manager | Marcel Karsenty |
-| Writer | Georges Feydeau |
 | scenic consultant | Wolfgang Roth |
 
 ## Box Office

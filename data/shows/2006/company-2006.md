@@ -345,6 +345,10 @@ people:
       role: "Resident Music Supervisor"
       name: "Lynne Shankel"
       person_id: "70517"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "associate director"
       name: "Adam John Hunter"
@@ -983,10 +987,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1181,7 +1185,6 @@ No orchestra credits recorded.
 | Music Copying | Kaye Houston Music |
 | Production Photographer | Paul Kolnik |
 | Synthesizer Programming | Randy Cohen |
-| bookwriter | George Furth |
 | production photographer | Paul Kolnik |
 | synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

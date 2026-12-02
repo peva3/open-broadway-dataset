@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Keith"
+      person_id: "94337"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Keith"
+      person_id: "94337"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Keith |
-| playwright | Robert Keith |
+No other credits credits recorded.
 
 ## Box Office
 

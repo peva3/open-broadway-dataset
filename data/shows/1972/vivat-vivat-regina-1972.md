@@ -359,6 +359,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Bolt"
+      person_id: "93785"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Bolt"
+      person_id: "93785"
     - department: "direction"
       role: "director"
       name: "Peter Dews"
@@ -560,10 +568,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -719,8 +727,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | H.M. Tennent, Ltd. |
-| Writer | Robert Bolt |
-| playwright | Robert Bolt |
 
 ## Box Office
 

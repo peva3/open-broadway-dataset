@@ -37,6 +37,10 @@ people:
       role: "lyricist"
       name: "Marshall Barer"
       person_id: "74970"
+    - department: "writing"
+      role: "sketches"
+      name: "Ira Wallach"
+      person_id: "48376"
   producers: []
   crew: []
   orchestra: []
@@ -169,9 +173,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | Ira Wallach |
+No other credits credits recorded.
 
 ## Box Office
 

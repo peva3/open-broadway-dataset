@@ -77,6 +77,10 @@ people:
       role: "composer/lyricist (original)"
       name: "Richard Smallwood"
       person_id: "93156"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Faison"
+      person_id: "38704"
     - department: "direction"
       role: "director/choreographer"
       name: "George Faison"
@@ -252,9 +256,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | George Faison |
+No other credits credits recorded.
 
 ## Box Office
 

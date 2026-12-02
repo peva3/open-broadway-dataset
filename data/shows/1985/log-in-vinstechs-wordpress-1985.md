@@ -80,6 +80,10 @@ people:
       role: "composer (incidental music)"
       name: "John Lewis"
       person_id: "57984"
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "director"
       name: "Michael Blakemore"
@@ -277,7 +281,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Michael Frayn |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | The Messrs Nederlander |

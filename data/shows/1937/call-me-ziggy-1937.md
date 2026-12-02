@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dan Goldberg"
+      person_id: "20652"
+    - department: "writing"
+      role: "Writer"
+      name: "Dan Goldberg"
+      person_id: "20652"
     - department: "direction"
       role: "director (staging)"
       name: "Gregory Deane"
@@ -337,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dan Goldberg |
-| playwright | Dan Goldberg |
+No other credits credits recorded.
 
 ## Box Office
 

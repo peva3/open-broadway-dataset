@@ -156,6 +156,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nicky Silver"
+      person_id: "84740"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nicky Silver"
+      person_id: "84740"
     - department: "direction"
       role: "director"
       name: "Mark Brokaw"
@@ -499,10 +507,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -636,10 +644,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Digital and Interactive | AKA |
 | Original Production | Vineyard Theatre |
-| Playwright | Nicky Silver |
 | Production Management | Aurora Productions |
 | Production Photographer | Carol Rosegg |
-| playwright | Nicky Silver |
 
 ## Box Office
 

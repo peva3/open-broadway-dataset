@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Eleanor Brooke"
+      person_id: "pbp-eleanorbrooke"
     - department: "direction"
       role: "director"
       name: "Walter Kerr"
@@ -348,9 +360,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant | Margery Quitzau |
 | Radio and Television Promotion | Seymour Krawitz |
-| Writer | Eleanor Brooke, Jean Kerr |
 | assistant to mr. fox | Margery Quitzau |
-| playwright | Jean Kerr |
 
 ## Box Office
 

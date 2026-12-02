@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A E Thomas"
+      person_id: "176"
+    - department: "writing"
+      role: "Writer"
+      name: "AE Thomas"
+      person_id: "398"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | AE Thomas |
-| playwright | A E Thomas |
+No other credits credits recorded.
 
 ## Box Office
 

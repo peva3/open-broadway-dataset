@@ -419,6 +419,10 @@ people:
       role: "Music Orchestrator"
       name: "Larry Wilcox"
       person_id: "64826"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Weidman"
+      person_id: "54860"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -721,7 +725,6 @@ No orchestra credits recorded.
 | Book | Jerome Weidman |
 | Lyrics | Frederick K. Tobias, Marshall Barer |
 | Music | Duke Ellington |
-| bookwriter | Jerome Weidman |
 | production consultant | Charles Conaway |
 
 ## Box Office

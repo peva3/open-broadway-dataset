@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "writing"
+      role: "Writer"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "writing"
+      role: "Source Material"
+      name: "Dezso Szomory"
+      person_id: "pbp-dezsoszomory"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -337,11 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Dezso Szomory |
-| Writer | José Ruben |
-| playwright | José Ruben |
+No other credits credits recorded.
 
 ## Box Office
 

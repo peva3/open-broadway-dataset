@@ -180,6 +180,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Writer"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "director (staging)"
       name: "Garson Kanin"
@@ -593,8 +601,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Garson Kanin |
-| playwright | Garson Kanin |
 | theatre owner / operator | George S Kaufman |
 
 ## Box Office

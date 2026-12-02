@@ -111,6 +111,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Clement Giglio"
+      person_id: "18963"
     - department: "direction"
       role: "director (staging)"
       name: "Clemente Giglio"
@@ -266,9 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clement Giglio |
+No other credits credits recorded.
 
 ## Box Office
 

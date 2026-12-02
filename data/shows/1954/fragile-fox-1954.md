@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman A Brooks"
+      person_id: "85350"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman A Brooks"
+      person_id: "85350"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert Swope Jr."
@@ -333,8 +341,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Barnard S Straus |
-| Writer | Norman A Brooks |
-| playwright | Norman A Brooks |
 
 ## Box Office
 

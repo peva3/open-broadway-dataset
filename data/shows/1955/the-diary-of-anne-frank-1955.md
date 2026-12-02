@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Hackett"
+      person_id: "2097"
+    - department: "writing"
+      role: "source material"
+      name: "Anne Frank"
+      person_id: "5822"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -496,10 +504,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -631,8 +639,6 @@ No orchestra credits recorded.
 | Dramaturg | Anne Gordon |
 | Production Designed | Boris Aronson |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | Albert Hackett |
-| source material | Anne Frank |
 | story and play department | Anne Gordon |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

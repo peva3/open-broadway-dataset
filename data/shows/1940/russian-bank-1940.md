@@ -300,6 +300,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stuart Mims"
+      person_id: "101855"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+    - department: "writing"
+      role: "Writer"
+      name: "Stuart Mims"
+      person_id: "101855"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore Komisarjevsky"
@@ -506,8 +518,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on an Idea | Boris Said |
-| Writer | Stuart Mims, Theodore Komisarjevsky |
-| playwright | Stuart Mims |
 
 ## Box Office
 

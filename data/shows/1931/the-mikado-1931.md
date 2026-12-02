@@ -364,6 +364,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -569,10 +581,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
 
 ## Box Office
 

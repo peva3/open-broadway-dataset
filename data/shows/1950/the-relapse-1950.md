@@ -225,6 +225,14 @@ people:
       role: "Conductor"
       name: "Thomas Philips"
       person_id: "104703"
+    - department: "writing"
+      role: "playwright"
+      name: "John Vanbrugh"
+      person_id: "100352"
+    - department: "writing"
+      role: "Writer"
+      name: "Sir John Vanbrugh"
+      person_id: "pbp-sirjohnvanbrugh"
     - department: "direction"
       role: "associate director"
       name: "Albert Marre"
@@ -499,9 +507,7 @@ No orchestra credits recorded.
 | Lyrics | Clifford Bax |
 | Music | Leslie Bridgewater |
 | Orchestra Personnel Manager | Sol Gusikoff |
-| Writer | Sir John Vanbrugh |
 | orchestra personnel manager | Sol Gusikoff |
-| playwright | John Vanbrugh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -143,6 +143,14 @@ people:
       role: "composer"
       name: "Robert Emmett Dolan"
       person_id: "94059"
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -337,8 +345,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Robert Emmett Dolan |
-| Writer | Elmer Rice |
-| playwright | Elmer Rice |
 
 ## Box Office
 

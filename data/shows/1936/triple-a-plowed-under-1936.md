@@ -70,6 +70,14 @@ people:
       role: "Incidental Music"
       name: "Lee Wainer"
       person_id: "65759"
+    - department: "writing"
+      role: "Sketch Writing Supervisor"
+      name: "Morris Watson"
+      person_id: "81893"
+    - department: "writing"
+      role: "Sketch Writing Supervisor"
+      name: "Howard Cushman"
+      person_id: "pbp-howardcushman"
     - department: "direction"
       role: "director"
       name: "Joseph Losey"
@@ -252,7 +260,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dramatization | Arthur Arent |
 | Production Supervisor | John Brennan, Morris Watson, Ned Glass |
-| Sketch Writing Supervisor | Howard Cushman, Morris Watson |
 | production supervisor | Morris Watson |
 
 ## Box Office

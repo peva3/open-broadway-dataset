@@ -412,6 +412,14 @@ people:
       role: "Arrangements & Orchestrations"
       name: "Alex Lacamoire"
       person_id: "2509"
+    - department: "writing"
+      role: "librettist"
+      name: "Jeff Whitty"
+      person_id: "54242"
+    - department: "writing"
+      role: "Libretto"
+      name: "Jeff Whitty"
+      person_id: "54242"
     - department: "direction"
       role: "director"
       name: "Andy Blankenbuehler"
@@ -978,10 +986,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1199,7 +1207,6 @@ No guest appearances recorded.
 | Inspired by the Motion Picture <i>Bring It On</i> Written by | Jessica Bendinger |
 | Kylar | Janet Krupin |
 | La Cienega | Gregory Haney |
-| Libretto | Jeff Whitty |
 | Lyrics | Amanda Green, Lin Manuel Miranda |
 | Music | Lin Manuel Miranda, Tom Kitt |
 | Music Coordinator | Michael Keller |
@@ -1217,7 +1224,6 @@ No guest appearances recorded.
 | Technical Supervisor | Jake Bell |
 | Video Design | Jeff Sugg |
 | World Premiere Produced by | Alliance Theatre |
-| librettist | Jeff Whitty |
 
 ## Box Office
 

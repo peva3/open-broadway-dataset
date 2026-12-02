@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Stillman"
+      person_id: "46399"
+    - department: "writing"
+      role: "Writer"
+      name: "Eunice Burton Armstrong"
+      person_id: "pbp-euniceburtonarmstrong"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Stillman"
+      person_id: "46399"
     - department: "direction"
       role: "director"
       name: "H Tilden Swan"
@@ -290,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eunice Burton Armstrong, Henry Stillman |
-| playwright | Henry Stillman |
+No other credits credits recorded.
 
 ## Box Office
 

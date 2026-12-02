@@ -508,6 +508,14 @@ people:
       role: "Choral Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Maria Augusta Trapp"
+      person_id: "73053"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Gloria Stevens"
@@ -1003,10 +1011,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1265,11 +1273,9 @@ No orchestra credits recorded.
 | Ursula | Luce Ennis |
 | assistant to miss ballard | Florence Klotz |
 | assistant to mr. smith | William Pitkin |
-| bookwriter | Howard Lindsay |
 | chorus captain | Zoya Leporska |
 | music contractor | Sol Gusikoff |
 | production assistant to miss rosenthal | Marian Kinsella |
-| source material (based on novel) | Maria Augusta Trapp |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

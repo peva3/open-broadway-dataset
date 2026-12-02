@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Max Catto"
+      person_id: "77308"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Catto"
+      person_id: "77308"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Shubert"
@@ -272,10 +280,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Max Catto |
-| playwright | Max Catto |
+No other credits credits recorded.
 
 ## Box Office
 

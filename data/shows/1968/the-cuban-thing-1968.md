@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Gelber"
+      person_id: "50266"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Gelber"
+      person_id: "50266"
     - department: "direction"
       role: "director"
       name: "Jack Gelber"
@@ -439,8 +447,6 @@ No orchestra credits recorded.
 | Documentary film | Lee Lockwood |
 | Film Sequences | P.G.L. Productions |
 | Production Supervisor | Richard Scanga |
-| Writer | Jack Gelber |
-| playwright | Jack Gelber |
 
 ## Box Office
 

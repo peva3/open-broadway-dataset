@@ -33,7 +33,27 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "librettist"
+      name: "G B Pergolesi"
+      person_id: "37264"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Geoffrey Dunn"
+      person_id: "38191"
+    - department: "writing"
+      role: "Libretto"
+      name: "G B Pergolesi"
+      person_id: "37264"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Frederick Woodhouse"
+      person_id: "37100"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Gwenn Knight"
+      person_id: "pbp-gwennknight"
   producers:
     - role: "producer"
       name: "Wendell Phillips Dodge"
@@ -176,10 +196,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Frederick Woodhouse, Geoffrey Dunn, Gwenn Knight |
-| Libretto | G B Pergolesi |
 | Translator | Geoffrey Dunn |
-| librettist | G B Pergolesi |
 
 ## Box Office
 

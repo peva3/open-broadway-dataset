@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joanna M Glass"
+      person_id: "56091"
+    - department: "writing"
+      role: "Writer"
+      name: "Joanna M Glass"
+      person_id: "56091"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -321,7 +329,7 @@ awards:
     result: "nominated"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32623"
+    person_id: "32624"
     productions:
       - "To Grandmother's House We Go"
     production_ids:
@@ -351,10 +359,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -485,8 +493,6 @@ No orchestra credits recorded.
 | Produced in Association with | Leon Becker |
 | Set Decoration | Michael Sharp |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Joanna M Glass |
-| playwright | Joanna M Glass |
 | production photographer | Meryl Joseph |
 | technical supervisor | Jeremiah Harris |
 | theatre operator | The Messrs Nederlander |

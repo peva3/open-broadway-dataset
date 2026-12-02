@@ -510,6 +510,14 @@ people:
       role: "Music Orchestrations"
       name: "Larry Wilcox"
       person_id: "64826"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "director/choreographer"
       name: "Twyla Tharp"
@@ -1110,10 +1118,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1320,7 +1328,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based on the film | MGM |
-| Book Adaptation | Adolph Green, Betty Comden |
 | Lyrics | Arthur Freed |
 | Lyrics for "Blue Prelude" | Gordon Jenkins |
 | Lyrics for "Love Is Where You Find It" | Gus Kahn |

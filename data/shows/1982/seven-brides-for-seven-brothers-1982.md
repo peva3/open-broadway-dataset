@@ -510,6 +510,10 @@ people:
       role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Stephen Vincent Benet"
+      person_id: "101426"
     - department: "direction"
       role: "choreographer"
       name: "Jerry Jackson"
@@ -879,7 +883,6 @@ No orchestra credits recorded.
 | New Songs | Al Kasha, Joel Hirschhorn |
 | dance captain | Fred Curt |
 | music contractor | Earl Shendell |
-| source material (based on story) | Stephen Vincent Benet |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Vane"
+      person_id: "85515"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Vane"
+      person_id: "85515"
     - department: "direction"
       role: "director"
       name: "Guy Thomajan"
@@ -317,8 +325,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Miss Darnell\'s costumes | Jeanne Partington |
-| Writer | Norman Vane |
-| playwright | Norman Vane |
 
 ## Box Office
 

@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dodie Smith"
+      person_id: "23699"
+    - department: "writing"
+      role: "Writer"
+      name: "Dodie Smith"
+      person_id: "23699"
     - department: "direction"
       role: "director"
       name: "Tyrone Guthrie"
@@ -373,10 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dodie Smith |
-| playwright | Dodie Smith |
+No other credits credits recorded.
 
 ## Box Office
 

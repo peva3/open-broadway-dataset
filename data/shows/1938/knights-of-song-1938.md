@@ -656,6 +656,10 @@ people:
       role: "Additional Orchestrations"
       name: "Harold Sanford"
       person_id: "43420"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Glendon Allvine"
+      person_id: "40945"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
@@ -922,7 +926,6 @@ No orchestra credits recorded.
 | Based on a Story by | Adele Gutman Nathan, Glendon Allvine |
 | Book | Glendon Allvine |
 | Gilbert and Sullivan Musical Excerpts Staged by | Avalon Collard |
-| bookwriter | Glendon Allvine |
 
 ## Box Office
 

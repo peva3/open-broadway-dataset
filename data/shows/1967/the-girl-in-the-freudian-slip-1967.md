@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William F Brown"
+      person_id: "110576"
+    - department: "writing"
+      role: "Writer"
+      name: "William F Brown"
+      person_id: "110576"
     - department: "direction"
       role: "director"
       name: "Marc Daniels"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William F Brown |
-| playwright | William F Brown |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -168,6 +168,14 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Chase"
+      person_id: "75666"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -425,8 +433,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Alfred R. Glancy, Jr., Roger L Stevens |
-| Writer | Mary Chase |
-| playwright | Mary Chase |
 
 ## Box Office
 

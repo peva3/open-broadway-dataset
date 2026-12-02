@@ -48,6 +48,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Wagner"
+      person_id: "52792"
     - department: "direction"
       role: "director"
       name: "Jane Wagner"
@@ -389,10 +393,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -511,7 +515,6 @@ No orchestra credits recorded.
 | Production Photos | Carol Rosegg |
 | Production Supervisor | Janet Beroza |
 | Set Design | Klara Zieglerova |
-| playwright | Jane Wagner |
 | production supervisor | Janet Beroza |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Goodrich"
+      person_id: "7022"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Goodrich"
+      person_id: "7022"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Goodrich |
-| playwright | Arthur Goodrich |
+No other credits credits recorded.
 
 ## Box Office
 

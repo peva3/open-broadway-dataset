@@ -476,6 +476,14 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Esther Forbes"
+      person_id: "31845"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Will Holt"
+      person_id: "109980"
     - department: "direction"
       role: "director"
       name: "Agnes De Mille"
@@ -787,8 +795,6 @@ No orchestra credits recorded.
 | Book | Will Holt |
 | Lyrics | Will Holt |
 | Music | David Baker |
-| bookwriter | Will Holt |
-| source material (based on novel) | Esther Forbes |
 
 ## Box Office
 

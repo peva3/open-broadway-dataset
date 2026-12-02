@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Coghlan"
+      person_id: "16097"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Coghlan"
+      person_id: "16097"
+    - department: "writing"
+      role: "Source Material (from \"Kean\")"
+      name: "Alexandre Dumas"
+      person_id: "pbp-alexandredumas"
     - department: "direction"
       role: "director"
       name: "Walter Whiteside"
@@ -306,11 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from "Kean") | Alexandre Dumas |
-| Writer | Charles Coghlan |
-| playwright | Charles Coghlan |
+No other credits credits recorded.
 
 ## Box Office
 

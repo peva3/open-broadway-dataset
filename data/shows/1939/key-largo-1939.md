@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -474,8 +482,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Maxwell Anderson |
-| playwright | Maxwell Anderson |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

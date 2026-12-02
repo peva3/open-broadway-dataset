@@ -113,6 +113,10 @@ people:
       role: "Musical Supervisor"
       name: "Joseph Joubert"
       person_id: "59705"
+    - department: "writing"
+      role: "Writer"
+      name: "Esther Marrow"
+      person_id: "90565"
     - department: "direction"
       role: "choreographer"
       name: "Larry Vickers"
@@ -458,7 +462,6 @@ No orchestra credits recorded.
 | Produced in Association with | Frankie Hewitt |
 | Production Supervisor | Mortimer V Halpern |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | Esther Marrow |
 | dance captain | Lawrence Hamilton |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope |

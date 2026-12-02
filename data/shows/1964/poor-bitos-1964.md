@@ -171,6 +171,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director"
       name: "Shirley Butler"
@@ -406,8 +414,6 @@ No orchestra credits recorded.
 | Produced In Association With | Pledon |
 | Produced In Association with | Michael Codron |
 | Translator | Lucienne Hill |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
 
 ## Box Office
 

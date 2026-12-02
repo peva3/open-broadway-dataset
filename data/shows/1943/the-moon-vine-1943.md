@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patricia Coleman"
+      person_id: "86951"
+    - department: "writing"
+      role: "Writer"
+      name: "Patricia Coleman"
+      person_id: "86951"
     - department: "direction"
       role: "director"
       name: "John Cromwell"
@@ -382,10 +390,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Patricia Coleman |
-| playwright | Patricia Coleman |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martha M Stanley"
+      person_id: "75118"
+    - department: "writing"
+      role: "Writer"
+      name: "Adelaide Matthews"
+      person_id: "923"
+    - department: "writing"
+      role: "Writer"
+      name: "Martha M Stanley"
+      person_id: "75118"
     - department: "direction"
       role: "director"
       name: "Frank McCormack"
@@ -286,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Adelaide Matthews, Martha M Stanley |
-| playwright | Martha M Stanley |
+No other credits credits recorded.
 
 ## Box Office
 

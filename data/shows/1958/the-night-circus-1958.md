@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael V Gazzo"
+      person_id: "79250"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael V Gazzo"
+      person_id: "79250"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -390,10 +398,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael V Gazzo |
-| playwright | Michael V Gazzo |
+No other credits credits recorded.
 
 ## Box Office
 

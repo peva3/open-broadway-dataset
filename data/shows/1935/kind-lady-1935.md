@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Chodorov"
+      person_id: "27765"
     - department: "direction"
       role: "director (staging)"
       name: "H C Potter"
@@ -316,7 +320,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On A Story By | Hugh Walpole |
 | Book Adaptor | Edward Chodorov |
-| playwright | Edward Chodorov |
 
 ## Box Office
 

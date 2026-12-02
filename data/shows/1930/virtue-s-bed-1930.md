@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Courtenay Savage"
+      person_id: "19892"
+    - department: "writing"
+      role: "Writer"
+      name: "Courtenay Savage"
+      person_id: "19892"
     - department: "direction"
       role: "director (staging)"
       name: "Jo Graham"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Courtenay Savage |
-| playwright | Courtenay Savage |
+No other credits credits recorded.
 
 ## Box Office
 

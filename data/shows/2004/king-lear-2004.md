@@ -377,6 +377,14 @@ people:
       role: "Composer"
       name: "Berthold Carrière"
       person_id: "10057"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -708,10 +716,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -902,9 +910,7 @@ No orchestra credits recorded.
 | In Association with | The Stratford Festival of Canada |
 | LCT Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus, V. Tony Hauser |
-| Writer | William Shakespeare |
 | fight captain | Jay Edwards |
-| playwright | William Shakespeare |
 | production photographer | Joan Marcus |
 
 ## Box Office

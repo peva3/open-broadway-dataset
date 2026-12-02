@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Slade"
+      person_id: "9687"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Slade"
+      person_id: "9687"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -322,10 +330,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -450,8 +458,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | The song "Scottie's Unfinished" | Jack Lemmon |
-| Writer | Bernard Slade |
-| playwright | Bernard Slade |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 

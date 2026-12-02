@@ -157,6 +157,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter S Feibleman"
+      person_id: "89406"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter S Feibleman"
+      person_id: "89406"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -292,10 +300,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -408,8 +416,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Lyn Austin, Victor Samrock |
 | Suggested by the novel <i>A Place Without Twilight</i> | Peter S Feibleman |
-| Writer | Peter S Feibleman |
-| playwright | Peter S Feibleman |
 
 ## Box Office
 

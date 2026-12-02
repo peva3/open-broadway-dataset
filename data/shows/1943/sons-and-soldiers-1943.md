@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irwin Shaw"
+      person_id: "48841"
+    - department: "writing"
+      role: "Writer"
+      name: "Irwin Shaw"
+      person_id: "48841"
     - department: "direction"
       role: "director"
       name: "Max Reinhardt"
@@ -403,10 +411,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irwin Shaw |
-| playwright | Irwin Shaw |
+No other credits credits recorded.
 
 ## Box Office
 

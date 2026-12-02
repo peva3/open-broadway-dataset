@@ -200,6 +200,14 @@ people:
       role: "Musical Director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "writing"
+      role: "Libretto"
+      name: "Henri Meilhac"
+      person_id: "45914"
+    - department: "writing"
+      role: "Libretto"
+      name: "Ludovic Halévy"
+      person_id: "70083"
     - department: "direction"
       role: "choreographer"
       name: "Igor Schwezoff"
@@ -396,7 +404,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Henri Meilhac, Ludovic Halévy |
 | Music | Georges Bizet |
 
 ## Box Office

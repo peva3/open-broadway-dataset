@@ -167,6 +167,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
     - department: "direction"
       role: "Staging"
       name: "Arthur Shields"
@@ -353,7 +357,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | Robert Edmond Jones |
-| Writer | Sean O'Casey |
 
 ## Box Office
 

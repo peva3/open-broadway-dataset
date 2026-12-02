@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Konstantine Simonov"
+      person_id: "64102"
+    - department: "writing"
+      role: "Writer"
+      name: "Konstantine Simonov"
+      person_id: "64102"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Clurman"
@@ -497,10 +509,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Clifford Odets |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | Konstantine Simonov |
-| playwright | Konstantine Simonov |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

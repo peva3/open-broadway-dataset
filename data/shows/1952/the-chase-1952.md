@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Writer"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "Staging"
       name: "José Ferrer"
@@ -352,8 +360,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Milton Baron |
-| Writer | Horton Foote |
-| playwright | Horton Foote |
 
 ## Box Office
 

@@ -447,6 +447,10 @@ people:
       role: "Musical Director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "writing"
+      role: "source material (based on operetta)"
+      name: "John Gay"
+      person_id: "57539"
     - department: "direction"
       role: "director (book direction)"
       name: "Nicholas Ray"
@@ -747,7 +751,6 @@ No orchestra credits recorded.
 | assistant to miss bettis | Paul Godkin |
 | assistant to mr. florrell | Patricia Brohan |
 | orchestra personnel manager | Al Pearl |
-| source material (based on operetta) | John Gay |
 
 ## Box Office
 

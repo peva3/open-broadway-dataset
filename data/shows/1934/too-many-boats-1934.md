@@ -363,6 +363,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Writer"
+      name: "Owen Davis"
+      person_id: "86400"
     - department: "direction"
       role: "director (staging)"
       name: "William A Brady"
@@ -568,8 +576,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Novel By | Charles L. Clifford |
-| Writer | Owen Davis |
-| playwright | Owen Davis |
 
 ## Box Office
 

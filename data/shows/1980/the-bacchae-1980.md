@@ -206,6 +206,14 @@ people:
       role: "Incidental Music"
       name: "Theodore Antoniou"
       person_id: "104111"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -469,8 +477,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Michael Cacoyannis |
-| Writer | Euripides |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

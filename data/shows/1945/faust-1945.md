@@ -162,6 +162,18 @@ people:
       role: "Composer"
       name: "Charles Gounod"
       person_id: "16367"
+    - department: "writing"
+      role: "Libretto"
+      name: "L Barbier"
+      person_id: "pbp-lbarbier"
+    - department: "writing"
+      role: "Libretto"
+      name: "Michel Carré"
+      person_id: "79334"
+    - department: "writing"
+      role: "Source Material"
+      name: "Johann Wolfgang von Goethe"
+      person_id: "pbp-johannwolfgangvongoethe"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -343,10 +355,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Libretto | L Barbier, Michel Carré |
-| Source Material | Johann Wolfgang von Goethe |
+No other credits credits recorded.
 
 ## Box Office
 

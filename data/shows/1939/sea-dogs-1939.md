@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wilson Starbuck"
+      person_id: "111898"
+    - department: "writing"
+      role: "Writer"
+      name: "Wilson Starbuck"
+      person_id: "111898"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -369,10 +377,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Wilson Starbuck |
-| playwright | Wilson Starbuck |
+No other credits credits recorded.
 
 ## Box Office
 

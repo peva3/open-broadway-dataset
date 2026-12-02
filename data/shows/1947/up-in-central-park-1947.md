@@ -299,6 +299,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamaris"
@@ -547,8 +559,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sigmund Romberg |
-| Writer | Dorothy Fields, Herbert Fields |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

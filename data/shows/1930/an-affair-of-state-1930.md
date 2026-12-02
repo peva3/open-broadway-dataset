@@ -111,6 +111,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Buckner"
+      person_id: "93818"
     - department: "direction"
       role: "director"
       name: "Moffat Johnston"
@@ -270,9 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Buckner |
+No other credits credits recorded.
 
 ## Box Office
 

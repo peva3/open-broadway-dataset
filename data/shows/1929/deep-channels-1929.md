@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Krafft"
+      person_id: "87760"
+    - department: "writing"
+      role: "Writer"
+      name: "J. W. Von Barre"
+      person_id: "pbp-jwvonbarre"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Krafft"
+      person_id: "87760"
     - department: "direction"
       role: "director"
       name: "Joseph Soraghan"
@@ -275,10 +287,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J. W. Von Barre, Paul Krafft |
-| playwright | Paul Krafft |
+No other credits credits recorded.
 
 ## Box Office
 

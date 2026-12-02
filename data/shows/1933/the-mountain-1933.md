@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carty Ranck"
+      person_id: "15202"
+    - department: "writing"
+      role: "Writer"
+      name: "Carty Ranck"
+      person_id: "15202"
     - department: "direction"
       role: "director (staging)"
       name: "Fred Eric"
@@ -325,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carty Ranck |
-| playwright | Carty Ranck |
+No other credits credits recorded.
 
 ## Box Office
 

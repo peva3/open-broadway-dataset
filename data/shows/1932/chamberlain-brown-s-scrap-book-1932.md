@@ -626,6 +626,14 @@ people:
       role: "Conductor"
       name: "Smith Ballew"
       person_id: "pbp-smithballew"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Chamberlain Brown"
+      person_id: "15789"
+    - department: "writing"
+      role: "Sketches"
+      name: "Chamberlain Brown"
+      person_id: "15789"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Schofield"
@@ -887,8 +895,6 @@ No orchestra credits recorded.
 | Music for "Sleep Baby Sleep" | Johnny Tucker |
 | Music for "Song of the Vagabonds" | Rudolf Friml |
 | Music for "You're My Everything" | Harry Warren |
-| Sketches | Chamberlain Brown |
-| bookwriter | Chamberlain Brown |
 
 ## Box Office
 

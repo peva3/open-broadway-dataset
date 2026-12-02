@@ -372,6 +372,10 @@ people:
       role: "composer"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Everett Freeman"
+      person_id: "33060"
     - department: "direction"
       role: "director"
       name: "George Schaefer"
@@ -590,9 +594,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Everett Freeman |
+No other credits credits recorded.
 
 ## Box Office
 

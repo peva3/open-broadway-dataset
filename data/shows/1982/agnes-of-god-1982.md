@@ -116,6 +116,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Pielmeier"
+      person_id: "58345"
+    - department: "writing"
+      role: "Writer"
+      name: "John Pielmeier"
+      person_id: "58345"
+    - department: "writing"
+      role: "Originally Performed at The National Playwright's Conference of"
+      name: "The Eugene O'Neill Memorial Theatre Center"
+      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
     - department: "direction"
       role: "director"
       name: "Michael Lindsay Hogg"
@@ -331,10 +343,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -455,10 +467,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Originally Performed at The National Playwright's Conference of | The Eugene O'Neill Memorial Theatre Center |
 | Professional Premiere | Actors Theatre of Louisville |
-| Writer | John Pielmeier |
-| playwright | John Pielmeier |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

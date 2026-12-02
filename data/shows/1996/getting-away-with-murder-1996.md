@@ -203,6 +203,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "writing"
+      role: "Playwright"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -530,11 +542,9 @@ No orchestra credits recorded.
 | Fight Captain | Michelle Hurd |
 | Fight Direction | Steve Rankin |
 | Photographer | Joan Marcus |
-| Playwright | George Furth, Stephen Sondheim |
 | Special Effects | Gregory Meeh |
 | World Premiere | The Old Globe Theatre |
 | fight captain | Michelle Hurd |
-| playwright | Stephen Sondheim |
 | production assistant | Jenny Dewar |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

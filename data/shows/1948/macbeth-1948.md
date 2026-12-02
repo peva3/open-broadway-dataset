@@ -386,6 +386,14 @@ people:
       role: "Incidental Music"
       name: "Alan Bush"
       person_id: "1776"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Norris Houghton"
@@ -649,9 +657,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | William Shakespeare |
 | Produced In Association With | Brian Doherty |
-| playwright | William Shakespeare |
 
 ## Box Office
 

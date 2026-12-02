@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Doris Frankel"
+      person_id: "24680"
+    - department: "writing"
+      role: "Writer"
+      name: "Doris Frankel"
+      person_id: "24680"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Doris Frankel |
-| playwright | Doris Frankel |
+No other credits credits recorded.
 
 ## Box Office
 

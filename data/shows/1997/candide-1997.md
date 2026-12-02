@@ -537,6 +537,18 @@ people:
       role: "Music Continuity and Additional Orchestrations"
       name: "John Mauceri"
       person_id: "58079"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "adaptation"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "assistant to the director"
       name: "Arthur Masella"
@@ -1150,10 +1162,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1395,14 +1407,11 @@ No guest appearances recorded.
 | Production Supervisor | Clayton Phillips |
 | Provided Acrobatic Dancers | Antigravity, Inc. |
 | Set Design | Clarke Dunham |
-| adaptation | Hugh Wheeler |
-| bookwriter | Lillian Hellman |
 | concert master | Erica Kiesewetter |
 | dance captain | Deanna Dys |
 | musical coordinator | John Miller |
 | production assistant | Erica Schwartz |
 | production supervisor | Clayton Phillips |
-| source material (based on novel) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

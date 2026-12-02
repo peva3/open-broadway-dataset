@@ -497,6 +497,10 @@ people:
       role: "Vocal Arrangements"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Howard Shaw"
+      person_id: "47535"
     - department: "direction"
       role: "assistant choreographer"
       name: "Buzz Miller"
@@ -853,7 +857,6 @@ No orchestra credits recorded.
 | Lyrics | Ronny Graham |
 | Music | Milton Schafer |
 | Music Arrangements | Robert Ginzler |
-| source material (based on novel) | Howard Shaw |
 
 ## Box Office
 

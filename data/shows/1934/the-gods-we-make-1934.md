@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "GH McCall"
+      person_id: "37408"
+    - department: "writing"
+      role: "Writer"
+      name: "GH McCall"
+      person_id: "37408"
+    - department: "writing"
+      role: "Writer"
+      name: "S. Bouvet De Lozier"
+      person_id: "pbp-sbouvetdelozier"
     - department: "direction"
       role: "director (staging)"
       name: "John Cameron"
@@ -237,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | GH McCall, S. Bouvet De Lozier |
-| playwright | GH McCall |
+No other credits credits recorded.
 
 ## Box Office
 

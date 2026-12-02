@@ -172,6 +172,10 @@ people:
       role: "composer (music for \\\"i found god in myself\\\")"
       name: "Diana Wharton"
       person_id: "23331"
+    - department: "writing"
+      role: "Writer"
+      name: "Ntozake Shange"
+      person_id: "85569"
     - department: "direction"
       role: "assistant to the director"
       name: "Andrea Andrews"
@@ -489,10 +493,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -637,7 +641,6 @@ No orchestra credits recorded.
 | Music for "I Found God in Myself" | Diana Wharton |
 | NYSF Production Supervisor | Jason Steven Cohen |
 | Produced in Association with | The New Federal Theatre of New York |
-| Writer | Ntozake Shange |
 | nysf production supervisor | Jason Steven Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

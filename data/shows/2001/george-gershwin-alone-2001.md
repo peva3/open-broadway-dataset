@@ -51,6 +51,14 @@ people:
       role: "composer/lyricist"
       name: "Ira Gershwin"
       person_id: "48353"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hershey Felder"
+      person_id: "46899"
+    - department: "writing"
+      role: "Playwright"
+      name: "Hershey Felder"
+      person_id: "46899"
     - department: "direction"
       role: "director"
       name: "Joel Zwick"
@@ -392,9 +400,7 @@ No orchestra credits recorded.
 | Music | George Gershwin, Ira Gershwin |
 | Originally Developed in Los Angeles at | Tiffany Theatre |
 | Photographer | Carol Rosegg |
-| Playwright | Hershey Felder |
 | Technical Supervisor | Neil A Mazzella |
-| bookwriter | Hershey Felder |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Donald Tick |
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth White"
+      person_id: "63478"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth White"
+      person_id: "63478"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -271,8 +279,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Carl Randau, Leane Zugsmith |
-| Writer | Kenneth White |
-| playwright | Kenneth White |
 
 ## Box Office
 

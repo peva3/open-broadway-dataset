@@ -463,6 +463,18 @@ people:
       role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "writing"
+      role: "source material (translation)"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -754,11 +766,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On "Liliom" By | Ferenc Molnár |
 | Book | Oscar Hammerstein II |
-| Book Adaptation | Benjamin F Glazer |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| source material (based on play) | Ferenc Molnár |
-| source material (translation) | Benjamin F Glazer |
 
 ## Box Office
 

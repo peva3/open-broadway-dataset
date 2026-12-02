@@ -362,6 +362,10 @@ people:
       role: "Incidental & Dance Music Arrangements"
       name: "Jason Howland"
       person_id: "53134"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Murphy"
+      person_id: "50521"
     - department: "direction"
       role: "director"
       name: "Gregory Boyd"
@@ -982,7 +986,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervisor | Christopher C Smith |
 | Vocal Music Arrangements | Jason Howland, Ron Melrose |
-| bookwriter | Jack Murphy |
 | magic consultant | Matthew Holtzclaw |
 
 ## Box Office

@@ -751,6 +751,10 @@ people:
       role: "Associate Musical Director"
       name: "Adam Ben David"
       person_id: "756"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Matt Stone"
+      person_id: "76632"
     - department: "direction"
       role: "choreographer"
       name: "Casey Nicholaw"
@@ -6215,10 +6219,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -6652,7 +6656,6 @@ No guest appearances recorded.
 | Resident Dance Captain | Graham Bowen |
 | Vocal Coach | Liz Caplan |
 | assistant dance captain | Scott Barnhardt |
-| bookwriter | Matt Stone |
 | dance captain | Graham Bowen |
 | musical coordinator | Michael Keller |
 | production photographer | Joan Marcus |

@@ -386,6 +386,10 @@ people:
       role: "Musical Supervisor"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Nelson"
+      person_id: "93005"
     - department: "direction"
       role: "choreographer"
       name: "Lynne Taylor Corbett"
@@ -946,10 +950,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1172,7 +1176,6 @@ No guest appearances recorded.
 | Photographer | Martha Swope and Associates |
 | Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Richard Nelson |
-| bookwriter | Richard Nelson |
 | concert master | Sanford Allen |
 | dance captain | Karen Babcock |
 | dialect coach | Cindia Huppeler |

@@ -136,6 +136,10 @@ people:
       role: "composer (incidental music)"
       name: "Robert Prince"
       person_id: "94682"
+    - department: "writing"
+      role: "playwright"
+      name: "Edward E Rose"
+      person_id: "27835"
     - department: "direction"
       role: "assistant to the director"
       name: "Bill Daniels"
@@ -328,9 +332,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Edward E Rose |
+No other credits credits recorded.
 
 ## Box Office
 

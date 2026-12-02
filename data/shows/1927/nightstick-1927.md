@@ -139,6 +139,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Wray"
+      person_id: "58864"
+    - department: "writing"
+      role: "Writer"
+      name: "John Wray"
+      person_id: "58864"
+    - department: "writing"
+      role: "Writer"
+      name: "J C Nugent"
+      person_id: "49307"
+    - department: "writing"
+      role: "Writer"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "writing"
+      role: "Writer"
+      name: "Elaine Sterne Carrington"
+      person_id: "pbp-elainesternecarrington"
     - department: "direction"
       role: "director"
       name: "Crosby Gaige"
@@ -299,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elaine Sterne Carrington, Elliott Nugent, J C Nugent, John Wray |
-| playwright | John Wray |
+No other credits credits recorded.
 
 ## Box Office
 

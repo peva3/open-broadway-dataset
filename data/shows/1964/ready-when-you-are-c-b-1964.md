@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Susan Slade"
+      person_id: "102191"
+    - department: "writing"
+      role: "Writer"
+      name: "Susan Slade"
+      person_id: "102191"
     - department: "direction"
       role: "assistant to the director"
       name: "Joseph Curtis"
@@ -369,9 +377,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Susan Slade |
 | assistant to mr. armstrong | Robert Darling |
-| playwright | Susan Slade |
 | theatre owner / operator | Michael Myerberg |
 
 ## Box Office

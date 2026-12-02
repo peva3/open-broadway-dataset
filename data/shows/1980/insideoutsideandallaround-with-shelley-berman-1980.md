@@ -40,7 +40,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Shelley Berman"
+      person_id: "99708"
+    - department: "writing"
+      role: "Writer"
+      name: "Shelley Berman"
+      person_id: "99708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,8 +212,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Kitzi Becker |
-| Writer | Shelley Berman |
-| playwright | Shelley Berman |
 | production supervisor | Kitzi Becker |
 
 ## Box Office

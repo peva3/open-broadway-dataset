@@ -244,6 +244,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Black"
+      person_id: "50086"
+    - department: "writing"
+      role: "Writer"
+      name: "Bessie Beatty"
+      person_id: "10166"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Black"
+      person_id: "50086"
+    - department: "writing"
+      role: "Source Material (from the novel \"You Can't Win\")"
+      name: "Jack Black"
+      person_id: "50086"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Friedman"
@@ -433,11 +449,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel "You Can't Win") | Jack Black |
-| Writer | Bessie Beatty, Jack Black |
-| playwright | Jack Black |
+No other credits credits recorded.
 
 ## Box Office
 

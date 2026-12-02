@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Sklar"
+      person_id: "39412"
+    - department: "writing"
+      role: "Writer"
+      name: "Vera Caspary"
+      person_id: "pbp-veracaspary"
+    - department: "writing"
+      role: "Writer"
+      name: "George Sklar"
+      person_id: "39412"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
@@ -316,8 +328,6 @@ No orchestra credits recorded.
 | Based On A Book By | Vera Caspary |
 | Produced By Special Arrangement With | Hunt Stromberg Jr. |
 | Produced In Association With | Roy Steckler, S P Steckler |
-| Writer | George Sklar, Vera Caspary |
-| playwright | George Sklar |
 
 ## Box Office
 

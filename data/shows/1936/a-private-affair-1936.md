@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gaston Valcourt"
+      person_id: "37802"
+    - department: "writing"
+      role: "Writer"
+      name: "Gaston Valcourt"
+      person_id: "37802"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Bannister"
@@ -285,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gaston Valcourt |
-| playwright | Gaston Valcourt |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -229,6 +229,10 @@ people:
       role: "Vocal Arrangements"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "John R Powers"
+      person_id: "58383"
     - department: "direction"
       role: "director"
       name: "Mike Nussbaum"
@@ -567,7 +571,6 @@ No orchestra credits recorded.
 | music contractor | John Monaco |
 | production photographer | Martha Swope |
 | production supervisor | William Gardner |
-| source material (based on novel) | John R Powers |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

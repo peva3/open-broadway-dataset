@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sheldon Noble"
+      person_id: "99686"
+    - department: "writing"
+      role: "Writer"
+      name: "Sheldon Noble"
+      person_id: "99686"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Craig"
@@ -334,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sheldon Noble |
-| playwright | Sheldon Noble |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -789,6 +789,10 @@ people:
       role: "Musical Director"
       name: "Alfred Newman"
       person_id: "3020"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -1132,7 +1136,6 @@ No guest appearances recorded.
 | Dances and Ensembles | Bobby Connolly |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | Fred Thompson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

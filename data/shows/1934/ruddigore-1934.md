@@ -124,6 +124,14 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "James McRobbie Gordon"
@@ -291,9 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| librettist | W S Gilbert |
 
 ## Box Office
 

@@ -321,6 +321,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Sklar"
+      person_id: "39412"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Maltz"
+      person_id: "2155"
+    - department: "writing"
+      role: "Writer"
+      name: "George Sklar"
+      person_id: "39412"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -526,10 +538,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Maltz, George Sklar |
-| playwright | George Sklar |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -535,6 +535,10 @@ people:
       name: "David Caddick"
       person_id: "21587"
     - department: "music"
+      role: "songwriter"
+      name: "Eddie Perfect"
+      person_id: "26797"
+    - department: "music"
       role: "composer"
       name: "Marius de Vries"
       person_id: "74295"
@@ -570,6 +574,10 @@ people:
       role: "Associate Musical Arranger"
       name: "Eldad Guetta"
       person_id: "pbp-eldadguetta"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Thorne"
+      person_id: "50705"
     - department: "direction"
       role: "director & choreographer"
       name: "Drew McOnie"
@@ -1557,10 +1565,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1705,6 +1713,7 @@ No guest appearances recorded.
 | Vocal Arrangements | Eddie Perfect, Michael Gacetta |
 | composer | Marius de Vries |
 | musical supervisor | David Caddick |
+| songwriter | Eddie Perfect |
 
 ## Direction and Choreography
 
@@ -1830,8 +1839,6 @@ No guest appearances recorded.
 | Technical Supervisor | Richard Martin |
 | Vocal Consultant | Liz Caplan |
 | Written by | Jack Thorne |
-| bookwriter | Jack Thorne |
-| songwriter | Eddie Perfect |
 
 ## Box Office
 

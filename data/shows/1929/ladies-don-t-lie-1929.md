@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Frank"
+      person_id: "87613"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Frank"
+      person_id: "87613"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Sargent Brown"
@@ -270,11 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Herman Bernstein |
-| Writer | Paul Frank |
-| playwright | Paul Frank |
+No other credits credits recorded.
 
 ## Box Office
 

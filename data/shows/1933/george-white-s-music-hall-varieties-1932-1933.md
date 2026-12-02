@@ -418,6 +418,10 @@ people:
       role: "Orchestration"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "writing"
+      role: "sketches"
+      name: "George White"
+      person_id: "39604"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Russell Markert"
@@ -844,7 +848,6 @@ No orchestra credits recorded.
 | The Other Fellow | Bert Lahr |
 | The Wife | Lili Damita |
 | The Wolf | Harry Richman |
-| sketches | George White |
 
 ## Box Office
 

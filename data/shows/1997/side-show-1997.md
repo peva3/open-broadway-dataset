@@ -420,6 +420,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bill Russell"
+      person_id: "11261"
     - department: "direction"
       role: "choreographer"
       name: "Robert Longbottom"
@@ -983,10 +987,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1209,7 +1213,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | Brian Lynch, Neil A Mazzella |
-| bookwriter | Bill Russell |
 | dance captain | Darlene Wilson |
 | music copyist | Emily Grishman |
 | musical coordinator | "Red" Seymour Press |

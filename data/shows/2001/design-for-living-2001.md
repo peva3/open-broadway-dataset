@@ -133,6 +133,14 @@ people:
       role: "composer (incidental music)"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -594,8 +602,6 @@ No orchestra credits recorded.
 | Production Coordinator | Kelly A Saxon |
 | Production Photography | Joan Marcus |
 | Technical Supervisor | Steve Beers |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

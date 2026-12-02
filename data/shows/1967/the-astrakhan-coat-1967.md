@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Pauline Macauley"
+      person_id: "88277"
+    - department: "writing"
+      role: "Writer"
+      name: "Pauline Macauley"
+      person_id: "88277"
     - department: "direction"
       role: "director"
       name: "Donald McWhinnie"
@@ -361,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Pauline Macauley |
-| playwright | Pauline Macauley |
+No other credits credits recorded.
 
 ## Box Office
 

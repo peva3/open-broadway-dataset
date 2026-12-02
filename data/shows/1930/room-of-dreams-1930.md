@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Raoul Weiss"
+      person_id: "31566"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Raoul Weiss"
+      person_id: "31566"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Daniel Coxe"
+      person_id: "20884"
     - department: "direction"
       role: "director"
       name: "Kenneth Webb"
@@ -273,10 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Daniel Coxe |
 | Translation | Anne MacDonald, James L. A. Burrell |
-| Writer | Ernest Raoul Weiss |
-| playwright | Ernest Raoul Weiss |
 
 ## Box Office
 

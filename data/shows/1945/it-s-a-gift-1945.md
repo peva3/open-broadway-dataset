@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Curt Goetz"
+      person_id: "20108"
+    - department: "writing"
+      role: "Writer"
+      name: "Curt Goetz"
+      person_id: "20108"
+    - department: "writing"
+      role: "Writer"
+      name: "A. Dorian Otvos"
+      person_id: "pbp-adorianotvos"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Henderson"
@@ -478,10 +490,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A. Dorian Otvos, Curt Goetz |
-| playwright | Curt Goetz |
+No other credits credits recorded.
 
 ## Box Office
 

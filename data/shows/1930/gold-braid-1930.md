@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ann Shelby"
+      person_id: "5419"
+    - department: "writing"
+      role: "Writer"
+      name: "Ann Shelby"
+      person_id: "5419"
     - department: "direction"
       role: "director"
       name: "Gene Gowing"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ann Shelby |
-| playwright | Ann Shelby |
+No other credits credits recorded.
 
 ## Box Office
 

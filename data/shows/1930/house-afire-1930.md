@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mann Page"
+      person_id: "71871"
+    - department: "writing"
+      role: "Writer"
+      name: "Mann Page"
+      person_id: "71871"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brooke"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mann Page |
-| playwright | Mann Page |
+No other credits credits recorded.
 
 ## Box Office
 

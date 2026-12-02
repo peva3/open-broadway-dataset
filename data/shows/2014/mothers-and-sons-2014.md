@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "producer (producing director, bucks county playhouse)"
       name: "Jed Bernstein"
@@ -501,10 +509,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -630,10 +638,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originating Theatre | Bucks County Playhouse |
-| Playwright | Terrence McNally |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Hudson Theatrical Associates |
-| playwright | Terrence McNally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

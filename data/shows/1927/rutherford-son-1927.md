@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Githa Sowerby"
+      person_id: "40684"
+    - department: "writing"
+      role: "Writer"
+      name: "Githa Sowerby"
+      person_id: "40684"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Friedman"
@@ -246,10 +254,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Githa Sowerby |
-| playwright | Githa Sowerby |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -371,9 +379,7 @@ No orchestra credits recorded.
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Produced In Association With | H.M. Tennent, Ltd. |
 | Production Assistant | Karl Nielsen |
-| Writer | George Bernard Shaw |
 | orchestra personnel manager | Sol Gusikoff |
-| playwright | George Bernard Shaw |
 | production assistant | Karl Nielsen |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shuberts |

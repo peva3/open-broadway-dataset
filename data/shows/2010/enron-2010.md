@@ -277,6 +277,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lucy Prebble"
+      person_id: "70047"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lucy Prebble"
+      person_id: "70047"
     - department: "direction"
       role: "assistant choreographer"
       name: "Ben Hartley"
@@ -747,10 +755,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -920,11 +928,9 @@ No orchestra credits recorded.
 | Composition | Adam Cork |
 | Dance Captain | Ben Hartley |
 | General Management | RichardsCliman Inc |
-| Playwright | Lucy Prebble |
 | Set Design | Anthony Ward |
 | Technical Supervision | Hudson Theatrical Associates |
 | Vocal Coach | David Shrubsole |
-| playwright | Lucy Prebble |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -305,6 +305,14 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "Original French Libretto (\"Les Cloches de Corneville\")"
+      name: "Charles Gabet"
+      person_id: "16330"
+    - department: "writing"
+      role: "Original French Libretto (\"Les Cloches de Corneville\")"
+      name: "Clairville"
+      person_id: "pbp-clairville"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -514,7 +522,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Art Direction | Charles Baatz |
 | Music | Robert Planquette |
-| Original French Libretto ("Les Cloches de Corneville") | Charles Gabet, Clairville |
 
 ## Box Office
 

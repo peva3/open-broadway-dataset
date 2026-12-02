@@ -333,6 +333,42 @@ people:
       role: "Orchestrator"
       name: "David Terry"
       person_id: "22338"
+    - department: "writing"
+      role: "sketches"
+      name: "Jean Shepherd"
+      person_id: "53749"
+    - department: "writing"
+      role: "director (sketches)"
+      name: "Richard Maury"
+      person_id: "92965"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "writing"
+      role: "Sketches"
+      name: "Paul Lynde"
+      person_id: "87795"
+    - department: "writing"
+      role: "Sketches"
+      name: "Jean Shepherd"
+      person_id: "53749"
+    - department: "writing"
+      role: "Sketches"
+      name: "Richard Maury"
+      person_id: "92965"
+    - department: "writing"
+      role: "Sketches Co-Staged"
+      name: "Richard Maury"
+      person_id: "92965"
+    - department: "writing"
+      role: "Sketches"
+      name: "Joey Carter"
+      person_id: "56647"
+    - department: "writing"
+      role: "Sketches"
+      name: "RG Brown"
+      person_id: "90785"
     - department: "direction"
       role: "choreographer"
       name: "\"ii\" James Moore"
@@ -341,10 +377,6 @@ people:
       role: "director"
       name: "Leonard Sillman"
       person_id: "66451"
-    - department: "direction"
-      role: "director (sketches)"
-      name: "Richard Maury"
-      person_id: "92965"
     - department: "direction"
       role: "Director"
       name: "Leonard Sillman"
@@ -588,7 +620,6 @@ No guest appearances recorded.
 | Director | Leonard Sillman |
 | choreographer | "ii" James Moore |
 | director | Leonard Sillman |
-| director (sketches) | Richard Maury |
 
 ## Design
 
@@ -644,12 +675,9 @@ No orchestra credits recorded.
 | Lyrics | Arthur Siegel, David Rogers, Jack Holmes, June Carroll, Mark Bucci, Ronny Graham |
 | Music | Arthur Siegel, David Rogers, Jack Holmes, June Carroll, Mark Bucci, Ronny Graham |
 | Music Contractor | Meyer Davis |
-| Sketches | Jean Shepherd, Joey Carter, Paul Lynde, RG Brown, Richard Maury, Ronny Graham |
-| Sketches Co-Staged | Richard Maury |
 | Technical Consultant | Mortimer V Halpern |
 | assistant to mr. reiss | Doris Blum |
 | music contractor | Meyer Davis |
-| sketches | Jean Shepherd |
 | technical consultant | Mortimer Halpern |
 | theatre owner / operator | Herman Bernstein |
 

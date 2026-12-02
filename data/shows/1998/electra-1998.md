@@ -108,6 +108,14 @@ people:
       role: "composer"
       name: "Dimitri Mitropoulos"
       person_id: "23589"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -555,10 +563,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -686,8 +694,6 @@ No orchestra credits recorded.
 | Promotions | Pro-Marketing |
 | Set Design | Johan Engels |
 | This new version opened on September 11, 1997 at | Chichester Festival Theatre |
-| Writer | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -126,6 +126,18 @@ people:
       role: "Incidental Music"
       name: "Will Lorin"
       person_id: "110000"
+    - department: "writing"
+      role: "playwright"
+      name: "Carroll Moore"
+      person_id: "15176"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Barasch"
+      person_id: "pbp-normanbarasch"
+    - department: "writing"
+      role: "Writer"
+      name: "Carroll Moore"
+      person_id: "15176"
     - department: "direction"
       role: "director"
       name: "James Dyas"
@@ -341,8 +353,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featuring the song "Send Me No Flowers" | George Weiss, Will Lorin |
-| Writer | Carroll Moore, Norman Barasch |
-| playwright | Carroll Moore |
 
 ## Box Office
 

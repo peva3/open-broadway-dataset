@@ -208,6 +208,10 @@ people:
       role: "Vocal and Choral Arrangements"
       name: "Earl Brown"
       person_id: "26353"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "assistant choreographer"
       name: "Betsy Haug"
@@ -622,7 +626,6 @@ No orchestra credits recorded.
 | Lyrics | Fred Ebb |
 | Music | John Kander |
 | Presented | The Shubert Organization |
-| bookwriter | George Furth |
 | dance captain | Wayne Cilento |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

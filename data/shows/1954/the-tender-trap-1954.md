@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Paul Smith"
+      person_id: "94648"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Shulman"
+      person_id: "77411"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Paul Smith"
+      person_id: "94648"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
@@ -314,8 +326,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Max Shulman, Robert Paul Smith |
-| playwright | Robert Paul Smith |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

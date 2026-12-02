@@ -413,6 +413,14 @@ people:
       role: "Choral Director"
       name: "Stanley Bennett"
       person_id: "100845"
+    - department: "writing"
+      role: "playwright"
+      name: "Rudolph Fisher"
+      person_id: "96795"
+    - department: "writing"
+      role: "Writer"
+      name: "Rudolph Fisher"
+      person_id: "96795"
     - department: "direction"
       role: "director (staging)"
       name: "Augustus Smith"
@@ -632,10 +640,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rudolph Fisher |
-| playwright | Rudolph Fisher |
+No other credits credits recorded.
 
 ## Box Office
 

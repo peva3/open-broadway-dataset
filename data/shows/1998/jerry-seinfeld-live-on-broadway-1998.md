@@ -47,7 +47,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerry Seinfeld"
+      person_id: "55020"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerry Seinfeld"
+      person_id: "55020"
   producers:
     - role: "producer"
       name: "Inc. Contemporary Productions"
@@ -234,8 +242,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Musician | Don Miller Orchestra |
 | Publicist for Jerry Seinfeld | Elizabeth Clark |
-| Writer | Jerry Seinfeld |
-| playwright | Jerry Seinfeld |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

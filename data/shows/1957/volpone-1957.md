@@ -126,6 +126,14 @@ people:
       role: "Incidental Music"
       name: "Georges Auric"
       person_id: "39645"
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Jonson"
+      person_id: "9225"
     - department: "direction"
       role: "director"
       name: "Jean Louis Barrault"
@@ -388,8 +396,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Government of the French Republic |
 | Scenic Consultant | Wolfgang Roth |
 | Tour Manager for Compagnie Renaud - Barrault | Marcel Karsenty |
-| Writer | Ben Jonson |
-| playwright | Ben Jonson |
 | scenic consultant | Wolfgang Roth |
 | theatre owner / operator | The Shubert Organization |
 

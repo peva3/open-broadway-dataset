@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Priscilla Flowers"
+      person_id: "90423"
+    - department: "writing"
+      role: "Writer"
+      name: "Priscilla Flowers"
+      person_id: "90423"
     - department: "direction"
       role: "director"
       name: "Antoinette Swan"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Priscilla Flowers |
-| playwright | Priscilla Flowers |
+No other credits credits recorded.
 
 ## Box Office
 

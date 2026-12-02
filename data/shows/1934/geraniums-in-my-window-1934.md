@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Ornitz"
+      person_id: "98398"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Ornitz"
+      person_id: "98398"
+    - department: "writing"
+      role: "Writer"
+      name: "Vera Caspary"
+      person_id: "pbp-veracaspary"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Salkowitz"
@@ -322,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Samuel Ornitz, Vera Caspary |
-| playwright | Samuel Ornitz |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -345,6 +345,14 @@ people:
       role: "Incidental Music by"
       name: "Herbert Pilhofer"
       person_id: "46688"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director"
       name: "Robert Symonds"
@@ -594,8 +602,6 @@ No orchestra credits recorded.
 | Featured Songs | Herbert Pilhofer, John Lewin |
 | Produced by | Lincoln Center Theater |
 | Translated by | Ralph Manheim |
-| Writer | Bertolt Brecht |
-| playwright | Bertolt Brecht |
 
 ## Box Office
 

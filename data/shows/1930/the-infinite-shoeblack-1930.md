@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman MacOwan"
+      person_id: "85444"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman MacOwan"
+      person_id: "85444"
     - department: "direction"
       role: "director"
       name: "Norman MacOwan"
@@ -378,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norman MacOwan |
-| playwright | Norman MacOwan |
+No other credits credits recorded.
 
 ## Box Office
 

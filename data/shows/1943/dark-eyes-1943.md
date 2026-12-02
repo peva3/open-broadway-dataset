@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elena Miramova"
+      person_id: "29254"
+    - department: "writing"
+      role: "Writer"
+      name: "Elena Miramova"
+      person_id: "29254"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -329,10 +337,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Elena Miramova |
 | Written in Collaboration With | Eugenie Leontovich |
 | assistant to mr. chaney | John Sutton |
-| playwright | Elena Miramova |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

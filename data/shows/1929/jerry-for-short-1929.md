@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William A Grew"
+      person_id: "110152"
+    - department: "writing"
+      role: "Writer"
+      name: "William A Grew"
+      person_id: "110152"
     - department: "direction"
       role: "director (staging)"
       name: "William A Grew"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William A Grew |
-| playwright | William A Grew |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -68,6 +68,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willy Russell"
+      person_id: "111829"
+    - department: "writing"
+      role: "Writer"
+      name: "Willy Russell"
+      person_id: "111829"
     - department: "direction"
       role: "director"
       name: "Simon Callow"
@@ -500,10 +508,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -612,8 +620,6 @@ No orchestra credits recorded.
 | Originally Produced in London | Bob Swash |
 | Production Design | Bruno Santini |
 | Sound Tape | Kevin Malpass |
-| Writer | Willy Russell |
-| playwright | Willy Russell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

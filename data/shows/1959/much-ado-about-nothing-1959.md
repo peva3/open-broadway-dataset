@@ -343,6 +343,14 @@ people:
       role: "Incidental Music"
       name: "Leslie Bridgewater"
       person_id: "66658"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -637,12 +645,10 @@ No orchestra credits recorded.
 | Costumes executed by | Ray Diffen |
 | Costumes from the designs of | Mariano Andreu |
 | Dances by | Pauline Grant |
-| Playwright | William Shakespeare |
 | Produced by Arrangement with | The Producers Theatre |
 | Scenery from the designs of | Mariano Andreu |
 | Supervision and lighting | Paul Morrison |
 | This production first produced during the 1949 season at | Shakespeare Memorial Theatre |
-| playwright | William Shakespeare |
 | production assistant | Malcolm Wells |
 
 ## Box Office

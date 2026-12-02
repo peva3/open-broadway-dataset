@@ -319,6 +319,18 @@ people:
       role: "Choral Director"
       name: "Clara Ward"
       person_id: "18548"
+    - department: "writing"
+      role: "playwright"
+      name: "Langston Hughes"
+      person_id: "64592"
+    - department: "writing"
+      role: "Writer"
+      name: "Langston Hughes"
+      person_id: "64592"
+    - department: "writing"
+      role: "Adaptation from the novel"
+      name: "Langston Hughes"
+      person_id: "64592"
     - department: "direction"
       role: "director"
       name: "Nikos Psacharopoulos"
@@ -579,11 +591,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation from the novel | Langston Hughes |
 | Lyrics | Langston Hughes |
 | Music | Jobe Huntley |
-| Writer | Langston Hughes |
-| playwright | Langston Hughes |
 
 ## Box Office
 

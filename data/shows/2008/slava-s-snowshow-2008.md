@@ -111,6 +111,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Slava Polunin"
+      person_id: "100412"
     - department: "direction"
       role: "director"
       name: "Victor Kramer"
@@ -382,7 +386,6 @@ No orchestra credits recorded.
 | Russian Company Administrator | Nathash Tabachnikova |
 | Slava's Manager | Gwenael Allan |
 | Technical Supervisor | Dmitry Ushakov |
-| playwright | Slava Polunin |
 
 ## Box Office
 

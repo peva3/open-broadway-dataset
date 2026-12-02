@@ -141,6 +141,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Faulkner"
+      person_id: "110598"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Ford"
+      person_id: "97154"
+    - department: "writing"
+      role: "Writer"
+      name: "William Faulkner"
+      person_id: "110598"
     - department: "direction"
       role: "director (staging)"
       name: "Tony Richardson"
@@ -399,8 +411,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted from the novel | William Faulkner |
 | American production supervised and lighted | Marvin Reiss |
-| Writer | Ruth Ford, William Faulkner |
-| playwright | William Faulkner |
 
 ## Box Office
 

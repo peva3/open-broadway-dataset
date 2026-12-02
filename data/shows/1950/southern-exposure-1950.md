@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Owen Crump"
+      person_id: "86397"
+    - department: "writing"
+      role: "Writer"
+      name: "Owen Crump"
+      person_id: "86397"
     - department: "direction"
       role: "director (staging)"
       name: "Margo Jones"
@@ -454,10 +462,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Owen Crump |
-| playwright | Owen Crump |
+No other credits credits recorded.
 
 ## Box Office
 

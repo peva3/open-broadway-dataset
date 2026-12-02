@@ -832,6 +832,22 @@ people:
       role: "Musical Supervisor"
       name: "Stephen Brooker"
       person_id: "101213"
+    - department: "writing"
+      role: "bookwriter (original french text)"
+      name: "Jean Marc Natel"
+      person_id: "53834"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Victor Hugo"
+      person_id: "107179"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "writing"
+      role: "Adaptation"
+      name: "John Caird"
+      person_id: "57058"
     - department: "direction"
       role: "musical staging"
       name: "Geoffrey Garratt"
@@ -2209,10 +2225,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2520,7 +2536,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | John Caird, Trevor Nunn |
 | Additional Material | James Fenton |
 | Based on the novel by | Victor Hugo |
 | Book | Alain Boublil, Claude Michel Schönberg |
@@ -2537,10 +2552,8 @@ No guest appearances recorded.
 | adaptor | Trevor Nunn |
 | additional material | James Fenton |
 | book and original lyrics | Alain Boublil |
-| bookwriter (original french text) | Jean Marc Natel |
 | lyrics | Herbert Kretzmer |
 | musical supervision | Stephen Brooker |
-| source material (based on novel) | Victor Hugo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

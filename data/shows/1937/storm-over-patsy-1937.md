@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bruno Frank"
+      person_id: "13274"
+    - department: "writing"
+      role: "Writer"
+      name: "Bruno Frank"
+      person_id: "13274"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "James Bridie"
+      person_id: "51253"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -409,11 +421,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | James Bridie |
-| Writer | Bruno Frank |
-| playwright | Bruno Frank |
+No other credits credits recorded.
 
 ## Box Office
 

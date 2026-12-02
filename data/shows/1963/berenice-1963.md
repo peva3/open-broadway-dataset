@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Racine"
+      person_id: "53714"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Racine"
+      person_id: "53714"
     - department: "direction"
       role: "director"
       name: "André Barsacq"
@@ -301,8 +309,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Government of the French Republic |
-| Writer | Jean Racine |
-| playwright | Jean Racine |
 
 ## Box Office
 

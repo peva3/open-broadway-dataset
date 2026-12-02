@@ -154,6 +154,10 @@ people:
       role: "Musical Director"
       name: "Fordhaus Ben Zissi"
       person_id: "34422"
+    - department: "writing"
+      role: "Writer"
+      name: "Pedro Calderón de la Barca"
+      person_id: "pbp-pedrocalderondelabarca"
     - department: "direction"
       role: "director"
       name: "Alexei D Dicky"
@@ -382,7 +386,6 @@ No orchestra credits recorded.
 | Music Contractor | Maurice Nitke |
 | Technical Supervisor | Jehudah Rubinstein |
 | Translation | I. Lamdan |
-| Writer | Pedro Calderón de la Barca |
 | music contractor | Maurice Nitke |
 | technical supervisor | Jehudah Rubinstein |
 

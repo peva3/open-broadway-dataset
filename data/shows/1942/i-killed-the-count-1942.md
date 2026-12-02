@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alec Coppel"
+      person_id: "2383"
+    - department: "writing"
+      role: "Writer"
+      name: "Alec Coppel"
+      person_id: "2383"
     - department: "direction"
       role: "Staging"
       name: "Frank Carrington"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alec Coppel |
-| playwright | Alec Coppel |
+No other credits credits recorded.
 
 ## Box Office
 

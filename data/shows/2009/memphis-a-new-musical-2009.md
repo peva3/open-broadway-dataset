@@ -246,6 +246,14 @@ people:
       role: "musical director"
       name: "Kenny Seymour"
       person_id: "63510"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "George W George"
+      person_id: "39546"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe DiPietro"
+      person_id: "56292"
     - department: "direction"
       role: "associate director"
       name: "Beatrice Terry"
@@ -732,14 +740,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Joe DiPietro |
 | dance captain | Jermaine R Rembert |
 | dramaturg | Gabriel Greene |
 | moving light programmer | David Arch |
 | music contractor | Michael Keller |
 | production photographer | Joan Marcus |
 | sound intern | Stephanie Celustka |
-| source material (based on concept) | George W George |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

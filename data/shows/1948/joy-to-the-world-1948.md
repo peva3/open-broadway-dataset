@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Allan Scott"
+      person_id: "3712"
+    - department: "writing"
+      role: "Writer"
+      name: "Allan Scott"
+      person_id: "3711"
     - department: "direction"
       role: "director"
       name: "Jules Dassin"
@@ -512,8 +520,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Allan Scott |
-| playwright | "ii" Allan Scott |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

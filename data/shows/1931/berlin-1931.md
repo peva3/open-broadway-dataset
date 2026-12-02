@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Valentine Williams"
+      person_id: "106569"
+    - department: "writing"
+      role: "Writer"
+      name: "Alice Crawford"
+      person_id: "pbp-alicecrawford"
+    - department: "writing"
+      role: "Writer"
+      name: "Valentine Williams"
+      person_id: "106569"
     - department: "direction"
       role: "director"
       name: "Fritz Feld"
@@ -410,10 +422,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alice Crawford, Valentine Williams |
-| playwright | Valentine Williams |
+No other credits credits recorded.
 
 ## Box Office
 

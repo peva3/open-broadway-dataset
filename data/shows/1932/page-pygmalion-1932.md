@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Henkle"
+      person_id: "14298"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Henkle"
+      person_id: "14298"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Porter"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carl Henkle |
-| playwright | Carl Henkle |
+No other credits credits recorded.
 
 ## Box Office
 

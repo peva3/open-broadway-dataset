@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kyle Crichton"
+      person_id: "64259"
+    - department: "writing"
+      role: "Writer"
+      name: "Kyle Crichton"
+      person_id: "64259"
     - department: "direction"
       role: "director"
       name: "Joseph Hayes"
@@ -352,10 +360,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -480,10 +488,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Contractor | Jack Eaton |
 | Suggested by "My Philadelphia Father" | Cordelia Biddle, Kyle Crichton |
-| Writer | Kyle Crichton |
 | assistant to mr. jenkins | Robert Randolph |
 | music contractor | Jack Eaton |
-| playwright | Kyle Crichton |
 
 ## Box Office
 

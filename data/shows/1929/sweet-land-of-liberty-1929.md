@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Dunning"
@@ -322,10 +330,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Philip Dunning |
-| playwright | Philip Dunning |
+No other credits credits recorded.
 
 ## Box Office
 

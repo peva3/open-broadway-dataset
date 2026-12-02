@@ -251,6 +251,14 @@ people:
       role: "Incidental Music"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "writing"
+      role: "playwright"
+      name: "Rod Serling"
+      person_id: "95269"
+    - department: "writing"
+      role: "Writer"
+      name: "Rod Serling"
+      person_id: "95269"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -514,10 +522,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -675,8 +683,6 @@ No orchestra credits recorded.
 | Produced in Association with | Jujamcyn Theaters |
 | Production Supervisor | Jeremiah J Harris |
 | Special Effects | Brent Evans |
-| Writer | Rod Serling |
-| playwright | Rod Serling |
 | production photographer | Ray Fisher |
 | production supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

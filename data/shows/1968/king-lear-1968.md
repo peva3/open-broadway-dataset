@@ -435,6 +435,14 @@ people:
       role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant director"
       name: "Amy Saltz"
@@ -742,11 +750,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Shakespeare |
 | assistant to mr. gleason | Spencer Mosse |
 | assistant to mr. lee | Marjorie Kellogg |
 | assistant to ms. aldredge | Donald Foote |
-| playwright | William Shakespeare |
 
 ## Box Office
 

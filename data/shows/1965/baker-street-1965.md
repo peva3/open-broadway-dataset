@@ -466,6 +466,14 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Coopersmith"
+      person_id: "54789"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -1023,12 +1031,10 @@ No orchestra credits recorded.
 | assistant to jean rosenthal | Marian Kinsella |
 | assistant to motley | Don Foote |
 | assistant to oliver smith | Robin Wagner |
-| bookwriter | Jerome Coopersmith |
 | music contractor | Vincent Rifici |
 | music preparation | Mathilde Pincus |
 | production assistant | Arthur Whitelaw |
 | production associate | Hildy Parks |
-| source material (based on stories) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

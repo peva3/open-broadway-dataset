@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Greenfelder"
+      person_id: "30155"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Greenfelder"
+      person_id: "30155"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur J Beckhard"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elmer Greenfelder |
-| playwright | Elmer Greenfelder |
+No other credits credits recorded.
 
 ## Box Office
 

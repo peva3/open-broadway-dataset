@@ -330,6 +330,14 @@ people:
       role: "Incidental Music"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
     - department: "direction"
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -569,10 +577,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -724,8 +732,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Maurice Valency |
 | Music Arrangements | Alexander Haas |
-| Writer | Jean Giraudoux |
-| playwright | Jean Giraudoux |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

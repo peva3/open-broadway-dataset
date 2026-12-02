@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Golden"
+      person_id: "2944"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Day"
+      person_id: "67335"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Golden"
+      person_id: "2944"
     - department: "direction"
       role: "director (staging)"
       name: "Alfred L Golden"
@@ -370,10 +382,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alfred Golden, Lillian Day |
-| playwright | Alfred Golden |
+No other credits credits recorded.
 
 ## Box Office
 

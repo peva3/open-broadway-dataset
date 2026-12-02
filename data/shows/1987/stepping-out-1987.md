@@ -190,6 +190,14 @@ people:
       role: "Musical Supervisor"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Harris"
+      person_id: "92796"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Harris"
+      person_id: "92797"
     - department: "direction"
       role: "director"
       name: "Tommy Tune"
@@ -470,10 +478,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -617,9 +625,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Arrangements | Peter Howard |
 | Special Effects | Chic Silber |
-| Writer | Richard Harris |
 | dialect consultant | Elizabeth Smith |
-| playwright | Richard Harris |
 
 ## Box Office
 

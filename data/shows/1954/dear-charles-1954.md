@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marc Gilbert Sauvajon"
+      person_id: "72072"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Gilbert Sauvajon"
+      person_id: "72072"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Jackson"
+      person_id: "36948"
     - department: "direction"
       role: "director (staging)"
       name: "Edmund Baylies"
@@ -305,8 +317,6 @@ No orchestra credits recorded.
 | Book Adapter | Alan Melville |
 | Miss Bankhead\'s gowns | Gene Coffin |
 | Produced In Association With | Julius Fleischmann |
-| Writer | Frederick Jackson, Marc Gilbert Sauvajon |
-| playwright | Marc Gilbert Sauvajon |
 
 ## Box Office
 

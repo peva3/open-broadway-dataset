@@ -448,6 +448,18 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Brian Hooker"
+      person_id: "12874"
     - department: "direction"
       role: "director (staging)"
       name: "José Ferrer"
@@ -715,10 +727,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Brian Hooker |
 | In charge of the production | Jean Dalrymple |
-| Writer | Edmond Rostand |
-| playwright | Edmond Rostand |
 
 ## Box Office
 

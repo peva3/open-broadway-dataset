@@ -405,6 +405,10 @@ people:
       role: "Orchestrator"
       name: "Hilding Anderson"
       person_id: "47050"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Louis Simon"
+      person_id: "69268"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsay"
@@ -645,7 +649,6 @@ No orchestra credits recorded.
 | Book | Bide Dudley, Louis M Simon |
 | Music | Albert Von Tilzer |
 | Pianist | Alan Moran, Walter Feldkamp |
-| bookwriter | Louis Simon |
 | pianist | Alan Moran |
 
 ## Box Office

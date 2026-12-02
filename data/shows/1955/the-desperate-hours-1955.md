@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Hayes"
+      person_id: "59661"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Hayes"
+      person_id: "59661"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Montgomery"
@@ -474,9 +482,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From The Novel Of The Same Name | Joseph Hayes |
-| Writer | Joseph Hayes |
 | assistant to mr. bay | Carl Kent |
-| playwright | Joseph Hayes |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

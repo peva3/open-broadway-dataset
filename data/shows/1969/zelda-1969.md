@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sylvia Regan"
+      person_id: "102710"
+    - department: "writing"
+      role: "Writer"
+      name: "Sylvia Regan"
+      person_id: "102710"
     - department: "direction"
       role: "director"
       name: "Delbert Mann"
@@ -441,8 +449,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Gerald B Seiff |
 | Production Supervisor | Howard Whitfield |
-| Writer | Sylvia Regan |
-| playwright | Sylvia Regan |
 | production supervisor | Howard Whitfield |
 
 ## Box Office

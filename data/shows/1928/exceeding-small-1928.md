@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Caroline Francke"
+      person_id: "14912"
+    - department: "writing"
+      role: "Writer"
+      name: "Caroline Francke"
+      person_id: "14912"
     - department: "direction"
       role: "director (staging)"
       name: "Rachel Crothers"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Caroline Francke |
-| playwright | Caroline Francke |
+No other credits credits recorded.
 
 ## Box Office
 

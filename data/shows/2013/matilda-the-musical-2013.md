@@ -610,6 +610,18 @@ people:
       role: "Additional Orchestrations"
       name: "Laurie Perkins"
       person_id: "65197"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dennis Kelly"
+      person_id: "23045"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Roald Dahl"
+      person_id: "93575"
+    - department: "writing"
+      role: "Writer"
+      name: "Roald Dahl"
+      person_id: "93575"
     - department: "direction"
       role: "voice director"
       name: "Andrew Wade"
@@ -2819,10 +2831,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3201,12 +3213,10 @@ No guest appearances recorded.
 | Sergei | John Sanders |
 | The Acrobat | Samantha Sturm |
 | Tommy | Judah Bellamy |
-| Writer | Roald Dahl |
 | assistant vocal coach | Alithea Phillips |
 | assistant/children's dance captain | Celia Mei Rubin |
 | associate dialect coach | Ben Furey |
 | automated lighting programmer | David Arch |
-| bookwriter | Dennis Kelly |
 | concert master | Jonathan Dinklage |
 | dance captain | Nadine Isenegger |
 | gym captain | Clay Thomson |
@@ -3217,7 +3227,6 @@ No guest appearances recorded.
 | rsc commissioning dramaturg | Jeanie O'Hare |
 | sales assistant | Priya Iyer |
 | sales manager | Ann E Van+Nostrand |
-| source material (based on novel) | Roald Dahl |
 | synthesizer technician | Randy Cohen |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

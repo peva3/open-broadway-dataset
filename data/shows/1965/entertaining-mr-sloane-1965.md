@@ -80,6 +80,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joe Orton"
+      person_id: "56450"
+    - department: "writing"
+      role: "Writer"
+      name: "Joe Orton"
+      person_id: "56450"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Donald Albery, Michael Codron |
-| Writer | Joe Orton |
-| playwright | Joe Orton |
 
 ## Box Office
 

@@ -494,6 +494,10 @@ people:
       role: "Vocal Arrangements"
       name: "John Berkman"
       person_id: "56897"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Marx"
+      person_id: "7173"
     - department: "direction"
       role: "assistant choreographer"
       name: "Dennis Cole"
@@ -932,7 +936,6 @@ No orchestra credits recorded.
 | assistant to mr. brooks | Connie Wexler |
 | assistant to mr. fisher | Marc B Weiss |
 | assistant to mr. wexler | John Scheffler |
-| bookwriter | Arthur Marx |
 | music contractor | Joe Soldo |
 | music preparation | Mathilde Pincus |
 | production assistant | Susan Bell |

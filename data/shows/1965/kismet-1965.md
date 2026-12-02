@@ -110,6 +110,14 @@ people:
       role: "composer/lyricist"
       name: "Robert Wright"
       person_id: "95018"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Lederer"
+      person_id: "16635"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Edward Knoblock"
+      person_id: "28045"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -266,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Charles Lederer |
-| source material (based on play) | Edward Knoblock |
+No other credits credits recorded.
 
 ## Box Office
 

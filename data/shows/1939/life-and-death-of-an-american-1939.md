@@ -150,6 +150,14 @@ people:
       role: "composer"
       name: "Earl Robinson"
       person_id: "26429"
+    - department: "writing"
+      role: "playwright"
+      name: "George Sklar"
+      person_id: "39412"
+    - department: "writing"
+      role: "Writer"
+      name: "George Sklar"
+      person_id: "39412"
     - department: "direction"
       role: "director (staging)"
       name: "Charles K Freeman"
@@ -370,8 +378,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Alex North, Earl Robinson |
-| Writer | George Sklar |
-| playwright | George Sklar |
 
 ## Box Office
 

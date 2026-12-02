@@ -210,6 +210,22 @@ people:
       role: "Incidental Music"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "writing"
+      role: "playwright"
+      name: "John C Moffitt"
+      person_id: "57039"
+    - department: "writing"
+      role: "Writer"
+      name: "Sinclair Lewis"
+      person_id: "100328"
+    - department: "writing"
+      role: "Source Material"
+      name: "Sinclair Lewis"
+      person_id: "100328"
+    - department: "writing"
+      role: "Writer"
+      name: "John C Moffitt"
+      person_id: "57039"
     - department: "direction"
       role: "director (staging)"
       name: "Vincent Sherman"
@@ -415,11 +431,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Sinclair Lewis |
-| Writer | John C Moffitt, Sinclair Lewis |
-| playwright | John C Moffitt |
+No other credits credits recorded.
 
 ## Box Office
 

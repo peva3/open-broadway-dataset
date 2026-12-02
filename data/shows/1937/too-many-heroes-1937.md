@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "writing"
+      role: "Writer"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "direction"
       role: "director (staging)"
       name: "Garson Kanin"
@@ -425,10 +433,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dore Schary |
-| playwright | Dore Schary |
+No other credits credits recorded.
 
 ## Box Office
 

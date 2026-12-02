@@ -103,6 +103,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael J Chepiga"
+      person_id: "78787"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael J Chepiga"
+      person_id: "78787"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -461,8 +469,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Production Supervisor | Aurora Productions |
 | World Premiere | The Old Globe Theatre |
-| Writer | Michael J Chepiga |
-| playwright | Michael J Chepiga |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Donald Tick |
 

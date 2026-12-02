@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hyman Adler"
+      person_id: "47842"
+    - department: "writing"
+      role: "Writer"
+      name: "Hyman Adler"
+      person_id: "47842"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward A Paulton"
+      person_id: "27647"
     - department: "direction"
       role: "director"
       name: "Hyman Adler"
@@ -282,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward A Paulton, Hyman Adler |
-| playwright | Hyman Adler |
+No other credits credits recorded.
 
 ## Box Office
 

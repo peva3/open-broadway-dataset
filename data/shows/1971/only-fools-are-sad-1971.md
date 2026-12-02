@@ -114,6 +114,10 @@ people:
       role: "Musical Director"
       name: "Hanna Hakohen"
       person_id: "43058"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dan Almagor"
+      person_id: "20596"
     - department: "direction"
       role: "director"
       name: "Yossi Yzraely"
@@ -348,7 +352,6 @@ No orchestra credits recorded.
 | Music Arrangements | Gil Aldema, Yohanan Zarai |
 | Produced under the patronage of the prime minister of Israel | Golda Meir |
 | Translator | Shimon Wincelberg, Valerie Arnon |
-| bookwriter | Dan Almagor |
 
 ## Box Office
 

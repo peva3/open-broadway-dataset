@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Whitemore"
+      person_id: "47750"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Whitemore"
+      person_id: "47750"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -490,10 +498,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -624,8 +632,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Michael Redington, Triumph Theatre Productions, LTD. |
 | Sound Effects | Peter John Still |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | Hugh Whitemore |
-| playwright | Hugh Whitemore |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

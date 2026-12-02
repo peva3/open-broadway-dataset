@@ -334,6 +334,10 @@ people:
       role: "Musical Director"
       name: "Joseph Baker"
       person_id: "59403"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Willy Russell"
+      person_id: "111829"
     - department: "direction"
       role: "director"
       name: "Bob Tomson"
@@ -1069,10 +1073,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1280,7 +1284,6 @@ No guest appearances recorded.
 | Production Musical Direction | Rod Edwards |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
 | assistant to mr. thompson | Eric Muratalla |
-| bookwriter | Willy Russell |
 | musical coordinator | Mort Silver |
 | production photographer | Joan Marcus |
 | settings/costumes | Andy Walmsley |

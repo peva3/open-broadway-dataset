@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brandon Thomas"
+      person_id: "12672"
+    - department: "writing"
+      role: "Writer"
+      name: "Brandon Thomas"
+      person_id: "12672"
     - department: "direction"
       role: "director (staging)"
       name: "José Ferrer"
@@ -328,8 +336,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In charge of the production | Jean Dalrymple |
 | Production Design | Raoul Pène+Du+Bois |
-| Writer | Brandon Thomas |
-| playwright | Brandon Thomas |
 
 ## Box Office
 

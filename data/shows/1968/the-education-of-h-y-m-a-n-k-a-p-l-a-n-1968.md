@@ -388,6 +388,14 @@ people:
       role: "Vocal Arrangements"
       name: "Julian Stein"
       person_id: "61109"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Benjamin Bernard Zavin"
+      person_id: "9375"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Leo Rosten"
+      person_id: "66138"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -693,9 +701,7 @@ No orchestra credits recorded.
 | Dance Arrangements | Lee Holdridge |
 | Lyrics | Oscar Brand, Paul Nassau |
 | Music | Oscar Brand, Paul Nassau |
-| bookwriter | Benjamin Bernard Zavin |
 | settings | Jean Eckart |
-| source material (based on stories) | Leo Rosten |
 
 ## Box Office
 

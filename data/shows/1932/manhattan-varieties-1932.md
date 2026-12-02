@@ -382,6 +382,10 @@ people:
       role: "composer"
       name: "Serge Walter"
       person_id: "99295"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nolan Leary"
+      person_id: "85137"
     - department: "direction"
       role: "director"
       name: "Max Scheck"
@@ -590,7 +594,6 @@ No orchestra credits recorded.
 | Lyrics | Charles Kenny, Mildred Kaufman, Robert Burke, Sam Bernard II |
 | Music | Alvin Kaufman, Henry Lloyd, Serge Walter |
 | Music Arrangements | Bernabe Roxas Solis |
-| bookwriter | Nolan Leary |
 
 ## Box Office
 

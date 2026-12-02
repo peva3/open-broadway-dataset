@@ -38,6 +38,10 @@ people:
       role: "lyricist"
       name: "E Y Harburg"
       person_id: "26258"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Saidy"
+      person_id: "36625"
   producers: []
   crew: []
   orchestra: []
@@ -174,9 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Fred Saidy |
+No other credits credits recorded.
 
 ## Box Office
 

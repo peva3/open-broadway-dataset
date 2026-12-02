@@ -88,6 +88,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
     - department: "direction"
       role: "Director"
       name: "Jamie Lloyd"
@@ -460,10 +464,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -575,7 +579,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Consultant | Thomas Schall |
-| Playwright | Samuel Beckett |
 | Production Management | Hudson Theatrical Associates |
 | Production Photographer | Andy Henderson |
 

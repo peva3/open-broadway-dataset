@@ -416,6 +416,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
@@ -812,8 +820,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Duncan C Weldon |
 | Production Supervisor | Bonnie Panson |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 | production supervisor | Bonnie Panson |
 | technical advisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

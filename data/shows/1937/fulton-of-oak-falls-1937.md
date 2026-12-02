@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "writing"
+      role: "Writer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "writing"
+      role: "Source Material"
+      name: "Parker Fennelly"
+      person_id: "86735"
     - department: "direction"
       role: "director"
       name: "Sam Forrest"
@@ -375,9 +387,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | John Hambleton |
-| Source Material | Parker Fennelly |
-| Writer | George M Cohan |
-| playwright | George M Cohan |
 
 ## Box Office
 

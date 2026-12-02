@@ -186,6 +186,18 @@ people:
       role: "Musical Supervisor"
       name: "Lee Norris"
       person_id: "65690"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Susan Perkis"
+      person_id: "102160"
+    - department: "writing"
+      role: "Writer"
+      name: "Lee Kalcheim"
+      person_id: "pbp-leekalcheim"
+    - department: "writing"
+      role: "Writer"
+      name: "Susan Perkis"
+      person_id: "102160"
     - department: "direction"
       role: "choreographer"
       name: "Gerald Teijelo"
@@ -438,8 +450,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Jeremiah Morris |
 | Lyrics | David Finkle |
-| Writer | Lee Kalcheim, Susan Perkis |
-| bookwriter | Susan Perkis |
 
 ## Box Office
 

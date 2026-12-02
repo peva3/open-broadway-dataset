@@ -202,6 +202,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Richard Barr"
@@ -391,7 +395,6 @@ No orchestra credits recorded.
 | --- | --- |
 | assistant to mr. barr | Henry Colman |
 | orchestra manager | Morris Stonzek |
-| playwright | William Shakespeare |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

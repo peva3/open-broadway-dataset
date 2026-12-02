@@ -982,6 +982,14 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "John Waters"
+      person_id: "58794"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mark O'Donnell"
+      person_id: "74753"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -4291,10 +4299,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4721,7 +4729,6 @@ No guest appearances recorded.
 | assistant (to david rockwell) | Joanie Schlafer |
 | assistant (to william ivey-long) | Donald Sanders |
 | associate (to david rockwell) | Barry Richards |
-| bookwriter | Mark O'Donnell |
 | consultant | John Waters |
 | dance captain | Lindsay Thomas |
 | exclusive tour direction | "i" On The Road |
@@ -4730,7 +4737,6 @@ No guest appearances recorded.
 | musical coordinator | John Miller |
 | production photographer | Paul Kolnik |
 | promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on film) | John Waters |
 | technical supervision | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

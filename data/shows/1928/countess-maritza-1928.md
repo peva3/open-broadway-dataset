@@ -229,6 +229,10 @@ people:
       role: "Composer"
       name: "Emmerich Kalman"
       person_id: "30940"
+    - department: "writing"
+      role: "Lyrics Adaptation"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "J C Huffman"
@@ -414,7 +418,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Alfred Grunwald, Julius Brammer |
 | Lyrics | Alfred Grunwald, Julius Brammer |
-| Lyrics Adaptation | Harry B Smith |
 | book revisions | Nigel Douglas |
 | translation | Harry B Smith |
 

@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacob A Weiser"
+      person_id: "50862"
+    - department: "writing"
+      role: "Writer"
+      name: "Jor Marcy"
+      person_id: "pbp-jormarcy"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacob A Weiser"
+      person_id: "50862"
     - department: "direction"
       role: "director"
       name: "Humphrey Davis"
@@ -246,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jacob A Weiser, Jor Marcy |
-| playwright | Jacob A Weiser |
+No other credits credits recorded.
 
 ## Box Office
 

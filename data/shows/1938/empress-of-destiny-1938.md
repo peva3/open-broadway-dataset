@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Lee Walsh"
+      person_id: "59759"
+    - department: "writing"
+      role: "Writer"
+      name: "Jessica Lee"
+      person_id: "pbp-jessicalee"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Lee Walsh"
+      person_id: "59759"
     - department: "direction"
       role: "Director"
       name: "Ilya Motyleff"
@@ -440,8 +452,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Ilya Motyleff |
-| Writer | Jessica Lee, Joseph Lee Walsh |
-| playwright | Joseph Lee Walsh |
 
 ## Box Office
 

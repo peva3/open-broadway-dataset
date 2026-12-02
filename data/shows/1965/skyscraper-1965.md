@@ -461,6 +461,14 @@ people:
       role: "Music Orchestrations"
       name: "Fred Werner"
       person_id: "36710"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -901,9 +909,7 @@ No orchestra credits recorded.
 | Music | James Van+Heusen |
 | Orchestra Personnel | Henry Topper |
 | Photographer | Frank Derbas |
-| bookwriter | Peter Stone |
 | production photographer | Frank Derbas |
-| source material (based on play) | Elmer Rice |
 | theatre owner / operator | Stanley Stahl |
 
 ## Box Office

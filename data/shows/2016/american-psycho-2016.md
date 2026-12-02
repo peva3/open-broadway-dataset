@@ -309,6 +309,10 @@ people:
       role: "Vocal Arranger"
       name: "David Shrubsole"
       person_id: "22285"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Roberto Aguirre Sacasa"
+      person_id: "95091"
     - department: "direction"
       role: "producer (producing director, center theatre group)"
       name: "Douglas C Baker"
@@ -1007,10 +1011,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1211,7 +1215,6 @@ No guest appearances recorded.
 | Special Effects Consultant | Jeremy Chernick |
 | Technical Supervisor | Hudson Theatrical Associates |
 | Video Design | Finn Ross |
-| bookwriter | Roberto Aguirre Sacasa |
 | music and lyrics | Duncan Sheik |
 
 ## Box Office

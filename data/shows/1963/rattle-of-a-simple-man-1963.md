@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Dyer"
+      person_id: "16206"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Dyer"
+      person_id: "16206"
     - department: "direction"
       role: "director (staging)"
       name: "Donald McWhinnie"
@@ -332,8 +340,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Michael Codron |
 | Production Supervisor | Neil C Hartley |
-| Writer | Charles Dyer |
-| playwright | Charles Dyer |
 
 ## Box Office
 

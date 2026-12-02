@@ -157,6 +157,10 @@ people:
       role: "composer (incidental music)"
       name: "Yukio Tsuji"
       person_id: "112341"
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director"
       name: "Estelle Parsons"
@@ -372,7 +376,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | costume consultant | Jane Greenwood |
-| playwright | Oscar Wilde |
 | scenic consultant | Peter Larkin |
 | technical supervisor | James Maloney Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

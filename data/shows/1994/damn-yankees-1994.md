@@ -353,6 +353,10 @@ people:
       role: "Vocal Arrangements"
       name: "James Raitt"
       person_id: "52064"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Douglass Wallop"
+      person_id: "25773"
     - department: "direction"
       role: "assistant choreographer"
       name: "Kathleen Marshall"
@@ -1359,10 +1363,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1621,7 +1625,6 @@ No guest appearances recorded.
 | production supervisor | Alan Hall |
 | promotions | Keith Hurd |
 | settings | Douglas W Schmidt |
-| source material (based on novel) | Douglass Wallop |
 | technical supervisor | John Wolf |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

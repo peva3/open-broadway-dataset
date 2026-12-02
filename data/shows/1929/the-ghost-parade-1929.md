@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hadley Waters"
+      person_id: "42842"
+    - department: "writing"
+      role: "Writer"
+      name: "Hadley Waters"
+      person_id: "42842"
     - department: "direction"
       role: "director"
       name: "Charles K Gordon"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hadley Waters |
-| playwright | Hadley Waters |
+No other credits credits recorded.
 
 ## Box Office
 

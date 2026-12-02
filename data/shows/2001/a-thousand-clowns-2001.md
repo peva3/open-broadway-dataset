@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -532,8 +540,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | Theatre Previews at Duke |
 | Promotions | The Nancy Richards Group |
-| Writer | Herb Gardner |
-| playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

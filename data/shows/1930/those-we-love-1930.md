@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "S K Lauren"
+      person_id: "97629"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Writer"
+      name: "S K Lauren"
+      person_id: "97629"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -317,10 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Abbott, S K Lauren |
-| playwright | S K Lauren |
+No other credits credits recorded.
 
 ## Box Office
 

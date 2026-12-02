@@ -219,6 +219,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -653,10 +661,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -809,8 +817,6 @@ No orchestra credits recorded.
 | Production Supervisor | Martin Herzer |
 | Speech Consultant | Kristin Linklater, Nora Dunfee |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Tom Stoppard |
-| playwright | Tom Stoppard |
 | production photographer | Martha Swope |
 | production supervisor | Martin Herzer |
 | technical supervisor | Inc. Theatrical Services |

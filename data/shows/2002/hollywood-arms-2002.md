@@ -216,6 +216,22 @@ people:
       role: "Composer"
       name: "Robert Lindsey Nassif"
       person_id: "94429"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Carol Burnett"
+      person_id: "14680"
+    - department: "writing"
+      role: "playwright"
+      name: "Carrie Hamilton"
+      person_id: "15114"
+    - department: "writing"
+      role: "Playwright"
+      name: "Carrie Hamilton"
+      person_id: "15114"
+    - department: "writing"
+      role: "Playwright"
+      name: "Carol Burnett"
+      person_id: "14680"
     - department: "direction"
       role: "Director"
       name: "Harold Prince"
@@ -669,12 +685,9 @@ No orchestra credits recorded.
 | Based on a Memoir | Carol Burnett |
 | Original Production | The Goodman Theatre |
 | Photographer | Joan Marcus |
-| Playwright | Carol Burnett, Carrie Hamilton |
 | Technical Supervisor | Nick Schwartz Hall |
 | assistant to mr. prince | Brad Rouse |
-| playwright | Carrie Hamilton |
 | production photographer | Joan Marcus |
-| source material (based on book) | Carol Burnett |
 | technical supervisor | Nick Schwartz Hall |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

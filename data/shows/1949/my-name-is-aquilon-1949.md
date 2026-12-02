@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -282,8 +290,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Play by | Jean Pierre Aumont |
-| Writer | Philip Barry |
-| playwright | Philip Barry |
 
 ## Box Office
 

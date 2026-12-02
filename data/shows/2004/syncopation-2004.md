@@ -48,6 +48,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Allan Knee"
+      person_id: "3685"
     - department: "direction"
       role: "choreographer"
       name: "John O'Connell"
@@ -222,9 +226,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Allan Knee |
+No other credits credits recorded.
 
 ## Box Office
 

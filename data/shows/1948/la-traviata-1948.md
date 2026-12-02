@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Giuseppe Verdi"
       person_id: "40699"
+    - department: "writing"
+      role: "librettist"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
+    - department: "writing"
+      role: "Libretto"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -195,9 +203,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on <i>La Dame aux Camélias</i> | Alexandre Dumas |
-| Libretto | Francesco Maria Piave |
 | Music | Giuseppe Verdi |
-| librettist | Francesco Maria Piave |
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edmund Morris"
+      person_id: "27332"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmund Morris"
+      person_id: "27332"
     - department: "direction"
       role: "director"
       name: "Louis Calhern"
@@ -331,11 +339,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Max Hamlisch |
-| Writer | Edmund Morris |
 | assistant to mr. calhern | Carol Wheeler |
 | assistant to mr. oenslager | Klaus Holm |
 | musician | Max Hamlisch |
-| playwright | Edmund Morris |
 
 ## Box Office
 

@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Shalleck"
+      person_id: "60011"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Herbert Gropper"
+      person_id: "80082"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Shalleck"
+      person_id: "60011"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -237,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Shalleck, Milton Herbert Gropper |
-| playwright | Joseph Shalleck |
+No other credits credits recorded.
 
 ## Box Office
 

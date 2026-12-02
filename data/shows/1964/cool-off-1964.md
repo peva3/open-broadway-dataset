@@ -66,6 +66,10 @@ people:
       role: "composer/lyricist"
       name: "Howard Blankman"
       person_id: "47361"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Weidman"
+      person_id: "54860"
     - department: "direction"
       role: "director"
       name: "Herbert Machiz"
@@ -213,9 +217,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Jerome Weidman |
+No other credits credits recorded.
 
 ## Box Office
 

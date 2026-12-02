@@ -180,7 +180,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Schnitzler"
+      person_id: "7288"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Schnitzler"
+      person_id: "7288"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -346,10 +354,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Schnitzler |
-| playwright | Arthur Schnitzler |
+No other credits credits recorded.
 
 ## Box Office
 

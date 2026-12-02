@@ -328,6 +328,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -655,7 +659,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | George Bernard Shaw |
 | production assistant | Roy Somlyo |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |

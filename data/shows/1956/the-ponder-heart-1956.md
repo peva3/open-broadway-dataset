@@ -300,6 +300,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "direction"
       role: "director"
       name: "Robert Douglas"
@@ -521,10 +533,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -675,11 +687,9 @@ No orchestra credits recorded.
 | Based On A Story By | Eudora Welty |
 | Lighting Supervisor | Klaus Holm |
 | Music Advisor | Lehman Engel |
-| Writer | Jerome Chodorov, Joseph A Fields |
 | assistant to mr. edwards | Richard Burns |
 | assistant to mr. spencer | Florence Klotz |
 | lighting supervisor | Klaus Holm |
-| playwright | Joseph A Fields |
 | production assistant | Malcolm Wells |
 
 ## Box Office

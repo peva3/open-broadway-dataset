@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Michaels"
+      person_id: "100134"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Michaels"
+      person_id: "100134"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Glenville"
@@ -467,10 +475,8 @@ No orchestra credits recorded.
 | Based on the play by | François Billetdoux |
 | Produced in Association with | Warner LeRoy |
 | Production Supervisor | Neil C Hartley |
-| Writer | Sidney Michaels |
 | assistant to miss aldredge | Sonia Lowenstein |
 | assistant to mr. armstrong | John Conklin |
-| playwright | Sidney Michaels |
 | production supervisor | Neil Hartley |
 
 ## Box Office

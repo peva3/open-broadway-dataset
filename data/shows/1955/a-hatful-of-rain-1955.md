@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael V Gazzo"
+      person_id: "79250"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael V Gazzo"
+      person_id: "79250"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -309,10 +317,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -429,8 +437,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Mordecai Gorelik |
-| Writer | Michael V Gazzo |
-| playwright | Michael V Gazzo |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

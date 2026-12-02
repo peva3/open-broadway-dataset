@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sidney Howard |
-| playwright | Sidney Howard |
+No other credits credits recorded.
 
 ## Box Office
 

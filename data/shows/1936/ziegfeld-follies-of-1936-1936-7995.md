@@ -1061,10 +1061,18 @@ people:
       role: "Orchestration"
       name: "Will Vodery"
       person_id: "110058"
-    - department: "direction"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Freeman"
+      person_id: "21743"
+    - department: "writing"
       role: "director (sketches director)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "writing"
+      role: "Sketch Director"
+      name: "Edward D Dowling"
+      person_id: "27799"
     - department: "direction"
       role: "director (stage director)"
       name: "Frederick De Cordova"
@@ -1085,10 +1093,6 @@ people:
       role: "Ballets Director"
       name: "George Balanchine"
       person_id: "38332"
-    - department: "direction"
-      role: "Sketch Director"
-      name: "Edward D Dowling"
-      person_id: "27799"
     - department: "direction"
       role: "Choreographer"
       name: "Robert Alton"
@@ -1720,11 +1724,9 @@ No guest appearances recorded.
 | --- | --- |
 | Ballets Director | George Balanchine |
 | Choreographer | Robert Alton |
-| Sketch Director | Edward D Dowling |
 | Stage Director | Frederick De Cordova |
 | Staging | Edward Clarke Lilley, John Murray Anderson |
 | choreographer | Robert Alton |
-| director (sketches director) | Edward Clarke Lilley |
 | director (stage director) | Frederick De Cordova |
 
 ## Design
@@ -1771,7 +1773,6 @@ No orchestra credits recorded.
 | Book | David Freeman |
 | Lyrics | Ira Gershwin |
 | Music | Vernon Duke |
-| bookwriter | David Freeman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

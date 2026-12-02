@@ -293,6 +293,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Barton"
+      person_id: "6847"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Chodorov"
+      person_id: "27765"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -474,10 +486,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Barton, Edward Chodorov |
-| playwright | Edward Chodorov |
+No other credits credits recorded.
 
 ## Box Office
 

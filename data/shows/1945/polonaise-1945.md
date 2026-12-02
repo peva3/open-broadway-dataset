@@ -594,6 +594,18 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on music)"
+      name: "Frédéric Chopin"
+      person_id: "37233"
+    - department: "writing"
+      role: "Adaptations and Original Numbers"
+      name: "Bronislaw Kaper"
+      person_id: "pbp-bronislawkaper"
+    - department: "writing"
+      role: "Source Material (from the music)"
+      name: "Frédéric Chopin"
+      person_id: "37233"
     - department: "direction"
       role: "choreographer"
       name: "David Lichine"
@@ -898,13 +910,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptations and Original Numbers | Bronislaw Kaper |
 | Book | Anthony Veiller, Gottfried Reinhardt |
 | Lyrics | John Latouche |
 | Music | Frédéric Chopin |
 | Produced In Association with | Harry Bloomfield |
-| Source Material (from the music) | Frédéric Chopin |
-| source material (based on music) | Frédéric Chopin |
 
 ## Box Office
 

@@ -116,6 +116,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Byrne"
+      person_id: "57010"
+    - department: "writing"
+      role: "Writer"
+      name: "John Byrne"
+      person_id: "57010"
     - department: "direction"
       role: "director"
       name: "Robert Allan Ackerman"
@@ -392,8 +400,6 @@ No orchestra credits recorded.
 | Language Consultant | Kristin Linklater |
 | Produced in Association with | Jay D Kramer |
 | Sound Creation | Bill Dreisbach |
-| Writer | John Byrne |
-| playwright | John Byrne |
 
 ## Box Office
 

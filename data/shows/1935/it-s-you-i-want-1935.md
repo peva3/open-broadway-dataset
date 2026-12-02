@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maurice Braddell"
+      person_id: "77105"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice Braddell"
+      person_id: "77105"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "George Bradshaw"
+      person_id: "pbp-georgebradshaw"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -267,11 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | George Bradshaw |
-| Writer | Maurice Braddell |
-| playwright | Maurice Braddell |
+No other credits credits recorded.
 
 ## Box Office
 

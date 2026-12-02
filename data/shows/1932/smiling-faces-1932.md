@@ -413,6 +413,10 @@ people:
       role: "lyricist"
       name: "Mack Gordon"
       person_id: "71188"
+    - department: "writing"
+      role: "bookwriter"
+      name: "\"i\" Harry Clarke"
+      person_id: "43841"
     - department: "direction"
       role: "choreographer"
       name: "Merriel Abbott"
@@ -662,7 +666,6 @@ No orchestra credits recorded.
 | Book | Harry Clarke |
 | Lyrics | Mack Gordon |
 | Music | Harry Revel |
-| bookwriter | "i" Harry Clarke |
 
 ## Box Office
 

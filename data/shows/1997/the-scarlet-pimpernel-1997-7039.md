@@ -673,6 +673,10 @@ people:
       role: "Vocal Arrangements"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Baroness Orczy"
+      person_id: "8484"
     - department: "direction"
       role: "assistant choreographer"
       name: "Darlene Wilson"
@@ -1972,7 +1976,6 @@ No guest appearances recorded.
 | fight captain | Marcos Dinnerstein |
 | musical coordinator | John Miller |
 | production supervisor | Steven Beckler |
-| source material (based on novel) | Baroness Orczy |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | James M Nederlander |
 

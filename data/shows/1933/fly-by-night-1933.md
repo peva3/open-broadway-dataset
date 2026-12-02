@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard F Flournoy"
+      person_id: "92703"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard F Flournoy"
+      person_id: "92703"
     - department: "direction"
       role: "director (staging)"
       name: "Murray Phillips"
@@ -287,10 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Richard F Flournoy |
-| playwright | Richard F Flournoy |
+No other credits credits recorded.
 
 ## Box Office
 

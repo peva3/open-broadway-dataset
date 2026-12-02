@@ -147,6 +147,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Joshua Harmon"
+      person_id: "60356"
     - department: "direction"
       role: "Director"
       name: "David Cromer"
@@ -472,10 +476,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -607,7 +611,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
-| Playwright | Joshua Harmon |
 | Production Photography | Jeremy Daniel |
 | Vocal Coach | Gigi Buffington |
 

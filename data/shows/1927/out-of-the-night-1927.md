@@ -103,7 +103,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margery Williams"
+      person_id: "72801"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Hutchinson"
+      person_id: "pbp-haroldhutchinson"
+    - department: "writing"
+      role: "Writer"
+      name: "Margery Williams"
+      person_id: "72801"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -251,10 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold Hutchinson, Margery Williams |
-| playwright | Margery Williams |
+No other credits credits recorded.
 
 ## Box Office
 

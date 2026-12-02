@@ -436,6 +436,10 @@ people:
       role: "Incidental & Dance Music Arranger"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Tim Herlihy"
+      person_id: "104954"
     - department: "direction"
       role: "assistant director"
       name: "Jen Bender"
@@ -1300,10 +1304,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1559,7 +1563,6 @@ No guest appearances recorded.
 | dance captain | Angelique Ilo |
 | dialogue coach | Deborah Hecht |
 | production photographer | Joan Marcus |
-| source material (based on screenplay) | Tim Herlihy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

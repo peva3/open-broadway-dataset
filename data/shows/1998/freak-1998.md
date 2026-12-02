@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Leguizamo"
+      person_id: "57967"
+    - department: "writing"
+      role: "Writer"
+      name: "John Leguizamo"
+      person_id: "57967"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ken Roberson"
@@ -391,10 +399,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -508,8 +516,6 @@ No orchestra credits recorded.
 | Set Design | Douglas Stein |
 | Technical Supervision | Aurora Productions |
 | Technical Supervisor | Gene O'Donovan |
-| Writer | John Leguizamo |
-| playwright | John Leguizamo |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

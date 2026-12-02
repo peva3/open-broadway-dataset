@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "C M Selling"
+      person_id: "13794"
+    - department: "writing"
+      role: "Writer"
+      name: "C M Selling"
+      person_id: "13794"
+    - department: "writing"
+      role: "Source Material (from the Italian)"
+      name: "Camillo Scolari"
+      person_id: "pbp-camilloscolari"
     - department: "direction"
       role: "director (staging)"
       name: "Marion Gering"
@@ -263,11 +275,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the Italian) | Camillo Scolari |
-| Writer | C M Selling |
-| playwright | C M Selling |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -157,6 +157,14 @@ people:
       role: "Incidental Music"
       name: "Arthur Siegel"
       person_id: "7305"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -442,10 +450,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | Noel Coward |
 | assistant to miss greenwood | David James |
 | assistant to mr. edwards | Harold Tine |
-| playwright | Noel Coward |
 | production photographer | Martha Swope |
 | theatre owner / operator | Lester Osterman |
 

@@ -122,6 +122,10 @@ people:
       role: "Musical Director"
       name: "Dan Wheetman"
       person_id: "20768"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dan Wheetman"
+      person_id: "20768"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -733,10 +737,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -900,7 +904,6 @@ No guest appearances recorded.
 | Promotions | Pro-Marketing |
 | Set Design | Robin Sanford Roberts |
 | Vocal Direction | Lita Gaithers |
-| bookwriter | Dan Wheetman |
 | dramaturg | Lenora Inez Brown |
 | music preparation | Emily Grishman |
 | production associate | Ron Taylor |

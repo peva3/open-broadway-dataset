@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arch Oboler"
+      person_id: "6440"
+    - department: "writing"
+      role: "Writer"
+      name: "Arch Oboler"
+      person_id: "6440"
     - department: "direction"
       role: "director"
       name: "Sidney Lumet"
@@ -284,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arch Oboler |
-| playwright | Arch Oboler |
+No other credits credits recorded.
 
 ## Box Office
 

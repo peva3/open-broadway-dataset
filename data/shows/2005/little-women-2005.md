@@ -265,6 +265,14 @@ people:
       role: "Vocal Arrangements"
       name: "Lance Horne"
       person_id: "64558"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Allan Knee"
+      person_id: "3685"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Louisa May Alcott"
+      person_id: "69326"
     - department: "direction"
       role: "associate director"
       name: "Darcy Evans"
@@ -854,10 +862,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1069,13 +1077,11 @@ No guest appearances recorded.
 | Production Supervisor | Beverley Randolph |
 | Set Design | Derek McLane |
 | Technical Supervisor | Larry Morley, William J. Craven |
-| bookwriter | Allan Knee |
 | dialect coach | Deborah Hecht |
 | logo artwork | Frank Verlizzo |
 | production assistant | James Valletti |
 | production photographer | Joan Marcus |
 | production supervisor | Beverley Randolph |
-| source material (based on novel) | Louisa May Alcott |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

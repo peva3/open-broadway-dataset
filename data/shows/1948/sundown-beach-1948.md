@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bessie Breuer"
+      person_id: "10171"
+    - department: "writing"
+      role: "Writer"
+      name: "Bessie Breuer"
+      person_id: "10171"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -450,10 +458,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bessie Breuer |
-| playwright | Bessie Breuer |
+No other credits credits recorded.
 
 ## Box Office
 

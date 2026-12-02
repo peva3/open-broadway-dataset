@@ -553,6 +553,10 @@ people:
       role: "Associate Musical Supervisor"
       name: "Kristen Allen Blodgette"
       person_id: "pbp-kristenallenblodgette"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Billy Wilder"
+      person_id: "11635"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Avian"
@@ -1979,10 +1983,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2268,7 +2272,6 @@ No guest appearances recorded.
 | orchestra manager | Mel Rodnon |
 | production supervisor | Peter Lawrence |
 | rehearsal pianist | Beth Fremgen |
-| source material (based on film) | Billy Wilder |
 | technical supervisor | Peter Feller Sr. |
 | theatre owner / operator | James M Nederlander |
 

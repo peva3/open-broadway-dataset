@@ -603,6 +603,10 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "Director"
       name: "Morton DaCosta"
@@ -963,7 +967,6 @@ No orchestra credits recorded.
 | costume coordinator | "ii" Robert Mackintosh |
 | orchestra personnel manager | Nat Brown |
 | settings/costumes | Cecil Beaton |
-| source material (based on novel) | Edna Ferber |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

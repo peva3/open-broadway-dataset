@@ -102,6 +102,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "writing"
+      role: "Playwright"
+      name: "Conor McPherson"
+      person_id: "19490"
     - department: "direction"
       role: "director"
       name: "Conor McPherson"
@@ -579,10 +587,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -716,10 +724,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | 101 Productions, Ltd. |
-| Playwright | Conor McPherson |
 | Production Staff | Actors' Equity Association |
 | Technical Supervisor | David Benken |
-| playwright | Conor McPherson |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

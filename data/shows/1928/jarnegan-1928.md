@@ -384,6 +384,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garrett Fort"
+      person_id: "37630"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Beahan"
+      person_id: "15962"
+    - department: "writing"
+      role: "Writer"
+      name: "Garrett Fort"
+      person_id: "37630"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Jim Tully"
+      person_id: "55576"
     - department: "direction"
       role: "director"
       name: "Richard Bennett"
@@ -585,11 +601,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel) | Jim Tully |
-| Writer | Charles Beahan, Garrett Fort |
-| playwright | Garrett Fort |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -475,6 +475,14 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
+    - department: "writing"
+      role: "Writer"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
     - department: "direction"
       role: "director"
       name: "Paddy Chayefsky"
@@ -810,8 +818,6 @@ No orchestra credits recorded.
 | Language Consultant | Nicholas Saunders |
 | Produced in Association with | Carnegie Productions, Inc., Mark L. Enterprises, Santa Fe Productions, Inc. |
 | Production Associate | Kip Cohen |
-| Writer | Paddy Chayefsky |
-| playwright | Paddy Chayefsky |
 | production associate | Kip Cohen |
 | theatre owner / operator | The Shubert Organization |
 

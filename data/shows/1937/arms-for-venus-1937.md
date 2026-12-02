@@ -77,6 +77,14 @@ people:
       role: "Incidental Music"
       name: "Philip James"
       person_id: "89753"
+    - department: "writing"
+      role: "playwright"
+      name: "Randolph Carter"
+      person_id: "91321"
+    - department: "writing"
+      role: "Writer"
+      name: "Randolph Carter"
+      person_id: "91321"
     - department: "direction"
       role: "director"
       name: "Francis Hartman Markoe"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Randolph Carter |
-| playwright | Randolph Carter |
+No other credits credits recorded.
 
 ## Box Office
 

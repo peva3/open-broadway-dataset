@@ -243,6 +243,18 @@ people:
       role: "Composer"
       name: "Willy Schwarz"
       person_id: "111832"
+    - department: "writing"
+      role: "source material (based on translation)"
+      name: "David Slavitt"
+      person_id: "22294"
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Zimmerman"
+      person_id: "76358"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Zimmerman"
+      person_id: "76358"
     - department: "direction"
       role: "director"
       name: "Mary Zimmerman"
@@ -884,10 +896,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1045,12 +1057,9 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Second Stage Theater |
 | Production Supervisor | Peter Davis, Robert G. Mahon III |
-| Writer | Mary Zimmerman |
-| playwright | Mary Zimmerman |
 | production assistant | Dan Burmester |
 | production photographer | Joan Marcus |
 | production supervisor | Mahon  Davis |
-| source material (based on translation) | David Slavitt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

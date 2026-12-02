@@ -148,6 +148,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "adaptation"
+      name: "Frank McGuinness"
+      person_id: "35757"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "technical director"
       name: "Gene O'Donovan"
@@ -491,8 +499,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Johan Fillinger |
-| Writer | Henrik Ibsen |
-| adaptation | Frank McGuinness |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

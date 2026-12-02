@@ -281,6 +281,22 @@ people:
       role: "Conductor"
       name: "Alexander Smallens"
       person_id: "2701"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Source Material (\"Porgy\")"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Source Material (\"Porgy\")"
+      name: "Dorothy Heyward"
+      person_id: "25141"
     - department: "direction"
       role: "director (staging)"
       name: "Rouben Mamoulian"
@@ -486,11 +502,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | DuBose Heyward |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
-| Source Material ("Porgy") | Dorothy Heyward, DuBose Heyward |
-| librettist | DuBose Heyward |
 
 ## Box Office
 

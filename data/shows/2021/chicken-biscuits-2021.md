@@ -120,6 +120,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Douglas Lyons"
+      person_id: "25706"
     - department: "direction"
       role: "Director"
       name: "Zhailon Levingston"
@@ -449,7 +453,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Diversity Consultant | REALEMN Productions |
 | Original Music | Michael O. Mitchell |
-| Playwright | Douglas Lyons |
 | Production Photographer | Emilio Madrid |
 | Production Stage Management | lark hackshaw |
 | Technical Supervision | Hudson Theatrical Associates |

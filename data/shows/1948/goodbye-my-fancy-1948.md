@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Playwright"
+      name: "Fay Kanin"
+      person_id: "33515"
     - department: "direction"
       role: "director"
       name: "Sam Wanamaker"
@@ -556,10 +564,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Oenslager | Frederick Stover |
-| Playwright | Fay Kanin |
 | Produced in Association with | Richard Aldrich, Richard Meyers |
 | assistant to mr. oenslager | Frederick Stover |
-| playwright | Fay Kanin |
 | production assistant | Roy A Somlyo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

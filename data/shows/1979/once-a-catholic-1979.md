@@ -203,6 +203,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary O'Malley"
+      person_id: "76154"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary O'Malley"
+      person_id: "76154"
     - department: "direction"
       role: "director"
       name: "Mike Ockrent"
@@ -510,8 +518,6 @@ No orchestra credits recorded.
 | Poster art and graphics | Dean Yeagle |
 | Produced by Arrangement with | Albion Productions, Knightsbridge Theatrical Productions, Oscar Lewenstein, SRO Productions, Ltd. |
 | Produced in Association with | Leon Becker |
-| Writer | Mary O'Malley |
-| playwright | Mary O'Malley |
 | production photographer | Martha Swope |
 
 ## Box Office

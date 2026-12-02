@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elliott Lester"
+      person_id: "30077"
+    - department: "writing"
+      role: "Writer"
+      name: "Elliott Lester"
+      person_id: "30077"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
@@ -418,10 +426,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elliott Lester |
-| playwright | Elliott Lester |
+No other credits credits recorded.
 
 ## Box Office
 

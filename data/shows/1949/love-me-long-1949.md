@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Doris Frankel"
+      person_id: "24680"
+    - department: "writing"
+      role: "Playwright"
+      name: "Doris Frankel"
+      person_id: "24680"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Perry"
@@ -278,9 +286,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Margaret Pemberton |
-| Playwright | Doris Frankel |
 | costume supervisor | Margaret Pemberton |
-| playwright | Doris Frankel |
 
 ## Box Office
 

@@ -33,6 +33,10 @@ people:
       role: "composer/lyricist"
       name: "Albert Seldon"
       person_id: "2237"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Anita Loos"
+      person_id: "5134"
   producers: []
   crew: []
   orchestra: []
@@ -164,9 +168,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Anita Loos |
+No other credits credits recorded.
 
 ## Box Office
 

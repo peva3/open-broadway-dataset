@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Phillip Pruneau"
+      person_id: "89930"
+    - department: "writing"
+      role: "Writer"
+      name: "Phillip Pruneau"
+      person_id: "89930"
     - department: "direction"
       role: "director"
       name: "Henderson Forsythe"
@@ -337,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Phillip Pruneau |
-| playwright | Phillip Pruneau |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Percy"
+      person_id: "28204"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Percy"
+      person_id: "28204"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Perry"
@@ -287,10 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Percy |
-| playwright | Edward Percy |
+No other credits credits recorded.
 
 ## Box Office
 

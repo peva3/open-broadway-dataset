@@ -228,6 +228,14 @@ people:
       role: "Musical Director"
       name: "Arthur Lief"
       person_id: "7147"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -494,8 +502,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arranged by | Gordon Jacob |
-| Playwright | William Shakespeare |
-| playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

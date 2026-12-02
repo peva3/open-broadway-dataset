@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willis Maxwell Goodhue"
+      person_id: "111805"
+    - department: "writing"
+      role: "Writer"
+      name: "Willis Maxwell Goodhue"
+      person_id: "111805"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Eagle"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Willis Maxwell Goodhue |
-| playwright | Willis Maxwell Goodhue |
+No other credits credits recorded.
 
 ## Box Office
 

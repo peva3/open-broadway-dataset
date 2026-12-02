@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laurence Stallings"
+      person_id: "65145"
+    - department: "writing"
+      role: "Writer"
+      name: "Laurence Stallings"
+      person_id: "65145"
+    - department: "writing"
+      role: "Source Material"
+      name: "Ernest Hemingway"
+      person_id: "pbp-ernesthemingway"
     - department: "direction"
       role: "director (staging)"
       name: "Rouben Mamoulian"
@@ -480,11 +492,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Ernest Hemingway |
-| Writer | Laurence Stallings |
-| playwright | Laurence Stallings |
+No other credits credits recorded.
 
 ## Box Office
 

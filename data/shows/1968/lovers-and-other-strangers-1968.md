@@ -247,6 +247,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Renée Taylor"
+      person_id: "92273"
+    - department: "writing"
+      role: "Writer"
+      name: "Renée Taylor"
+      person_id: "92273"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Bologna"
+      person_id: "59434"
     - department: "direction"
       role: "director"
       name: "Charles Grodin"
@@ -596,8 +608,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Gordon Crowe |
-| Writer | Joseph Bologna, Renée Taylor |
-| playwright | Renée Taylor |
 | production associate | Lee Beltzer |
 
 ## Box Office

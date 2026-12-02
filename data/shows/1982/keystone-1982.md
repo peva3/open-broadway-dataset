@@ -81,6 +81,10 @@ people:
       role: "musical director"
       name: "Rick Jensen"
       person_id: "93333"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dione McGregor"
+      person_id: "23630"
     - department: "direction"
       role: "choreographer"
       name: "Douglas Norwick"
@@ -242,9 +246,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Dione McGregor |
+No other credits credits recorded.
 
 ## Box Office
 

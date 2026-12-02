@@ -328,6 +328,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Sheekman"
+      person_id: "7296"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Sheekman"
+      person_id: "7296"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Shane"
+      person_id: "pbp-margaretshane"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -525,10 +537,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Sheekman, Margaret Shane |
-| playwright | Arthur Sheekman |
+No other credits credits recorded.
 
 ## Box Office
 

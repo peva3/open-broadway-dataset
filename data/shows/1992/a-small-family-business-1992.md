@@ -226,6 +226,14 @@ people:
       role: "Incidental Music"
       name: "Jake Holmes"
       person_id: "51095"
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "fight director"
       name: "J Allen Suddeth"
@@ -530,10 +538,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -690,9 +698,7 @@ No orchestra credits recorded.
 | Dialect Consultant | Elizabeth Smith |
 | Italian Consultant | Emma Marciano, Joseph Siravo |
 | Technical Supervisor | Fred Gallo Jr. |
-| Writer | Alan Ayckbourn |
 | dialect consultant | Elizabeth Smith |
-| playwright | Alan Ayckbourn |
 | technical supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Irving Berlin |
 

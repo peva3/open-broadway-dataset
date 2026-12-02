@@ -293,6 +293,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Heggen"
+      person_id: "pbp-thomasheggen"
+    - department: "writing"
+      role: "Writer"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -951,10 +963,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1106,8 +1118,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On The Novel | Thomas Heggen |
 | Photographer | John Swope |
-| Writer | Joshua Logan, Thomas Heggen |
-| playwright | Joshua Logan |
 | production photographer | John Swope |
 | theatre owner / operator | Vinton Freedley |
 

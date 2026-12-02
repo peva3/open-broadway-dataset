@@ -33,6 +33,10 @@ people:
       role: "composer"
       name: "Louie Perez"
       person_id: "68969"
+    - department: "writing"
+      role: "writer"
+      name: "Richard Montoya"
+      person_id: "92989"
     - department: "direction"
       role: "director"
       name: "Tony Taccone"
@@ -174,9 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| writer | Richard Montoya |
+No other credits credits recorded.
 
 ## Box Office
 

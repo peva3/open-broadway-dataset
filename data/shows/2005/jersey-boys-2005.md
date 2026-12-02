@@ -458,6 +458,10 @@ people:
       role: "Vocal Arrangements"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rick Elice"
+      person_id: "93317"
     - department: "direction"
       role: "second assistant director"
       name: "Alex Timbers"
@@ -4550,10 +4554,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4874,7 +4878,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Deborah Hurwitz, Steve Orich |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | assistant dance captain | Katie O'Toole |
-| bookwriter | Rick Elice |
 | dialect coach | Stephen Gabis |
 | dramaturg | Allison Horsley |
 | music copyist | Anixter+Rice+Music+Service |

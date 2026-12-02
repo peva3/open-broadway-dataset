@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Redgrave"
+      person_id: "79100"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Redgrave"
+      person_id: "79100"
     - department: "direction"
       role: "director"
       name: "Margaret Webster"
@@ -389,9 +397,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on a story by | Henry James |
 | Produced by Arrangement with | F. E. S. Plays, Ltd., Michael Redgrave Productions, Peter Daubeny |
-| Writer | Michael Redgrave |
 | assistant to mr. edwards | Robin Wagner |
-| playwright | Michael Redgrave |
 
 ## Box Office
 

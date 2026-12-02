@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dion Boucicault"
+      person_id: "23623"
+    - department: "writing"
+      role: "Writer"
+      name: "Dion Boucicault"
+      person_id: "23623"
     - department: "direction"
       role: "director (staging)"
       name: "Knowles Entrikin"
@@ -374,10 +382,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dion Boucicault |
-| playwright | Dion Boucicault |
+No other credits credits recorded.
 
 ## Box Office
 

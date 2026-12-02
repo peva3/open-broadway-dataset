@@ -659,6 +659,10 @@ people:
       role: "Orchestration"
       name: "Adolph Deutsch"
       person_id: "1118"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "choreographer"
       name: "Georgie Hale"
@@ -945,7 +949,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | Morrie Ryskind |
 | settings | John Wenger |
 
 ## Box Office

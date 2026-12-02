@@ -565,6 +565,10 @@ people:
       role: "Music Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Alan Aurthur"
+      person_id: "93679"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -967,7 +971,6 @@ No orchestra credits recorded.
 | Technical Consultant | Albert Opoku |
 | assistant to motley | Thea Neu |
 | assistant to will steven armstrong | Lloyd Burlingame |
-| bookwriter | Robert Alan Aurthur |
 | drummer | Montego Joe |
 | music contractor | Hal Hastings |
 | music copyist supervisor | Bert Clayton Williams |

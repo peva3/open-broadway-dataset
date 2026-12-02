@@ -101,6 +101,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "Director"
       name: "Joe Mantello"
@@ -415,10 +419,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -526,7 +530,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Sam Chwat |
-| Playwright | David Mamet |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Herbert Goldsmith |
 | Production Photographer | Scott Landis |

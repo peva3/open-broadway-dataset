@@ -483,6 +483,10 @@ people:
       role: "Vocal Arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Agnes De Mille"
@@ -761,10 +765,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -967,7 +971,6 @@ No orchestra credits recorded.
 | Music | Frederick Loewe |
 | Photographer | Martha Swope |
 | assistant to miss de mille | "ii" David Evans |
-| bookwriter | Alan Jay Lerner |
 | dance captain | John Giffin |
 | dialect coach | Elizabeth Smith |
 | production photographer | Martha Swope |

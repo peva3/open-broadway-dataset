@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Elman"
+      person_id: "48741"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Elman"
+      person_id: "48741"
     - department: "direction"
       role: "director"
       name: "John Kennedy"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irving Elman |
-| playwright | Irving Elman |
+No other credits credits recorded.
 
 ## Box Office
 

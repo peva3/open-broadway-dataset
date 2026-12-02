@@ -228,6 +228,10 @@ people:
       role: "Musical Supervisor"
       name: "Michael O'Flaherty"
       person_id: "79021"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "director"
       name: "Alan Ayckbourn"
@@ -712,7 +716,6 @@ No guest appearances recorded.
 | Production Originated | The Pittsburgh Public Theatre |
 | Production Supervisor | O'Donovan &amp; Bradford |
 | Technical Supervisor | O'Donovan &amp; Bradford |
-| bookwriter | Alan Ayckbourn |
 | dance captain | Ian Knauer |
 | musical coordinator | John Miller |
 | production assistant | Timothy Hugh Barker |

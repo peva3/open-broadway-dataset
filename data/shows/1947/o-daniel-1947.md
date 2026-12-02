@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Glendon Swarthout"
+      person_id: "40946"
+    - department: "writing"
+      role: "Writer"
+      name: "Glendon Swarthout"
+      person_id: "40946"
+    - department: "writing"
+      role: "Writer"
+      name: "John Savacool"
+      person_id: "pbp-johnsavacool"
     - department: "direction"
       role: "director"
       name: "Paul Crabtree"
@@ -393,8 +405,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | A Production Under the Sponsorship of | The American National Theatre and Academy |
-| Writer | Glendon Swarthout, John Savacool |
-| playwright | Glendon Swarthout |
 
 ## Box Office
 

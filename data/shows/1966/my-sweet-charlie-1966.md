@@ -109,6 +109,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Westheimer"
+      person_id: "22415"
+    - department: "writing"
+      role: "Writer"
+      name: "David Westheimer"
+      person_id: "22415"
     - department: "direction"
       role: "director"
       name: "Howard Da Silva"
@@ -364,9 +372,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | H R Poindexter |
-| Writer | David Westheimer |
 | assistant to mr. mielziner | Leor C Warner |
-| playwright | David Westheimer |
 | production supervisor | H R Poindexter |
 
 ## Box Office

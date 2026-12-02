@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George C Hazelton"
+      person_id: "38460"
+    - department: "writing"
+      role: "Writer"
+      name: "J. Harry Benrimo"
+      person_id: "pbp-jharrybenrimo"
+    - department: "writing"
+      role: "Writer"
+      name: "George C Hazelton"
+      person_id: "38460"
     - department: "direction"
       role: "director (staging)"
       name: "Benrimo"
@@ -425,10 +437,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George C Hazelton, J. Harry Benrimo |
-| playwright | George C Hazelton |
+No other credits credits recorded.
 
 ## Box Office
 

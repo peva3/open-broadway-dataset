@@ -112,6 +112,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Jordan E. Cooper"
+      person_id: "pbp-jordanecooper"
     - department: "direction"
       role: "Director"
       name: "Stevie Walker-Webb"
@@ -564,10 +568,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -696,7 +700,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Wagner Johnson Productions |
 | Original Music | Sterling Overshown |
-| Playwright | Jordan E. Cooper |
 | Production Management | Juniper Street Productions |
 | Vocal Coach | Julie Congress |
 

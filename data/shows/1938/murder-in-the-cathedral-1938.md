@@ -167,6 +167,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "TS Eliot"
+      person_id: "102902"
     - department: "direction"
       role: "director (staging)"
       name: "E Martin Browne"
@@ -366,9 +370,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | TS Eliot |
+No other credits credits recorded.
 
 ## Box Office
 

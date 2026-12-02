@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Wilmurt"
+      person_id: "7397"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Wilmurt"
+      person_id: "7397"
     - department: "direction"
       role: "director (staging)"
       name: "Carol Sax"
@@ -234,10 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Wilmurt |
-| playwright | Arthur Wilmurt |
+No other credits credits recorded.
 
 ## Box Office
 

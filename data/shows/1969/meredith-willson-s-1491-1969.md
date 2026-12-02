@@ -91,6 +91,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Ed Ainsworth"
+      person_id: "26520"
+    - department: "writing"
+      role: "bookwriter (addional material)"
+      name: "Ira Barmak"
+      person_id: "48350"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Meredith Willson"
+      person_id: "78243"
     - department: "direction"
       role: "choreographer"
       name: "Danny Daniels"
@@ -250,11 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Meredith Willson |
-| bookwriter (addional material) | Ira Barmak |
-| source material (based on idea) | Ed Ainsworth |
+No other credits credits recorded.
 
 ## Box Office
 

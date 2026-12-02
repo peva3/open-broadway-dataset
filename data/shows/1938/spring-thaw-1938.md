@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clare Kummer"
+      person_id: "18577"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Kummer"
+      person_id: "18577"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -292,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clare Kummer |
-| playwright | Clare Kummer |
+No other credits credits recorded.
 
 ## Box Office
 

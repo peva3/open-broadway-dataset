@@ -141,6 +141,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jules Feiffer"
+      person_id: "60854"
+    - department: "writing"
+      role: "Writer"
+      name: "Jules Feiffer"
+      person_id: "60854"
     - department: "direction"
       role: "director"
       name: "John Madden"
@@ -443,8 +451,6 @@ No orchestra credits recorded.
 | Produced in Association with | The Shubert Organization, Wayne M Rogers |
 | Property Master | Laura Koch |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Jules Feiffer |
-| playwright | Jules Feiffer |
 | production photographer | Martha Swope |
 | technical supervisor | Inc. Theatrical Services |
 

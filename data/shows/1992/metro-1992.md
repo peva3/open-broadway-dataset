@@ -407,6 +407,10 @@ people:
       role: "Assistant Conductor"
       name: "Nicholas Archer"
       person_id: "84531"
+    - department: "writing"
+      role: "bookwriter (english)"
+      name: "Mary Bracken Phillips"
+      person_id: "75617"
     - department: "direction"
       role: "choreographer"
       name: "Janusz Józefowicz"
@@ -810,7 +814,6 @@ No orchestra credits recorded.
 | Production Supervisor | Peter Lawrence |
 | Technical Supervisor | Arthur P Siccardi |
 | Vocal and Orchestral Arrangements | Janusz Stoklosa |
-| bookwriter (english) | Mary Bracken Phillips |
 | dance captain | Bill Burns |
 | musical coordinator | John Monaco |
 | production supervisor | Peter Lawrence |

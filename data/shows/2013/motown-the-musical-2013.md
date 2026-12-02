@@ -429,6 +429,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Berry Gordy"
+      person_id: "9809"
     - department: "direction"
       role: "assistant choreographer"
       name: "Brian H Brooks"
@@ -1739,10 +1743,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2075,7 +2079,6 @@ No guest appearances recorded.
 | Temptation, Robert Gordy, Contour, Jackson 5 | Ephraim Sykes |
 | Temptation, Wiley, Mickey Stevenson, Martin Luther King Jr., Commodore | Donald Webber Jr. |
 | Young Berry Gordy, Michael Jackson, Stevie Wonder | Jibreel Mawry, Raymond Luke Jr. |
-| bookwriter | Berry Gordy |
 | creative consultant | Christie Burton |
 | dance captain | Jamal Story |
 | moving light programmer | Sean Beach |

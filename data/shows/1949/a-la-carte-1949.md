@@ -42,6 +42,10 @@ people:
       role: "composer"
       name: "Victor Young"
       person_id: "107268"
+    - department: "writing"
+      role: "sketches"
+      name: "Henry Piffl"
+      person_id: "46324"
   producers: []
   crew: []
   orchestra: []
@@ -186,9 +190,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | Henry Piffl |
+No other credits credits recorded.
 
 ## Box Office
 

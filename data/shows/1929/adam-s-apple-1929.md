@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Test Dalton"
+      person_id: "103617"
+    - department: "writing"
+      role: "Writer"
+      name: "Test Dalton"
+      person_id: "103617"
     - department: "direction"
       role: "director"
       name: "Charles D Pitt"
@@ -247,10 +255,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Test Dalton |
-| playwright | Test Dalton |
+No other credits credits recorded.
 
 ## Box Office
 

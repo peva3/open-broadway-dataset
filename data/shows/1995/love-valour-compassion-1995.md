@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -742,10 +750,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -891,9 +899,7 @@ No orchestra credits recorded.
 | By Special Arrangement with | Jujamcyn Theaters |
 | Dialect Coach | Deborah Hecht |
 | Technical Supervisor | Neil A Mazzella |
-| Writer | Terrence McNally |
 | dialect consultant | Deborah Hecht |
-| playwright | Terrence McNally |
 | technical supervisor | Neil A Mazzella |
 
 ## Box Office

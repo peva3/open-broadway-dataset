@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Writer"
+      name: "W Somerset Maugham"
+      person_id: "108604"
     - department: "direction"
       role: "director"
       name: "Cedric Hardwicke"
@@ -326,8 +334,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Jacques Chambrun |
-| Writer | W Somerset Maugham |
-| playwright | W Somerset Maugham |
 | presenter | Jacques Chambrun |
 
 ## Box Office

@@ -415,6 +415,18 @@ people:
       role: "Orchestrations"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "writing"
+      role: "source material (based on motion picture)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Steven Spielberg"
+      person_id: "101713"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -1345,10 +1357,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1590,12 +1602,9 @@ No guest appearances recorded.
 | Produced in Association with | Amuse Inc, Barry Feirstein, Cathy Chernoff, Jamie deRoy, Joan Stein, Jon Murray, Kate Lear, Loraine Alterman Boyle, Matthew &amp; Joseph Deitch, Paula Herold, Rainerio J. Reyes, Remmel T. Dickinson, Rodney Rigby, Stephanie P McClelland, The 5th Avenue Theatre |
 | Rehearsal Pianist | Jason Sherbundy, Seth Farber |
 | Technical Supervisor | Christopher C Smith |
-| bookwriter | Terrence McNally |
 | concert master | Rick Dolan |
 | production assistant | Carly J Price |
 | production photographer | Joan Marcus |
-| source material (based on film) | Steven Spielberg |
-| source material (based on motion picture) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | "Smitty" Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

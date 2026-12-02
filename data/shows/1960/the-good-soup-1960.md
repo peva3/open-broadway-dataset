@@ -251,6 +251,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Félicien Marceau"
+      person_id: "37252"
+    - department: "writing"
+      role: "Writer"
+      name: "Félicien Marceau"
+      person_id: "37252"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -491,10 +503,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the original Paris production | André Barsacq |
-| Book Adaptation | Garson Kanin |
 | Sets and costumes supervised | William Pitkin |
-| Writer | Félicien Marceau |
-| playwright | Félicien Marceau |
 
 ## Box Office
 

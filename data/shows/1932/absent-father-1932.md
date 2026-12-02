@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Francis DeWitt"
+      person_id: "34988"
+    - department: "writing"
+      role: "Writer"
+      name: "Francis DeWitt"
+      person_id: "34988"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Bevans"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Francis DeWitt |
-| playwright | Francis DeWitt |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -264,6 +264,14 @@ people:
       role: "Incidental Music"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "writing"
+      role: "playwright"
+      name: "George Panetta"
+      person_id: "39224"
+    - department: "writing"
+      role: "Writer"
+      name: "George Panetta"
+      person_id: "39224"
     - department: "direction"
       role: "director"
       name: "Donald Driver"
@@ -518,10 +526,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Panetta |
-| playwright | George Panetta |
+No other credits credits recorded.
 
 ## Box Office
 

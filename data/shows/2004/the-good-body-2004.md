@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eve Ensler"
+      person_id: "32761"
+    - department: "writing"
+      role: "Writer"
+      name: "Eve Ensler"
+      person_id: "32761"
     - department: "direction"
       role: "director"
       name: "Peter Askin"
@@ -426,12 +434,10 @@ No orchestra credits recorded.
 | Set Design | Robert Brill |
 | Video Design | Wendall K Harrington |
 | Vocal Coach | Deborah Hecht |
-| Writer | Eve Ensler |
 | dialect coach | Deborah Hecht |
 | dramaturg | Priya Parmar |
 | original workshop | Seattle Repertory Theatre |
 | performance consultant | Carol Fox Prescott |
-| playwright | Eve Ensler |
 | production photographer | Joan Marcus |
 | production supervisor | Drew Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

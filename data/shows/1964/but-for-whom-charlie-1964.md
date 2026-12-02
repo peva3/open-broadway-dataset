@@ -129,6 +129,14 @@ people:
       role: "music arranger"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "director"
       name: "Elia Kazan"
@@ -359,8 +367,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | David Amram |
-| Writer | SN Behrman |
-| playwright | SN Behrman |
 
 ## Box Office
 

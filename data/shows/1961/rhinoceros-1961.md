@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -499,10 +507,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -653,11 +661,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Kerz | Louise Manning |
-| Playwright | Eugene Ionesco |
 | Produced in Association with | Seven Arts Associates Corp. |
 | Sound Engineer | Saki Oura |
 | Translator | Derek Prouse |
-| playwright | Eugene Ionesco |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

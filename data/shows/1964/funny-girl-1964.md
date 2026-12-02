@@ -754,6 +754,14 @@ people:
       role: "Assistant Vocal Arrangements"
       name: "Marvin Hamlisch"
       person_id: "75467"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Isobel Lennart"
+      person_id: "49047"
+    - department: "writing"
+      role: "Based on an Original Story by"
+      name: "Isobel Lennart"
+      person_id: "49047"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bud Spencer"
@@ -1525,7 +1533,6 @@ No guest appearances recorded.
 | Assistant to Miss Sharaff | Constance Ross |
 | Assistant to Mr. Randolph | Larry Reehling, Richard Burns |
 | Assistant to Mr. Styne | Dorothy Dicker |
-| Based on an Original Story by | Isobel Lennart |
 | Book | Isobel Lennart |
 | Dance Captain | Bud Spencer, Larry Fuller |
 | Head Music Copyist | Mathilde Pincus |
@@ -1540,7 +1547,6 @@ No guest appearances recorded.
 | orchestra personnel manager | Morris Stonzek |
 | production coordinator | Charlotte Dicker |
 | production supervisor | Jerome Robbins |
-| source material (based on story) | Isobel Lennart |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

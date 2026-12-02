@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anita Loos"
+      person_id: "5134"
+    - department: "writing"
+      role: "Writer"
+      name: "John Emerson"
+      person_id: "57388"
+    - department: "writing"
+      role: "Writer"
+      name: "Anita Loos"
+      person_id: "5134"
     - department: "direction"
       role: "director (staging)"
       name: "Anita Loos"
@@ -394,10 +406,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anita Loos, John Emerson |
-| playwright | Anita Loos |
+No other credits credits recorded.
 
 ## Box Office
 

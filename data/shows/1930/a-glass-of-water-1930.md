@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Scribe"
+      person_id: "32443"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Scribe"
+      person_id: "32443"
     - department: "direction"
       role: "director"
       name: "Maria Germanova"
@@ -274,10 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eugene Scribe |
-| playwright | Eugene Scribe |
+No other credits credits recorded.
 
 ## Box Office
 

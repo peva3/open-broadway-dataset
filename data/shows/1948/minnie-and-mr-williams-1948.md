@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Hughes"
+      person_id: "92835"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Hughes"
+      person_id: "92835"
     - department: "direction"
       role: "Staging"
       name: "Eddie Dowling"
@@ -276,10 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Richard Hughes |
-| playwright | Richard Hughes |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -385,6 +385,14 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack McGowan"
+      person_id: "50487"
+    - department: "writing"
+      role: "Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -623,8 +631,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Dorothy Fields, Harold Adamson |
 | Music | Burton Lane, Jimmy McHugh |
-| Writer | John McGowan |
-| bookwriter | Jack McGowan |
 
 ## Box Office
 

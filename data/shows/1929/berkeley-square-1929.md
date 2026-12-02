@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John L Balderston"
+      person_id: "57919"
+    - department: "writing"
+      role: "Writer"
+      name: "John L Balderston"
+      person_id: "57919"
     - department: "direction"
       role: "Director"
       name: "Gilbert Miller"
@@ -343,8 +351,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Suggested by "The Sense of the Past" by | Henry James |
-| Writer | John L Balderston |
-| playwright | John L Balderston |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

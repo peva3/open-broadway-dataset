@@ -182,6 +182,10 @@ people:
       role: "composer"
       name: "Jimmy Monaco"
       person_id: "55683"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William K Wells"
+      person_id: "110976"
   producers:
     - role: "producer"
       name: "Harry Delmar"
@@ -358,7 +362,6 @@ No orchestra credits recorded.
 | Book | William K Wells |
 | Lyrics | Ballard MacDonald, Billy Rose |
 | Music | Jesse Greer, Jimmy Monaco, Lester Lee |
-| bookwriter | William K Wells |
 
 ## Box Office
 

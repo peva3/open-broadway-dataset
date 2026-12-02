@@ -232,6 +232,10 @@ people:
       role: "Associate Music Director"
       name: "Adam Laird"
       person_id: "pbp-adamlaird"
+    - department: "writing"
+      role: "Writer"
+      name: "Cole Escola"
+      person_id: "pbp-coleescola"
     - department: "direction"
       role: "Director"
       name: "Sam Pinkleton"
@@ -1250,10 +1254,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1405,7 +1409,6 @@ No orchestra credits recorded.
 | Social Media | Austin Spero |
 | Technical Supervision | Hudson Theatrical Associates |
 | Vocal Consultant | Liz Caplan |
-| Writer | Cole Escola |
 
 ## Box Office
 

@@ -189,6 +189,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Cristofer"
+      person_id: "78558"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Cristofer"
+      person_id: "78558"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -592,8 +600,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Subsequently Produced | The Long Wharf Theatre |
-| Writer | Michael Cristofer |
-| playwright | Michael Cristofer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

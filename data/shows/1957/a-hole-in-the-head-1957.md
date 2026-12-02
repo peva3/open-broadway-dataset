@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Schulman"
+      person_id: "6743"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Schulman"
+      person_id: "6743"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -409,10 +417,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arnold Schulman |
-| playwright | Arnold Schulman |
+No other credits credits recorded.
 
 ## Box Office
 

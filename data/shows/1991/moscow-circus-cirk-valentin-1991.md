@@ -234,6 +234,10 @@ people:
       role: "composer"
       name: "Bobby Previte"
       person_id: "12324"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bob Bejan"
+      person_id: "11932"
     - department: "direction"
       role: "director (staging)"
       name: "Bob Bejan"
@@ -571,7 +575,6 @@ No orchestra credits recorded.
 | Music | Bobby Previte |
 | Production Supervisor | Robert Socha |
 | Vocal Coach | Paula Jean Eisenbarth |
-| bookwriter | Bob Bejan |
 | production supervisor | Robert Socha |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Paula Jean Eisenbarth |

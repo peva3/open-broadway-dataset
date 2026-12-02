@@ -135,6 +135,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "David Maraniss"
+      person_id: "22035"
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Simonson"
+      person_id: "31253"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eric Simonson"
+      person_id: "31253"
     - department: "direction"
       role: "technical director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -679,10 +691,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -840,15 +852,12 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | First Performed at | The Mahaiwe Performing Arts Center |
 | Photographer | Joan Marcus |
-| Playwright | Eric Simonson |
 | Produced in Association with | The National Football League |
 | Technical Supervision | Peter Fulbright |
 | dialect coach | Stephen Gabis |
 | moving light programmer | Sean Beach |
-| playwright | Eric Simonson |
 | presenter (original production) | Mahaiwe+Performing+Arts+Center |
 | production photographer | Joan Marcus |
-| source material (based on book) | David Maraniss |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

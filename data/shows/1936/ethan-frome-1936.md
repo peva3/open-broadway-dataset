@@ -223,6 +223,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Writer"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Davis"
+      person_id: "24219"
+    - department: "writing"
+      role: "Source Material, Novel"
+      name: "Edith Wharton"
+      person_id: "27228"
+    - department: "writing"
+      role: "Source Material, Previous Dramatization"
+      name: "Lowell Barrington"
+      person_id: "pbp-lowellbarrington"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -460,12 +480,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material, Novel | Edith Wharton |
-| Source Material, Previous Dramatization | Lowell Barrington |
-| Writer | Donald Davis, Owen Davis |
-| playwright | Owen Davis |
+No other credits credits recorded.
 
 ## Box Office
 

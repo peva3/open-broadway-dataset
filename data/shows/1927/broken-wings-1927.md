@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emilio Berisso"
+      person_id: "30652"
+    - department: "writing"
+      role: "Writer"
+      name: "Emilio Berisso"
+      person_id: "30652"
     - department: "direction"
       role: "director"
       name: "Hector C Quiroga"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Emilio Berisso |
-| playwright | Emilio Berisso |
+No other credits credits recorded.
 
 ## Box Office
 

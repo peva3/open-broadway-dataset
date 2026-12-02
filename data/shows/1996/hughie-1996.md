@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Al Pacino"
@@ -401,8 +409,6 @@ No orchestra credits recorded.
 | Artistic Associate | Michael Breault |
 | In Association with | The Long Wharf Theatre |
 | Photographer | T Charles Erickson |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 
 ## Box Office
 

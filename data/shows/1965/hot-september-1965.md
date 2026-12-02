@@ -135,6 +135,14 @@ people:
       role: "lyricist"
       name: "Rhoda Roberts"
       person_id: "92388"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "choreographer"
       name: "Joshua Logan"
@@ -293,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Paul Osborn |
-| source material (based on play) | William Inge |
+No other credits credits recorded.
 
 ## Box Office
 

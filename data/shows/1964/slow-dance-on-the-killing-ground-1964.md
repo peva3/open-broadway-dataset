@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Hanley"
+      person_id: "110800"
+    - department: "writing"
+      role: "Writer"
+      name: "William Hanley"
+      person_id: "110800"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -291,10 +299,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -399,10 +407,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Hanley |
-| playwright | William Hanley |
+No other credits credits recorded.
 
 ## Box Office
 

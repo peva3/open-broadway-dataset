@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Hunter Booth"
+      person_id: "57771"
+    - department: "writing"
+      role: "Writer"
+      name: "John Hunter Booth"
+      person_id: "57771"
     - department: "direction"
       role: "director (staging)"
       name: "Victor Morley"
@@ -259,10 +267,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Hunter Booth |
-| playwright | John Hunter Booth |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Murray Brown"
+      person_id: "83025"
+    - department: "writing"
+      role: "Writer"
+      name: "Murray Brown"
+      person_id: "83025"
     - department: "direction"
       role: "director (staging)"
       name: "Murray Brown"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Murray Brown |
-| playwright | Murray Brown |
+No other credits credits recorded.
 
 ## Box Office
 

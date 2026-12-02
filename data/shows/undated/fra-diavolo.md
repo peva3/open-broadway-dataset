@@ -39,6 +39,10 @@ people:
       role: "composer"
       name: "Daniel Auber"
       person_id: "20857"
+    - department: "writing"
+      role: "librettist"
+      name: "Eugene Scribe"
+      person_id: "32443"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -176,9 +180,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| librettist | Eugene Scribe |
+No other credits credits recorded.
 
 ## Box Office
 

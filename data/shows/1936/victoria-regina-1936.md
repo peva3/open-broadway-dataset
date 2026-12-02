@@ -494,6 +494,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Walter Leigh"
       person_id: "pbp-walterleigh"
+    - department: "writing"
+      role: "playwright"
+      name: "Laurence Housman"
+      person_id: "65126"
+    - department: "writing"
+      role: "Writer"
+      name: "Laurence Housman"
+      person_id: "65126"
     - department: "direction"
       role: "orchestra director"
       name: "Alexander Haas"
@@ -816,8 +824,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Laurence Housman |
-| playwright | Laurence Housman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

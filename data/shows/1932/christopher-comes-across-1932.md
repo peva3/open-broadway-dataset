@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hawthorne Hurst"
+      person_id: "44667"
+    - department: "writing"
+      role: "Writer"
+      name: "Hawthorne Hurst"
+      person_id: "44667"
     - department: "direction"
       role: "director (staging)"
       name: "Brock Pemberton"
@@ -334,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hawthorne Hurst |
-| playwright | Hawthorne Hurst |
+No other credits credits recorded.
 
 ## Box Office
 

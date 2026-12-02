@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Hervey Fox"
+      person_id: "87691"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Hervey Fox"
+      person_id: "87691"
     - department: "direction"
       role: "director (staging)"
       name: "Jo Graham"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Hervey Fox |
-| playwright | Paul Hervey Fox |
+No other credits credits recorded.
 
 ## Box Office
 

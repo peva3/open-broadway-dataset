@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Louis Barrault"
@@ -262,8 +270,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Ministry of Foreign Affairs of the French Government |
 | Produced under the Auspices of | Ministry of Foreign Affairs of the French Government |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
 
 ## Box Office
 

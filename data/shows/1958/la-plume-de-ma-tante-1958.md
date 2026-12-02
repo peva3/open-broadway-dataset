@@ -574,6 +574,10 @@ people:
       role: "Orchestrations"
       name: "Ronnie Monro"
       person_id: "pbp-ronniemonro"
+    - department: "writing"
+      role: "sketches"
+      name: "Robert Dhéry"
+      person_id: "93983"
     - department: "direction"
       role: "director"
       name: "Alec Shanks"
@@ -864,10 +868,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1077,7 +1081,6 @@ No guest appearances recorded.
 | costumes (gowns) | Jacques Estérel |
 | lyrics (english) | Ross Parker |
 | music contractor | Morris Stonzek |
-| sketches | Robert Dhéry |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 

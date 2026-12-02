@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fanny Todd Mitchell"
+      person_id: "33465"
+    - department: "writing"
+      role: "Writer"
+      name: "Fanny Todd Mitchell"
+      person_id: "33465"
+    - department: "writing"
+      role: "Source Material (from \"A Royal Family\")"
+      name: "Robert Marshall"
+      person_id: "94501"
     - department: "direction"
       role: "director (staging)"
       name: "George Marion"
@@ -321,11 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from "A Royal Family") | Robert Marshall |
-| Writer | Fanny Todd Mitchell |
-| playwright | Fanny Todd Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

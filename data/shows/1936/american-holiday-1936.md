@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Wineman Barker"
+      person_id: "2290"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin L. Barker"
+      person_id: "pbp-edwinlbarker"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Wineman Barker"
+      person_id: "2290"
     - department: "direction"
       role: "director (staging)"
       name: "Halstead Welles"
@@ -494,10 +506,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Wineman Barker, Edwin L. Barker |
-| playwright | Albert Wineman Barker |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Clark"
+      person_id: "12817"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Clark"
+      person_id: "12817"
     - department: "direction"
       role: "director"
       name: "Michael Lindsay Hogg"
@@ -421,10 +429,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -570,9 +578,7 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Mermaid Theatre Trust |
 | Production Assistant | Gary M Zabinski |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Brian Clark |
 | assistant to mr. nederlander | Stewart F Lane |
-| playwright | Brian Clark |
 | production assistant | Gary Zabinski |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |

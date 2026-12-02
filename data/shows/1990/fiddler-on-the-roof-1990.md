@@ -560,6 +560,14 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Sholom Aleichem"
+      person_id: "99985"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -968,10 +976,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1188,10 +1196,8 @@ No orchestra credits recorded.
 | Produced in Association with | A. Deshe, C. Itoh &amp; Co. Ltd, Tokyo Broadcasting System Intl., Inc. |
 | Sholom Aleichem's stories used by special permission of | Arnold Perl |
 | Technical Supervisor | Arthur P Siccardi |
-| bookwriter | Joseph Stein |
 | dance captain | Newton Cole |
 | musical coordinator | John Monaco |
-| source material (based on stories) | Sholom Aleichem |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

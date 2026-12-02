@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hardwick Nevin"
+      person_id: "43164"
+    - department: "writing"
+      role: "Writer"
+      name: "Hardwick Nevin"
+      person_id: "43164"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -354,10 +362,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hardwick Nevin |
-| playwright | Hardwick Nevin |
+No other credits credits recorded.
 
 ## Box Office
 

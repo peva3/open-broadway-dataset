@@ -105,6 +105,14 @@ people:
       role: "Incidental Music"
       name: "Zvi Rosen"
       person_id: "112655"
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Zio Tomer"
+      person_id: "9352"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Zio Tomer"
+      person_id: "9352"
     - department: "direction"
       role: "director"
       name: "Israel Becker"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben Zio Tomer |
-| playwright | Ben Zio Tomer |
+No other credits credits recorded.
 
 ## Box Office
 

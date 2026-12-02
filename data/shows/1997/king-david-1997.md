@@ -535,6 +535,10 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
     - department: "direction"
       role: "director"
       name: "Mike Ockrent"
@@ -903,7 +907,6 @@ No orchestra credits recorded.
 | Music | Alan Menken |
 | Musical Coordinator | John Miller |
 | Produced for Disney Theatrical Productions | Peter Schneider, Thomas Schumacher |
-| bookwriter | Tim Rice |
 | musical coordinator | John Miller |
 
 ## Box Office

@@ -164,6 +164,14 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -441,10 +449,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -586,9 +594,7 @@ No orchestra credits recorded.
 | Featuring "Trust No Man" written by | Lillian Hardeway Henderson |
 | Musician | Angela Bassett |
 | Photographer | Bert Andrews |
-| Writer | August Wilson |
 | associate to the production | Georgianne Walken |
-| playwright | August Wilson |
 | production photographer | Bert Andrews |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

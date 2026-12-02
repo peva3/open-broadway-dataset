@@ -287,6 +287,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Margaret Webster"
@@ -618,9 +626,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Contractor | Morris Stonzek |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | George Bernard Shaw |
 | music contractor | Morris Stonzek |
-| playwright | George Bernard Shaw |
 | production assistant | Virginia Pemberton |
 | production supervisor | Lawrence Langner |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

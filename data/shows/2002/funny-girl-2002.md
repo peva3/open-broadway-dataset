@@ -750,6 +750,22 @@ people:
       role: "Orchestrations for \"Sleep Now, Baby Bunting\""
       name: "Larry Blank"
       person_id: "64649"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Isobel Lennart"
+      person_id: "49047"
+    - department: "writing"
+      role: "adaptation"
+      name: "Tim Pinckney"
+      person_id: "104985"
+    - department: "writing"
+      role: "From an Original Story by"
+      name: "Isobel Lennart"
+      person_id: "49047"
+    - department: "writing"
+      role: "Concert Adaptation"
+      name: "Tim Pinckney"
+      person_id: "104985"
     - department: "direction"
       role: "director"
       name: "Peter Flynn"
@@ -1297,9 +1313,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Isobel Lennart |
-| Concert Adaptation | Tim Pinckney |
 | Concert Master | Ella Rutkovsky |
-| From an Original Story by | Isobel Lennart |
 | Lyrics | Bob Merrill |
 | Music | Jule Styne |
 | Music Contractor | Charles Gordon |
@@ -1308,10 +1322,8 @@ No guest appearances recorded.
 | Presented by arrangement with | Tams-Witmark Music Library, Inc. |
 | Produced for the Broadway stage | Ray Stark |
 | Rehearsal Pianist | Steve Marzullo |
-| adaptation | Tim Pinckney |
 | music contractor | Charles Gordon |
 | rehearsal pianist | Steve Marzullo |
-| source material (based on story) | Isobel Lennart |
 
 ## Box Office
 

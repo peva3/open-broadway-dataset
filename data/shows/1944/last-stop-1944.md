@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Kaye Davis"
+      person_id: "48767"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Kaye Davis"
+      person_id: "48767"
     - department: "direction"
       role: "director"
       name: "Irwin Piscator"
@@ -379,10 +387,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irving Kaye Davis |
-| playwright | Irving Kaye Davis |
+No other credits credits recorded.
 
 ## Box Office
 

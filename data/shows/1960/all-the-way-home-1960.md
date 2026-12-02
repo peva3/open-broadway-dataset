@@ -272,6 +272,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tad Mosel"
+      person_id: "102923"
+    - department: "writing"
+      role: "Writer"
+      name: "Tad Mosel"
+      person_id: "102923"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -530,10 +538,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -681,10 +689,8 @@ No orchestra credits recorded.
 | Based on the Pulitzer Prize novel <i>A Death in the Family</i> | James Agee |
 | Creative Consultant | Emma Agee Liss |
 | Produced in Association with | Arthur Cantor |
-| Writer | Tad Mosel |
 | assistant to mr. sovey | Domingo Rodriguez |
 | creative consultant | Emma Agee Liss |
-| playwright | Tad Mosel |
 | production assistant to mr. hays | Marshall Spiller |
 | theatre owner / operator | The Shubert Organization |
 

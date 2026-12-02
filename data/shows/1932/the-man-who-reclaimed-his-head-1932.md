@@ -363,6 +363,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Bart"
+      person_id: "53433"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Bart"
+      person_id: "53433"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert J Biberman"
@@ -568,10 +576,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jean Bart |
-| playwright | Jean Bart |
+No other credits credits recorded.
 
 ## Box Office
 

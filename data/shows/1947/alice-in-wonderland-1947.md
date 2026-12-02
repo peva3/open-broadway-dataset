@@ -526,6 +526,26 @@ people:
       role: "Conductor"
       name: "Tibor Kozma"
       person_id: "104880"
+    - department: "writing"
+      role: "playwright"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lewis Carroll"
+      person_id: "67003"
+    - department: "writing"
+      role: "Writer"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "writing"
+      role: "Writer"
+      name: "Florida Friebus"
+      person_id: "34345"
+    - department: "writing"
+      role: "Source Material (from the Tenniel Drawings of \"Alice in Wonderland\" and \"Through the Looking Glass\")"
+      name: "Lewis Carroll"
+      person_id: "67003"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -787,10 +807,6 @@ No orchestra credits recorded.
 | Marionette Direction | Ascanio Spolidoro |
 | Mask and Marionettes | Remo Bufano |
 | Music | Richard Addinsell |
-| Source Material (from the Tenniel Drawings of "Alice in Wonderland" and "Through the Looking Glass") | Lewis Carroll |
-| Writer | Eva LeGallienne, Florida Friebus |
-| bookwriter | Lewis Carroll |
-| playwright | Eva Le Gallienne |
 
 ## Box Office
 

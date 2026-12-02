@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hughes Allison"
+      person_id: "47755"
+    - department: "writing"
+      role: "Writer"
+      name: "Hughes Allison"
+      person_id: "47755"
     - department: "direction"
       role: "director (staging)"
       name: "Louis M Simon"
@@ -377,10 +385,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hughes Allison |
-| playwright | Hughes Allison |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -631,6 +631,14 @@ people:
       role: "Incidental Music"
       name: "John Gardner"
       person_id: "57525"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Marlowe"
+      person_id: "18113"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Marlowe"
+      person_id: "18113"
     - department: "direction"
       role: "director"
       name: "Tyrone Guthrie"
@@ -963,8 +971,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Donald Wolfit, Tyrone Guthrie |
 | Produced In Association with | The Stratford Festival of Canada |
-| Writer | Christopher Marlowe |
-| playwright | Christopher Marlowe |
 
 ## Box Office
 

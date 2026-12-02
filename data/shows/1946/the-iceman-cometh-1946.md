@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "publicity director"
       name: "Joseph Heidt"
@@ -449,8 +457,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Manager | Dixie French |
 | Production Design | Robert Edmond Jones |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

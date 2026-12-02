@@ -603,6 +603,14 @@ people:
       role: "Musical Director"
       name: "Maurice Abravanel"
       person_id: "77094"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "FJ Anstey"
+      person_id: "33330"
+    - department: "writing"
+      role: "adaptation"
+      name: "Leonard Foglia"
+      person_id: "66372"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Agnes De Mille"
@@ -967,9 +975,7 @@ No orchestra credits recorded.
 | Musical Arrangement | Kurt Weill |
 | Sound Consultant | Saki Oura |
 | Suggested by "The Tinted Venus" | F Anstey |
-| adaptation | Leonard Foglia |
 | sound (consultant) | Saki Oura |
-| source material (based on novel) | FJ Anstey |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sutton Vane"
+      person_id: "102289"
+    - department: "writing"
+      role: "Writer"
+      name: "Sutton Vane"
+      person_id: "102289"
     - department: "direction"
       role: "director"
       name: "Otto L Preminger"
@@ -335,8 +343,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Sutton Vane |
-| playwright | Sutton Vane |
 | theatre owner | Inc. Brady Enterprises |
 
 ## Box Office

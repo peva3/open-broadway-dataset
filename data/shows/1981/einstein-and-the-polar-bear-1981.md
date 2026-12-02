@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Griffin"
+      person_id: "105420"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Griffin"
+      person_id: "105420"
     - department: "direction"
       role: "director"
       name: "J Ranelli"
@@ -405,8 +413,6 @@ No orchestra credits recorded.
 | Initially presented as a staged reading at | The Eugene O'Neill Memorial Theatre Center |
 | Photographer | Martha Swope |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Tom Griffin |
-| playwright | Tom Griffin |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

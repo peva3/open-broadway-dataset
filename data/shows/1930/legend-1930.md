@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Johnson"
+      person_id: "89755"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Johnson"
+      person_id: "89755"
     - department: "direction"
       role: "director"
       name: "Joseph Latham"
@@ -232,8 +240,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Philip Johnson |
-| playwright | Philip Johnson |
 
 ## Box Office
 

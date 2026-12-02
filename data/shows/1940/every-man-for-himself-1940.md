@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Milton Lazarus"
+      person_id: "80099"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Lazarus"
+      person_id: "80099"
     - department: "direction"
       role: "director"
       name: "Arthur Ripley"
@@ -368,10 +376,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Milton Lazarus |
-| playwright | Milton Lazarus |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Kester"
+      person_id: "87751"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Kester"
+      person_id: "87751"
+    - department: "writing"
+      role: "Source Material (from the novel \"Bleak House\")"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Anglin"
@@ -369,11 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel "Bleak House") | Charles Dickens |
-| Writer | Paul Kester |
-| playwright | Paul Kester |
+No other credits credits recorded.
 
 ## Box Office
 

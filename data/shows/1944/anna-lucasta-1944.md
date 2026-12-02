@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Yordan"
+      person_id: "89877"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Yordan"
+      person_id: "89877"
     - department: "direction"
       role: "director"
       name: "Harry Wagstaff Gribble"
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Hilda Simm's Dance Arrangement | Rosetta LeNoire |
-| Writer | Philip Yordan |
-| playwright | Philip Yordan |
 
 ## Box Office
 

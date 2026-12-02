@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Friel"
+      person_id: "12854"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director"
       name: "Hilton Edwards"
@@ -444,10 +452,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -574,8 +582,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Michael White, Oscar Lewenstein |
-| Writer | Brian Friel |
-| playwright | Brian Friel |
 
 ## Box Office
 

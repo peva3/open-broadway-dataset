@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hutcheson Boyd"
+      person_id: "47823"
+    - department: "writing"
+      role: "Writer"
+      name: "Hutcheson Boyd"
+      person_id: "47823"
     - department: "direction"
       role: "director (staging)"
       name: "John Meehan"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hutcheson Boyd |
-| playwright | Hutcheson Boyd |
+No other credits credits recorded.
 
 ## Box Office
 

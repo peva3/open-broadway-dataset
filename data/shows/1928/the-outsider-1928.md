@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Brandon"
+      person_id: "24896"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Brandon"
+      person_id: "24896"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Atwill"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Brandon |
-| playwright | Dorothy Brandon |
+No other credits credits recorded.
 
 ## Box Office
 

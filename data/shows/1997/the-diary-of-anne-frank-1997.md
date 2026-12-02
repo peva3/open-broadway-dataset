@@ -196,6 +196,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Hackett"
+      person_id: "2097"
+    - department: "writing"
+      role: "source material"
+      name: "Anne Frank"
+      person_id: "5822"
+    - department: "writing"
+      role: "Playwright"
+      name: "Frances Goodrich"
+      person_id: "34643"
+    - department: "writing"
+      role: "Playwright"
+      name: "Albert Hackett"
+      person_id: "2097"
+    - department: "writing"
+      role: "New Adaptation"
+      name: "Wendy Kesselman"
+      person_id: "pbp-wendykesselman"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -711,10 +731,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -869,17 +889,13 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Coach | Gregory Schanuel |
 | Dialect Coach | Deborah Hecht |
-| New Adaptation | Wendy Kesselman |
 | Photographer | Joan Marcus |
-| Playwright | Albert Hackett, Frances Goodrich |
 | Production Staff | The Anne Frank Center USA, The Anne Frank Fonds |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | This production proudly supports | Survivors of the Shoah Visual History Foundation |
 | Vocal Coach | Deborah Hecht |
 | dialect/vocal coach | Deborah Hecht |
 | miss lavin's fur | Ben Kahn Furs |
-| playwright | Albert Hackett |
-| source material | Anne Frank |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Irving Berlin |
 

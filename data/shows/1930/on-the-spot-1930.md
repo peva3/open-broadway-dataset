@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar Wallace"
+      person_id: "26960"
+    - department: "writing"
+      role: "Writer"
+      name: "Edgar Wallace"
+      person_id: "26960"
     - department: "direction"
       role: "director"
       name: "Carol Reed"
@@ -330,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edgar Wallace |
-| playwright | Edgar Wallace |
+No other credits credits recorded.
 
 ## Box Office
 

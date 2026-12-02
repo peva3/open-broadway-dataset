@@ -432,6 +432,14 @@ people:
       role: "Dance Music Arrangements"
       name: "Sam Davis"
       person_id: "98068"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Daniel Wallace"
+      person_id: "21090"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "John August"
+      person_id: "56795"
     - department: "direction"
       role: "associate choreographer"
       name: "Chris Peterson"
@@ -1307,8 +1315,6 @@ No guest appearances recorded.
 | musical coordinator | Michael Keller |
 | production photographer | Paul Kolnik |
 | production supervisor | Joshua Halperin |
-| source material (based on novel) | Daniel Wallace |
-| source material (based on screenplay) | John August |
 | synthesizer programmer | James Abbott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

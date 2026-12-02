@@ -82,7 +82,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Caesar"
+      person_id: "6898"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Caesar"
+      person_id: "6898"
   producers:
     - role: "producer"
       name: "Robert V Newman"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Caesar |
-| playwright | Arthur Caesar |
+No other credits credits recorded.
 
 ## Box Office
 

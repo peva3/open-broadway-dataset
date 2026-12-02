@@ -165,6 +165,14 @@ people:
       role: "Incidental Music"
       name: "Ada Janik"
       person_id: "690"
+    - department: "writing"
+      role: "playwright"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "director"
       name: "Eric Concklin"
@@ -464,8 +472,6 @@ No orchestra credits recorded.
 | Originally presented | La+Mama Experimental+Theatre+Club |
 | Photographer | Peter Cunningham |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Harvey Fierstein |
-| playwright | Harvey Fierstein |
 | production photographer | Peter Cunningham |
 | technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

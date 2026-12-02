@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marcel Aymé"
+      person_id: "72074"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcel Aymé"
+      person_id: "72074"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "John Pauker"
+      person_id: "pbp-johnpauker"
     - department: "direction"
       role: "Director"
       name: "Leo Kerz"
@@ -398,11 +410,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | John Pauker |
-| Writer | Marcel Aymé |
-| playwright | Marcel Aymé |
+No other credits credits recorded.
 
 ## Box Office
 

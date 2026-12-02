@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edith Sommer"
+      person_id: "27201"
+    - department: "writing"
+      role: "Writer"
+      name: "Edith Sommer"
+      person_id: "27201"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -319,9 +327,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Audré |
-| Writer | Edith Sommer |
 | assistant to mr. oenslager | Klaus Holm |
-| playwright | Edith Sommer |
 | production assistant | Gertrude Applebaum |
 | theatre owner / operator | The Shubert Organization |
 

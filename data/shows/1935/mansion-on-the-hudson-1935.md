@@ -45,6 +45,14 @@ people:
       role: "music arranger"
       name: "Mischa Raginsky"
       person_id: "80465"
+    - department: "writing"
+      role: "playwright"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
+    - department: "writing"
+      role: "Writer"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
     - department: "direction"
       role: "director (staging)"
       name: "Cornelia Otis Skinner"
@@ -206,8 +214,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Mischa Raginsky |
-| Writer | Cornelia Otis Skinner |
-| playwright | Cornelia Otis Skinner |
 
 ## Box Office
 

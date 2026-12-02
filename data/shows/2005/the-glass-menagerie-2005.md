@@ -133,6 +133,14 @@ people:
       role: "composer (original music)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -579,10 +587,8 @@ No orchestra credits recorded.
 | Photographer | Paul Kolnik |
 | Presented by Special Arrangement with | The University of the South, Sewanee, Tennessee |
 | Technical Supervisor | Larry Morley |
-| Writer | Tennessee Williams |
 | dialect coach | Kate Maré |
 | logo & design | Frank Verlizzo |
-| playwright | Tennessee Williams |
 | production photographer | Paul Kolnik |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

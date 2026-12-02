@@ -232,6 +232,14 @@ people:
       role: "Incidental Music"
       name: "William Bolcom"
       person_id: "110271"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Carl Weber"
@@ -483,10 +491,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Molière |
-| playwright | Molière |
+No other credits credits recorded.
 
 ## Box Office
 

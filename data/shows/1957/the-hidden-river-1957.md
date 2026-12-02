@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustus Goetz"
+      person_id: "7731"
     - department: "direction"
       role: "director"
       name: "Robert Lewis"
@@ -326,8 +338,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Storm Jameson |
-| Writer | Augustus Goetz, Ruth Goetz |
-| playwright | Ruth Goetz |
 
 ## Box Office
 

@@ -148,6 +148,10 @@ people:
       role: "Musical Director"
       name: "Steve Marzullo"
       person_id: "101550"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Rosa Guy"
+      person_id: "95915"
     - department: "direction"
       role: "director"
       name: "Gerry McIntyre"
@@ -432,7 +436,6 @@ No orchestra credits recorded.
 | creative consultant | Ira Weitzman |
 | production photographer | Marc Bryan Brown |
 | sound (consultant) | Craig Cassidy |
-| source material (based on novel) | Rosa Guy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

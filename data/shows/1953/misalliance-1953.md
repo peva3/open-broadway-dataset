@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Cyril Ritchard"
@@ -378,9 +386,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Lemuel Ayers |
-| Writer | George Bernard Shaw |
 | assistant to mr. marre | Michael Wager |
-| playwright | George Bernard Shaw |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

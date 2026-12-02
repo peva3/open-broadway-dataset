@@ -145,6 +145,14 @@ people:
       role: "composer (incidental music)"
       name: "Richard Hartley"
       person_id: "92801"
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "Richard Eyre"
@@ -538,10 +546,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -676,8 +684,6 @@ No orchestra credits recorded.
 | Original Production | National Theatre |
 | Set Design | Bob Crowley |
 | Technical Supervisor | Aurora Productions |
-| Writer | David Hare |
-| playwright | David Hare |
 | technical supervisor | Aurora Productions |
 
 ## Box Office

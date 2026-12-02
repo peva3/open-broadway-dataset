@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Witney"
+      person_id: "37099"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Witney"
+      person_id: "37099"
     - department: "direction"
       role: "director (staging)"
       name: "George C Tyler"
@@ -242,10 +250,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Witney |
-| playwright | Frederick Witney |
+No other credits credits recorded.
 
 ## Box Office
 

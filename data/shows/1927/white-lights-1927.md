@@ -275,6 +275,10 @@ people:
       role: "Music Orchestrations"
       name: "Louis Katzman"
       person_id: "69146"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
     - department: "direction"
       role: "choreographer"
       name: "Ray Perez"
@@ -491,7 +495,6 @@ No orchestra credits recorded.
 | Book | Leo Donnelly, Paul Gerard Smith |
 | Lyrics | Al Dubin, Dolph Singer |
 | Music | J Fred Coots |
-| bookwriter | Paul Gerard Smith |
 
 ## Box Office
 

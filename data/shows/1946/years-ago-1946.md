@@ -104,6 +104,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Gordon"
+      person_id: "97178"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -352,7 +356,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Oenslager | Charles Elson |
-| Writer | Ruth Gordon |
 | assistant to mr. kanin | Kip Good |
 | assistant to mr. oenslager | Charles Elson |
 

@@ -49,6 +49,14 @@ people:
       role: "Incidental Music"
       name: "Wendy Blackstone"
       person_id: "109684"
+    - department: "writing"
+      role: "playwright"
+      name: "Anna Deavere Smith"
+      person_id: "5741"
+    - department: "writing"
+      role: "Writer"
+      name: "Anna Deavere Smith"
+      person_id: "5741"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -446,10 +454,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -573,9 +581,7 @@ No orchestra credits recorded.
 | Dramaturg | Kimberly T Flynn |
 | Production Supervisor | Neil A Mazzella |
 | Video Design | batwin + robin productions |
-| Writer | Anna Deavere Smith |
 | dramaturg | Kimberly T Flynn |
-| playwright | Anna Deavere Smith |
 | production supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

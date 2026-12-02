@@ -394,6 +394,10 @@ people:
       role: "Orchestrations"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "writing"
+      role: "Source Material (inspired by \"Knickerbocker History of New York\")"
+      name: "Washington Irving"
+      person_id: "pbp-washingtonirving"
     - department: "direction"
       role: "director (staging)"
       name: "Joshua Logan"
@@ -685,7 +689,6 @@ No orchestra credits recorded.
 | Lyrics | Maxwell Anderson |
 | Music | Kurt Weill |
 | Music Arrangements | Kurt Weill |
-| Source Material (inspired by "Knickerbocker History of New York") | Washington Irving |
 
 ## Box Office
 

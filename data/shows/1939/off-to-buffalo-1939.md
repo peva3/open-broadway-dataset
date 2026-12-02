@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen Boretz"
+      person_id: "3743"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -408,10 +420,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allen Boretz, Max Liebman |
-| playwright | Max Liebman |
+No other credits credits recorded.
 
 ## Box Office
 

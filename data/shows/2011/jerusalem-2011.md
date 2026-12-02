@@ -253,6 +253,14 @@ people:
       role: "Composer"
       name: "Stephen Warbeck"
       person_id: "101431"
+    - department: "writing"
+      role: "playwright"
+      name: "Jez Butterworth"
+      person_id: "55353"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jez Butterworth"
+      person_id: "55353"
     - department: "direction"
       role: "director"
       name: "Ian Rickson"
@@ -779,10 +787,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -946,14 +954,12 @@ No orchestra credits recorded.
 | Actors appeared with the permission of | Actors' Equity Association |
 | General Management | Stuart Thompson Productions |
 | Photographer | Joan Marcus |
-| Playwright | Jez Butterworth |
 | Production Management | Aurora Productions |
 | Set Design | Ultz |
 | U.K. General Management | Sonia Friedman Productions |
 | Vocal Coach | Andrew Wade |
 | Voice and Dialect Coach | Charmian Hoare |
 | dialect coach | Charmian Hoare |
-| playwright | Jez Butterworth |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ashley Dukes"
+      person_id: "7475"
+    - department: "writing"
+      role: "Writer"
+      name: "Ashley Dukes"
+      person_id: "7475"
     - department: "direction"
       role: "Staging"
       name: "Sam Wanamaker"
@@ -268,9 +276,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Harriett Ames |
-| Writer | Ashley Dukes |
 | from the French of | Henri Becque |
-| playwright | Ashley Dukes |
 
 ## Box Office
 

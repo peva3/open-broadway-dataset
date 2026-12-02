@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Inge"
+      person_id: "110894"
+    - department: "writing"
+      role: "Writer"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -346,10 +354,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -472,10 +480,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Zinn Arthur |
-| Writer | William Inge |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. mielziner | John Harvey |
-| playwright | William Inge |
 | production photographer | Zinn Arthur |
 | theatre owner / operator | Lee Shubert |
 

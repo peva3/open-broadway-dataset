@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dale Eunson"
+      person_id: "20515"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Eunson"
+      person_id: "20515"
     - department: "direction"
       role: "director"
       name: "Edward Childs Carpenter"
@@ -313,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dale Eunson |
-| playwright | Dale Eunson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -80,6 +80,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
     - department: "direction"
       role: "director"
       name: "Daniel Aukin"
@@ -532,10 +540,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Movement and Fights | David S Leong |
-| Playwright | Sam Shepard |
 | Produced in association with | The Williamstown Theatre Festival |
 | Vocal Coach | Deborah Hecht |
-| playwright | Sam Shepard |
 
 ## Box Office
 

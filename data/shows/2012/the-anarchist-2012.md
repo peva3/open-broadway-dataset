@@ -54,6 +54,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "David Mamet"
@@ -420,7 +424,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | David Mamet |
 | Production Photographer | Brigitte Lacombe, Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates |
 

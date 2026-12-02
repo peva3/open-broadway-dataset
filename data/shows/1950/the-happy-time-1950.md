@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "director"
       name: "Robert Lewis"
@@ -628,9 +636,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant To Aline Bernstein | Herbert Andrews |
 | Based On The Novel By | Robert Fontaine |
-| Writer | Samuel Taylor |
 | assistant to aline bernstein | Herbert Andrews |
-| playwright | Samuel Taylor |
 | theatre operator | Select Operating Corporation |
 
 ## Box Office

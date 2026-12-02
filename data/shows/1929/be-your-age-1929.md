@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas P Robinson"
+      person_id: "104691"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas P Robinson"
+      person_id: "104691"
+    - department: "writing"
+      role: "Writer"
+      name: "Esther Willard Bates"
+      person_id: "pbp-estherwillardbates"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -230,10 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Esther Willard Bates, Thomas P Robinson |
-| playwright | Thomas P Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

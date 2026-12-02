@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A B Sheffrin"
+      person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A B Sheffrin"
+      person_id: "122"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A B Sheffrin |
-| playwright | A B Sheffrin |
+No other credits credits recorded.
 
 ## Box Office
 

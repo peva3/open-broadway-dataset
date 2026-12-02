@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aben Kandel"
+      person_id: "581"
+    - department: "writing"
+      role: "Writer"
+      name: "Aben Kandel"
+      person_id: "581"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -463,10 +471,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aben Kandel |
-| playwright | Aben Kandel |
+No other credits credits recorded.
 
 ## Box Office
 

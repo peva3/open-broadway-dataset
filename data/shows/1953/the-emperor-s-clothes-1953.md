@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Tabori"
+      person_id: "39464"
+    - department: "writing"
+      role: "Writer"
+      name: "George Tabori"
+      person_id: "39464"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Clurman"
@@ -351,8 +359,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | The Playwrights' Company |
-| Writer | George Tabori |
-| playwright | George Tabori |
 
 ## Box Office
 

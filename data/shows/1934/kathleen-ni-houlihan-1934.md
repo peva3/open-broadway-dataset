@@ -33,7 +33,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Butler Yeats"
+      person_id: "110320"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,7 +177,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Elbert A Wickes |
-| playwright | William Butler Yeats |
 | presenter | Elbert A Wickes |
 
 ## Box Office

@@ -106,6 +106,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Mark Rosenblatt"
+      person_id: "pbp-markrosenblatt"
     - department: "direction"
       role: "Director"
       name: "Nicholas Hytner"
@@ -558,10 +562,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -677,7 +681,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Digital Content & Social Media | Marathon Digital |
-| Playwright | Mark Rosenblatt |
 | Production Management | Juniper Street Productions |
 | Voice and Dialect Coach | Andrew Wade |
 

@@ -209,6 +209,14 @@ people:
       role: "Incidental Music"
       name: "David Shire"
       person_id: "22282"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Ustinov"
+      person_id: "89452"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Ustinov"
+      person_id: "89452"
     - department: "direction"
       role: "director"
       name: "John Dexter"
@@ -475,8 +483,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Jerry Adler |
-| Writer | Peter Ustinov |
-| playwright | Peter Ustinov |
 | production assistant | Theodore S Chapin |
 | production supervisor | Jerry Adler |
 

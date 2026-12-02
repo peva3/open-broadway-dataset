@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Spalding Gray"
+      person_id: "100658"
+    - department: "writing"
+      role: "Writer"
+      name: "Spalding Gray"
+      person_id: "100658"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -271,9 +279,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | LCT Dramaturg | Anne Cattaneo |
-| Writer | Spalding Gray |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Spalding Gray |
 
 ## Box Office
 

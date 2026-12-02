@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Rosenfeld"
+      person_id: "11258"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Rosenfield"
+      person_id: "pbp-billrosenfield"
     - department: "design"
       role: "costume designer"
       name: "David Toser"
@@ -191,10 +199,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bill Rosenfield |
-| playwright | Bill Rosenfeld |
+No other credits credits recorded.
 
 ## Box Office
 

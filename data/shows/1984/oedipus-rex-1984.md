@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "director"
       name: "Minos Volanakis"
@@ -230,8 +238,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | The American Hellenic Alliance |
 | Translator | Minos Volanakis |
-| Writer | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

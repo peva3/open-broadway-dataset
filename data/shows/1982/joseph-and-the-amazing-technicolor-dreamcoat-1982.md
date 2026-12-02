@@ -419,6 +419,10 @@ people:
       role: "Musical Supervisor"
       name: "Jeremy Stone"
       person_id: "54757"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Joni Masella"
@@ -851,10 +855,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1059,7 +1063,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | David Land, The Robert Stigwood Organization Ltd. |
 | assistant to mr. eigsti | Tom Cariello |
 | assistant to ms. dolan | Danajean Cicerchi |
-| bookwriter | Tim Rice |
 | copyist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestra personnel manager | Earl Shendell |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

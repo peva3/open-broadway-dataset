@@ -819,6 +819,10 @@ people:
       role: "Musical Director"
       name: "Max Steiner"
       person_id: "77421"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -1125,7 +1129,6 @@ No orchestra credits recorded.
 | Lyrics | Arthur Swanstrom, Benny Davis |
 | Military Direction | Harry Holbrook |
 | Music | J Fred Coots |
-| bookwriter | Fred Thompson |
 
 ## Box Office
 

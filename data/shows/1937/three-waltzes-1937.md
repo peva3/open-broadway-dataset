@@ -559,6 +559,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "direction"
       role: "Staging and Direction"
       name: "Hassard Short"
@@ -846,7 +850,6 @@ No orchestra credits recorded.
 | Dances Staged | Chester Hale |
 | From the Play | Armin Robinson, Paul Knepler |
 | assistant to hassard short | Jerome Whyte |
-| bookwriter | Rowland Leigh |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

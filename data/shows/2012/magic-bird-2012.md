@@ -129,6 +129,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Simonson"
+      person_id: "31253"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eric Simonson"
+      person_id: "31253"
     - department: "direction"
       role: "director"
       name: "Thomas Kail"
@@ -531,12 +539,10 @@ No orchestra credits recorded.
 | General Management | Bespoke Theatricals |
 | Media Design | Jeff Sugg |
 | Original Music | Nevin Steinberg |
-| Playwright | Eric Simonson |
 | Produced in Association with | National Basketball Association |
 | Production Management | Martin Pavloff, Rose Palombo |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | David Benken |
-| playwright | Eric Simonson |
 
 ## Box Office
 

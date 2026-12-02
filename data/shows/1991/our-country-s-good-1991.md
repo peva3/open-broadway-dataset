@@ -206,6 +206,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Timberlake Wertenbaker"
+      person_id: "105015"
+    - department: "writing"
+      role: "Writer"
+      name: "Timberlake Wertenbaker"
+      person_id: "105015"
     - department: "direction"
       role: "director"
       name: "Mark Lamos"
@@ -548,10 +556,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -694,9 +702,7 @@ No orchestra credits recorded.
 | Based on the novel <i>The Playmaker</i> | Thomas Keneally |
 | Dialect Consultant | Elizabeth Smith |
 | Produced under the auspices of | The Broadway Alliance |
-| Writer | Timberlake Wertenbaker |
 | dialect consultant | Elizabeth Smith |
-| playwright | Timberlake Wertenbaker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

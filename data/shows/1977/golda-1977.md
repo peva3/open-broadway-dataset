@@ -432,6 +432,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Gibson"
+      person_id: "110676"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -759,8 +767,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Visuals | Lucie D Grosvenor |
-| Writer | William Gibson |
-| playwright | William Gibson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

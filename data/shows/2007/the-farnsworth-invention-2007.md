@@ -347,6 +347,10 @@ people:
       role: "composer (original music)"
       name: "Andrew Lippa"
       person_id: "4749"
+    - department: "writing"
+      role: "Playwright"
+      name: "Aaron Sorkin"
+      person_id: "503"
     - department: "direction"
       role: "assistant director"
       name: "Daisy Walker"
@@ -996,7 +1000,6 @@ No orchestra credits recorded.
 | Music | Andrew Lippa |
 | Originally presented in the "Page to Stage" Program | LaJolla Playhouse |
 | Photographer | Joan Marcus |
-| Playwright | Aaron Sorkin |
 | Production Dramaturg | Adam Greenfield |
 | Promotions | HHC Marketing |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |

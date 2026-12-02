@@ -631,6 +631,10 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "assistant choreographer"
       name: "Danny Dare"
@@ -920,7 +924,6 @@ No orchestra credits recorded.
 | Entire Production Supervisor | Philip Goodman |
 | Lyrics | Bert Kalmar, Harry Ruby |
 | Music | Bert Kalmar, Harry Ruby |
-| bookwriter | Fred Thompson |
 
 ## Box Office
 

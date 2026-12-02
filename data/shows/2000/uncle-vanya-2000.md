@@ -196,6 +196,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -678,10 +682,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -846,7 +850,6 @@ No orchestra credits recorded.
 | Dramaturg | Jill Rachel Morris |
 | Original music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | Anton Chekhov |
 | Technical Supervisor | Unitech II, Corp |
 | Translation | Mike Poulton |
 | Vocal Consultant | Elizabeth Smith |

@@ -400,6 +400,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "Libretto"
+      name: "Rida Johnson Young"
+      person_id: "93393"
     - department: "direction"
       role: "director (staging)"
       name: "Alonzo Price"
@@ -625,7 +629,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Art Direction | Charles Baatz |
 | Book | Rida Johnson Young |
-| Libretto | Rida Johnson Young |
 | Lyrics | Rida Johnson Young |
 | Marionettes | Tony Sarg |
 | Music | Victor Herbert |

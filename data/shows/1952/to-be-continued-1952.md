@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Marchant"
+      person_id: "111122"
+    - department: "writing"
+      role: "Writer"
+      name: "William Marchant"
+      person_id: "111122"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Marchant |
-| playwright | William Marchant |
+No other credits credits recorded.
 
 ## Box Office
 

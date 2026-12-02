@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Claiborne Foster"
+      person_id: "18311"
+    - department: "writing"
+      role: "Writer"
+      name: "Claiborne Foster"
+      person_id: "18311"
     - department: "direction"
       role: "director"
       name: "Ralph Bellamy"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Claiborne Foster |
-| playwright | Claiborne Foster |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Jonson"
+      person_id: "9225"
     - department: "direction"
       role: "Staging"
       name: "Donald Wolfit"
@@ -326,8 +334,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced By Arrangement With | Advance Players Association, Ltd. |
-| Writer | Ben Jonson |
-| playwright | Ben Jonson |
 
 ## Box Office
 

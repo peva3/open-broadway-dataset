@@ -581,6 +581,10 @@ people:
       role: "Musical Supervisor"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "assistant to the director"
       name: "Brad Rouse"
@@ -1460,10 +1464,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1735,7 +1739,6 @@ No guest appearances recorded.
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
 | promotions | Keith Hurd |
-| source material (based on concept) | Alfred Uhry |
 
 ## Box Office
 

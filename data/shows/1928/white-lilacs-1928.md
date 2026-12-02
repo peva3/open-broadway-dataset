@@ -365,6 +365,18 @@ people:
       role: "Musical Director"
       name: "Pierce de Reeder"
       person_id: "90148"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "writing"
+      role: "Source Material (Melodies)"
+      name: "Frédéric Chopin"
+      person_id: "37233"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "Sigurd Johannsen"
+      person_id: "pbp-sigurdjohannsen"
     - department: "direction"
       role: "director"
       name: "George Marion"
@@ -604,9 +616,6 @@ No orchestra credits recorded.
 | Lyrics | Harry B Smith |
 | Music | Karl Hajos |
 | Production Supervisor | JJ Shubert |
-| Source Material (Melodies) | Frédéric Chopin |
-| Source Material (from the German) | Sigurd Johannsen |
-| bookwriter | Harry B Smith |
 
 ## Box Office
 

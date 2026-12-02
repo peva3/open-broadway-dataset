@@ -377,6 +377,10 @@ people:
       role: "Orchestration"
       name: "Charles L Cooke"
       person_id: "16590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leigh Whipper"
+      person_id: "65813"
     - department: "direction"
       role: "choreographer"
       name: "Marcus Slayter"
@@ -610,7 +614,6 @@ No orchestra credits recorded.
 | Book | Billy Mills, Leigh Whipper |
 | Lyrics | Al Wilson, Charles Weinberg, Ken Macomber, Porter Grainger |
 | Music | Al Wilson, Charles Weinberg, Ken Macomber, Porter Grainger |
-| bookwriter | Leigh Whipper |
 
 ## Box Office
 

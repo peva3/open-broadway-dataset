@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "George C Scott"
@@ -507,8 +515,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

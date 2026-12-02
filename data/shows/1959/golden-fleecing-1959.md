@@ -153,6 +153,14 @@ people:
       role: "Incidental Music"
       name: "Dana Suesse"
       person_id: "20818"
+    - department: "writing"
+      role: "playwright"
+      name: "Lorenzo Semple Jr."
+      person_id: "68571"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorenzo Semple Jr."
+      person_id: "68571"
     - department: "direction"
       role: "director"
       name: "Abe Burrows"
@@ -381,9 +389,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Lorenzo Semple Jr. |
 | assistant to mr. burrows | Evelyn Greene |
-| playwright | Lorenzo Semple Jr. |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

@@ -615,6 +615,18 @@ people:
       role: "Orchestration"
       name: "Emil Gerstenberger"
       person_id: "30584"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fanny Todd Mitchell"
+      person_id: "33465"
+    - department: "writing"
+      role: "Source Material"
+      name: "Kurt Breuer"
+      person_id: "pbp-kurtbreuer"
+    - department: "writing"
+      role: "Source Material"
+      name: "Heinz Merley"
+      person_id: "pbp-heinzmerley"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -918,10 +930,8 @@ No orchestra credits recorded.
 | Prince Stephan | Bartlett Simmons |
 | Prinz | Peter Petraitis |
 | Rausenbach | Solly Ward |
-| Source Material | Heinz Merley, Kurt Breuer |
 | Vita | Gertrude Lang |
 | Zenzi | Marjorie Leach |
-| bookwriter | Fanny Todd Mitchell |
 
 ## Box Office
 

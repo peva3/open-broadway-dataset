@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacinto Benavente"
+      person_id: "50037"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacinto Benavente"
+      person_id: "50037"
     - department: "direction"
       role: "director (staging)"
       name: "Claude Bragdon"
@@ -353,8 +361,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | John Garrett Underhill |
-| Writer | Jacinto Benavente |
-| playwright | Jacinto Benavente |
 
 ## Box Office
 

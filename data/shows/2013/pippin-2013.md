@@ -438,6 +438,10 @@ people:
       role: "Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Roger O Hirson"
+      person_id: "95437"
     - department: "direction"
       role: "assistant choreographer"
       name: "Brad Musgrove"
@@ -2076,10 +2080,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2362,7 +2366,6 @@ No guest appearances recorded.
 | Technical Supervisor | Jake Bell |
 | Website Design | ARTHOUSE |
 | assistant dance captain | Philip Rosenberg |
-| bookwriter | Roger O Hirson |
 | circus creator | Gypsy Snider |
 | design supervisor | Edward Pierce |
 | dialect coach | Nancy Houfek |

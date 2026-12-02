@@ -227,6 +227,14 @@ people:
       role: "composer"
       name: "Tom Bennett"
       person_id: "105295"
+    - department: "writing"
+      role: "playwright"
+      name: "Laurence Stallings"
+      person_id: "65145"
+    - department: "writing"
+      role: "Writer"
+      name: "Laurence Stallings"
+      person_id: "65145"
     - department: "direction"
       role: "director"
       name: "John Haggott"
@@ -418,8 +426,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Tom Bennett |
-| Writer | Laurence Stallings |
-| playwright | Laurence Stallings |
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Doyle"
+      person_id: "110518"
+    - department: "writing"
+      role: "Writer"
+      name: "William Doyle"
+      person_id: "110518"
     - department: "direction"
       role: "director"
       name: "William Streett"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Doyle |
-| playwright | William Doyle |
+No other credits credits recorded.
 
 ## Box Office
 

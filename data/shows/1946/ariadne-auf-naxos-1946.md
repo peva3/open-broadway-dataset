@@ -178,6 +178,14 @@ people:
       role: "composer"
       name: "Richard Strauss"
       person_id: "93176"
+    - department: "writing"
+      role: "librettist"
+      name: "Hugo Von Hofmannstahl"
+      person_id: "47782"
+    - department: "writing"
+      role: "Libretto"
+      name: "Hugo Von Hofmannstahl"
+      person_id: "47782"
     - department: "direction"
       role: "director (staging)"
       name: "Leopold Sachse"
@@ -371,10 +379,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Hugo Von Hofmannstahl |
 | Music | Richard Strauss |
 | Translation of Prologue | Lewis Sydenham |
-| librettist | Hugo Von Hofmannstahl |
 
 ## Box Office
 

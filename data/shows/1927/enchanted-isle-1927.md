@@ -393,6 +393,10 @@ people:
       role: "Music Orchestrations"
       name: "Charles Berton"
       person_id: "15977"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ida Hoyt Chamberlain"
+      person_id: "48031"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Eagle"
@@ -631,7 +635,6 @@ No orchestra credits recorded.
 | Book | Ida Hoyt Chamberlain |
 | Lyrics | Ida Hoyt Chamberlain |
 | Music | Ida Hoyt Chamberlain |
-| bookwriter | Ida Hoyt Chamberlain |
 
 ## Box Office
 

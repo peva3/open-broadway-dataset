@@ -306,6 +306,14 @@ people:
       role: "Vocal Arrangements"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charlotte Zaltzberg"
+      person_id: "17404"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "director/choreographer"
       name: "Donald McKayle"
@@ -620,10 +628,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -772,8 +780,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Edwin Judd Woldin |
 | Incidental arrangements | Dorothea Freitag |
 | Music | Edwin Judd Woldin |
-| bookwriter | Charlotte Zaltzberg |
-| source material (based on play) | Lorraine Hansberry |
 
 ## Box Office
 

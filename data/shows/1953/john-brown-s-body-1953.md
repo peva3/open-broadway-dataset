@@ -252,6 +252,18 @@ people:
       role: "On stage Choral Director"
       name: "Richard White"
       person_id: "93259"
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Vincent Benet"
+      person_id: "101426"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Vincent Benet"
+      person_id: "101426"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Charles Laughton"
+      person_id: "16624"
     - department: "direction"
       role: "director"
       name: "Charles Laughton"
@@ -500,15 +512,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Charles Laughton |
 | Manager | Les Thomas |
 | Midwestern Representative | Arthur Goldsmith |
 | Music | Walter Schumann |
 | National Tour Coordinator and Eastern Representative | Julian Olney |
 | Sound Effects | Walter Schumann |
 | Western Presentation Division | Dorothy Olney |
-| Writer | Stephen Vincent Benet |
-| playwright | Stephen Vincent Benet |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

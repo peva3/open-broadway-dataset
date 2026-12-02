@@ -196,6 +196,10 @@ people:
       role: "Incidental Music"
       name: "Gregory Gobernik"
       person_id: "41972"
+    - department: "writing"
+      role: "Writer"
+      name: "Mikhael Bulgakov"
+      person_id: "79661"
     - department: "direction"
       role: "director"
       name: "Boris A Morozov"
@@ -526,7 +530,6 @@ No orchestra credits recorded.
 | Costumes Realized by | Cynthia Doty |
 | Sound Consultant | Leslie R Ginsberg |
 | Translator | Frank Dwyer, Nicholas Saunders |
-| Writer | Mikhael Bulgakov |
 | sound consultant | Leslie R Ginsberg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

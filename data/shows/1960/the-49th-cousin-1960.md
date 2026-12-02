@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Florence Lowe"
+      person_id: "34136"
+    - department: "writing"
+      role: "Writer"
+      name: "Florence Lowe"
+      person_id: "34136"
+    - department: "writing"
+      role: "Writer"
+      name: "Caroline Francke"
+      person_id: "14912"
     - department: "direction"
       role: "director"
       name: "Jack Smight"
@@ -323,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Caroline Francke, Florence Lowe |
-| playwright | Florence Lowe |
+No other credits credits recorded.
 
 ## Box Office
 

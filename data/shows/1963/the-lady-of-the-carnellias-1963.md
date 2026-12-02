@@ -199,6 +199,10 @@ people:
       role: "composer (incidental music)"
       name: "Ned Rorem"
       person_id: "84064"
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Franco Zeffirelli"
@@ -402,9 +406,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Terrence McNally |
+No other credits credits recorded.
 
 ## Box Office
 

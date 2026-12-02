@@ -92,6 +92,10 @@ people:
       role: "Music Director"
       name: "Andy Einhorn"
       person_id: "4862"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Joe Landry"
+      person_id: "pbp-joelandry"
     - department: "direction"
       role: "Director"
       name: "Jerry Zaks"
@@ -445,7 +449,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Joe Landry |
 | Based on the story "The Greatest Gift" by | Philip Van Doren Stern |
 | Music Coordinator | Kimberlee Wertz |
 | Production Management | Juniper Street Productions |

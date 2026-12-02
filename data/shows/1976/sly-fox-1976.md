@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "playwright"
+      name: "Larry Gelbart"
+      person_id: "64702"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -516,10 +528,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -672,9 +684,6 @@ No orchestra credits recorded.
 | Based on "Volpone" | Ben Jonson |
 | Production Design | George Jenkins |
 | Technical Advisor | Mitch Miller |
-| Writer | Larry Gelbart |
-| playwright | Larry Gelbart |
-| source material (based on play) | Ben Jonson |
 | technical advisor | Mitch Miller |
 
 ## Box Office

@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carson McCullers"
+      person_id: "15187"
+    - department: "writing"
+      role: "Writer"
+      name: "Carson McCullers"
+      person_id: "15187"
     - department: "direction"
       role: "director"
       name: "George Keathley"
@@ -413,9 +421,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Associate to Mr. Mielziner | John Harvey |
 | Photographer | Werner Kuhn |
-| Writer | Carson McCullers |
 | associate to mr. mielziner | John Harvey |
-| playwright | Carson McCullers |
 | production photographer | Werner Kuhn |
 
 ## Box Office

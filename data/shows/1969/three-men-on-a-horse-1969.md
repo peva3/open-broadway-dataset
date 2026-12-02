@@ -210,6 +210,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -482,8 +494,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Bert Andrews |
 | Produced in association with | Henry R Stern |
-| Writer | George Abbott, John Cecil Holm |
-| playwright | John Cecil Holm |
 | production photographer | Bert Andrews |
 
 ## Box Office

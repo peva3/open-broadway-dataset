@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "director"
       name: "David Cromer"
@@ -615,10 +623,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -769,11 +777,9 @@ No orchestra credits recorded.
 | Dialect Coach | Howard Samuelsohn |
 | General Management | Stuart Thompson Productions |
 | Photographer | Joan Marcus |
-| Playwright | John Guare |
 | Production Management | Aurora Productions |
 | dialect coach | Howard Samuelsohn |
 | moving light programmer | Timothy F Rogers |
-| playwright | John Guare |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

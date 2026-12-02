@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Manuel Seff"
+      person_id: "71931"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Brecher"
+      person_id: "pbp-irvingbrecher"
+    - department: "writing"
+      role: "Writer"
+      name: "Manuel Seff"
+      person_id: "71931"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -353,10 +365,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irving Brecher, Manuel Seff |
-| playwright | Manuel Seff |
+No other credits credits recorded.
 
 ## Box Office
 

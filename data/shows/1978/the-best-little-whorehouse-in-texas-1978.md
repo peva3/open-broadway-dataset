@@ -626,6 +626,10 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
     - department: "direction"
       role: "associate choreographer"
       name: "Thommie Walsh"
@@ -1196,10 +1200,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1451,7 +1455,6 @@ No guest appearances recorded.
 | assistant to mr. parichy | Toni Goldin |
 | assistant to ms. roth | Gary Jones |
 | band member | Chuck Zeuren |
-| bookwriter | Peter Masterson |
 | dance captain | Jerry Yoder |
 | fiddle | Ernie Reed |
 | on stage musician | Ed Xiques |

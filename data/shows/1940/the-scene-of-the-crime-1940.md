@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Gould"
+      person_id: "35498"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Gould"
+      person_id: "35498"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -313,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Gould |
-| playwright | Frank Gould |
+No other credits credits recorded.
 
 ## Box Office
 

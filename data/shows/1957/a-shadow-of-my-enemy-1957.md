@@ -172,6 +172,14 @@ people:
       role: "Conductor"
       name: "Noah Greenberg"
       person_id: "85055"
+    - department: "writing"
+      role: "playwright"
+      name: "Sol Stein"
+      person_id: "100481"
+    - department: "writing"
+      role: "Writer"
+      name: "Sol Stein"
+      person_id: "100481"
     - department: "direction"
       role: "director"
       name: "Daniel Petrie"
@@ -399,8 +407,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Seymour Barab |
-| Writer | Sol Stein |
-| playwright | Sol Stein |
 
 ## Box Office
 

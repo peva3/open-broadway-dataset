@@ -168,6 +168,14 @@ people:
       role: "Incidental Music"
       name: "Margaret Larkin"
       person_id: "72517"
+    - department: "writing"
+      role: "playwright"
+      name: "Edmund Day"
+      person_id: "27287"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmund Day"
+      person_id: "27287"
     - department: "direction"
       role: "director (staging)"
       name: "Lawrence Marston"
@@ -340,10 +348,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edmund Day |
-| playwright | Edmund Day |
+No other credits credits recorded.
 
 ## Box Office
 

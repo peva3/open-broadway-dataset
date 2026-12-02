@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luther Davis"
+      person_id: "70247"
+    - department: "writing"
+      role: "Writer"
+      name: "Luther Davis"
+      person_id: "70247"
     - department: "direction"
       role: "director"
       name: "Herman Shumlin"
@@ -366,8 +374,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Shore Leave" | Frederic Wakeman |
-| Writer | Luther Davis |
-| playwright | Luther Davis |
 
 ## Box Office
 

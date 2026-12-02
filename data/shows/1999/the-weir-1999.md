@@ -95,6 +95,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conor McPherson"
+      person_id: "19490"
     - department: "direction"
       role: "director"
       name: "Ian Rickson"
@@ -665,7 +669,6 @@ No orchestra credits recorded.
 | Special Effects | Bill McComb, Chic Silber |
 | Technical Supervisor | Tech Production Services, Inc. |
 | Vocal Coach | Deborah Hecht |
-| playwright | Conor McPherson |
 | promotions | Seth L Schapiro |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

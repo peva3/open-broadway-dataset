@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Powers"
+      person_id: "105570"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Powers"
+      person_id: "105570"
     - department: "direction"
       role: "director (staging)"
       name: "Tom Powers"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Tom Powers |
-| playwright | Tom Powers |
+No other credits credits recorded.
 
 ## Box Office
 

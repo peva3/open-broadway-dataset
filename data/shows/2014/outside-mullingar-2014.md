@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick Shanley"
+      person_id: "58311"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Patrick Shanley"
+      person_id: "58311"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -456,10 +464,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -595,10 +603,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Stephen Gabis |
-| Playwright | John Patrick Shanley |
 | Production Photographer | Joan Marcus |
 | dialect coach | Stephen Gabis |
-| playwright | John Patrick Shanley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

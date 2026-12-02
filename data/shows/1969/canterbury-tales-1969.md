@@ -571,6 +571,14 @@ people:
       role: "Vocal Arrangements"
       name: "Oscar Kosarin"
       person_id: "86235"
+    - department: "writing"
+      role: "source material (based on books)"
+      name: "Geoffrey Chaucer"
+      person_id: "38189"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Martin Starkie"
+      person_id: "75372"
     - department: "direction"
       role: "director"
       name: "Martin Starkie"
@@ -810,10 +818,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1019,11 +1027,9 @@ No orchestra credits recorded.
 | Music Contractor | Morris Stonzek |
 | Photographer | Bert Andrews |
 | Produced by arrangement with | Classic Presentations Limited |
-| bookwriter | Martin Starkie |
 | dance captain | Bert Michaels |
 | music contractor | Morris Stonzek |
 | production photographer | Bert Andrews |
-| source material (based on books) | Geoffrey Chaucer |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

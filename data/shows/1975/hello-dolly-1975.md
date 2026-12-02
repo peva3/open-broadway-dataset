@@ -515,6 +515,14 @@ people:
       role: "Musical Director"
       name: "Alfonso Cavaliere"
       person_id: "2838"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Jack Craig"
@@ -841,11 +849,9 @@ No orchestra credits recorded.
 | Music | Jerry Herman |
 | Produced in Association with | Theatre Now, Inc. |
 | Production Supervisor | Mitch Miller |
-| bookwriter | Michael Stewart |
 | costumes supervisor | Robert Pusilo |
 | dance captain | Ron Crofoot |
 | production supervisor | Mitch Miller |
-| source material (based on play) | Thornton Wilder |
 
 ## Box Office
 

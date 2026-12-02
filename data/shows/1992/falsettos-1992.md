@@ -248,6 +248,10 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Alison Fraser"
       person_id: "3592"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -981,10 +985,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1163,7 +1167,6 @@ No guest appearances recorded.
 | Technical Supervisor | Arthur P Siccardi |
 | assistant to mr. stein | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. hould-ward | Claudia Stephens |
-| bookwriter | James Lapine |
 | music arrangements | Michael Starobin |
 | music contractor | John Monaco |
 | music preparation | Emily Grishman |

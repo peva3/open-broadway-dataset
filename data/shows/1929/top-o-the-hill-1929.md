@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Kenyon"
+      person_id: "16564"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Kenyon"
+      person_id: "16564"
     - department: "direction"
       role: "director"
       name: "C Worthington Miner"
@@ -246,10 +254,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Kenyon |
-| playwright | Charles Kenyon |
+No other credits credits recorded.
 
 ## Box Office
 

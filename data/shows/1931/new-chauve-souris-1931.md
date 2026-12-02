@@ -243,7 +243,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nikita Balieff"
+      person_id: "84837"
   producers:
     - role: "producer"
       name: "Morris Gest"
@@ -414,7 +418,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Nikita Balieff |
-| bookwriter | Nikita Balieff |
 
 ## Box Office
 

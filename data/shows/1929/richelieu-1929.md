@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Bulwer-Lytton"
+      person_id: "100348"
+    - department: "writing"
+      role: "Writer"
+      name: "Sir Edward Bulwer-Lytton"
+      person_id: "pbp-siredwardbulwerlytton"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Arthur Goodrich"
+      person_id: "7022"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hampden"
@@ -355,11 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Arthur Goodrich |
-| Writer | Sir Edward Bulwer-Lytton |
-| playwright | Edward Bulwer-Lytton |
+No other credits credits recorded.
 
 ## Box Office
 

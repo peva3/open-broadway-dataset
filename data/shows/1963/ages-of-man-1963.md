@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "Technical Director"
       name: "Robert Buccolo"
@@ -228,7 +232,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Shakespeare Anthology by | George Rylands |
 | Scenes and Sonnets | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

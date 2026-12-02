@@ -82,6 +82,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Kerr"
+      person_id: "53612"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -375,8 +383,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | Jean Kerr |
-| playwright | Jean Kerr |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

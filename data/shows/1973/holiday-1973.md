@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "director"
       name: "Michael Montel"
@@ -447,11 +455,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Consultant | Paul Gemignani |
 | Photographer | Van Williams |
-| Writer | Philip Barry |
 | assistant to mr. billington | Judith Binus |
 | assistant to mr. brooks | Clifford Capone |
 | assistant to mr. burbridge | John Dapper |
-| playwright | Philip Barry |
 | production photographer | Van Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

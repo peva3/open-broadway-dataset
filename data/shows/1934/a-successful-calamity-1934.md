@@ -118,6 +118,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clare Kummer"
+      person_id: "18577"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Gilmore"
@@ -272,9 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Clare Kummer |
+No other credits credits recorded.
 
 ## Box Office
 

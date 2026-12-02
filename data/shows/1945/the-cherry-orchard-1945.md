@@ -188,6 +188,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director (staging)"
       name: "Eva LeGallienne"
@@ -383,7 +387,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Irina Skariatina |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

@@ -140,6 +140,10 @@ people:
       role: "Musical Director"
       name: "Margaret Kennedy"
       person_id: "72496"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Asadata Dafora"
+      person_id: "7451"
     - department: "direction"
       role: "director (staging)"
       name: "Asadata Dafora"
@@ -317,7 +321,6 @@ No orchestra credits recorded.
 | Book | Asadata Dafora |
 | Lyrics | Asadata Dafora |
 | Music | Asadata Dafora |
-| bookwriter | Asadata Dafora |
 
 ## Box Office
 

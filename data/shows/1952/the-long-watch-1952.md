@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harvey Haislip"
+      person_id: "44568"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Haislip"
+      person_id: "44568"
     - department: "direction"
       role: "director (staging)"
       name: "John Larson"
@@ -331,10 +339,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harvey Haislip |
-| playwright | Harvey Haislip |
+No other credits credits recorded.
 
 ## Box Office
 

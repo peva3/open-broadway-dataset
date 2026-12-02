@@ -270,6 +270,14 @@ people:
       role: "Incidental Music"
       name: "Charles Paul"
       person_id: "pbp-charlespaul"
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "director"
       name: "Alfred Lunt"
@@ -519,8 +527,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the memoir <i>Promise at Dawn</i> | Romain Gary |
 | Produced in Association with | Samuel Taylor |
-| Writer | Samuel Taylor |
-| playwright | Samuel Taylor |
 
 ## Box Office
 

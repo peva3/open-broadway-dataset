@@ -201,6 +201,14 @@ people:
       role: "composer (original music)"
       name: "Corin Buckeridge"
       person_id: "19759"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -605,10 +613,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -762,13 +770,11 @@ No orchestra credits recorded.
 | Dialect Consultant | Elizabeth Smith |
 | Music | Corin Buckeridge |
 | Photographer | Carol Rosegg |
-| Playwright | Tom Stoppard |
 | Set Design | Hildegard Bechtler |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | U.K. General Management | Sonia Friedman Productions |
 | US General Management | 101 Productions, Ltd. |
 | dialect consultant | Elizabeth Smith |
-| playwright | Tom Stoppard |
 | production photographer | Carol Rosegg |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

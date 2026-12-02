@@ -93,6 +93,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Adrienne Kennedy"
+      person_id: "pbp-adriennekennedy"
     - department: "direction"
       role: "Director"
       name: "Kenny Leon"
@@ -526,10 +530,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -648,7 +652,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Content and Community | Super Awesome Friends |
 | Original Music | Dwight D Andrews |
-| Playwright | Adrienne Kennedy |
 | Production Photography | Richard Termine |
 | Set Design | Beowulf Boritt |
 | Technical Supervision | Hudson Theatrical Associates |

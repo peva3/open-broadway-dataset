@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director (staging)"
       name: "Worthington Miner"
@@ -324,9 +328,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Maxwell Anderson |
+No other credits credits recorded.
 
 ## Box Office
 

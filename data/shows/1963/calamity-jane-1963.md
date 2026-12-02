@@ -37,6 +37,14 @@ people:
       role: "composer"
       name: "Sammy Fain"
       person_id: "98276"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles K Freeman"
+      person_id: "16543"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "James O'Hanlon"
+      person_id: "51989"
   producers: []
   crew: []
   orchestra: []
@@ -177,10 +185,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Charles K Freeman |
-| source material (based on screenplay) | James O'Hanlon |
+No other credits credits recorded.
 
 ## Box Office
 

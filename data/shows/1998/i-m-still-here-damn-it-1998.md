@@ -40,7 +40,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sandra Bernhard"
+      person_id: "98463"
+    - department: "writing"
+      role: "Writer"
+      name: "Sandra Bernhard"
+      person_id: "98463"
   producers:
     - role: "producer"
       name: "Arielle Tepper Madover"
@@ -341,8 +349,6 @@ No design credits recorded.
 | Production Supervisor | Gene O'Donovan |
 | Scenic Consultant | Paul Holt |
 | Sound Consultant | Nelson &amp; O'Reilly Productions |
-| Writer | Sandra Bernhard |
-| playwright | Sandra Bernhard |
 | production supervisor | Gene O'Donovan |
 | scenic consultant | Paul Holt |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

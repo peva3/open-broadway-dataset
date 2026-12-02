@@ -358,6 +358,14 @@ people:
       role: "Musical Director"
       name: "Charles Jaffe"
       person_id: "16530"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -671,9 +679,7 @@ No orchestra credits recorded.
 | Lyrics | Stephen Sondheim |
 | Music | Leonard Bernstein |
 | Original Scenic Production | Oliver Smith |
-| bookwriter | Arthur Laurents |
 | costume supervisor | Stanley Simmons |
-| source material (based on concept) | Jerome Robbins |
 
 ## Box Office
 

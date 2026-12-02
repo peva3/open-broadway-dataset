@@ -625,6 +625,10 @@ people:
       role: "Choral Music Arrangements"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -1187,7 +1191,6 @@ No orchestra credits recorded.
 | assistant to mr. bay | Joe Weishar |
 | assistant to mr. saddler | Stuart Hodes |
 | assistant to mr. white | Connie Ross |
-| bookwriter | Don Appell |
 | orchestra personnel manager | Sol Gusikoff |
 | production assistant | Eugene Secunda |
 | production associate | Rose Kovner |

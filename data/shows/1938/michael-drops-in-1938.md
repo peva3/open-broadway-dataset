@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Du Bois"
+      person_id: "110520"
+    - department: "writing"
+      role: "Writer"
+      name: "William Du Bois"
+      person_id: "110520"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Massey"
@@ -256,10 +264,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Du Bois |
-| playwright | William Du Bois |
+No other credits credits recorded.
 
 ## Box Office
 

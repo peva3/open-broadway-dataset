@@ -115,6 +115,10 @@ people:
       role: "Arranger"
       name: "Natalie Hays Hammond"
       person_id: "83817"
+    - department: "writing"
+      role: "playwright"
+      name: "Natalie Hays Hammond"
+      person_id: "83817"
     - department: "direction"
       role: "director (staging)"
       name: "Martha Graham"
@@ -287,9 +291,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Natalie Hays Hammond |
+No other credits credits recorded.
 
 ## Box Office
 

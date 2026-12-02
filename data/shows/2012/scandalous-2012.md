@@ -357,6 +357,10 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Paul Raiman"
       person_id: "87927"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Kathie Lee Gifford"
+      person_id: "62429"
     - department: "direction"
       role: "director"
       name: "David Armstrong"
@@ -737,10 +741,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -945,7 +949,6 @@ No guest appearances recorded.
 | Produced in Association with | The 5th Avenue Theatre |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Jeremy Daniel |
-| bookwriter | Kathie Lee Gifford |
 
 ## Box Office
 

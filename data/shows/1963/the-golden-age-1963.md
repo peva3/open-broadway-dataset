@@ -95,6 +95,14 @@ people:
       role: "Musical Director"
       name: "Sydney Beck"
       person_id: "102515"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Johnson"
+      person_id: "92857"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Johnson"
+      person_id: "92857"
     - department: "direction"
       role: "director"
       name: "Douglas Campbell"
@@ -283,8 +291,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On The Writings | Thomas Dekker, William Shakespeare |
 | Music | Sydney Beck |
-| Writer | Richard Johnson |
-| playwright | Richard Johnson |
 
 ## Box Office
 

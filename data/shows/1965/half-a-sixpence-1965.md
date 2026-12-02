@@ -481,6 +481,14 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Beverley Cross"
+      person_id: "10913"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "HG Wells"
+      person_id: "42797"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -988,10 +996,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1228,12 +1236,10 @@ No orchestra credits recorded.
 | Lyrics | David Heneker |
 | Music | David Heneker |
 | Orchestra Personnel Manager | Morris Stonzek |
-| bookwriter | Beverley Cross |
 | costume supervisor | Jane Greenwood |
 | dance captain | Eleonore Treiber |
 | orchestra personnel manager | Morris Stonzek |
 | settings/costumes | Loudon Sainthill |
-| source material (based on novel) | HG Wells |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

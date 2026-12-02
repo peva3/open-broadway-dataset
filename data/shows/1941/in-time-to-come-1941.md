@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Koch"
+      person_id: "47454"
+    - department: "writing"
+      role: "Writer"
+      name: "John Huston"
+      person_id: "57775"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Koch"
+      person_id: "47454"
     - department: "direction"
       role: "director (staging)"
       name: "Otto Preminger"
@@ -371,10 +383,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard Koch, John Huston |
-| playwright | Howard Koch |
+No other credits credits recorded.
 
 ## Box Office
 

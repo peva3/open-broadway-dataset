@@ -184,6 +184,14 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "Playwright"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "director"
       name: "Michael Wilson"
@@ -601,9 +609,7 @@ No orchestra credits recorded.
 | LCT Dramaturg | Anne Cattaneo |
 | Original Music and Sound | John Gromada |
 | Photographer | Joan Marcus |
-| Playwright | Horton Foote |
 | Technical Supervisor | Patrick Merryman, William Nagle |
-| playwright | Horton Foote |
 
 ## Box Office
 

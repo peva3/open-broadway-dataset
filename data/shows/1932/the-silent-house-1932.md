@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Pickett"
+      person_id: "39247"
+    - department: "writing"
+      role: "Writer"
+      name: "John G. Brandon"
+      person_id: "pbp-johngbrandon"
+    - department: "writing"
+      role: "Writer"
+      name: "George Pickett"
+      person_id: "39247"
     - department: "direction"
       role: "director (staging)"
       name: "Carl Hunt"
@@ -294,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Pickett, John G. Brandon |
-| playwright | George Pickett |
+No other credits credits recorded.
 
 ## Box Office
 

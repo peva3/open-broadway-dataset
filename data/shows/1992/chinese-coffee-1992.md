@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Lewis"
+      person_id: "48364"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Lewis"
+      person_id: "48364"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -346,8 +354,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literary Advisor | Nancy Bosco |
-| Writer | Ira Lewis |
-| playwright | Ira Lewis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

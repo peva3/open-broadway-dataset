@@ -118,6 +118,14 @@ people:
       role: "composer"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Eliam Kraiem"
+      person_id: "29306"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eliam Kraiem"
+      person_id: "29306"
     - department: "direction"
       role: "director"
       name: "Garry Hynes"
@@ -472,10 +480,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -622,7 +630,6 @@ No orchestra credits recorded.
 | Original Production | The Long Wharf Theatre |
 | Originally Developed at | Cherry Lane Theatre |
 | Photographer | Joan Marcus |
-| Playwright | Eliam Kraiem |
 | Promotions | HHC Marketing |
 | Set Design | Francis O'Connor |
 | Special Effects | Gregory Meeh |
@@ -631,7 +638,6 @@ No orchestra credits recorded.
 | dialect coach | Stephen Gabis |
 | fight direction | Thomas Schall |
 | photographer | Joan Marcus |
-| playwright | Eliam Kraiem |
 | special effects associate | Patrick M Boyd |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alma Wilson"
+      person_id: "3985"
+    - department: "writing"
+      role: "Writer"
+      name: "Alma Wilson"
+      person_id: "3985"
     - department: "direction"
       role: "director (staging)"
       name: "Zeke Colvan"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alma Wilson |
-| playwright | Alma Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

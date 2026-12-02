@@ -234,6 +234,10 @@ people:
       role: "musical director"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Jean Arnold"
+      person_id: "53419"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -424,9 +428,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on novel) | Jean Arnold |
+No other credits credits recorded.
 
 ## Box Office
 

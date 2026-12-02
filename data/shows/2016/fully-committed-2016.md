@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Becky Mode"
+      person_id: "8986"
+    - department: "writing"
+      role: "Playwright"
+      name: "Becky Mode"
+      person_id: "8986"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -450,11 +458,9 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | General Management | 321 Theatrical Management |
 | Original Music | Jeff Richmond |
-| Playwright | Becky Mode |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | original music | Jeff Richmond |
-| playwright | Becky Mode |
 
 ## Box Office
 

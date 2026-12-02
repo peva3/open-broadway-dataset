@@ -217,6 +217,14 @@ people:
       role: "Incidental Music"
       name: "Richard Cumming"
       person_id: "92634"
+    - department: "writing"
+      role: "playwright"
+      name: "Roland van Zandt"
+      person_id: "95532"
+    - department: "writing"
+      role: "Writer"
+      name: "Roland van Zandt"
+      person_id: "95532"
     - department: "direction"
       role: "director"
       name: "Adrian Hall"
@@ -455,10 +463,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roland van Zandt |
-| playwright | Roland van Zandt |
+No other credits credits recorded.
 
 ## Box Office
 

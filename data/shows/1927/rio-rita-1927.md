@@ -1065,6 +1065,10 @@ people:
       role: "Orchestrator"
       name: "Frank Parry"
       person_id: "35840"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -1422,7 +1426,6 @@ No stage crew credits recorded.
 | Lyrics | Joseph McCarthy |
 | Music | Harry Tierney |
 | Production Supervisor | Florenz Ziegfeld Jr. |
-| bookwriter | Fred Thompson |
 | production supervisor | Florenz Ziegfeld Jr. |
 
 ## Box Office

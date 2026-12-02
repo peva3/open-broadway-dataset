@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Esme Wynne Tyson"
+      person_id: "31705"
+    - department: "writing"
+      role: "Writer"
+      name: "Esme Wynne Tyson"
+      person_id: "31705"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Esme Wynne Tyson |
-| playwright | Esme Wynne Tyson |
+No other credits credits recorded.
 
 ## Box Office
 

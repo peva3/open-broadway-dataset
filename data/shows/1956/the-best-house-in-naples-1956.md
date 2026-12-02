@@ -126,6 +126,10 @@ people:
       role: "composer (incidental music)"
       name: "George Bassman"
       person_id: "38349"
+    - department: "writing"
+      role: "playwright"
+      name: "Eduardo De Filippo"
+      person_id: "27620"
     - department: "direction"
       role: "assistant to the director"
       name: "Michael Shurtleff"
@@ -307,9 +311,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Eduardo De Filippo |
+No other credits credits recorded.
 
 ## Box Office
 

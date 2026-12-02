@@ -247,6 +247,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Noah"
+      person_id: "94597"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Noah"
+      person_id: "94597"
     - department: "direction"
       role: "director"
       name: "Howard Da Silva"
@@ -478,10 +486,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Noah |
-| playwright | Robert Noah |
+No other credits credits recorded.
 
 ## Box Office
 

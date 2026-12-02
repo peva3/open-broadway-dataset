@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Zindel"
+      person_id: "88108"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Zindel"
+      person_id: "88108"
     - department: "direction"
       role: "assistant to the director"
       name: "Barry Grove"
@@ -391,9 +399,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Gordon Crowe |
-| Writer | Paul Zindel |
 | assistant to mr. aronstein | Larry Metzler |
-| playwright | Paul Zindel |
 
 ## Box Office
 

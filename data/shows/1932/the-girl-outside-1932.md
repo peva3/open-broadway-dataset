@@ -69,6 +69,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Merwin"
+      person_id: "98390"
+    - department: "writing"
+      role: "Writer"
+      name: "John King Hodges"
+      person_id: "pbp-johnkinghodges"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Merwin"
+      person_id: "98390"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -233,10 +245,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John King Hodges, Samuel Merwin |
-| playwright | Samuel Merwin |
+No other credits credits recorded.
 
 ## Box Office
 

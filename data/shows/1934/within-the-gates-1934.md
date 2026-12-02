@@ -508,6 +508,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
     - department: "direction"
       role: "choreographer"
       name: "Elsa Findlay"
@@ -749,10 +757,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sean O'Casey |
-| playwright | Sean O'Casey |
+No other credits credits recorded.
 
 ## Box Office
 

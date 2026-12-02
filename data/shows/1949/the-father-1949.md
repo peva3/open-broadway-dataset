@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Robert L Joseph"
+      person_id: "94368"
     - department: "direction"
       role: "director"
       name: "Raymond Massey"
@@ -386,11 +398,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Robert L Joseph |
 | Produced In Association With | Harry Brandt |
-| Writer | August Strindberg |
 | assistant to mr. oenslager | Frederick Stover |
-| playwright | August Strindberg |
 
 ## Box Office
 

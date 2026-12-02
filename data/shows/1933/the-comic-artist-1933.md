@@ -69,6 +69,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Matson"
+      person_id: "85450"
+    - department: "writing"
+      role: "Writer"
+      name: "Susan Glaspell"
+      person_id: "102094"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Matson"
+      person_id: "85450"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur J Beckhard"
@@ -233,10 +245,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norman Matson, Susan Glaspell |
-| playwright | Norman Matson |
+No other credits credits recorded.
 
 ## Box Office
 

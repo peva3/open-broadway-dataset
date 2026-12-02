@@ -522,6 +522,10 @@ people:
       role: "Vocal Arrangement"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director"
       name: "Charles Walters"
@@ -952,7 +956,6 @@ No orchestra credits recorded.
 | assistant to miss tamaris | Daniel Nagrin |
 | assistant to mr. blackton | Morton Kahn |
 | assistant to mr. melziner | John Harvey |
-| bookwriter | Herbert Fields |
 | costumes | Irene Sharaff |
 | music contractor | Sol Gusikoff |
 | production associate | Simon P Herman |

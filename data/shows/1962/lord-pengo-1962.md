@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "director"
       name: "Vincent J Donehue"
@@ -389,13 +397,11 @@ No orchestra credits recorded.
 | Assistant to Miss Ballard | Florence Klotz |
 | Assistant to Mr. Smith | Jack Brown |
 | Suggested by his New Yorker Series "The Days of Duveen" | SN Behrman |
-| Writer | SN Behrman |
 | assistant to miss ballard | Florence Klotz |
 | assistant to miss rosenthal | Marian Kinsella |
 | assistant to mr. donehue | Janet O'Morrison |
 | assistant to mr. gregory | John Disborough |
 | assistant to mr. smith | Jack Brown |
-| playwright | SN Behrman |
 
 ## Box Office
 

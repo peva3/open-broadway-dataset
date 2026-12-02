@@ -33,6 +33,10 @@ people:
       role: "composer/lyricist"
       name: "Sid Cherry"
       person_id: "100025"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Strzempek"
+      person_id: "111554"
     - department: "design"
       role: "scenic designer"
       name: "Eugene Lee"
@@ -181,9 +185,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | William Strzempek |
+No other credits credits recorded.
 
 ## Box Office
 

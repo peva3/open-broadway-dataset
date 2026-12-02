@@ -262,6 +262,10 @@ people:
       role: "Musical Director"
       name: "Gerald Gutierrez"
       person_id: "39886"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Boris Tumarin"
@@ -574,7 +578,6 @@ No orchestra credits recorded.
 | Dances staged | Elizabeth Keen |
 | Translator | Leonid Kipnis, Tyrone Guthrie |
 | Voice Consultant | Elizabeth Smith |
-| Writer | Anton Chekhov |
 | theatre owner / operator | Rebekah Harkness |
 
 ## Box Office

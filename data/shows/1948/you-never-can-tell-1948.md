@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Peter Ashmore"
@@ -291,9 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | George Bernard Shaw |
 | Produced In Association with | Alfred Fischer |
-| playwright | George Bernard Shaw |
 
 ## Box Office
 

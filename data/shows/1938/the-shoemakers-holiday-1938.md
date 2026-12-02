@@ -273,6 +273,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Dekker"
+      person_id: "104425"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Dekker"
+      person_id: "104425"
     - department: "direction"
       role: "assistant director"
       name: "Hiram Sherman"
@@ -534,8 +542,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Thomas Dekker |
-| playwright | Thomas Dekker |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

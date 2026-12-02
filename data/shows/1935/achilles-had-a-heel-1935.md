@@ -335,6 +335,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Flavin"
+      person_id: "75251"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Flavin"
+      person_id: "75251"
     - department: "direction"
       role: "Director"
       name: "Walter Hampden"
@@ -551,9 +559,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Production | Claude Bragdon |
-| Writer | Martin Flavin |
 | assistant to mr. bragdon | Emeline C Roche |
-| playwright | Martin Flavin |
 
 ## Box Office
 

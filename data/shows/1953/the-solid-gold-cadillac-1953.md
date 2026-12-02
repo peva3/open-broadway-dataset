@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Teichmann"
+      person_id: "47554"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Teichmann"
+      person_id: "47554"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "assistant to the director"
       name: "Ann Noyes"
@@ -452,8 +464,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | George S Kaufman, Howard Teichmann |
-| playwright | Howard Teichmann |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

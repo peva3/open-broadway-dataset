@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director (staging)"
       name: "George Schaefer"
@@ -405,8 +413,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

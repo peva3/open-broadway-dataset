@@ -108,6 +108,10 @@ people:
       role: "composer (incidental music)"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -306,9 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Benn W Levy |
+No other credits credits recorded.
 
 ## Box Office
 

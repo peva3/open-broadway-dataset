@@ -83,6 +83,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Peter Goldbaum"
+      person_id: "pbp-petergoldbaum"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Robin Short"
+      person_id: "pbp-robinshort"
     - department: "direction"
       role: "director (staging)"
       name: "John O'Shaughnessy"
@@ -262,10 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Peter Goldbaum, Robin Short |
-| Writer | August Strindberg |
 | from "Dodsdancen" | August Strindberg |
-| playwright | August Strindberg |
 
 ## Box Office
 

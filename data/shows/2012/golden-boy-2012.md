@@ -334,6 +334,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "producer (artistic director, lincoln center theater)"
       name: "Andre Bishop"
@@ -902,10 +910,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1077,11 +1085,9 @@ No music credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | Fight Captain | Daniel Jenkins |
-| Playwright | Clifford Odets |
 | Production Photographer | Paul Kolnik |
 | Set Design | Michael Yeargan |
 | Technical Supervision | Patrick Merryman, William Nagle |
-| playwright | Clifford Odets |
 
 ## Box Office
 

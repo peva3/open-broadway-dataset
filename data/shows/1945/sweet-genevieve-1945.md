@@ -41,6 +41,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "MG Chute"
+      person_id: "70874"
+    - department: "writing"
+      role: "Writer"
+      name: "MG Chute"
+      person_id: "70874"
+    - department: "writing"
+      role: "Writer"
+      name: "Marchette Chute"
+      person_id: "pbp-marchettechute"
     - department: "direction"
       role: "director"
       name: "Mina Cole"
@@ -195,10 +207,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | MG Chute, Marchette Chute |
-| playwright | MG Chute |
+No other credits credits recorded.
 
 ## Box Office
 

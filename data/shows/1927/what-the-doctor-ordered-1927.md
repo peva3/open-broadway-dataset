@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Caesar Dunn"
+      person_id: "13960"
+    - department: "writing"
+      role: "Writer"
+      name: "Caesar Dunn"
+      person_id: "13960"
     - department: "direction"
       role: "director (staging)"
       name: "John Cromwell"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Caesar Dunn |
-| playwright | Caesar Dunn |
+No other credits credits recorded.
 
 ## Box Office
 

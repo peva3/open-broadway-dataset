@@ -328,6 +328,18 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -664,8 +676,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literary Advisor | Penelope Hirsch |
-| Writer | George S Kaufman, Moss Hart |
-| playwright | George S Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "direction"
       role: "director"
       name: "George Seaton"
@@ -364,8 +372,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Norman Krasna |
-| playwright | Norman Krasna |
 | theatre owner / operator | Michael Myerberg |
 
 ## Box Office

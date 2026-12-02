@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - department: "writing"
+      role: "Writer"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - department: "writing"
+      role: "Source Material (from the French)"
+      name: "Jacques Natanson"
+      person_id: "pbp-jacquesnatanson"
     - department: "direction"
       role: "director"
       name: "William H Gilmore"
@@ -230,11 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the French) | Jacques Natanson |
-| Writer | E Ray Goetz |
-| playwright | E Ray Goetz |
+No other credits credits recorded.
 
 ## Box Office
 

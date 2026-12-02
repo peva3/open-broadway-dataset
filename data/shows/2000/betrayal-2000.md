@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -460,10 +468,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -597,9 +605,7 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | Production Coordinator | Kelly A Saxon |
 | Production Photographer | Joan Marcus |
-| Writer | Harold Pinter |
 | dialect coach | Kate Wilson |
-| playwright | Harold Pinter |
 | production coordinator | Kelly A Saxon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

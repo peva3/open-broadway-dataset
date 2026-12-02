@@ -54,7 +54,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Amy L Weber"
+      person_id: "4385"
+    - department: "writing"
+      role: "Writer"
+      name: "Amy L Weber"
+      person_id: "4385"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -198,10 +206,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Amy L Weber |
-| playwright | Amy L Weber |
+No other credits credits recorded.
 
 ## Box Office
 

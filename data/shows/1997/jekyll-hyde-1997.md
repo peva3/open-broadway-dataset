@@ -583,6 +583,14 @@ people:
       role: "Vocal Arrangements"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "writing"
+      role: "source material (based on novella)"
+      name: "Robert Louis Stevenson"
+      person_id: "94452"
     - department: "direction"
       role: "assistant to the director"
       name: "Jack Wetherall"
@@ -2551,13 +2559,11 @@ No guest appearances recorded.
 | Special Effects Design | Gregory Meeh |
 | Special Effects Technical Assistant | Dominic McGill |
 | Technical Supervisor | Joseph Patria |
-| bookwriter | Leslie Bricusse |
 | conceiver | Frank Wildhorn |
 | concert master | Dale Stuckenbruck |
 | fight captain | David Koch |
 | musical coordinator | John Miller |
 | public relations | Richard Kornberg +Associates |
-| source material (based on novella) | Robert Louis Stevenson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

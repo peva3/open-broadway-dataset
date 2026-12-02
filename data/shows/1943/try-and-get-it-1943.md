@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sheldon Davis"
+      person_id: "99677"
+    - department: "writing"
+      role: "Writer"
+      name: "Sheldon Davis"
+      person_id: "99677"
     - department: "direction"
       role: "director"
       name: "Frank Merlin"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sheldon Davis |
-| playwright | Sheldon Davis |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dana Burnet"
+      person_id: "20779"
+    - department: "writing"
+      role: "Writer"
+      name: "Dana Burnet"
+      person_id: "20779"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -399,10 +411,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dana Burnet, George Abbott |
-| playwright | Dana Burnet |
+No other credits credits recorded.
 
 ## Box Office
 

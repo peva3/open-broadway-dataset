@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Petersen"
+      person_id: "24067"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Petersen"
+      person_id: "24067"
     - department: "direction"
       role: "director"
       name: "Arthur Sherman"
@@ -255,10 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Don Petersen |
-| playwright | Don Petersen |
+No other credits credits recorded.
 
 ## Box Office
 

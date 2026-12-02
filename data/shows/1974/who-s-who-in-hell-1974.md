@@ -225,6 +225,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Ustinov"
+      person_id: "89452"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Ustinov"
+      person_id: "89452"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -460,8 +468,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Jerry Adler |
-| Writer | Peter Ustinov |
-| playwright | Peter Ustinov |
 | production supervisor | Jerry Adler |
 
 ## Box Office

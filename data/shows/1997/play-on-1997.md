@@ -347,6 +347,10 @@ people:
       role: "Musical Supervisor"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Cheryl L West"
+      person_id: "17505"
     - department: "direction"
       role: "assistant choreographer"
       name: "Delphine T Mantz"
@@ -787,10 +791,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -992,7 +996,6 @@ No guest appearances recorded.
 | Musical Coordinator | William Meade |
 | Photographer | Carol Rosegg |
 | Production Supervisor | Technical Theater Services, Ltd. |
-| bookwriter | Cheryl L West |
 | conceiver | Sheldon Epps |
 | creative consultant | Louis Johnson |
 | musical coordinator | William Meade |

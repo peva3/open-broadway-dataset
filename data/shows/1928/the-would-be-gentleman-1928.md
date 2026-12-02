@@ -304,6 +304,18 @@ people:
       role: "dance music arranger"
       name: "J Blake Scott"
       person_id: "49286"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "F Anstey"
+      person_id: "33132"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -540,16 +552,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | F Anstey |
 | Dance Arrangements | J Blake Scott |
 | Manager | Caroline King Drum |
 | Music | Alfred C. Reynolds |
 | Music Master | John Eldredge |
 | Music Master's Pupil | Adele Schuyler |
 | Musician | Abraham Batken, Constantine Shevtchen, Paul Zamulenko, Peter Tcharkovsky, Theodore Zarkevich |
-| Writer | Molière |
 | assistant to aline bernstein | Irene Sharaff |
-| playwright | Molière |
 
 ## Box Office
 

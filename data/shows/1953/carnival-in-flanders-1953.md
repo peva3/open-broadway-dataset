@@ -484,6 +484,26 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Jacques Feyder"
+      person_id: "51021"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Preston Sturges"
+      person_id: "90392"
+    - department: "writing"
+      role: "Source Material"
+      name: "Charles Spaak"
+      person_id: "pbp-charlesspaak"
+    - department: "writing"
+      role: "Source Material"
+      name: "Robert A. Stemmle"
+      person_id: "pbp-robertastemmle"
+    - department: "writing"
+      role: "Source Material"
+      name: "Bernard Zimmer"
+      person_id: "pbp-bernardzimmer"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -818,12 +838,9 @@ No orchestra credits recorded.
 | Manager | Albert H Rosen |
 | Music | James Van+Heusen |
 | Orchestra Personnel Manager | Meyer Davis |
-| Source Material | Bernard Zimmer, Charles Spaak, Robert A. Stemmle |
 | assistant to miss ballard | Florence Klotz |
 | assistant to miss tamaris | George Martin |
-| bookwriter | Preston Sturges |
 | orchestra personnel manager | Meyer Davis |
-| source material (based on film) | Jacques Feyder |
 
 ## Box Office
 

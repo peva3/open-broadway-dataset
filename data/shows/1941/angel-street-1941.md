@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Hamilton"
+      person_id: "87189"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Hamilton"
+      person_id: "87189"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -332,8 +340,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Judith Evelyn's Costume | Helene Pons |
-| Writer | Patrick Hamilton |
-| playwright | Patrick Hamilton |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner / operator | The Shubert Organization |
 

@@ -578,6 +578,10 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Shubert"
+      person_id: "58555"
     - department: "direction"
       role: "choreographer"
       name: "Alex Yakovleff"
@@ -897,7 +901,6 @@ No orchestra credits recorded.
 | Venetian Hooligan | Nina Whitney, Paul Haakon |
 | Vittorio Sovrani | John Clarke |
 | Widgy | Gracie Worth |
-| bookwriter | John Shubert |
 
 ## Box Office
 

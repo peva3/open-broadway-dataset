@@ -96,6 +96,10 @@ people:
       role: "orchestrator"
       name: "Will Schaefer"
       person_id: "110043"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leonard Starr"
+      person_id: "66457"
     - department: "direction"
       role: "choreographer"
       name: "Tony Stevens"
@@ -270,9 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Leonard Starr |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -248,6 +248,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elie Wiesel"
+      person_id: "29321"
+    - department: "writing"
+      role: "Writer"
+      name: "Elie Wiesel"
+      person_id: "29321"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -553,8 +561,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Stage Adaption | Marion Wiesel |
-| Writer | Elie Wiesel |
-| playwright | Elie Wiesel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

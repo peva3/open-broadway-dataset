@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Helen Fay"
+      person_id: "75859"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislaus Bush Fekete"
+      person_id: "64495"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Helen Fay"
+      person_id: "75859"
     - department: "direction"
       role: "Director"
       name: "Robert Montgomery"
@@ -373,8 +385,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement With | David Bramson |
-| Writer | Ladislaus Bush Fekete, Mary Helen Fay |
-| playwright | Mary Helen Fay |
 
 ## Box Office
 

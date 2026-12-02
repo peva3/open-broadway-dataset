@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vincent McConnor"
+      person_id: "107450"
+    - department: "writing"
+      role: "Writer"
+      name: "Vincent McConnor"
+      person_id: "107450"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -324,10 +332,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vincent McConnor |
-| playwright | Vincent McConnor |
+No other credits credits recorded.
 
 ## Box Office
 

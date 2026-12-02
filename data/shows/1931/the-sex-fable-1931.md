@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edouard Bourdet"
+      person_id: "27595"
+    - department: "writing"
+      role: "Writer"
+      name: "Edouard Bourdet"
+      person_id: "27595"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -413,8 +421,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | English Text | Jane Hinton |
-| Writer | Edouard Bourdet |
-| playwright | Edouard Bourdet |
 
 ## Box Office
 

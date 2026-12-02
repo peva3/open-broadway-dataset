@@ -471,6 +471,10 @@ people:
       role: "Music Orchestrations"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Flournoy Miller"
+      person_id: "34377"
     - department: "direction"
       role: "choreographer"
       name: "Clarence Robinson"
@@ -726,7 +730,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Gladys Rogers |
 | Lyrics | Andy Razaf, Henry Creamer |
 | Music | Clarence Todd, James P Johnson, Thomas "Fats" Waller |
-| bookwriter | Flournoy Miller |
 
 ## Box Office
 

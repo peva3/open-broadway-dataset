@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Archibald"
+      person_id: "53416"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Archibald"
+      person_id: "53416"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jean Archibald |
-| playwright | Jean Archibald |
+No other credits credits recorded.
 
 ## Box Office
 

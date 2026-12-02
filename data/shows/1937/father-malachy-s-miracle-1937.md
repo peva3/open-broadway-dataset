@@ -300,6 +300,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Doherty"
+      person_id: "12839"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Doherty"
+      person_id: "12839"
     - department: "direction"
       role: "director"
       name: "C Worthington Miner"
@@ -535,10 +543,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Novel By | Bruce Marshall |
-| Writer | Brian Doherty |
 | assistant to mr. mielziner | Walter Jagemann |
 | assistant to mr. miner | Armina Marshall |
-| playwright | Brian Doherty |
 
 ## Box Office
 

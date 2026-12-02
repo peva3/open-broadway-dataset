@@ -510,6 +510,10 @@ people:
       role: "Vocal Arrangements"
       name: "Claude Garreau"
       person_id: "18775"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
     - department: "direction"
       role: "choreographer"
       name: "Henry LeTang"
@@ -794,7 +798,6 @@ No orchestra credits recorded.
 | Music | Eubie Blake |
 | Produced in association with | Grace Rosenfeld |
 | Revised Book | FE Miller, Paul Gerard Smith |
-| bookwriter | Paul Gerard Smith |
 
 ## Box Office
 

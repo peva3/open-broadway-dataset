@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Myers"
+      person_id: "46296"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Myers"
+      person_id: "46296"
     - department: "direction"
       role: "director (staging)"
       name: "William De Mille"
@@ -253,10 +261,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry Myers |
-| playwright | Henry Myers |
+No other credits credits recorded.
 
 ## Box Office
 

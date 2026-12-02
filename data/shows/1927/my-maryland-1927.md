@@ -526,6 +526,10 @@ people:
       role: "Musical Director"
       name: "Oscar Radin"
       person_id: "86260"
+    - department: "writing"
+      role: "Source Material (from the play \"Barbara Frietchie\")"
+      name: "Clyde Fitch"
+      person_id: "19207"
     - department: "direction"
       role: "director (staging)"
       name: "J C Huffman"
@@ -796,7 +800,6 @@ No orchestra credits recorded.
 | Book | Dorothy Donnelly |
 | Lyrics | Dorothy Donnelly |
 | Music | Sigmund Romberg |
-| Source Material (from the play "Barbara Frietchie") | Clyde Fitch |
 
 ## Box Office
 

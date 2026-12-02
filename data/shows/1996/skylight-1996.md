@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "Richard Eyre"
@@ -475,10 +483,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -599,8 +607,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Joan Marcus, John Haynes |
 | Technical Supervisor | Gene O'Donovan |
-| Writer | David Hare |
-| playwright | David Hare |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

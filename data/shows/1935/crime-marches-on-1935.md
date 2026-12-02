@@ -349,6 +349,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bertrand Robinson"
+      person_id: "10104"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Hawkins"
+      person_id: "pbp-maxwellhawkins"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertrand Robinson"
+      person_id: "10104"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
@@ -556,10 +568,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertrand Robinson, Maxwell Hawkins |
-| playwright | Bertrand Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

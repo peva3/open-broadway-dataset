@@ -480,6 +480,10 @@ people:
       role: "Vocal Arrangements"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -728,10 +732,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -935,7 +939,6 @@ No orchestra credits recorded.
 | music contractor | Morris Stonzek |
 | music copyist | Bob Haring Jr. |
 | production supervisor | Neil Hartley |
-| source material (based on play) | N Richard Nash |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | The Shubert Organization |
 

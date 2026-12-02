@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -603,9 +611,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costumes Supervisor | John Hambleton |
-| Writer | Clare Boothe Luce |
 | costumes supervisor | John Hambleton |
-| playwright | Clare Boothe Luce |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

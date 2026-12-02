@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "roundabout director of marketing and sales promotion"
       name: "David B Steffen"
@@ -581,12 +589,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Gillian Lane Plescia |
-| Playwright | Christopher Hampton |
 | Produced in 2005 | The Donmar Warehouse |
 | Production Photographer | Joan Marcus |
 | Set Design | Tim Shortall |
 | dialect coach | Gillian Lane Plescia |
-| playwright | Christopher Hampton |
 | production photographer | Joan Marcus |
 
 ## Box Office

@@ -166,6 +166,14 @@ people:
       role: "composer (original music)"
       name: "Fitz Patton"
       person_id: "33792"
+    - department: "writing"
+      role: "playwright"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "Playwright"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -609,10 +617,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -771,11 +779,9 @@ No guest appearances recorded.
 | Dance Consultant | Christopher Gattelli |
 | Fight Direction | Thomas Schall |
 | Inspired by the book <i>Casa Susanna</i> by | Michel Hurst, Robert Swope |
-| Playwright | Harvey Fierstein |
 | Produced by special arrangement with | Colin Callender, Frederick Zollo, Robert Cole, The Shubert Organization |
 | Producing Fund Partner | Andrew Martin Weber |
 | Website Design | AKA |
-| playwright | Harvey Fierstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
     - department: "direction"
       role: "art director"
       name: "James C Scully"
@@ -344,8 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Art Direction | James C Scully |
-| Writer | Paul Vincent Carroll |
-| playwright | Paul Vincent Carroll |
 
 ## Box Office
 

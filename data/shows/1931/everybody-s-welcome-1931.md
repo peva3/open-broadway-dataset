@@ -400,6 +400,18 @@ people:
       role: "Musical Director"
       name: "Tom Jones"
       person_id: "105459"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lambert Carroll"
+      person_id: "64535"
+    - department: "writing"
+      role: "Source Material (\"Up Pops the Devil\")"
+      name: "Frances Goodrich"
+      person_id: "34643"
+    - department: "writing"
+      role: "Source Material (\"Up Pops the Devil\")"
+      name: "Albert Hackett"
+      person_id: "2097"
     - department: "direction"
       role: "choreographer"
       name: "William Holbrook"
@@ -661,8 +673,6 @@ No orchestra credits recorded.
 | Book | Lambert Carroll |
 | Lyrics | Irving Kahal |
 | Music | Sammy Fain |
-| Source Material ("Up Pops the Devil") | Albert Hackett, Frances Goodrich |
-| bookwriter | Lambert Carroll |
 
 ## Box Office
 

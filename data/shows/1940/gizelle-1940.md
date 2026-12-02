@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Adolphe Adam"
       person_id: "1140"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Theophile Gautier"
+      person_id: "104226"
   producers:
     - role: "producer"
       name: "Inc. Ballet Presentations"
@@ -172,9 +176,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Theophile Gautier |
+No other credits credits recorded.
 
 ## Box Office
 

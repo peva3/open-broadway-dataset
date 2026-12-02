@@ -261,6 +261,14 @@ people:
       role: "Music Supervisor"
       name: "Caroline Humphris"
       person_id: "14922"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "source material (suggested by film)"
+      name: "Ingmar Bergman"
+      person_id: "48293"
     - department: "direction"
       role: "director (original)"
       name: "Harold Prince"
@@ -1180,10 +1188,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1426,14 +1434,12 @@ No guest appearances recorded.
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervision | Aurora Productions |
 | US Music Preparation | Emily Grishman |
-| bookwriter | Hugh Wheeler |
 | concert master | Matthew Lehmann |
 | dance captain | "i" Mary Macleod |
 | dialect coach | Deborah Hecht |
 | music coordinator | John Miller |
 | music preparation | Emily Grishman Music Preparation |
 | production photographer | Joan Marcus |
-| source material (suggested by film) | Ingmar Bergman |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

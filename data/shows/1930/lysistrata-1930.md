@@ -619,6 +619,22 @@ people:
       role: "composer/lyricist"
       name: "Peter Link"
       person_id: "89299"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "writing"
+      role: "Writer"
+      name: "Aristophanes"
+      person_id: "pbp-aristophanes"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Gilbert Seldes"
+      person_id: "40503"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -901,11 +917,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Gilbert Seldes |
 | Music | Leo Ornstein |
-| Writer | Aristophanes |
-| bookwriter | Michael Cacoyannis |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -806,6 +806,22 @@ people:
       role: "Conductor"
       name: "Maurice Abravanel"
       person_id: "77094"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "director (sketches director)"
+      name: "Philip Loeb"
+      person_id: "89777"
+    - department: "writing"
+      role: "Miss Lillie's Sketches"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Direction of Sketches"
+      name: "Philip Loeb"
+      person_id: "89777"
     - department: "direction"
       role: "choreographer"
       name: "Anton Dolin"
@@ -818,10 +834,6 @@ people:
       role: "choreographer (musical staging)"
       name: "Jack Donohue"
       person_id: "50203"
-    - department: "direction"
-      role: "director (sketches director)"
-      name: "Philip Loeb"
-      person_id: "89777"
     - department: "direction"
       role: "publicity director"
       name: "Wolfe Kaufman"
@@ -1166,7 +1178,6 @@ No guest appearances recorded.
 | Staging | Hassard Short |
 | choreographer | Anton Dolin |
 | choreographer (musical staging) | Jack Donohue |
-| director (sketches director) | Philip Loeb |
 | director (staging) | Hassard Short |
 | publicity director | Wolfe Kaufman |
 
@@ -1209,9 +1220,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Ballet Music | Igor Stravinsky |
 | Book | Ben Hecht, George S Kaufman |
-| Direction of Sketches | Philip Loeb |
 | Lyrics | Cole Porter |
-| Miss Lillie's Sketches | Moss Hart |
 | Modern Gown Design | Valentina |
 | Music | Cole Porter |
 | Music Arrangement | Hans Spialek, Robert Russell Bennett, Ted Royal |
@@ -1220,7 +1229,6 @@ No orchestra credits recorded.
 | assistant to hassard short | William Strahlman |
 | assistant to jack donohue | Bettye Jenkins |
 | assistant to mr. rose | Helen Schrank |
-| bookwriter | Charles Sherman |
 | music contractor | Morris Stonzek |
 | technical consultant | Carlton Winckler |
 

@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emery Rubio"
+      person_id: "30568"
+    - department: "writing"
+      role: "Writer"
+      name: "Emery Rubio"
+      person_id: "30568"
+    - department: "writing"
+      role: "Writer"
+      name: "Miriam Balf"
+      person_id: "pbp-miriambalf"
     - department: "direction"
       role: "technical director"
       name: "Paul Morrison"
@@ -327,8 +339,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Emery Rubio, Miriam Balf |
-| playwright | Emery Rubio |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

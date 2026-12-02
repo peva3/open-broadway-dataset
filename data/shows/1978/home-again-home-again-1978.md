@@ -126,6 +126,10 @@ people:
       role: "composer"
       name: "Cy Coleman"
       person_id: "20159"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Russell Baker"
+      person_id: "96922"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -289,9 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Russell Baker |
+No other credits credits recorded.
 
 ## Box Office
 

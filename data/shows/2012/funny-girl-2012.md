@@ -42,6 +42,10 @@ people:
       role: "musical director"
       name: "Kimberly Grigsby"
       person_id: "63848"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Isobel Lennart"
+      person_id: "49047"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -598,9 +602,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on story) | Isobel Lennart |
+No other credits credits recorded.
 
 ## Box Office
 

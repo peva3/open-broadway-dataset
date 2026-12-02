@@ -210,6 +210,14 @@ people:
       role: "composer"
       name: "Sammy Fain"
       person_id: "98276"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Weidman"
+      person_id: "54860"
+    - department: "writing"
+      role: "sketches"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "choreographer"
       name: "Bob Hamilton"
@@ -392,9 +400,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Jerome Weidman |
 | settings | Jay Krause |
-| sketches | Neil Simon |
 
 ## Box Office
 

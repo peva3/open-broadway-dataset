@@ -755,6 +755,10 @@ people:
       role: "Vocal Arrangements"
       name: "Carley Mills"
       person_id: "pbp-carleymills"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -1182,7 +1186,6 @@ No guest appearances recorded.
 | Manager | Ralph Kravette |
 | Music | Cole Porter |
 | Technical Advisor | Edward Kook |
-| bookwriter | Herbert Fields |
 | technical advisor | E. F. Kook |
 | theatre operator | Select Operating Corporation |
 

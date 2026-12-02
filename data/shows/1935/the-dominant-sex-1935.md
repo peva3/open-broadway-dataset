@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Egan"
+      person_id: "78628"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Egan"
+      person_id: "78628"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Egan |
-| playwright | Michael Egan |
+No other credits credits recorded.
 
 ## Box Office
 

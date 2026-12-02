@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "J B Larric"
+      person_id: "49272"
     - department: "direction"
       role: "director"
       name: "Dickson Morgan"
@@ -254,9 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J B Larric |
+No other credits credits recorded.
 
 ## Box Office
 

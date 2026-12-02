@@ -118,6 +118,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Agatha Christie"
+      person_id: "pbp-agathachristie"
     - department: "direction"
       role: "director"
       name: "Albert De Courville"
@@ -323,7 +327,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement With | B A Meyer, Farndale Ltd. |
 | Promotions | Richard Falk |
-| Writer | Agatha Christie |
 | promotions | Richard Falk |
 | theatre operator | Plymouth Theatre Corporation |
 | theatre owner / operator | The Shubert Organization |

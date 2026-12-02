@@ -73,6 +73,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Sharr White"
+      person_id: "99565"
     - department: "direction"
       role: "Director"
       name: "Bartlett Sher"
@@ -536,7 +540,6 @@ No orchestra credits recorded.
 | Memoirist | Larry Sultan |
 | Music Supervision | Janet Billig Rich, Lisa Moberly |
 | Photographer | Larry Sultan |
-| Playwright | Sharr White |
 | Producing Consultant | Carl Moellenberg |
 | Production Photography | Julieta Cervantes |
 | Technical Supervisor | Hudson Theatrical Associates |

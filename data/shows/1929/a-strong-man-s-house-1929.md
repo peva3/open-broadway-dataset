@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lee Wilson Dodd"
+      person_id: "65770"
+    - department: "writing"
+      role: "Writer"
+      name: "Lee Wilson Dodd"
+      person_id: "65770"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Atwill"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lee Wilson Dodd |
-| playwright | Lee Wilson Dodd |
+No other credits credits recorded.
 
 ## Box Office
 

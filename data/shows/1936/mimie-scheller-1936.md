@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Golden"
+      person_id: "2944"
     - department: "direction"
       role: "director (staging)"
       name: "Dickson Morgan"
@@ -305,9 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alfred Golden |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Locke"
+      person_id: "98148"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Locke"
+      person_id: "98148"
     - department: "direction"
       role: "director"
       name: "Paul Robert"
@@ -353,10 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sam Locke |
-| playwright | Sam Locke |
+No other credits credits recorded.
 
 ## Box Office
 

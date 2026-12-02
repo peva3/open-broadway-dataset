@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Writer"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Source Material"
+      name: "Richard Shattuck"
+      person_id: "pbp-richardshattuck"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Kirkland"
@@ -355,11 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Richard Shattuck |
-| Writer | Owen Davis |
-| playwright | Owen Davis |
+No other credits credits recorded.
 
 ## Box Office
 

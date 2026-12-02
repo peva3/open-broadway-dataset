@@ -439,6 +439,14 @@ people:
       role: "Musical Supervisor"
       name: "Jeffrey Huard"
       person_id: "54308"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Manuel Puig"
+      person_id: "71926"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "technical director"
       name: "Don Finlayson"
@@ -1766,10 +1774,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2036,7 +2044,6 @@ No guest appearances recorded.
 | Technical Supervisor | Christopher C Smith |
 | assistant dance captain | Nancy Hess |
 | assistant to mr. prince | Ruth Mitchell |
-| bookwriter | Terrence McNally |
 | dance captain | Dan O'Grady |
 | music preparation | Donald Oliver |
 | musical coordinator | John Monaco |
@@ -2046,7 +2053,6 @@ No guest appearances recorded.
 | reed iii | Richard A Heckman |
 | reed iv | Ken Berger |
 | rehearsal pianist | Jason Robert Brown |
-| source material (based on novel) | Manuel Puig |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

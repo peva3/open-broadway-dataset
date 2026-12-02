@@ -171,6 +171,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Douglas Home"
+      person_id: "110514"
+    - department: "writing"
+      role: "Writer"
+      name: "William Douglas Home"
+      person_id: "110514"
     - department: "direction"
       role: "director"
       name: "Cyril Ritchard"
@@ -429,8 +437,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | Peter Saunders |
 | Produced in association with | Moe Septee, The John F. Kennedy Center for the Performing Arts |
-| Writer | William Douglas Home |
-| playwright | William Douglas Home |
 
 ## Box Office
 

@@ -229,6 +229,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "author (source material)"
+      name: "John Grisham"
+      person_id: "57597"
+    - department: "writing"
+      role: "Stage Adaptation"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -658,10 +666,8 @@ No orchestra credits recorded.
 | Originally presented by | Arena Stage |
 | Production Photographer | Carol Rosegg |
 | Special Promotions | Jeffrey Solis |
-| Stage Adaptation | Rupert Holmes |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | adaptor | Rupert Holmes |
-| author (source material) | John Grisham |
 | dialect consultant | Lynn Watson |
 
 ## Box Office

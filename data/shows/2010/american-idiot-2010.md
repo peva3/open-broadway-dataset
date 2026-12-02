@@ -379,6 +379,10 @@ people:
       role: "Music Supervisor"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Mayer"
+      person_id: "78949"
     - department: "direction"
       role: "assistant director"
       name: "Austin Regan"
@@ -1325,10 +1329,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1584,7 +1588,6 @@ No guest appearances recorded.
 | Technical Supervisor | Hudson Theatrical Associates |
 | World Premiere Produced in September 2009 by | Berkeley Repertory Theatre |
 | assistant dance captain | Ben Thompson |
-| bookwriter | Michael Mayer |
 | dance captain | Lorin Latarro |
 | flying effects | By Foy |
 | musical coordinator | Michael Keller |

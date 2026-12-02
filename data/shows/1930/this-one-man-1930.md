@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney R Buchman"
+      person_id: "100151"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney R Buchman"
+      person_id: "100151"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sidney R Buchman |
-| playwright | Sidney R Buchman |
+No other credits credits recorded.
 
 ## Box Office
 

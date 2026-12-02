@@ -245,6 +245,18 @@ people:
       role: "composer (original music)"
       name: "Jay Cotton"
       person_id: "53260"
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Steinkellner"
+      person_id: "11292"
+    - department: "writing"
+      role: "Playwright"
+      name: "Paul Reubens"
+      person_id: "87937"
+    - department: "writing"
+      role: "Playwright"
+      name: "Bill Steinkellner"
+      person_id: "11292"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -761,7 +773,6 @@ No orchestra credits recorded.
 | Design Consultant | Jimmy Cuomo |
 | Key Art | Mixed Business |
 | Music | Jay Cotton |
-| Playwright | Bill Steinkellner, Paul Reubens |
 | Puppet Captain | Adam Pagdon |
 | Puppet Company | Chiodo Bros. Productions, Inc. |
 | Puppetry | Basil Twist |
@@ -770,7 +781,6 @@ No orchestra credits recorded.
 | conceiver | Paul Reubens |
 | design consultant | Jimmy Cuomo |
 | key art | Mixed Business Group |
-| playwright | Bill Steinkellner |
 | puppet captain | Adam Pagdon |
 | special material | John Paragon |
 | technical supervisor | Larry Morley |

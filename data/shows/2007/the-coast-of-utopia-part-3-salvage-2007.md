@@ -544,6 +544,14 @@ people:
       role: "Arranger: \"Émigré Nightmare\""
       name: "Curtis Moore"
       person_id: "20141"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "associate director"
       name: "Benjamin Endsley Klein"
@@ -1021,10 +1029,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1252,13 +1260,11 @@ No guest appearances recorded.
 | Original Music & Sound | Mark Bennett |
 | Photographer | Paul Kolnik |
 | Pianist | Dan Lipton |
-| Playwright | Tom Stoppard |
 | Produced in Association with | Bob Boyett |
 | Set Design | Bob Crowley, Scott Pask |
 | Vocal Music/Instrumental Coach | Dan Lipton |
 | Voice, Speech Consultant | Elizabeth Smith |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Tom Stoppard |
 | production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Fresh Produce Productions |

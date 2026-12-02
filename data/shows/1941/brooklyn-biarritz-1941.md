@@ -202,6 +202,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Newman"
+      person_id: "47494"
+    - department: "writing"
+      role: "Writer"
+      name: "Beatrice Alliot"
+      person_id: "pbp-beatricealliot"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Newman"
+      person_id: "47494"
     - department: "direction"
       role: "director (staging)"
       name: "JB Daniels"
@@ -388,10 +400,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Beatrice Alliot, Howard Newman |
-| playwright | Howard Newman |
+No other credits credits recorded.
 
 ## Box Office
 

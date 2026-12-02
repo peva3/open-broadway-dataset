@@ -87,6 +87,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
+    - department: "writing"
+      role: "Playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -491,9 +499,7 @@ No music credits recorded.
 | Composition Associate | Curtis Moore |
 | Digital Outreach & Website | Serino Coyne |
 | General Management | 101 Productions, Ltd. |
-| Playwright | Theresa Rebeck |
 | Production Photographer | Joan Marcus |
-| playwright | Theresa Rebeck |
 
 ## Box Office
 

@@ -395,6 +395,14 @@ people:
       role: "Music Orchestrator"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -679,8 +687,6 @@ No orchestra credits recorded.
 | Dances | Busby Berkeley |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| bookwriter | Herbert Fields |
-| source material (based on novel) | Mark Twain |
 
 ## Box Office
 

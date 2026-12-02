@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Bridie"
+      person_id: "51253"
+    - department: "writing"
+      role: "Writer"
+      name: "James Bridie"
+      person_id: "51253"
     - department: "direction"
       role: "director (staging)"
       name: "Ellen Van Volkenburg"
@@ -315,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Bridie |
-| playwright | James Bridie |
+No other credits credits recorded.
 
 ## Box Office
 

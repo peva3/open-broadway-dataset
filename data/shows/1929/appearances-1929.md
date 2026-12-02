@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garland Anderson"
+      person_id: "37608"
+    - department: "writing"
+      role: "Writer"
+      name: "Garland Anderson"
+      person_id: "37608"
     - department: "direction"
       role: "director"
       name: "Lee Miller"
@@ -351,10 +359,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Garland Anderson |
-| playwright | Garland Anderson |
+No other credits credits recorded.
 
 ## Box Office
 

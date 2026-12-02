@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Parker Fennelly"
+      person_id: "86735"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
@@ -320,9 +324,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Parker Fennelly |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -269,6 +269,10 @@ people:
       role: "composer"
       name: "Alexander Fogarty"
       person_id: "2618"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Stewart Baird"
+      person_id: "101742"
     - department: "direction"
       role: "choreographer"
       name: "John Lonergan"
@@ -471,7 +475,6 @@ No orchestra credits recorded.
 | Book | Stewart Baird |
 | Lyrics | Stewart Baird |
 | Music | Alexander Fogarty |
-| bookwriter | Stewart Baird |
 
 ## Box Office
 

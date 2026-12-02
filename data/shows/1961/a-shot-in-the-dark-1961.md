@@ -137,6 +137,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Kurnitz"
+      person_id: "44137"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Marcel Achard"
+      person_id: "72073"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcel Achard"
+      person_id: "72073"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -423,10 +435,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted | Harry Kurnitz |
 | Assistant to Mr. Edwards | Richard Burns |
-| Writer | Marcel Achard |
 | assistant to mr. edwards | Richard Burns |
-| playwright | Harry Kurnitz |
-| source material (based on play) | Marcel Achard |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

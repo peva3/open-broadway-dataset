@@ -61,7 +61,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bide Dudley"
+      person_id: "11010"
+    - department: "writing"
+      role: "Writer"
+      name: "Bide Dudley"
+      person_id: "11010"
   producers:
     - role: "producer"
       name: "John Osborne Clemson"
@@ -203,10 +211,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bide Dudley |
-| playwright | Bide Dudley |
+No other credits credits recorded.
 
 ## Box Office
 

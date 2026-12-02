@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Weyman"
+      person_id: "100976"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Weyman"
+      person_id: "100976"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -457,10 +465,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Stanley Weyman |
-| playwright | Stanley Weyman |
+No other credits credits recorded.
 
 ## Box Office
 

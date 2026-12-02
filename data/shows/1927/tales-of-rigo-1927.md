@@ -150,6 +150,14 @@ people:
       role: "composer"
       name: "Ben Schwartz"
       person_id: "9292"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Maurice V Samuels"
+      person_id: "77244"
+    - department: "writing"
+      role: "Source Material (from a story)"
+      name: "Hyman Adler"
+      person_id: "47842"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
@@ -343,8 +351,6 @@ No orchestra credits recorded.
 | Book | Maurice V Samuels |
 | Lyrics | Ben Schwartz |
 | Music | Ben Schwartz |
-| Source Material (from a story) | Hyman Adler |
-| bookwriter | Maurice V Samuels |
 
 ## Box Office
 

@@ -45,6 +45,14 @@ people:
       role: "Incidental Music & Recording Consultant"
       name: "Leonora Shildkraut"
       person_id: "pbp-leonorashildkraut"
+    - department: "writing"
+      role: "playwright"
+      name: "Barbara Perry"
+      person_id: "8353"
+    - department: "writing"
+      role: "Writer"
+      name: "Barbara Perry"
+      person_id: "8353"
     - department: "direction"
       role: "director"
       name: "Edmund Balin"
@@ -261,8 +269,6 @@ No orchestra credits recorded.
 | Additional Text | Josephine Dillon Gable |
 | Cover Drawing | Al Hirschfeld |
 | Introductions | Regis Cordie |
-| Writer | Barbara Perry |
-| playwright | Barbara Perry |
 
 ## Box Office
 

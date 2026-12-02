@@ -390,6 +390,10 @@ people:
       role: "Incidental Music"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "writing"
+      role: "source material (suggested by story)"
+      name: "Herman Melville"
+      person_id: "46822"
     - department: "direction"
       role: "director"
       name: "Arthur A Seidelman"
@@ -635,10 +639,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -826,7 +830,6 @@ No orchestra credits recorded.
 | associate to miss aldredge | Don Foote |
 | associate to mr. aronstein | Lawrence Metzler |
 | orchestra personnel manager | Martin Grupp |
-| source material (suggested by story) | Herman Melville |
 
 ## Box Office
 

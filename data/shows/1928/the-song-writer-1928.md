@@ -126,6 +126,14 @@ people:
       role: "lyricist"
       name: "Sid Silvers"
       person_id: "100044"
+    - department: "writing"
+      role: "playwright"
+      name: "Crane Wilbur"
+      person_id: "20016"
+    - department: "writing"
+      role: "Writer"
+      name: "Crane Wilbur"
+      person_id: "20016"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -304,8 +312,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Abner Silver, Herb Magidson, Phil Baker, Sid Silvers |
 | Music | Georgie Price |
-| Writer | Crane Wilbur |
-| playwright | Crane Wilbur |
 
 ## Box Office
 

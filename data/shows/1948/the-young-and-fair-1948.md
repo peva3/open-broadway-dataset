@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Writer"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Clurman"
@@ -406,8 +414,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Richard W Krakauer |
-| Writer | N Richard Nash |
-| playwright | N Richard Nash |
 
 ## Box Office
 

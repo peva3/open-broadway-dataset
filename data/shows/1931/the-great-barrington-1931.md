@@ -131,7 +131,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Franklin L Russell"
+      person_id: "36184"
+    - department: "writing"
+      role: "Writer"
+      name: "Franklin L Russell"
+      person_id: "36184"
   producers:
     - role: "producer"
       name: "Oliver D Bailey"
@@ -283,10 +291,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Franklin L Russell |
-| playwright | Franklin L Russell |
+No other credits credits recorded.
 
 ## Box Office
 

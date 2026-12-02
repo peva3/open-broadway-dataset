@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ransom Rideout"
+      person_id: "91401"
+    - department: "writing"
+      role: "Writer"
+      name: "Ransom Rideout"
+      person_id: "91401"
     - department: "direction"
       role: "director (staging)"
       name: "Brock Pemberton"
@@ -358,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ransom Rideout |
-| playwright | Ransom Rideout |
+No other credits credits recorded.
 
 ## Box Office
 

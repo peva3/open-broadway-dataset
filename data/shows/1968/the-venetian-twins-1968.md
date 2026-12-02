@@ -143,6 +143,14 @@ people:
       role: "composer"
       name: "Giancarlo Chiarmello"
       person_id: "40412"
+    - department: "writing"
+      role: "playwright"
+      name: "Carlo Goldoni"
+      person_id: "14478"
+    - department: "writing"
+      role: "Writer"
+      name: "Carlo Goldoni"
+      person_id: "14478"
     - department: "direction"
       role: "director"
       name: "Ivo Chiesa"
@@ -359,8 +367,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Giancarlo Chiarmello |
-| Writer | Carlo Goldoni |
-| playwright | Carlo Goldoni |
 
 ## Box Office
 

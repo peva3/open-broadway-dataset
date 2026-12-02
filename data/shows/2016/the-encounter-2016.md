@@ -68,6 +68,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "Simon McBurney"
+      person_id: "100290"
     - department: "direction"
       role: "associate director"
       name: "Jemima James"
@@ -578,7 +582,6 @@ No orchestra credits recorded.
 | Production Photographer | Joan Marcus |
 | Sound Operator | Amir Sherhan, Benjamin Grant, Ella Wahlström, Guy Coletta, Helen Skiera |
 | Technical Supervision | Hudson Theatrical Associates |
-| writer | Simon McBurney |
 
 ## Box Office
 

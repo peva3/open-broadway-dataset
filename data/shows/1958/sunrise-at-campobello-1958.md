@@ -297,6 +297,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "writing"
+      role: "Writer"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "direction"
       role: "director"
       name: "Vincent J Donehue"
@@ -605,10 +613,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -767,9 +775,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Dore Schary |
 | assistant to mr. donehue | Robert Livingston |
-| playwright | Dore Schary |
 
 ## Box Office
 

@@ -129,6 +129,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "roundabout director of marketing and sales promotion"
       name: "David B Steffen"
@@ -643,12 +651,10 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| Playwright | Terence Rattigan |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Derek McLane |
 | dialect coach | Stephen Gabis |
-| playwright | Terence Rattigan |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -697,8 +705,6 @@ No orchestra credits recorded.
 | Originally Performed at | Duke University |
 | Production Supervisor | Steven Beckler |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Neil Simon |
-| playwright | Neil Simon |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

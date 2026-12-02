@@ -229,6 +229,22 @@ people:
       role: "Musical Director"
       name: "Waldemar Guterson"
       person_id: "108771"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "writing"
+      role: "Libretto"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Libretto"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Libretto"
+      name: "Frank Mandel"
+      person_id: "35716"
     - department: "direction"
       role: "choreographer"
       name: "Aida Broadbent"
@@ -442,9 +458,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Frank Mandel, Oscar Hammerstein II, Otto Harbach |
 | Music | Sigmund Romberg |
-| bookwriter | Frank Mandel |
 
 ## Box Office
 

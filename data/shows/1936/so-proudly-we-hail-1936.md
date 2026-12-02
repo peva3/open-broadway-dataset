@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph M Viertel"
+      person_id: "59799"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph M Viertel"
+      person_id: "59799"
     - department: "direction"
       role: "director (staging)"
       name: "Anton Bundsmann"
@@ -378,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph M Viertel |
-| playwright | Joseph M Viertel |
+No other credits credits recorded.
 
 ## Box Office
 

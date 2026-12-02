@@ -134,6 +134,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "James Graham"
+      person_id: "51575"
     - department: "direction"
       role: "Director"
       name: "Adam Penford"
@@ -413,10 +417,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -548,7 +552,6 @@ No orchestra credits recorded.
 | Dialect Coach | Ben Furey, Charlotte Fleck |
 | Digital and Social Media Manager | Zach Raffio |
 | Fight Consultant | Thomas Schall |
-| Playwright | James Graham |
 | Presented in association with | Nottingham Playhouse |
 | Producing Partner | Ned Lustbader |
 | Production Photography | Matthew Murphy |

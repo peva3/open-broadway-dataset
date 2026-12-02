@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dana Suesse"
+      person_id: "20818"
+    - department: "writing"
+      role: "Writer"
+      name: "Virginia Faulkner"
+      person_id: "pbp-virginiafaulkner"
+    - department: "writing"
+      role: "Writer"
+      name: "Dana Suesse"
+      person_id: "20818"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -284,10 +296,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dana Suesse, Virginia Faulkner |
-| playwright | Dana Suesse |
+No other credits credits recorded.
 
 ## Box Office
 

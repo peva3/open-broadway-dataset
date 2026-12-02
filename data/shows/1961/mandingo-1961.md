@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Kirkland"
+      person_id: "50385"
     - department: "direction"
       role: "director"
       name: "Louis MacMillan"
@@ -375,8 +383,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Kyle Onstott |
 | Production Design | Frederick Fox |
-| Writer | Jack Kirkland |
-| playwright | Jack Kirkland |
 
 ## Box Office
 

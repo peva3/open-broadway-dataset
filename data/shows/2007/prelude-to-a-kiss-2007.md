@@ -189,6 +189,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Craig Lucas"
+      person_id: "19977"
+    - department: "writing"
+      role: "Playwright"
+      name: "Craig Lucas"
+      person_id: "19977"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -688,11 +696,9 @@ No orchestra credits recorded.
 | Consulting Dramaturg | Jerry Patch |
 | Fight Consultant | J Steven White |
 | Original Music | John Gromada |
-| Playwright | Craig Lucas |
 | Production Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Santo Loquasto |
-| playwright | Craig Lucas |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

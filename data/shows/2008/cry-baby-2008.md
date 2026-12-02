@@ -432,6 +432,14 @@ people:
       name: "Henry Aronson"
       person_id: "45987"
     - department: "music"
+      role: "Songwriter"
+      name: "David Javerbaum"
+      person_id: "21885"
+    - department: "music"
+      role: "Songwriter"
+      name: "Adam Schlesinger"
+      person_id: "822"
+    - department: "music"
       role: "Music Orchestrations"
       name: "Christopher Jahnke"
       person_id: "18099"
@@ -439,6 +447,14 @@ people:
       role: "Incidental Music"
       name: "Lynne Shankel"
       person_id: "70517"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "John Waters"
+      person_id: "58794"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mark O'Donnell"
+      person_id: "74753"
     - department: "direction"
       role: "associate choreographer"
       name: "Joey Pizzi"
@@ -1142,10 +1158,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1265,6 +1281,7 @@ No guest appearances recorded.
 | Incidental Music | Lynne Shankel |
 | Music Orchestrations | Christopher Jahnke |
 | Musical Director | Lynne Shankel |
+| Songwriter | Adam Schlesinger, David Javerbaum |
 | composer | Adam Schlesinger |
 | dance music arranger | David Chase |
 | music arranger | Lynne Shankel |
@@ -1407,17 +1424,14 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Andrew Farber, Philip Morgaman, Richard Mishaan |
 | Rehearsal Pianist | Henry Aronson |
-| Songwriter | Adam Schlesinger, David Javerbaum |
 | Synthesizer Programmer | Randy Cohen |
 | World Premiere Produced | LaJolla Playhouse |
 | assistant dance captain | Courtney Laine Mazza |
-| bookwriter | Mark O'Donnell |
 | creative consultant | John Waters |
 | dance captain | Spencer Liff |
 | fight captain | Brendan King |
 | music copyist | Kaye Houston Music |
 | musical coordinator | John Miller |
-| source material (based on film) | John Waters |
 | synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

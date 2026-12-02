@@ -472,6 +472,10 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Kirkwood"
+      person_id: "51756"
     - department: "direction"
       role: "co-choreographer"
       name: "Bob Avian"
@@ -3399,10 +3403,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3834,7 +3838,6 @@ No guest appearances recorded.
 | assistant to miss musser | Richard Winkler |
 | assistant to mr. jacob | David Congdon |
 | associate to miss aldredge | Bill Kellard |
-| bookwriter | James Kirkwood |
 | conceiver | Michael Bennett |
 | dance captain | Michael Ricardo |
 | music copyist | Larry Abel |

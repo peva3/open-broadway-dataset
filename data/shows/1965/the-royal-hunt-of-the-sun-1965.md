@@ -416,6 +416,14 @@ people:
       role: "Incidental Music"
       name: "Marc Wilkinson"
       person_id: "72069"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Shaffer"
+      person_id: "89429"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Shaffer"
+      person_id: "89429"
     - department: "direction"
       role: "director"
       name: "John Dexter"
@@ -806,8 +814,6 @@ No orchestra credits recorded.
 | Produced in association with | Hope Abelson |
 | Sound Effects | Marc Wilkinson |
 | Spanish armor and helmets | William Wallace Bellin |
-| Writer | Peter Shaffer |
-| bookwriter | Peter Shaffer |
 | musician | Steve Silverman |
 | theatre owner / operator | Inc. Anta |
 

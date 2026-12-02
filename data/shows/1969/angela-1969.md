@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sumner Arthur Long"
+      person_id: "101985"
+    - department: "writing"
+      role: "Writer"
+      name: "Sumner Arthur Long"
+      person_id: "101985"
     - department: "direction"
       role: "director"
       name: "Jack Ragotzy"
@@ -360,10 +368,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Sumner Arthur Long |
 | assistant to miss greenwood | Hugh Sherrer |
 | assistant to mr. randolph | Tom Scott |
-| playwright | Sumner Arthur Long |
 
 ## Box Office
 

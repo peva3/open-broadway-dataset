@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Katharine Clugston"
+      person_id: "62155"
+    - department: "writing"
+      role: "Writer"
+      name: "Katharine Clugston"
+      person_id: "62155"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -378,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Katharine Clugston |
-| playwright | Katharine Clugston |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roberto Athayde"
+      person_id: "95094"
+    - department: "writing"
+      role: "Writer"
+      name: "Roberto Athayde"
+      person_id: "95094"
     - department: "direction"
       role: "director"
       name: "Roberto Athayde"
@@ -316,8 +324,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Produced at the Public Theatre | New York Shakespeare Festival |
 | Photographer | Martha Swope |
-| Writer | Roberto Athayde |
-| playwright | Roberto Athayde |
 | production photographer | Martha Swope |
 | theatre owner / operator | Donald Tick |
 

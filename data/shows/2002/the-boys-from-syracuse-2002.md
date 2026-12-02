@@ -354,6 +354,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -955,7 +959,6 @@ No guest appearances recorded.
 | music | Richard Rodgers |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
-| source material (based on play) | William Shakespeare |
 | technical supervisor | Steve Beers |
 
 ## Box Office

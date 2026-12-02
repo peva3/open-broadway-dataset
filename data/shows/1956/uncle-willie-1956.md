@@ -129,6 +129,18 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Elman"
+      person_id: "48741"
+    - department: "writing"
+      role: "Writer"
+      name: "Julie Berns"
+      person_id: "61142"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Elman"
+      person_id: "48741"
     - department: "direction"
       role: "director"
       name: "Robert Douglas"
@@ -363,8 +375,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | I B Joselow |
-| Writer | Irving Elman, Julie Berns |
-| playwright | Irving Elman |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

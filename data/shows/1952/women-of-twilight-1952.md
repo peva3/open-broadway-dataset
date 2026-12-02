@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sylvia Rayman"
+      person_id: "102709"
+    - department: "writing"
+      role: "Writer"
+      name: "Sylvia Rayman"
+      person_id: "102709"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Hawtrey"
@@ -299,10 +307,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sylvia Rayman |
-| playwright | Sylvia Rayman |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -251,6 +251,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ed Wynn"
+      person_id: "26649"
     - department: "direction"
       role: "director (staging)"
       name: "Ed Wynn"
@@ -429,7 +433,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Ed Wynn |
-| bookwriter | Ed Wynn |
 
 ## Box Office
 

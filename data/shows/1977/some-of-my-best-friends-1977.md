@@ -148,6 +148,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Hart"
+      person_id: "100889"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Hart"
+      person_id: "100889"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -424,11 +432,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Graphics | Saul Bass |
-| Writer | Stanley Hart |
 | assistant to mr. billington | Marcia Madeira |
 | assistant to mr. kingwill | Sandra Mandel |
 | assistant to mr. schlissel | Larry Goossen |
-| playwright | Stanley Hart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

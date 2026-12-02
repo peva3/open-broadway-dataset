@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
+    - department: "writing"
+      role: "Writer"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director (staging)"
       name: "Estelle Winwood"
@@ -321,8 +329,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Orchestra Under the Direction of | Maurice Nitke |
 | Produced in Association with | Albert Tarbell |
-| Writer | Oscar Wilde |
-| playwright | Oscar Wilde |
 
 ## Box Office
 

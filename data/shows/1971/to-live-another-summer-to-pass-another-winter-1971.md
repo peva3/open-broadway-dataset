@@ -285,6 +285,10 @@ people:
       role: "Musical Supervisor"
       name: "Gary McFarland"
       person_id: "37739"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hayim Hefer"
+      person_id: "44686"
     - department: "direction"
       role: "choreographer"
       name: "Jonathan Karmon"
@@ -541,7 +545,6 @@ No orchestra credits recorded.
 | Lyrics translated | David Paulsen |
 | Music | Dov Seltzer |
 | Music Arrangements | David Krivoshei |
-| bookwriter | Hayim Hefer |
 
 ## Box Office
 

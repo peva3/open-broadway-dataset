@@ -55,6 +55,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Renée Taylor"
+      person_id: "92273"
+    - department: "writing"
+      role: "Writer"
+      name: "Renée Taylor"
+      person_id: "92273"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Bologna"
+      person_id: "59434"
     - department: "direction"
       role: "director"
       name: "Robert Drivas"
@@ -317,8 +329,6 @@ No orchestra credits recorded.
 | A Theatre Production by | ABKCO Industries |
 | Photographer | Martha Swope |
 | Production Supervisor | Jeremiah J Harris |
-| Writer | Joseph Bologna, Renée Taylor |
-| playwright | Renée Taylor |
 | production photographer | Martha Swope |
 | production supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

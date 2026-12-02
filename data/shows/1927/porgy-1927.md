@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Heyward"
+      person_id: "25141"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Heyward"
+      person_id: "25141"
+    - department: "writing"
+      role: "Writer"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "director"
       name: "Rouben Mamoulian"
@@ -363,8 +375,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Set Design | Cleon Throckmorton |
-| Writer | Dorothy Heyward, DuBose Heyward |
-| playwright | Dorothy Heyward |
 
 ## Box Office
 

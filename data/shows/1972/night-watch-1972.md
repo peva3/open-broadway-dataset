@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lucille Fletcher"
+      person_id: "69886"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucille Fletcher"
+      person_id: "69886"
     - department: "direction"
       role: "director"
       name: "Fred Coe"
@@ -367,10 +375,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lucille Fletcher |
-| playwright | Lucille Fletcher |
+No other credits credits recorded.
 
 ## Box Office
 

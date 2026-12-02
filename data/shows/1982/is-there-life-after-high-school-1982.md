@@ -162,6 +162,14 @@ people:
       role: "Music Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeffrey Kindley"
+      person_id: "54312"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Ralph Keyes"
+      person_id: "91098"
     - department: "direction"
       role: "assistant choreographer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -509,10 +517,8 @@ No orchestra credits recorded.
 | Photographer | Peter Cunningham |
 | Suggested by the book of | Ralph Keyes |
 | World Premiere | Hartford Stage |
-| bookwriter | Jeffrey Kindley |
 | musical coordinator | Earl Shendell |
 | production photographer | Peter Cunningham |
-| source material (based on book) | Ralph Keyes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

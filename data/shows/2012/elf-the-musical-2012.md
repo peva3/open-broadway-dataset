@@ -214,6 +214,14 @@ people:
       role: "composer"
       name: "Matthew Sklar"
       person_id: "76775"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "David Berenbaum"
+      person_id: "21541"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "director"
       name: "Casey Nicholaw"
@@ -444,10 +452,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Thomas Meehan |
-| source material (based on screenplay) | David Berenbaum |
+No other credits credits recorded.
 
 ## Box Office
 

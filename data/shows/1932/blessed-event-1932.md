@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Forrest Wilson"
+      person_id: "34452"
+    - department: "writing"
+      role: "Writer"
+      name: "Manuel Seff"
+      person_id: "71931"
+    - department: "writing"
+      role: "Writer"
+      name: "Forrest Wilson"
+      person_id: "34452"
     - department: "direction"
       role: "director (staging)"
       name: "Harlan Thompson"
@@ -412,10 +424,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Forrest Wilson, Manuel Seff |
-| playwright | Forrest Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

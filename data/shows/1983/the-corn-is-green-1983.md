@@ -291,6 +291,14 @@ people:
       role: "Musical Supervisor"
       name: "Don Jones"
       person_id: "23999"
+    - department: "writing"
+      role: "playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
+    - department: "writing"
+      role: "Writer"
+      name: "Emlyn Williams"
+      person_id: "30817"
     - department: "direction"
       role: "director"
       name: "Vivian Matalon"
@@ -634,8 +642,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Speech Consultant | Kristin Linklater |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Emlyn Williams |
-| playwright | Emlyn Williams |
 | production photographer | Martha Swope |
 | speech consultant | Kristin Linklater |
 | technical supervisor | Jeremiah J Harris |

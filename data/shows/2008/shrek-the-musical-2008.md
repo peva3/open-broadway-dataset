@@ -432,6 +432,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Matthew Sklar"
       person_id: "76775"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "William Steig"
+      person_id: "111534"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -1622,10 +1626,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1911,7 +1915,6 @@ No guest appearances recorded.
 | Wicked Witch | Jennifer Simard |
 | Young Fiona | Leah Greenhaus, Rachel Resheff |
 | Young Shrek | Adam Riegler |
-| source material (based on book) | William Steig |
 
 ## Box Office
 

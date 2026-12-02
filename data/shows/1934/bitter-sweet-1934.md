@@ -581,6 +581,10 @@ people:
       role: "Musical Director"
       name: "Pierre Dereeder"
       person_id: "90164"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director (staging)"
       name: "Edward J Scanlon"
@@ -835,7 +839,6 @@ No orchestra credits recorded.
 | Book | Noel Coward |
 | Lyrics | Noel Coward |
 | Music | Noel Coward |
-| bookwriter | Noel Coward |
 
 ## Box Office
 

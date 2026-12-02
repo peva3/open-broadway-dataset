@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Claude Carrière"
+      person_id: "53818"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Claude Carrière"
+      person_id: "53818"
     - department: "direction"
       role: "director"
       name: "Milos Forman"
@@ -279,8 +287,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Jerome Kilty |
-| Writer | Jean Claude Carrière |
-| playwright | Jean Claude Carrière |
 
 ## Box Office
 

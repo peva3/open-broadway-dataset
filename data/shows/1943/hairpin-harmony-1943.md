@@ -168,6 +168,10 @@ people:
       role: "Orchestration"
       name: "Arthur Norris"
       person_id: "7206"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harold Orlob"
+      person_id: "43392"
     - department: "direction"
       role: "director"
       name: "Dora Maugham"
@@ -465,7 +469,6 @@ No stage crew credits recorded.
 | Lyrics | Harold Orlob |
 | Music | Harold Orlob |
 | Production Supervisor | Mack Hilliard |
-| bookwriter | Harold Orlob |
 | production supervisor | Mack Hilliard |
 | saxaphone | Nadine Winstead |
 

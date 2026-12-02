@@ -404,6 +404,14 @@ people:
       role: "Orchestrations"
       name: "Hal Hidey"
       person_id: "pbp-halhidey"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bud Freeman"
+      person_id: "13376"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Marvin Seiger"
+      person_id: "75488"
     - department: "direction"
       role: "director"
       name: "Billy Matthews"
@@ -683,9 +691,7 @@ No orchestra credits recorded.
 | From a story by | Bud Freeman, Marvin Seiger |
 | Lyrics | Bud Freeman |
 | Music | Leon Pober |
-| bookwriter | Bud Freeman |
 | settings/costumes/lighting (concept) | Carter Morningstar |
-| source material (based on story) | Marvin Seiger |
 
 ## Box Office
 

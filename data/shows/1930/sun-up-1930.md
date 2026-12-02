@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lula Vollmer"
+      person_id: "70180"
+    - department: "writing"
+      role: "Writer"
+      name: "Lula Vollmer"
+      person_id: "70180"
     - department: "direction"
       role: "director"
       name: "Charles S Costello"
@@ -256,8 +264,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Charles S Costello |
-| Writer | Lula Vollmer |
-| playwright | Lula Vollmer |
 
 ## Box Office
 

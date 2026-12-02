@@ -159,6 +159,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Gow"
+      person_id: "51572"
+    - department: "writing"
+      role: "Writer"
+      name: "James Gow"
+      person_id: "51572"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnaud D'Usseau"
+      person_id: "pbp-arnauddusseau"
     - department: "direction"
       role: "director (staging)"
       name: "Elliott Nugent"
@@ -369,9 +381,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Supervisor | Bianca Stroock |
 | Production Design | Raymond Sovey |
-| Writer | Arnaud D'Usseau, James Gow |
 | costume supervisor | Bianca Stroock |
-| playwright | James Gow |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |
 

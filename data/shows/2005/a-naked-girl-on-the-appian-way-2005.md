@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -422,7 +426,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | dialect consultant | Kate Maré |
-| playwright | Richard Greenberg |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

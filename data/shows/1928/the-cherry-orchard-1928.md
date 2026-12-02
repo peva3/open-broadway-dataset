@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "James B Fagan"
@@ -301,7 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | George Calderon |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

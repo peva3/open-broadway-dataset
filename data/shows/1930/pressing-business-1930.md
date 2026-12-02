@@ -110,7 +110,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Henri White"
+      person_id: "2966"
+    - department: "writing"
+      role: "Writer"
+      name: "P. William Tell"
+      person_id: "pbp-pwilliamtell"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Henri White"
+      person_id: "2966"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -259,10 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alfred Henri White, P. William Tell |
-| playwright | Alfred Henri White |
+No other credits credits recorded.
 
 ## Box Office
 

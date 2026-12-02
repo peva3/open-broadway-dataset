@@ -230,6 +230,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "E North"
+      person_id: "26186"
     - department: "direction"
       role: "director"
       name: "John E Lonergan"
@@ -423,7 +427,6 @@ No orchestra credits recorded.
 | Book | E North, Ellis O. Jones, Kenyon Nicholson, Lew M Fields, S M Herzig |
 | Lyrics | Dorothy Fields, EY Harburg, Jacques Fray, Jimmy McHugh, Mario Braggiotti |
 | Music | Dorothy Fields, EY Harburg, Jacques Fray, Jimmy McHugh, Mario Braggiotti |
-| bookwriter | E North |
 
 ## Box Office
 

@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert E Sherwood"
+      person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director (staging)"
       name: "David Alexander"
@@ -386,8 +394,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Robert E Sherwood |
-| Writer | Robert E Sherwood |
-| bookwriter | Robert E Sherwood |
 
 ## Box Office
 

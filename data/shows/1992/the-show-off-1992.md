@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "writing"
+      role: "Writer"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "direction"
       role: "director"
       name: "Brian Murray"
@@ -496,8 +504,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Roundabout Artistic Associate | Gloria Muzio |
 | Technical Supervisor | Sam Gossard |
-| Writer | George Kelly |
-| playwright | George Kelly |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -177,6 +177,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard Spigelgass"
+      person_id: "66455"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard Spigelgass"
+      person_id: "66455"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -393,8 +401,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a story by | Gertrude Berg, James Yaffe |
-| Writer | Leonard Spigelgass |
-| playwright | Leonard Spigelgass |
 
 ## Box Office
 

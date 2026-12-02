@@ -167,6 +167,10 @@ people:
       role: "Incidental Music from the album \"Past Light\""
       name: "William Ackerman"
       person_id: "pbp-williamackerman"
+    - department: "writing"
+      role: "Writer"
+      name: "Tina Howe"
+      person_id: "pbp-tinahowe"
     - department: "direction"
       role: "director"
       name: "Carole Rothman"
@@ -704,10 +708,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -842,7 +846,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Tina Howe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

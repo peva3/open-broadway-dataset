@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Nottage"
+      person_id: "70461"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lynn Nottage"
+      person_id: "70461"
     - department: "direction"
       role: "director"
       name: "Kate Whoriskey"
@@ -709,10 +717,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -861,13 +869,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Co-Commissioned by | Arena Stage, Oregon+Shakespeare+Festival |
 | General Management | Daniel Hoyos, Thompson Turner Productions |
-| Playwright | Lynn Nottage |
 | Production Coordinator | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Technical Supervision | Steve Beers |
 | Vocal Coach | Kate Wilson |
 | moving light programmer | Caroline Chao |
-| playwright | Lynn Nottage |
 
 ## Box Office
 

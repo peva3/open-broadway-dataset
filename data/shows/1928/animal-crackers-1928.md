@@ -536,6 +536,10 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Eagle"
@@ -807,7 +811,6 @@ No orchestra credits recorded.
 | Book | George S Kaufman, Morrie Ryskind |
 | Lyrics | Bert Kalmar, Harry Ruby |
 | Music | Bert Kalmar, Harry Ruby |
-| bookwriter | Morrie Ryskind |
 
 ## Box Office
 

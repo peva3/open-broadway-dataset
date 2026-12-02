@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Davis"
+      person_id: "32335"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Davis"
+      person_id: "32335"
     - department: "direction"
       role: "director"
       name: "Thomas Jackson"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eugene Davis |
-| playwright | Eugene Davis |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -191,6 +191,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "circle in the square director of development"
       name: "Douglas Gerlach"
@@ -487,8 +495,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literary Advisor | Nancy Bosco |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 
 ## Box Office
 

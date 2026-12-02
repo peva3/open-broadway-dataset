@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director"
       name: "George Roy Hill"
@@ -417,8 +429,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Sylvia Drulie |
-| Writer | Jerome Lawrence, Robert E Lee |
-| playwright | Robert E Lee |
 
 ## Box Office
 

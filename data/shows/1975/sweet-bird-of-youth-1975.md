@@ -256,6 +256,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -564,8 +572,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by William Gardner For | Academy Festival Theatre |
 | Produced in Association with | Brooklyn Academy of Music |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | theatre owner / operator | Alvin Cooperman |
 
 ## Box Office

@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Adaptation"
+      name: "Jeffrey Dell"
+      person_id: "pbp-jeffreydell"
+    - department: "writing"
+      role: "Source Material"
+      name: "C. S. Forester"
+      person_id: "pbp-csforester"
     - department: "direction"
       role: "director (staging)"
       name: "H K Ayliff"
@@ -280,10 +288,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Jeffrey Dell |
-| Source Material | C. S. Forester |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "William Goldman"
+      person_id: "110691"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Goldman"
+      person_id: "110691"
     - department: "direction"
       role: "associate director"
       name: "Jess Chayes"
@@ -422,10 +430,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -557,7 +565,6 @@ No orchestra credits recorded.
 | Creative Consultant | Sarah Stern |
 | Dialogue Consultant | Bethany Caputo |
 | Original Music | Michael Friedman |
-| Playwright | William Goldman |
 | Produced in association with | Castle Rock Entertainment |
 | Production Management | David Benken, Rose Palombo |
 | Production Photographer | Joan Marcus |
@@ -569,7 +576,6 @@ No orchestra credits recorded.
 | original music | Michael Friedman |
 | production management | Devid Benken |
 | voice coach | Kate Wilson |
-| writer | William Goldman |
 
 ## Box Office
 

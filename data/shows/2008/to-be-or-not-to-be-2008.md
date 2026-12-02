@@ -197,6 +197,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nick Whitby"
+      person_id: "84726"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nick Whitby"
+      person_id: "84726"
     - department: "direction"
       role: "associate director"
       name: "Casey Hushion"
@@ -711,10 +719,8 @@ No orchestra credits recorded.
 | Dialect Coach | Charlotte Fleck |
 | Fight Consultant | Thomas Schall |
 | Literary Manager | Raphael Martin |
-| Playwright | Nick Whitby |
 | Production Photographer | Joan Marcus |
 | dialect coach | Charlotte Fleck |
-| playwright | Nick Whitby |
 | production photographer | Joan Marcus |
 
 ## Box Office

@@ -503,6 +503,14 @@ people:
       role: "Music Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "director (book)"
       name: "Gerald Freedman"
@@ -799,10 +807,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1015,12 +1023,10 @@ No orchestra credits recorded.
 | Photographer | Martha Swope, Roger Greenawalt |
 | Produced in Association With | Zev Buffman |
 | Scenery Executed | Theatre Techniques, Inc. |
-| bookwriter | Arthur Laurents |
 | dance captain | Richard Caceres |
 | lighting (execution) | Nananne Porcher |
 | music contractor | Paul Gemignani |
 | production photographer | Martha Swope |
-| source material (based on concept) | Jerome Robbins |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

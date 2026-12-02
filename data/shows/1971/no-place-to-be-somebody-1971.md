@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Gordone"
+      person_id: "16365"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Gordone"
+      person_id: "16365"
     - department: "direction"
       role: "director"
       name: "Charles Gordone"
@@ -367,10 +375,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Gordone |
-| playwright | Charles Gordone |
+No other credits credits recorded.
 
 ## Box Office
 

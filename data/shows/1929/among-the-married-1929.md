@@ -76,6 +76,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vincent Lawrence"
+      person_id: "107440"
     - department: "direction"
       role: "director"
       name: "Vincent Lawrence"
@@ -221,9 +225,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Vincent Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -38,6 +38,10 @@ people:
       role: "composer/lyricist"
       name: "Irwin Levine"
       person_id: "48835"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Levy"
+      person_id: "21988"
   producers: []
   crew: []
   orchestra: []
@@ -185,9 +189,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | David Levy |
+No other credits credits recorded.
 
 ## Box Office
 

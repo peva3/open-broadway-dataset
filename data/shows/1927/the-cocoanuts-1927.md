@@ -483,6 +483,10 @@ people:
       role: "Vocal Arrangements"
       name: "Arthur Johnston"
       person_id: "7101"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director"
       name: "Oscar Eagle"
@@ -743,7 +747,6 @@ No orchestra credits recorded.
 | Lyrics | Irving Berlin |
 | Music | Irving Berlin |
 | Music Orchstrations | Maurice DePackh |
-| bookwriter | George S Kaufman |
 
 ## Box Office
 

@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Alden"
+      person_id: "54781"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Alden"
+      person_id: "54781"
     - department: "direction"
       role: "Director"
       name: "Peter Hunt"
@@ -295,8 +303,6 @@ No music credits recorded.
 | Produced in Association with | Kathleen Raitt |
 | Production Supervisor | Mitch Miller |
 | Special Promotions | Nancy Seltzer |
-| Writer | Jerome Alden |
-| playwright | Jerome Alden |
 | production photographer | Marque Neal Jr. |
 | production supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

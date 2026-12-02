@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William J McNally"
+      person_id: "110927"
+    - department: "writing"
+      role: "Writer"
+      name: "William J McNally"
+      person_id: "110927"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William J McNally |
-| playwright | William J McNally |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -540,6 +540,18 @@ people:
       role: "Musical Director"
       name: "Louis Gress"
       person_id: "69101"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Daniel Kusell"
+      person_id: "20975"
+    - department: "writing"
+      role: "Source Material (from \"The Rich Mr. Hoggenheimer\")"
+      name: "Ludwig Englander"
+      person_id: "70089"
+    - department: "writing"
+      role: "Source Material (from \"The Rich Mr. Hoggenheimer\")"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "choreographer"
       name: "John Boyle"
@@ -793,8 +805,6 @@ No orchestra credits recorded.
 | Book | Alfred G. Jackson, Daniel Kusell |
 | Lyrics | Lew Brown |
 | Music | Cliff Friend |
-| Source Material (from "The Rich Mr. Hoggenheimer") | Harry B Smith, Ludwig Englander |
-| bookwriter | Daniel Kusell |
 
 ## Box Office
 

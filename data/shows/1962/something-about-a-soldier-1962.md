@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Kinoy"
+      person_id: "31524"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Kinoy"
+      person_id: "31524"
     - department: "direction"
       role: "Director"
       name: "Dore Schary"
@@ -396,8 +404,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Mark Harris |
 | Produced by Arrangement with | Herbert Brodkin |
-| Writer | Ernest Kinoy |
-| playwright | Ernest Kinoy |
 
 ## Box Office
 

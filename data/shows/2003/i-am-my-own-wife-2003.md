@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Doug Wright"
+      person_id: "25624"
+    - department: "writing"
+      role: "Playwright"
+      name: "Doug Wright"
+      person_id: "25624"
     - department: "direction"
       role: "director"
       name: "Moisés Kaufman"
@@ -750,10 +758,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -870,10 +878,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Consultant/Translator | Jeffrey Schneider |
 | In Association with | Playwrights Horizons |
-| Playwright | Doug Wright |
 | Technical Supervisor | Arthur P Siccardi |
 | artistic consultant | Susan Lyons |
-| playwright | Doug Wright |
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

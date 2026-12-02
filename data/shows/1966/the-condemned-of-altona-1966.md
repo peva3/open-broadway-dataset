@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
     - department: "direction"
       role: "director"
       name: "Herbert Blau"
@@ -450,8 +458,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Justin O'Brien |
-| Writer | Jean Paul Sartre |
-| playwright | Jean Paul Sartre |
 
 ## Box Office
 

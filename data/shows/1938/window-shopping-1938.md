@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis E Shecter"
+      person_id: "69053"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis E Shecter"
+      person_id: "69053"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Clark"
+      person_id: "pbp-normanclark"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -377,10 +389,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis E Shecter, Norman Clark |
-| playwright | Louis E Shecter |
+No other credits credits recorded.
 
 ## Box Office
 

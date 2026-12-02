@@ -70,6 +70,26 @@ people:
       role: "Musical Director"
       name: "Baldwin Bergersen"
       person_id: "8086"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Sheridan"
+      person_id: "85107"
+    - department: "writing"
+      role: "Writer"
+      name: "John Molloy"
+      person_id: "58181"
+    - department: "writing"
+      role: "Writer"
+      name: "Patricia Brogan"
+      person_id: "86935"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Sheridan"
+      person_id: "85107"
+    - department: "writing"
+      role: "Writer"
+      name: "Deirdre O'Callaghan"
+      person_id: "22804"
     - department: "design"
       role: "lighting designer"
       name: "Herbert Senn"
@@ -269,8 +289,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Musical numbers edited | David Nillo |
 | Production Supervisor | Gus Schirmer |
-| Writer | Deirdre O'Callaghan, John Molloy, Noel Sheridan, Patricia Brogan |
-| playwright | Noel Sheridan |
 | production supervisor | Gus Schirmer |
 
 ## Box Office

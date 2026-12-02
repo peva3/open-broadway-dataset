@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Luce"
+      person_id: "111097"
+    - department: "writing"
+      role: "Writer"
+      name: "William Luce"
+      person_id: "111097"
     - department: "direction"
       role: "director"
       name: "Charles Nelson Reilly"
@@ -229,10 +237,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -347,8 +355,6 @@ No orchestra credits recorded.
 | Compiled | Timothy Helgeson |
 | Photographer | Sy Friedman |
 | Poster Graphics | Bruce Lemerise |
-| Writer | William Luce |
-| playwright | William Luce |
 | production photographer | Sy Friedman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

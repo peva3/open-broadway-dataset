@@ -42,6 +42,10 @@ people:
       role: "composer"
       name: "Norman Sachs"
       person_id: "85489"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ira Wallach"
+      person_id: "48376"
   producers: []
   crew: []
   orchestra: []
@@ -183,9 +187,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Ira Wallach |
+No other credits credits recorded.
 
 ## Box Office
 

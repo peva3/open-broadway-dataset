@@ -218,6 +218,14 @@ people:
       role: "Incidental Music"
       name: "Stephen Edwards"
       person_id: "101252"
+    - department: "writing"
+      role: "playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Writer"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -534,10 +542,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -689,9 +697,7 @@ No orchestra credits recorded.
 | Children's Vocal Coach | Deborah Hecht |
 | LCT Dramaturg | Anne Cattaneo |
 | Musician | Cameron Boyd |
-| Writer | John Guare |
 | lct dramaturg | Anne Cattaneo |
-| playwright | John Guare |
 
 ## Box Office
 

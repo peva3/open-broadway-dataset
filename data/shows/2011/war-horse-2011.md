@@ -824,6 +824,14 @@ people:
       role: "Music Director"
       name: "Greg Pliska"
       person_id: "pbp-gregpliska"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Michael Morpurgo"
+      person_id: "79003"
+    - department: "writing"
+      role: "playwright"
+      name: "Nick Stafford"
+      person_id: "84717"
     - department: "direction"
       role: "producer (artistic director, lincoln center theater)"
       name: "Andre Bishop"
@@ -2134,10 +2142,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2445,8 +2453,6 @@ No orchestra credits recorded.
 | Songmaker | John Tams |
 | Sound | Christopher Shutt |
 | Vocal Coach | Kate Wilson |
-| playwright | Nick Stafford |
-| source material (based on novel) | Michael Morpurgo |
 | videographer | Leo Warner |
 
 ## Box Office

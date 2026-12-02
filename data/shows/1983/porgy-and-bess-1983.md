@@ -684,6 +684,10 @@ people:
       role: "associate conductor"
       name: "John Miner"
       person_id: "58174"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -1012,7 +1016,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| librettist | DuBose Heyward |
 | music preparation | George Darden |
 | production supervisor | Helaine Head |
 

@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Wade"
+      person_id: "101429"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Wade"
+      person_id: "101429"
     - department: "direction"
       role: "director"
       name: "Milton Kramer"
@@ -257,9 +265,7 @@ No orchestra credits recorded.
 | Logo | Maxine Field |
 | Photographer | Jennifer Girard |
 | Produced in Association with | Jeffrey Wachtel |
-| Writer | Stephen Wade |
 | Written in collaboration with | Milton Kramer |
-| playwright | Stephen Wade |
 | production photographer | Jennifer Girard |
 
 ## Box Office

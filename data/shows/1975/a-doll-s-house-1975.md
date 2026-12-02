@@ -176,6 +176,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Arthur Faria"
@@ -415,10 +427,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -571,14 +583,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant | Dan Leigh |
-| Book Adaptation | Christopher Hampton |
 | Music Consultant | Herbert Harris |
 | Photographer | George E Joseph |
-| Writer | Henrik Ibsen |
 | assistant to mr. aronstein | Larry Metzler |
 | assistant to mr. loquasto | Edward Pisoni |
 | assistant to ms. aldredge | Hilary Rosenfeld |
-| playwright | Henrik Ibsen |
 | production photographer | George E Joseph |
 | staff assistant | Roger Gindi |
 

@@ -231,6 +231,10 @@ people:
       role: "Lyricist"
       name: "Gail Lakier"
       person_id: "37526"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bertha Egnos"
+      person_id: "9984"
     - department: "direction"
       role: "director"
       name: "Bertha Egnos"
@@ -534,7 +538,6 @@ No orchestra credits recorded.
 | Music | Bertha Egnos |
 | Originally Produced in March 1974 | Brooke Theatre |
 | Produced by Arrangement with | Academy Theatre, Brooke Theatre, Ray Cooney Productions, LTD |
-| bookwriter | Bertha Egnos |
 | costume supervisor | David Toser |
 | theatre operator | Theodore S Bartwink |
 

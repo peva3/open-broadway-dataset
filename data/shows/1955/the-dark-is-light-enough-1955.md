@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Fry"
+      person_id: "18073"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Fry"
+      person_id: "18073"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -419,9 +427,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Messel | Carl Toms, Robert O'Hearn |
 | Produced by Arrangement With | H.M. Tennent, Ltd. |
-| Writer | Christopher Fry |
 | assistant to mr. messel | Carl Toms |
-| playwright | Christopher Fry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

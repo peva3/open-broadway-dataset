@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Thurschell"
+      person_id: "44456"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Thurschell"
+      person_id: "44456"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Golden"
+      person_id: "2944"
     - department: "direction"
       role: "director"
       name: "Robert E Perry"
@@ -391,10 +403,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alfred Golden, Harry Thurschell |
-| playwright | Harry Thurschell |
+No other credits credits recorded.
 
 ## Box Office
 

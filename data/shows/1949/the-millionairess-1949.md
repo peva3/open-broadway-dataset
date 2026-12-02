@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Benno D Frank"
@@ -295,8 +303,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Dramatic Workshop of the New School at the President Theatre |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 
 ## Box Office
 

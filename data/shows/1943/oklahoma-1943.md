@@ -1044,6 +1044,10 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -1883,7 +1887,6 @@ No orchestra credits recorded.
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Supervisor of Ballet | Vladimir Kostenko |
 | orchestra contractor | Sol Gusikoff |
-| source material (based on play) | Lynn Riggs |
 | supervisor of ballet | Vladimir Kostenko |
 | theatre owner / operator | The Shubert Organization |
 

@@ -377,6 +377,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -606,10 +614,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -778,10 +786,8 @@ No orchestra credits recorded.
 | Paintings by | Wade Reynolds |
 | Special arrangements | Benny Goodman |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| Writer | Paul Osborn |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. merrick | Eduard Fuller |
-| playwright | Paul Osborn |
 | production assistant | Judith S Davidson |
 | production associate | Michael Mindlin Jr. |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

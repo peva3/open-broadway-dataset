@@ -426,6 +426,22 @@ people:
       role: "Musical Director"
       name: "Oswald Unterhauser"
       person_id: "86303"
+    - department: "writing"
+      role: "libretto"
+      name: "Leo Stein"
+      person_id: "66143"
+    - department: "writing"
+      role: "book (adaptation)"
+      name: "Tony Niessner"
+      person_id: "105943"
+    - department: "writing"
+      role: "Writer"
+      name: "Victor Leon"
+      person_id: "pbp-victorleon"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "direction"
       role: "choreographer"
       name: "Fred Meister"
@@ -694,10 +710,7 @@ No orchestra credits recorded.
 | Lyrics | Leo Stein, Victor Leon |
 | Music | Johann Strauss Jr. |
 | Music Arrangements | Hans Hagen |
-| Writer | Leo Stein, Victor Leon |
-| book (adaptation) | Tony Niessner |
 | costumes | Hilt Rheis Gromes |
-| libretto | Leo Stein |
 | music arrangements | Hans Hageo |
 | production design | Ferry Windberger |
 

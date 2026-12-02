@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Sherman"
+      person_id: "43427"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Sherman"
+      person_id: "43427"
     - department: "direction"
       role: "director (staging)"
       name: "Karl Nielsen"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold Sherman |
-| playwright | Harold Sherman |
+No other credits credits recorded.
 
 ## Box Office
 

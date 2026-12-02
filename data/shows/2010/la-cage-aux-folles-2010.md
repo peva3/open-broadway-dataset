@@ -367,6 +367,14 @@ people:
       role: "Orchestrations"
       name: "Jason Carr"
       person_id: "53111"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Jean Poiret"
+      person_id: "53708"
     - department: "direction"
       role: "choreographer"
       name: "Lynne Page"
@@ -1416,10 +1424,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1651,10 +1659,8 @@ No guest appearances recorded.
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | UK General Management | Diane Benjamin, Pam Skinner, Tom Siracusa |
-| bookwriter | Harvey Fierstein |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
-| source material (based on play) | Jean Poiret |
 | synthesizer programmer | Randy Cohen |
 | technical supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

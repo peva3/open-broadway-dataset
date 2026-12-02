@@ -642,6 +642,14 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Billy Wilder"
+      person_id: "11635"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bob Avian"
@@ -1221,10 +1229,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1493,10 +1501,8 @@ No orchestra credits recorded.
 | assistant to mr. aronstein | Larry Metzler |
 | assistant to mr. brooks | Connie Ross |
 | assistant to mr. merrick | Helen Nickerson |
-| bookwriter | Neil Simon |
 | dance captain | Margo Sappington |
 | music contractor | Julie Held |
-| source material (based on screenplay) | Billy Wilder |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | The Shubert Organization |
 

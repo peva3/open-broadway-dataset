@@ -87,6 +87,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Levi Holloway"
+      person_id: "pbp-leviholloway"
     - department: "direction"
       role: "Director"
       name: "Felix Barrett"
@@ -591,7 +595,6 @@ No orchestra credits recorded.
 | Fight Captain | Michael Holding |
 | Illusion Design | Chris Fisher |
 | Intimacy Staged by | Chels Morgan |
-| Playwright | Levi Holloway |
 | Produced By Arrangement With | Paramount Pictures Corporation |
 | Produced In Association With | American Conservatory Theatre, Center Theatre Group, Chicago Shakespeare Theater, Leeds Playhouse, Shakespeare Theatre Company |
 | Production Photography | Matthew Murphy |

@@ -151,6 +151,14 @@ people:
       role: "Incidental Music"
       name: "John Rubinstein"
       person_id: "58464"
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -451,8 +459,6 @@ No orchestra credits recorded.
 | Production Property Person | Laura Koch |
 | Sound Consultant | Thomas Morse |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Neil Simon |
-| playwright | Neil Simon |
 | production photographer | Martha Swope |
 | sound consultant | Thomas Morse |
 | technical supervisor | Arthur Siccardi |

@@ -570,6 +570,10 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jules Dassin"
+      person_id: "60849"
     - department: "direction"
       role: "director"
       name: "Jules Dassin"
@@ -879,10 +883,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1100,7 +1104,6 @@ No orchestra credits recorded.
 | Supervising Copyist | Mathilde Pincus |
 | assistant to jean rosenthal | Maxine Glorsky |
 | assistant to theoni aldredge | Albert Wolsky |
-| bookwriter | Jules Dassin |
 | dance captain | Martin Allen |
 | orchestra personnel manager | Morris Stonzek |
 | production assistant to mr. smith | David Guthrie |

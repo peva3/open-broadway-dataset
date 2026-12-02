@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Verneuil"
+      person_id: "69299"
     - department: "direction"
       role: "director (staging)"
       name: "Louis Verneuil"
@@ -277,10 +285,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Verneuil |
-| playwright | Louis Verneuil |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Kerr"
+      person_id: "53612"
     - department: "direction"
       role: "director (staging)"
       name: "James Russo"
@@ -362,8 +370,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Clarence M Shapiro |
-| Writer | Jean Kerr |
-| playwright | Jean Kerr |
 
 ## Box Office
 

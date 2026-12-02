@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Milan Stitt"
+      person_id: "79685"
+    - department: "writing"
+      role: "Writer"
+      name: "Milan Stitt"
+      person_id: "79685"
     - department: "direction"
       role: "director"
       name: "Austin Pendleton"
@@ -395,8 +403,6 @@ No orchestra credits recorded.
 | Photographer | Bert Andrews |
 | Produced by Arrangement with | Hartman Theatre Company |
 | World Premiere on December 30, 1975 | Hartman Theatre Company |
-| Writer | Milan Stitt |
-| playwright | Milan Stitt |
 | production photographer | Bert Andrews |
 
 ## Box Office

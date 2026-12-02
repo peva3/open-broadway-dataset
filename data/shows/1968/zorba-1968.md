@@ -471,6 +471,14 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Nikos Kazantzakis"
+      person_id: "84879"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -852,10 +860,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1056,9 +1064,7 @@ No orchestra credits recorded.
 | Produced in association with | Ruth Mitchell |
 | assistant to miss zipprodt | Domingo Rodriguez |
 | assistant to mr. hastings | Arthur Wagner |
-| bookwriter | Joseph Stein |
 | dance captain | George Martin |
-| source material (based on novel) | Nikos Kazantzakis |
 
 ## Box Office
 

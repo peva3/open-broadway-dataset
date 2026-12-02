@@ -230,6 +230,18 @@ people:
       role: "Associate Music Director"
       name: "Geoffrey Ko"
       person_id: "pbp-geoffreyko"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Tracz"
+      person_id: "56526"
+    - department: "writing"
+      role: "source material (based on the novel by)"
+      name: "Ned Vizzini"
+      person_id: "84069"
+    - department: "writing"
+      role: "Source Material"
+      name: "Ned Vizzini"
+      person_id: "84069"
     - department: "direction"
       role: "choreographer"
       name: "Chase Brock"
@@ -944,10 +956,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1131,11 +1143,8 @@ No guest appearances recorded.
 | Music and Lyrics | Joe Iconis |
 | Production Supervisor | SenovvA |
 | Social Media | Marathon Digital |
-| Source Material | Ned Vizzini |
 | Synthesizer Programmer | Randy Cohen |
 | Vocal Coach | Amanda Flynn |
-| bookwriter | Joe Tracz |
-| source material (based on the novel by) | Ned Vizzini |
 
 ## Box Office
 

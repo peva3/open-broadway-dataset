@@ -504,6 +504,10 @@ people:
       role: "Conductor"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bobby Connolly"
@@ -775,7 +779,6 @@ No orchestra credits recorded.
 | Music | Ray Henderson |
 | The Band Leader | George Olsen |
 | The College Band | George Olson's Band |
-| bookwriter | Laurence Schwab |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

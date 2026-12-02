@@ -509,6 +509,10 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (suggested by book)"
+      name: "Edmund G Love"
+      person_id: "27300"
     - department: "direction"
       role: "associate choreographer"
       name: "Marc Breaux"
@@ -939,7 +943,6 @@ No orchestra credits recorded.
 | music contractor | Morris Stonzek |
 | production associate | Robert Schear |
 | settings/lighting | Will Steven Armstrong |
-| source material (suggested by book) | Edmund G Love |
 
 ## Box Office
 

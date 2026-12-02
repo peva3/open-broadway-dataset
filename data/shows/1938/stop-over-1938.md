@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Sam Taylor"
+      person_id: "98215"
+    - department: "writing"
+      role: "Writer"
+      name: "Matt Taylor"
+      person_id: "76634"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Taylor"
+      person_id: "pbp-samtaylor"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -345,10 +357,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Matt Taylor, Sam Taylor |
-| playwright | "ii" Sam Taylor |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -73,6 +73,14 @@ people:
       role: "composer"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Playwright"
+      name: "Euripides"
+      person_id: "pbp-euripides"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,9 +254,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Lehman Engel |
-| Playwright | Euripides |
 | Translator | Gilbert Murray |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -247,6 +247,26 @@ people:
       role: "Musical Director"
       name: "Phil Ingalls"
       person_id: "89583"
+    - department: "writing"
+      role: "sketches"
+      name: "Ted Luce"
+      person_id: "103241"
+    - department: "writing"
+      role: "Sketches"
+      name: "Hank Ladd"
+      person_id: "43051"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ted Luce"
+      person_id: "103241"
+    - department: "writing"
+      role: "Sketches"
+      name: "Paul Hartman"
+      person_id: "87675"
+    - department: "writing"
+      role: "Sketches"
+      name: "Grace Hartman"
+      person_id: "41549"
     - department: "direction"
       role: "choreographer"
       name: "Edward Noll"
@@ -670,10 +690,8 @@ No orchestra credits recorded.
 | Music | Bob Hilliard, Carl Sigman |
 | Music Arrangements | David Mann, Fred Barovick |
 | Musical Contractor | Murray Shusterman |
-| Sketches | Grace Hartman, Hank Ladd, Paul Hartman, Ted Luce |
 | music arrangements | David Mann |
 | music contractor | Murray Shusterman |
-| sketches | Ted Luce |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

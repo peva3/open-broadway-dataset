@@ -231,6 +231,14 @@ people:
       role: "Musical Director"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
     - department: "direction"
       role: "director"
       name: "Miles Malleson"
@@ -449,10 +457,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Richard Brinsley Sheridan |
-| playwright | Richard Brinsley Sheridan |
+No other credits credits recorded.
 
 ## Box Office
 

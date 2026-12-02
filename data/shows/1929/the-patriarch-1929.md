@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Boyd Smith"
+      person_id: "12548"
+    - department: "writing"
+      role: "Writer"
+      name: "Boyd Smith"
+      person_id: "12548"
     - department: "direction"
       role: "director (staging)"
       name: "F Cowles Strickland"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Boyd Smith |
-| playwright | Boyd Smith |
+No other credits credits recorded.
 
 ## Box Office
 

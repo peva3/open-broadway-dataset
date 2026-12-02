@@ -220,6 +220,14 @@ people:
       role: "Incidental Music"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "writing"
+      role: "Playwright"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "assistant director"
       name: "Christopher Wigle"
@@ -1032,10 +1040,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1189,11 +1197,9 @@ No orchestra credits recorded.
 | Commissioned for the 1996 Olympic Arts Festival by | Alliance Theatre, The Atlanta Committee for the Olympic Games Cultural Olympiad |
 | Dialect Coach | Deborah Hecht |
 | Photographer | T Charles Erickson |
-| Playwright | Alfred Uhry |
 | Promotions | Leanne Schanzer Promotions |
 | Set Design | John Lee Beatty |
 | Technical Supervisor | Unitech II, Corp |
-| playwright | Alfred Uhry |
 | technical supervisor | Unitech |
 | theatre owner / operator | Donald Tick |
 

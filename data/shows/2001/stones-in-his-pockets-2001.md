@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marie Jones"
+      person_id: "73533"
+    - department: "writing"
+      role: "Playwright"
+      name: "Marie Jones"
+      person_id: "73533"
     - department: "direction"
       role: "director"
       name: "Ian McElhinney"
@@ -528,10 +536,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -660,11 +668,9 @@ No orchestra credits recorded.
 | Featured Songs ("Ain't No Wheels on This Ship (We Can't Roll)") | W.S. Stevenson, Wayland Chandler |
 | Featured Songs ("Walking After Midnight") | Alan W. Block, Don Hecht |
 | Photographer | Joan Marcus |
-| Playwright | Marie Jones |
 | Production Staff | The Lyric Theatre |
 | Technical Supervision | Unitech II, Corp |
 | dialect coach | Lilene Mansell |
-| playwright | Marie Jones |
 | technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

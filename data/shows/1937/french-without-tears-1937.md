@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Original Scenic Sketch"
+      name: "G. K. Benda"
+      person_id: "pbp-gkbenda"
     - department: "direction"
       role: "director"
       name: "Harold French"
@@ -330,10 +342,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Arrangements | Alexander Haas |
 | Orchestra Direction | Alexander Haas |
-| Original Scenic Sketch | G. K. Benda |
 | Produced In Association With | Bronson Albery, Howard Wyndham |
-| Writer | Terence Rattigan |
-| playwright | Terence Rattigan |
 
 ## Box Office
 

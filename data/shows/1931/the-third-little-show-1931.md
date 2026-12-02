@@ -398,6 +398,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -609,7 +613,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Dwight Deere Wiman |
-| bookwriter | Dwight Deere Wiman |
 
 ## Box Office
 

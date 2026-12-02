@@ -563,6 +563,10 @@ people:
       role: "Vocal Arrangements"
       name: "Yaron Gershovsky"
       person_id: "112235"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -2010,10 +2014,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2257,7 +2261,6 @@ No guest appearances recorded.
 | assistant to mr. gallo | Kim Davis |
 | assistant to mr. wagner | David Peterson |
 | assistant to ms. klotz | Domingo Rodriguez |
-| bookwriter | Larry Gelbart |
 | concertmistress | Belinda Whitney |
 | dance captain | Jacquey Maltby |
 | fight captain | Herschel Sparber |

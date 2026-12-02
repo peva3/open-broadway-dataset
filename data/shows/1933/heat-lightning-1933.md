@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leon Abrams"
+      person_id: "66162"
+    - department: "writing"
+      role: "Writer"
+      name: "Leon Abrams"
+      person_id: "66162"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -337,10 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Abbott, Leon Abrams |
-| playwright | Leon Abrams |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -54,6 +54,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joan Didion"
+      person_id: "55885"
+    - department: "writing"
+      role: "Playwright"
+      name: "Joan Didion"
+      person_id: "55885"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -471,10 +479,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -607,12 +615,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | General Management Assistant | Megan Curren |
-| Playwright | Joan Didion |
 | Production Photographer | Brigitte Lacombe |
 | cover photo | Brigitte Lacombe |
 | dialect coach | Deborah Hecht |
 | general management associate | Caroline Prugh |
-| playwright | Joan Didion |
 | production photographer | Michal Daniel |
 
 ## Box Office

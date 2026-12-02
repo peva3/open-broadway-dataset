@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sil-Vara"
+      person_id: "pbp-silvara"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -246,11 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Philip Moeller |
-| Writer | Sil-Vara |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

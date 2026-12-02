@@ -440,6 +440,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Langdon Mitchell"
+      person_id: "64587"
+    - department: "writing"
+      role: "Writer"
+      name: "Langdon Mitchell"
+      person_id: "64587"
     - department: "direction"
       role: "director (staging)"
       name: "Dudley Digges"
@@ -657,8 +665,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From "Vanity Fair" by | William Makepeace Thackeray |
-| Writer | Langdon Mitchell |
-| playwright | Langdon Mitchell |
 
 ## Box Office
 

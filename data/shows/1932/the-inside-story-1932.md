@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Francis M Verdi"
+      person_id: "35049"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bryant"
+      person_id: "38433"
+    - department: "writing"
+      role: "Writer"
+      name: "Francis M Verdi"
+      person_id: "35049"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -406,10 +418,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Francis M Verdi, George Bryant |
-| playwright | Francis M Verdi |
+No other credits credits recorded.
 
 ## Box Office
 

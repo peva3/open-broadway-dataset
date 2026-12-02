@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "writing"
+      role: "Source Material"
+      name: "Hugh Walpole"
+      person_id: "pbp-hughwalpole"
     - department: "direction"
       role: "director"
       name: "Felix Jacoves"
@@ -313,11 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Hugh Walpole |
-| Writer | Edward Chodorov |
-| playwright | Edward Chodorov |
+No other credits credits recorded.
 
 ## Box Office
 

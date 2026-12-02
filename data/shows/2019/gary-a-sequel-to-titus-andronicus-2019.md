@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Taylor Mac"
+      person_id: "103141"
+    - department: "writing"
+      role: "Playwright"
+      name: "Taylor Mac"
+      person_id: "103141"
     - department: "direction"
       role: "movement director"
       name: "Bill Irwin"
@@ -582,10 +590,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -717,11 +725,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Movement | Bill Irwin |
 | Original Music | Danny Elfman |
-| Playwright | Taylor Mac |
 | Production Photographer | Julieta Cervantes |
 | Vocal Coach | Kate Wilson |
 | original music | Danny Elfman |
-| playwright | Taylor Mac |
 
 ## Box Office
 

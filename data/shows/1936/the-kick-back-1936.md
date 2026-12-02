@@ -104,6 +104,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin Blum"
+      person_id: "pbp-edwinblum"
     - department: "direction"
       role: "director (staging)"
       name: "Carl Hunt"
@@ -276,9 +280,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edwin Blum |
+No other credits credits recorded.
 
 ## Box Office
 

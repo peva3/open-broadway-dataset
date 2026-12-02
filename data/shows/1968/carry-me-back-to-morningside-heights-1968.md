@@ -106,6 +106,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Alan Aurthur"
+      person_id: "93679"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Alan Aurthur"
+      person_id: "93679"
     - department: "direction"
       role: "director"
       name: "Sidney Poitier"
@@ -310,8 +318,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Harold Loeb |
-| Writer | Robert Alan Aurthur |
-| playwright | Robert Alan Aurthur |
 
 ## Box Office
 

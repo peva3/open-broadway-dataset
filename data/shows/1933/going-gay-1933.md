@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Miles"
+      person_id: "111183"
+    - department: "writing"
+      role: "Writer"
+      name: "William Miles"
+      person_id: "111183"
     - department: "direction"
       role: "director (staging)"
       name: "Donald Blackwell"
@@ -285,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Miles |
-| playwright | William Miles |
+No other credits credits recorded.
 
 ## Box Office
 

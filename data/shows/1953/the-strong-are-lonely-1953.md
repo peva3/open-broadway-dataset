@@ -231,6 +231,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Fritz Hochwalder"
+      person_id: "37198"
+    - department: "writing"
+      role: "Writer"
+      name: "Fritz Hochwalder"
+      person_id: "37198"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -443,8 +451,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the French version of the German version, adapted | Eva LeGallienne |
-| Writer | Fritz Hochwalder |
-| playwright | Fritz Hochwalder |
 
 ## Box Office
 

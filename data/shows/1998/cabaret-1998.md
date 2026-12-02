@@ -755,6 +755,18 @@ people:
       role: "Original Dance Music Arrangements"
       name: "David Baker"
       person_id: "21516"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Christopher Isherwood"
+      person_id: "18094"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -3362,10 +3374,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3692,15 +3704,12 @@ No guest appearances recorded.
 | Production Supervisor | Steve Beers |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Set and Club Design | Robert Brill |
-| bookwriter | Joe Masteroff |
 | dance captain | Jeff Siebert |
 | dialect coach | Tim Monich |
 | music preparation | Donald Oliver |
 | musical coordinator | John Monaco |
 | production photographer | Joan Marcus |
 | production supervisor | Steve Beers |
-| source material (based on play) | John Van+Druten |
-| source material (based on stories) | Christopher Isherwood |
 | theatre owner / operator | The Durst Organization |
 
 ## Box Office

@@ -232,6 +232,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Playwright"
+      name: "JB Priestley"
+      person_id: "49863"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -705,13 +713,11 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Dialect Consultant | Deborah Hecht |
 | Etiquette and Period Movement | Frank Ventura |
-| Playwright | JB Priestley |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Neil Patel |
 | dialect consultant | Deborah Hecht |
 | etiquette and period movement | Frank Ventura |
-| playwright | JB Priestley |
 
 ## Box Office
 

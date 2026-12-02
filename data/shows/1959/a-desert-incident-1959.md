@@ -221,6 +221,14 @@ people:
       role: "Incidental Music"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "playwright"
+      name: "Pearl S Buck"
+      person_id: "88405"
+    - department: "writing"
+      role: "Writer"
+      name: "Pearl S Buck"
+      person_id: "88405"
     - department: "direction"
       role: "Director"
       name: "Tad Danielewski"
@@ -475,8 +483,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Arrangements | Mickey Leonard |
 | Produced in Association with | Morris Feld |
-| Writer | Pearl S Buck |
-| playwright | Pearl S Buck |
 
 ## Box Office
 

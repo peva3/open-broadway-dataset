@@ -92,6 +92,14 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "writing"
+      role: "playwright"
+      name: "Stewart Parker"
+      person_id: "101759"
+    - department: "writing"
+      role: "Writer"
+      name: "Stewart Parker"
+      person_id: "101759"
     - department: "direction"
       role: "director"
       name: "Kenneth Frankel"
@@ -392,8 +400,6 @@ No orchestra credits recorded.
 | Music | Jimmy Kennedy |
 | Photographer | Martha Swope |
 | Pianist | Tom Fay |
-| Writer | Stewart Parker |
-| playwright | Stewart Parker |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

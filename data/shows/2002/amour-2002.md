@@ -224,6 +224,26 @@ people:
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "writing"
+      role: "librettist"
+      name: "Didier van Cauwelaert"
+      person_id: "23562"
+    - department: "writing"
+      role: "librettist (english)"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Marcel Aymé"
+      person_id: "72074"
+    - department: "writing"
+      role: "French Libretto"
+      name: "Didier van Cauwelaert"
+      person_id: "23562"
+    - department: "writing"
+      role: "English Adaptation"
+      name: "Jeremy Sams"
+      person_id: "54751"
     - department: "direction"
       role: "assistant director"
       name: "Darren Katz"
@@ -807,10 +827,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -984,8 +1004,6 @@ No guest appearances recorded.
 | --- | --- |
 | Adapted from "Le Passe-Muraille" by | Marcel Aymé |
 | Dance Captain | Christian Borle |
-| English Adaptation | Jeremy Sams |
-| French Libretto | Didier van Cauwelaert |
 | Illusion Design | Jim Steinmeyer |
 | Lighting Assistant | Scott Davis |
 | Music Coordinator | Bill Hayes |
@@ -995,12 +1013,9 @@ No guest appearances recorded.
 | Pianist | Antony Geralis, Todd Ellison |
 | Production Supervisor | O'Donovan &amp; Bradford |
 | dance captain | Christian Borle |
-| librettist | Didier van Cauwelaert |
-| librettist (english) | Jeremy Sams |
 | music preparation | Miller Music Services |
 | production photographer | Joan Marcus |
 | production supervisor | O'Donovan  Bradford |
-| source material (based on story) | Marcel Aymé |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

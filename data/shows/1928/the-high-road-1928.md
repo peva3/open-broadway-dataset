@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
     - department: "direction"
       role: "director (staging)"
       name: "Frederick Lonsdale"
@@ -288,10 +296,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Lonsdale |
-| playwright | Frederick Lonsdale |
+No other credits credits recorded.
 
 ## Box Office
 

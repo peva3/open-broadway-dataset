@@ -303,6 +303,18 @@ people:
       role: "Conductor"
       name: "Steve Sandberg"
       person_id: "101586"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Gabriel García Márquez"
+      person_id: "37434"
+    - department: "writing"
+      role: "adaptation"
+      name: "Jim Lewis"
+      person_id: "55504"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jim Lewis"
+      person_id: "55504"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -763,10 +775,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -958,13 +970,10 @@ No guest appearances recorded.
 | Musical Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
 | Produced by Arrangement with | INTAR Hispanic American Arts Center |
-| adaptation | Jim Lewis |
 | additional material | Michael John LaChiusa |
-| bookwriter | Jim Lewis |
 | conceiver | Graciela Daniele |
 | music preparation | Emily Grishman |
 | musical coordinator | "Red" Seymour Press |
-| source material (based on novel) | Gabriel García Márquez |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

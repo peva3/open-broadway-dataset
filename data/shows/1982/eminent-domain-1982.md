@@ -87,6 +87,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Percy Granger"
+      person_id: "88857"
+    - department: "writing"
+      role: "Writer"
+      name: "Percy Granger"
+      person_id: "88857"
     - department: "direction"
       role: "public relations director"
       name: "Merle Debuskey"
@@ -336,8 +344,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Previously Produced at | McCarter Theatre, The Eugene O'Neill Memorial Theatre Center |
 | Production Coordinator | Lee Blattau |
-| Writer | Percy Granger |
-| playwright | Percy Granger |
 | production coordinator | Lee Blattau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

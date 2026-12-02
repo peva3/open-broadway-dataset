@@ -162,6 +162,22 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Milton Geiger"
+      person_id: "80074"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Geiger"
+      person_id: "80074"
+    - department: "writing"
+      role: "Business Manager for the Playwrights\\' Company"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - department: "writing"
+      role: "Press Representative for The Playwrights' Company"
+      name: "William Fields"
+      person_id: "110608"
     - department: "direction"
       role: "director"
       name: "José Ferrer"
@@ -230,12 +246,6 @@ people:
     - role: "General Manager for Mr. Ferrer"
       name: "Milton Baron"
       person_id: "80052"
-    - role: "Business Manager for the Playwrights\\' Company"
-      name: "Victor Samrock"
-      person_id: "107230"
-    - role: "Press Representative for The Playwrights' Company"
-      name: "William Fields"
-      person_id: "110608"
     - role: "Press Associate"
       name: "Walter Alford"
       person_id: "108912"
@@ -405,11 +415,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager for the Playwrights\' Company | Victor Samrock |
 | General Manager for Mr. Ferrer | Milton Baron |
 | Press Assistant | Mae Lyons |
 | Press Associate | Reginald Denenholz, Walter Alford |
-| Press Representative for The Playwrights' Company | William Fields |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Thomas Toner |
 | assistant stage manager | Dale Duffy |
@@ -426,9 +434,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Milton Geiger |
 | assistant to mr. ferrer | Vincent Donahue |
-| playwright | Milton Geiger |
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Boruff"
+      person_id: "56933"
+    - department: "writing"
+      role: "Writer"
+      name: "John Boruff"
+      person_id: "56933"
     - department: "direction"
       role: "director"
       name: "Robert Douglas"
@@ -347,9 +355,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Paul Morrison | Richard Burns |
 | Suggested by the book by | Ruth McKenney |
-| Writer | John Boruff |
 | assistant to paul morrison | Richard Burns |
-| playwright | John Boruff |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

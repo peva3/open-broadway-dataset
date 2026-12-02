@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jarahal"
+      person_id: "53058"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislaus Fodor"
+      person_id: "pbp-ladislausfodor"
     - department: "direction"
       role: "Director"
       name: "Alexander Markey"
@@ -413,8 +421,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced By Arrangement With | George Jessel |
-| Writer | Ladislaus Fodor |
-| playwright | Jarahal |
 
 ## Box Office
 

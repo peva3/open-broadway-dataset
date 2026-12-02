@@ -74,6 +74,14 @@ people:
       role: "Incidental Music"
       name: "Sergei Rachmaninov"
       person_id: "99302"
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Locke"
+      person_id: "28085"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Locke"
+      person_id: "28085"
     - department: "direction"
       role: "director (staging)"
       name: "Ronald T Hammond"
@@ -229,10 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Locke |
-| playwright | Edward Locke |
+No other credits credits recorded.
 
 ## Box Office
 

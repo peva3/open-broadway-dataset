@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John B Hymer"
+      person_id: "56807"
+    - department: "writing"
+      role: "Writer"
+      name: "John B Hymer"
+      person_id: "56807"
+    - department: "writing"
+      role: "Writer"
+      name: "William Edwin Barry"
+      person_id: "110562"
     - department: "direction"
       role: "director (staging)"
       name: "Lawrence Marston"
@@ -409,10 +421,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John B Hymer, William Edwin Barry |
-| playwright | John B Hymer |
+No other credits credits recorded.
 
 ## Box Office
 

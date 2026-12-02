@@ -171,6 +171,14 @@ people:
       role: "Composer"
       name: "Alex Baranowski"
       person_id: "2452"
+    - department: "writing"
+      role: "playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -637,10 +645,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -784,11 +792,9 @@ No guest appearances recorded.
 | --- | --- |
 | Actors are appearing with the permission of | Actors' Equity Association |
 | General Management | 101 Productions, Ltd. |
-| Playwright | Martin McDonagh |
 | Production Management | Aurora Productions |
 | Production Photography | Hugo Glendinning, Johan Persson |
 | Voice and Dialect Coach | Penny Dyer |
-| playwright | Martin McDonagh |
 | voice and dialect coach | Penny Dyer |
 
 ## Box Office

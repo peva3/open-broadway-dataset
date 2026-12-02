@@ -214,6 +214,10 @@ people:
       role: "Music Orchestrations"
       name: "Elizabeth Swados"
       person_id: "29770"
+    - department: "writing"
+      role: "source material (based on the comic strip by)"
+      name: "Garry Trudeau"
+      person_id: "37659"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
@@ -601,7 +605,6 @@ No orchestra credits recorded.
 | musical coordinator | Earl Shendell |
 | puppets | Edward G Christie |
 | rights holder | Universal Press Syndicate |
-| source material (based on the comic strip by) | Garry Trudeau |
 | theatre operator | The Nederlander Organization |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

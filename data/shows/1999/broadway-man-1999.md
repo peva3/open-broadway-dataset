@@ -40,6 +40,10 @@ people:
       role: "composer/lyricist"
       name: "Will Holt"
       person_id: "109980"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sherman Yellen"
+      person_id: "99802"
   producers:
     - role: "producer"
       name: "Marvin A Krauss"
@@ -179,9 +183,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Sherman Yellen |
+No other credits credits recorded.
 
 ## Box Office
 

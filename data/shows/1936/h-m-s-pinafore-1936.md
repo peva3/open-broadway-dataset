@@ -102,6 +102,14 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Moulan"
@@ -273,8 +281,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sir Arthur Sullivan |
-| Writer | W S Gilbert |
-| librettist | W S Gilbert |
 
 ## Box Office
 

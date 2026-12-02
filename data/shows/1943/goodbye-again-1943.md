@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Allan Scott"
+      person_id: "3712"
+    - department: "writing"
+      role: "Writer"
+      name: "George Haight"
+      person_id: "38855"
+    - department: "writing"
+      role: "Writer"
+      name: "Allan Scott"
+      person_id: "3711"
     - department: "direction"
       role: "director (staging)"
       name: "Marjorie Maynard"
@@ -293,8 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Allan Scott, George Haight |
-| Writer | Allan Scott, George Haight |
-| playwright | "ii" Allan Scott |
 
 ## Box Office
 

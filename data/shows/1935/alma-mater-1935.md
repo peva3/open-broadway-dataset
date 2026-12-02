@@ -150,6 +150,14 @@ people:
       role: "composer"
       name: "Kay Swift"
       person_id: "62889"
+    - department: "writing"
+      role: "playwright"
+      name: "Edward MM Warburg"
+      person_id: "28101"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward MM Warburg"
+      person_id: "28101"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -330,8 +338,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Kay Swift |
-| Writer | Edward MM Warburg |
-| playwright | Edward MM Warburg |
 
 ## Box Office
 

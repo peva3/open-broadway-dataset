@@ -161,6 +161,18 @@ people:
       role: "Incidental Music"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Writer"
+      name: "John Cecil Holm"
+      person_id: "57104"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -455,8 +467,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | George Abbott, John Cecil Holm |
-| playwright | John Cecil Holm |
 | theatre owner | Inc. Brady Enterprises |
 
 ## Box Office

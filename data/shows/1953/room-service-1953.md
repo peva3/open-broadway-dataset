@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Murray"
+      person_id: "58215"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen Boretz"
+      person_id: "3743"
+    - department: "writing"
+      role: "Writer"
+      name: "John Murray"
+      person_id: "58215"
     - department: "direction"
       role: "director (staging)"
       name: "Mortimer Offner"
@@ -327,8 +339,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | John Murray |
-| Writer | Allen Boretz, John Murray |
-| playwright | John Murray |
 
 ## Box Office
 

@@ -392,6 +392,18 @@ people:
       role: "composer"
       name: "Larry Delinger"
       person_id: "64679"
+    - department: "writing"
+      role: "playwright"
+      name: "Maurice Desvallierès"
+      person_id: "77128"
+    - department: "writing"
+      role: "Writer"
+      name: "Georges Feydeau"
+      person_id: "pbp-georgesfeydeau"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice Desvallierès"
+      person_id: "77128"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -775,9 +787,7 @@ No orchestra credits recorded.
 | Music | Larry Delinger |
 | Production Supervisor | Glen Gardali |
 | Translated from L'H&ocirc;tel du Libre Echange | John Mortimer |
-| Writer | Georges Feydeau, Maurice Desvallierès |
 | dramaturg | Paxton Whitehead |
-| playwright | Maurice Desvallierès |
 | production supervisor | Glen Gardali |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

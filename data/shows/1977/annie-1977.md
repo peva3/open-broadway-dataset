@@ -795,6 +795,18 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (based on the comic strip \"little orphan annie\")"
+      name: "Harold Gray"
+      person_id: "43293"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "source material (\"annie\" and \"little orphan annie\" rightsholder)"
+      name: "Tribune Media Services"
+      person_id: "106161"
     - department: "direction"
       role: "director"
       name: "Martin Charnin"
@@ -1513,10 +1525,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1793,13 +1805,10 @@ No orchestra credits recorded.
 | Sandy and Arf's Owner | Bill Berloni |
 | Technical Coordinator | Arthur P Siccardi |
 | Training Supervisor for Sandy and Arf | Capt. Haggerty |
-| bookwriter | Thomas Meehan |
 | dance captain | Mary Jane Houdina |
 | music preparation | Thomas P Brown |
 | production photographer | Martha Swope |
 | production supervisor | Jerry Adler |
-| source material ("annie" and "little orphan annie" rightsholder) | Tribune Media Services |
-| source material (based on the comic strip "little orphan annie") | Harold Gray |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Nederlander Organization |
 

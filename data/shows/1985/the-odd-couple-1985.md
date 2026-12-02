@@ -156,6 +156,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -626,8 +634,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Neil Simon |
-| playwright | Neil Simon |
 | production photographer | Martha Swope |
 | sound consultant | Tom Morse |
 | technical supervisor | Inc. Theatrical Services |

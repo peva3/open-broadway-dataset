@@ -117,7 +117,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Sanford"
+      person_id: "101395"
   producers:
     - role: "producer"
       name: "Paul Gilmore"
@@ -264,9 +268,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Stephen Sanford |
+No other credits credits recorded.
 
 ## Box Office
 

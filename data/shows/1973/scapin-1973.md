@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Pierre Lefevre"
@@ -351,7 +355,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lyrics | Sam Tsoutsouvas |
-| Writer | Molière |
 
 ## Box Office
 

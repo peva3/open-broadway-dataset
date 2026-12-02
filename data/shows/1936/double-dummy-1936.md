@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom McKnight"
+      person_id: "105511"
+    - department: "writing"
+      role: "Writer"
+      name: "Doty Hobart"
+      person_id: "25568"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom McKnight"
+      person_id: "105511"
     - department: "direction"
       role: "director (staging)"
       name: "Edith Meiser"
@@ -380,10 +392,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Doty Hobart, Tom McKnight |
-| playwright | Tom McKnight |
+No other credits credits recorded.
 
 ## Box Office
 

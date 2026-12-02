@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+    - department: "writing"
+      role: "Writer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar Selwyn"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edgar Selwyn |
-| playwright | Edgar Selwyn |
+No other credits credits recorded.
 
 ## Box Office
 

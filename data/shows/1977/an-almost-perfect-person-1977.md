@@ -75,6 +75,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Judith Ross"
+      person_id: "60731"
+    - department: "writing"
+      role: "Writer"
+      name: "Judith Ross"
+      person_id: "60731"
     - department: "direction"
       role: "director"
       name: "Zoe Caldwell"
@@ -357,9 +365,7 @@ No orchestra credits recorded.
 | Ms. Dewhurst's portrait | Robert Lichtman |
 | Photographer | Clifford Moore |
 | Production Supervisor | Frank C Prince |
-| Writer | Judith Ross |
 | assistant to miss greenwood | David Charles |
-| playwright | Judith Ross |
 | production photographer | Clifford Moore |
 | production supervisor | Frank C Prince |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

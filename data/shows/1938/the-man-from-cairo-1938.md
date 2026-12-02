@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dan Goldberg"
+      person_id: "20652"
+    - department: "writing"
+      role: "Writer"
+      name: "Dan Goldberg"
+      person_id: "20652"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -284,8 +292,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the French of | Yvan Noe |
-| Writer | Dan Goldberg |
-| playwright | Dan Goldberg |
 
 ## Box Office
 

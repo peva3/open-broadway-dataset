@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "TS Eliot"
+      person_id: "102902"
+    - department: "writing"
+      role: "Writer"
+      name: "TS Eliot"
+      person_id: "102902"
     - department: "direction"
       role: "director"
       name: "E Martin Browne"
@@ -336,9 +344,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Morrison | Richard Burns |
-| Writer | TS Eliot |
 | assistant to mr. morrison | Richard Burns |
-| playwright | TS Eliot |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -237,6 +237,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Sloane"
+      person_id: "94823"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Sloane"
+      person_id: "94823"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Pelletier, Jr."
+      person_id: "pbp-louispelletierjr"
     - department: "direction"
       role: "director (staging)"
       name: "Carl Hunt"
@@ -432,10 +444,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Pelletier, Jr., Robert Sloane |
-| playwright | Robert Sloane |
+No other credits credits recorded.
 
 ## Box Office
 

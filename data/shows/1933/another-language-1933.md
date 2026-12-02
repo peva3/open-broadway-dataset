@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose Franken"
+      person_id: "96105"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur J Beckhard"
@@ -292,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rose Franken |
-| playwright | Rose Franken |
+No other credits credits recorded.
 
 ## Box Office
 

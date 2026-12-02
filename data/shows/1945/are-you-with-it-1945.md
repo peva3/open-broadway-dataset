@@ -442,6 +442,14 @@ people:
       role: "Music Orchestrator"
       name: "Walter Paul"
       person_id: "pbp-walterpaul"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Perrin"
+      person_id: "98171"
+    - department: "writing"
+      role: "Costume Design from sketches"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "direction"
       role: "director"
       name: "Edward Reveaux"
@@ -478,10 +486,6 @@ people:
       role: "Costume Design"
       name: "Willa Kim"
       person_id: "110069"
-    - department: "design"
-      role: "Costume Design from sketches"
-      name: "Raoul Pène+Du+Bois"
-      person_id: "91409"
   producers:
     - role: "producer"
       name: "Richard Kollmar"
@@ -722,7 +726,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
-| Costume Design from sketches | Raoul Pène+Du+Bois |
 | Lighting Design | George Jenkins |
 | Scenic Design | George Jenkins |
 | costume designer | Willa Kim |
@@ -764,7 +767,6 @@ No orchestra credits recorded.
 | Music | Harry Revel |
 | Music Arrangements | H Clay Warnick |
 | Musical Contractor | Murray Shusterman |
-| bookwriter | Sam Perrin |
 | music contractor | Murray Shusterman |
 | theatre owner / operator | The Shubert Organization |
 

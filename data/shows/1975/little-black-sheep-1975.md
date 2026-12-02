@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anthony Scully"
+      person_id: "6263"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Scully"
+      person_id: "6263"
     - department: "direction"
       role: "director"
       name: "Edward Payson Call"
@@ -424,9 +432,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | NYSF Production Supervisor | Tom Gardner |
-| Writer | Anthony Scully |
 | nysf production supervisor | Tom Gardner |
-| playwright | Anthony Scully |
 
 ## Box Office
 

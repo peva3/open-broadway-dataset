@@ -123,6 +123,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Young Jean Lee"
+      person_id: "pbp-youngjeanlee"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -557,7 +561,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramaturg | Mike Farry |
-| Playwright | Young Jean Lee |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Gigi Buffington |
 

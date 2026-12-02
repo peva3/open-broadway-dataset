@@ -430,6 +430,18 @@ people:
       role: "Incidental Music"
       name: "John Lahr"
       person_id: "57940"
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -681,8 +693,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Movement Sequences | Marvin Gordon |
-| Writer | George S Kaufman, Marc Connelly |
-| playwright | George S Kaufman |
 
 ## Box Office
 

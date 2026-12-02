@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fritz Blocki"
+      person_id: "37190"
+    - department: "writing"
+      role: "Writer"
+      name: "Fritz Blocki"
+      person_id: "37190"
     - department: "direction"
       role: "director (staging)"
       name: "Roland G Edwards"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fritz Blocki |
-| playwright | Fritz Blocki |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Redgrave"
+      person_id: "70465"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Redgrave"
+      person_id: "70465"
     - department: "direction"
       role: "Director"
       name: "John Clark"
@@ -383,10 +391,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -490,8 +498,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Lynn Redgrave |
 | Production Supervisor | David Bosboom |
-| Writer | Lynn Redgrave |
-| playwright | Lynn Redgrave |
 | production supervisor | David Bosboom |
 | theatre owner / operator | Donald Tick |
 

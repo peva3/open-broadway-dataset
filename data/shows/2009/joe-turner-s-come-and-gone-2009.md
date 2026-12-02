@@ -206,6 +206,14 @@ people:
       role: "composer (original music)"
       name: "Taj Mahal"
       person_id: "102941"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -642,10 +650,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -819,11 +827,9 @@ No orchestra credits recorded.
 | Movement | Dianne McIntyre |
 | Music | Taj Mahal |
 | Photographer | T Charles Erickson |
-| Playwright | August Wilson |
 | Set Design | Michael Yeargan |
 | Technical Supervisor | Patrick Merryman, William Nagle |
 | Vocal Coach | Deborah Hecht |
-| playwright | August Wilson |
 | production photographer | T Charles Erickson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

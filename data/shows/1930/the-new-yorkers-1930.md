@@ -793,6 +793,30 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "source material (based on sketches)"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "writing"
+      role: "Source Material"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "writing"
+      role: "Scenic Design Sketches"
+      name: "Peter Arno"
+      person_id: "89000"
+    - department: "writing"
+      role: "Source Material"
+      name: "E Ray Goetz"
+      person_id: "26210"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Fred Waring"
@@ -813,10 +837,6 @@ people:
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
-    - department: "design"
-      role: "Scenic Design Sketches"
-      name: "Peter Arno"
-      person_id: "89000"
     - department: "design"
       role: "Costume Design"
       name: "Peter Arno"
@@ -1101,7 +1121,6 @@ No guest appearances recorded.
 | Costume Design | Charles LeMaire, Peter Arno |
 | Lighting Design | Clark Robinson |
 | Scenic Design | Dale Stetson |
-| Scenic Design Sketches | Peter Arno |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
@@ -1134,11 +1153,7 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Production Supervisor | E Ray Goetz |
-| Source Material | E Ray Goetz, Peter Arno |
 | Technical Supervisor | Albert Rights |
-| bookwriter | Herbert Fields |
-| source material (based on sketches) | Peter Arno |
-| source material (based on story) | E Ray Goetz |
 | technical supervisor | Albert Rights |
 | theatre owner / operator | BS Moss |
 

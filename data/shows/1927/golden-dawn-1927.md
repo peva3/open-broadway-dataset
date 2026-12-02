@@ -855,6 +855,10 @@ people:
       role: "Musical Director"
       name: "Herbert P Stothart"
       person_id: "46684"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Otto Harbach"
+      person_id: "86350"
     - department: "direction"
       role: "choreographer"
       name: "Dave Bennett"
@@ -1159,7 +1163,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II, Otto Harbach |
 | Lyrics | Oscar Hammerstein II, Otto Harbach |
 | Music | Emmerich Kalman, Herbert P Stothart |
-| bookwriter | Otto Harbach |
 
 ## Box Office
 

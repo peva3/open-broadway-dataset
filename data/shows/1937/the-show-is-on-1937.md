@@ -735,8 +735,20 @@ people:
       role: "Additional Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "writing"
+      role: "Sketches"
+      name: "David Freedman"
+      person_id: "21742"
+    - department: "writing"
+      role: "Sketch Direction"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "direction"
@@ -991,7 +1003,6 @@ No guest appearances recorded.
 | Staging | Vincente Minnelli |
 | choreographer | Robert Alton |
 | choreographer ("casanova") | Harry Losee |
-| director (sketches director) | Edward Clarke Lilley |
 
 ## Design
 
@@ -1025,9 +1036,6 @@ No orchestra credits recorded.
 | Lyrics | Ted Fetter |
 | Music | Vernon Duke |
 | Production Design | Vincente Minnelli |
-| Sketch Direction | Edward Clarke Lilley |
-| Sketches | David Freedman |
-| bookwriter | Vincente Minnelli |
 
 ## Box Office
 

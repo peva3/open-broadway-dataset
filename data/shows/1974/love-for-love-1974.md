@@ -251,6 +251,14 @@ people:
       role: "Incidental Music"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "writing"
+      role: "playwright"
+      name: "William Congreve"
+      person_id: "110409"
+    - department: "writing"
+      role: "Writer"
+      name: "William Congreve"
+      person_id: "110409"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -585,10 +593,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Harold Wheeler |
 | Songs | Hugh Wheeler, Paul Gemignani |
-| Writer | William Congreve |
 | assistant to miss lee | Karen Roston |
 | assistant to mr. billington | Judith Binus |
-| playwright | William Congreve |
 
 ## Box Office
 

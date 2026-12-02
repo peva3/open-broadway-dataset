@@ -379,6 +379,14 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Miklos Laszlo"
+      person_id: "79675"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -1378,10 +1386,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1593,10 +1601,8 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
 | Set Design | David Rockwell |
 | Technical Supervisor | Steve Beers |
-| bookwriter | Joe Masteroff |
 | musical direction | Paul Gemignani |
 | set design | David Rockwell |
-| source material (based on play) | Miklos Laszlo |
 
 ## Box Office
 

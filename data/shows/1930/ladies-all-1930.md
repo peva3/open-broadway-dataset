@@ -75,7 +75,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bibesco"
+      person_id: "90404"
+    - department: "writing"
+      role: "Writer"
+      name: "Prince Bibesco"
+      person_id: "pbp-princebibesco"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Elmer Harris"
+      person_id: "30157"
   producers: []
   crew: []
   orchestra: []
@@ -210,11 +222,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Elmer Harris |
-| Writer | Prince Bibesco |
-| playwright | Bibesco |
+No other credits credits recorded.
 
 ## Box Office
 

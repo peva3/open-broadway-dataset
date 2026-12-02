@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Dyre"
+      person_id: "78617"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Dyne"
+      person_id: "pbp-michaeldyne"
     - department: "direction"
       role: "director"
       name: "Frith Banbury"
@@ -447,10 +455,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Dyne |
-| playwright | Michael Dyre |
+No other credits credits recorded.
 
 ## Box Office
 

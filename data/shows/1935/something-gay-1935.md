@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adelaide Heilbron"
+      person_id: "900"
+    - department: "writing"
+      role: "Writer"
+      name: "Adelaide Heilbron"
+      person_id: "900"
     - department: "direction"
       role: "director (staging)"
       name: "Thomas Mitchell"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Adelaide Heilbron |
-| playwright | Adelaide Heilbron |
+No other credits credits recorded.
 
 ## Box Office
 

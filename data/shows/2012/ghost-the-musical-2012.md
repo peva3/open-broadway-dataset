@@ -338,6 +338,10 @@ people:
       role: "Musical Arranger"
       name: "Chris Nightingale"
       person_id: "pbp-chrisnightingale"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bruce Rubin"
+      person_id: "13240"
     - department: "direction"
       role: "choreographer"
       name: "Ashley Wallen"
@@ -894,10 +898,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1126,7 +1130,6 @@ No guest appearances recorded.
 | Subway Ghost | Tyler McGee |
 | Vocal Coach | Deborah Hecht |
 | Willie Lopez | Michael Balderrama |
-| bookwriter | Bruce Rubin |
 | video technician | Jason Lindahl |
 
 ## Box Office

@@ -419,6 +419,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julian F Thompson"
+      person_id: "61070"
+    - department: "writing"
+      role: "Writer"
+      name: "Julian F Thompson"
+      person_id: "61070"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Lubin"
@@ -636,8 +644,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the German of | Walter Hasenclever |
-| Writer | Julian F Thompson |
-| playwright | Julian F Thompson |
 
 ## Box Office
 

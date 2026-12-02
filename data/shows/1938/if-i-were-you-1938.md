@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Hervey Fox"
+      person_id: "87691"
+    - department: "writing"
+      role: "Writer"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "direction"
       role: "director (staging)"
       name: "Benn W Levy"
@@ -276,8 +288,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From an Idea in a Novel by | Thorne Smith |
-| Writer | Benn W Levy, Paul Hervey Fox |
-| playwright | Benn W Levy |
 
 ## Box Office
 

@@ -550,6 +550,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Douglass Wallop"
+      person_id: "25773"
     - department: "direction"
       role: "choreographer"
       name: "Bob Fosse"
@@ -1125,7 +1129,6 @@ No orchestra credits recorded.
 | Music Contractor | Sol Gusikoff |
 | music contractor | Sol Gusikoff |
 | settings/costumes | Jean Eckart |
-| source material (based on novel) | Douglass Wallop |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

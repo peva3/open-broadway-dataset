@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nathaniel Wilson"
+      person_id: "83980"
+    - department: "writing"
+      role: "Writer"
+      name: "Nathaniel Wilson"
+      person_id: "83980"
     - department: "direction"
       role: "director"
       name: "Nathaniel Wilson"
@@ -354,10 +362,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nathaniel Wilson |
-| playwright | Nathaniel Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

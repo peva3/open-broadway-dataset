@@ -411,6 +411,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Owen Hall"
+      person_id: "86405"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -646,7 +650,6 @@ No orchestra credits recorded.
 | Book | Owen Hall |
 | Lyrics | Harry Greenbank |
 | Music | Sidney Jones |
-| bookwriter | Owen Hall |
 
 ## Box Office
 

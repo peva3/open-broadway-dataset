@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis O Coxe"
+      person_id: "69213"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis O Coxe"
+      person_id: "69213"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Chapman"
+      person_id: "pbp-robertchapman"
     - department: "direction"
       role: "director"
       name: "Norris Houghton"
@@ -616,9 +628,7 @@ No orchestra credits recorded.
 | Based on the novel | Herman Melville |
 | Costumes | Brooks Costume Company |
 | Production Supervisor | David Kanter |
-| Writer | Louis O Coxe, Robert Chapman |
 | assistant to mr. morrison | Richard Burns |
-| playwright | Louis O Coxe |
 | production associate | Benet Segal |
 | production supervisor | David Kanter |
 | theatre operator | Bernard Klawans |

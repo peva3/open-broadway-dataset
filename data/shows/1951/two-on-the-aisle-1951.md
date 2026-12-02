@@ -782,6 +782,14 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "Sketches"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Sketches"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ted Cappy"
@@ -1384,7 +1392,6 @@ No orchestra credits recorded.
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
 | Musical Contractor | Morris Lefkowitz |
-| Sketches | Adolph Green, Betty Comden |
 | assistant to miss lutyens | Evelyn Erb |
 | assistant to miss personnette | Florence Klotz |
 | assistant to mr. bay | May Callas |

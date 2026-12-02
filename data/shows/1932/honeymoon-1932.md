@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Chotzinoff"
+      person_id: "98320"
+    - department: "writing"
+      role: "Writer"
+      name: "George Backer"
+      person_id: "38327"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Chotzinoff"
+      person_id: "98320"
     - department: "direction"
       role: "director (staging)"
       name: "Thomas Mitchell"
@@ -241,10 +253,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Backer, Samuel Chotzinoff |
-| playwright | Samuel Chotzinoff |
+No other credits credits recorded.
 
 ## Box Office
 

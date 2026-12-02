@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Harling"
+      person_id: "94210"
+    - department: "writing"
+      role: "Playwright"
+      name: "Robert Harling"
+      person_id: "94210"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -627,11 +635,9 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Originally Produced in 1987 by | WPA Theatre |
 | Photographer | Joan Marcus |
-| Playwright | Robert Harling |
 | Production Supervisor | Showman Fabricators |
 | Set Design | Anna Louizos |
 | dialect coach | Stephen Gabis |
-| playwright | Robert Harling |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -199,6 +199,14 @@ people:
       role: "Composer, Minuet in Tableau I"
       name: "Maurice Nitke"
       person_id: "77205"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
     - department: "direction"
       role: "director"
       name: "E M Blyth"
@@ -427,8 +435,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Minuet Arrangement | Vaughn Godfrey |
-| Writer | Richard Brinsley Sheridan |
-| playwright | Richard Brinsley Sheridan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

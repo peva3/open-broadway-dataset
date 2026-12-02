@@ -254,6 +254,10 @@ people:
       role: "Music Orchestrations"
       name: "Bert De Cocteau"
       person_id: "9840"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jon Jory"
+      person_id: "59036"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -611,7 +615,6 @@ No guest appearances recorded.
 | Music | Jerry Blatt |
 | Musician | Andrew Gottesman, Jack Cavari |
 | Reed | William Morimando |
-| bookwriter | Jon Jory |
 | reed | William Morimando |
 
 ## Box Office

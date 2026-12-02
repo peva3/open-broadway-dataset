@@ -232,6 +232,14 @@ people:
       role: "associate conductor"
       name: "Robert Fisher"
       person_id: "94100"
+    - department: "writing"
+      role: "source material (based on translation)"
+      name: "Elisabeth Hauptmann"
+      person_id: "29396"
+    - department: "writing"
+      role: "source material (based on operetta)"
+      name: "John Gay"
+      person_id: "57539"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Peter Gennaro"
@@ -556,8 +564,6 @@ No orchestra credits recorded.
 | dialect coach | Nadia Chigerovitch |
 | orchestra contractor | Michael Feldman |
 | production photographer | Nancy Ellison |
-| source material (based on operetta) | John Gay |
-| source material (based on translation) | Elisabeth Hauptmann |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translation | Michael Feingold |

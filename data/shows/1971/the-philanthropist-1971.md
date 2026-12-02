@@ -109,6 +109,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "director"
       name: "Robert Kidd"
@@ -325,10 +333,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -447,8 +455,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Byron Goldman, Michael Codron, The Royal Court Theatre |
-| Writer | Christopher Hampton |
-| playwright | Christopher Hampton |
 | staff associate | Sylvia Schwartz |
 
 ## Box Office

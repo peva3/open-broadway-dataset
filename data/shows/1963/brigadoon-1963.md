@@ -538,6 +538,10 @@ people:
       role: "Conductor"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Agnes de+Mille"
@@ -887,7 +891,6 @@ No orchestra credits recorded.
 | Dances and Musical Numbers Staged | Agnes de+Mille |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| bookwriter | Alan Jay Lerner |
 
 ## Box Office
 

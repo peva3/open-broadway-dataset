@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Drinkwater"
+      person_id: "57312"
+    - department: "writing"
+      role: "Writer"
+      name: "John Drinkwater"
+      person_id: "57312"
     - department: "direction"
       role: "director (staging)"
       name: "John Drinkwater"
@@ -255,10 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Drinkwater |
-| playwright | John Drinkwater |
+No other credits credits recorded.
 
 ## Box Office
 

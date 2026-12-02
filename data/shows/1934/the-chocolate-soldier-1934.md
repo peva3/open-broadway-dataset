@@ -354,6 +354,22 @@ people:
       role: "Composer"
       name: "Oscar Strauss"
       person_id: "86274"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leopold Jacobson"
+      person_id: "66563"
+    - department: "writing"
+      role: "Original German libretto (\"Dertapfere Soldat\")"
+      name: "Rudolph Bernauer"
+      person_id: "pbp-rudolphbernauer"
+    - department: "writing"
+      role: "Original German libretto (\"Dertapfere Soldat\")"
+      name: "Leopold Jacobson"
+      person_id: "66563"
     - department: "direction"
       role: "director"
       name: "Alonzo Price"
@@ -570,11 +586,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Arms and the Man" by | George Bernard Shaw |
-| Original German libretto ("Dertapfere Soldat") | Leopold Jacobson, Rudolph Bernauer |
 | book revisions | Guy Bolton |
-| bookwriter | Leopold Jacobson |
 | lyrics (additional) | Bernard Hanighen |
-| source material (based on play) | George Bernard Shaw |
 
 ## Box Office
 

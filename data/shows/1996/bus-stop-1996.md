@@ -103,6 +103,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Inge"
+      person_id: "110894"
+    - department: "writing"
+      role: "Writer"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -451,9 +459,7 @@ No orchestra credits recorded.
 | Fight Direction | BH Barry |
 | Photographer | Carol Rosegg |
 | Production Supervisor | Frank Marino |
-| Writer | William Inge |
 | dialect coach | KC Ligon |
-| playwright | William Inge |
 
 ## Box Office
 

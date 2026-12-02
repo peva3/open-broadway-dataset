@@ -622,6 +622,10 @@ people:
       role: "Orchestration"
       name: "William Daly"
       person_id: "110464"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "choreographer"
       name: "George Hale"
@@ -945,7 +949,6 @@ No orchestra credits recorded.
 | Dances | Chester Hale |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | Morrie Ryskind |
 
 ## Box Office
 

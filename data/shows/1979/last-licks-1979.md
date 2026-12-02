@@ -107,6 +107,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank D Gilroy"
+      person_id: "35347"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank D Gilroy"
+      person_id: "35347"
     - department: "direction"
       role: "director"
       name: "Tom Conti"
@@ -392,8 +400,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Production Supervisor | Jerry Adler |
-| Writer | Frank D Gilroy |
-| playwright | Frank D Gilroy |
 | production photographer | Martha Swope |
 | production supervisor | Jerry Adler |
 

@@ -596,8 +596,12 @@ people:
       role: "Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "writing"
+      role: "Sketches Direction"
       name: "Max Liebman"
       person_id: "77361"
     - department: "direction"
@@ -1046,7 +1050,6 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Lee Sherman |
 | Staging | Hassard Short |
-| director (sketches director) | Max Liebman |
 
 ## Design
 
@@ -1094,7 +1097,6 @@ No orchestra credits recorded.
 | Book | Arnold B Horwitt |
 | Lyrics | Arnold B Horwitt |
 | Music | Richard Lewine |
-| Sketches Direction | Max Liebman |
 | assistant to mr. short | William Strahlman |
 | production assistant | Ann Brooks Oakman |
 

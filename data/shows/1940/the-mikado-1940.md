@@ -403,6 +403,18 @@ people:
       role: "Musical Director"
       name: "Joseph S Daltry"
       person_id: "59984"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Charles Alan"
@@ -640,9 +652,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sir Arthur Sullivan |
-| Writer | W S Gilbert |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
 
 ## Box Office
 

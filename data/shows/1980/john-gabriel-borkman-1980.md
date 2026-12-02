@@ -157,6 +157,14 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director"
       name: "Austin Pendleton"
@@ -442,8 +450,6 @@ No orchestra credits recorded.
 | Play Development | Garrison Fishgall |
 | Translator | Rolf Fjelde |
 | Voice and Speech Coach | Linda Gates |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

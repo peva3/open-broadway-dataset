@@ -174,6 +174,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -407,7 +411,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Ladies' costumes | Helene Pons |
 | Translator | Alexander Koirensky, Guthrie McClintic |
-| Writer | Anton Chekhov |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

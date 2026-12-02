@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Sackheim"
+      person_id: "54839"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Sackheim"
+      person_id: "54839"
     - department: "direction"
       role: "director"
       name: "Arthur Lubin"
@@ -234,10 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jerome Sackheim |
-| playwright | Jerome Sackheim |
+No other credits credits recorded.
 
 ## Box Office
 

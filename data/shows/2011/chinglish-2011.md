@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Henry Hwang"
+      person_id: "21838"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "assistant director"
       name: "Johnson Henshaw"
@@ -775,13 +783,11 @@ No orchestra credits recorded.
 | First Presented in Chicago on June 18, 2011 by | The Goodman Theatre |
 | Mandarin Chinese Translations | Candace Chong |
 | Photographer | Michael McCabe |
-| Playwright | David Henry Hwang |
 | Produced in Association with | The Goodman Theatre |
 | Stephen Pucci is appearing with the permission of | Actors' Equity Association |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | cultural advisor | Ken Smith |
 | dialect coach | Kate Wilson |
-| playwright | David Henry Hwang |
 | production assistant | Carly J Price |
 | production photographer | Michael McCabe |
 | technical supervisor | Hudson Theatrical Associates |

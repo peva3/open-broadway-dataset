@@ -854,6 +854,14 @@ people:
       role: "Musical Director"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "choreographer"
       name: "Sammy Lee"
@@ -1214,8 +1222,6 @@ No orchestra credits recorded.
 | Music and Lyrics for "After the Ball" | Charles K. Harris |
 | Music and Lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
 | Resident Manager | P.G. Thomas |
-| Source Material (from the novel) | Edna Ferber |
-| source material (based on novel) | Edna Ferber |
 
 ## Box Office
 

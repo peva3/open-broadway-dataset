@@ -234,6 +234,42 @@ people:
       role: "bookwriter/lyricist"
       name: "\"i\" Dorothy Donnelly"
       person_id: "25032"
+    - department: "writing"
+      role: "source material (based on operetta)"
+      name: "AM Willner"
+      person_id: "425"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
+    - department: "writing"
+      role: "source material (based on music)"
+      name: "Franz Schubert"
+      person_id: "36254"
+    - department: "writing"
+      role: "source material (based on arrangements)"
+      name: "Heinrich Berte"
+      person_id: "44941"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Rudolf H Bartsch"
+      person_id: "96777"
+    - department: "writing"
+      role: "Writer"
+      name: "Dr. A. M. Willner"
+      person_id: "pbp-dramwillner"
+    - department: "writing"
+      role: "Writer"
+      name: "Heinz Reichert"
+      person_id: "44953"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Sigmund Romberg"
+      person_id: "100216"
     - department: "direction"
       role: "director"
       name: "Edward J Scanlon"
@@ -437,15 +473,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Dorothy Donnelly |
 | Music | Franz Schubert |
-| Music Adaptation | Sigmund Romberg |
-| Writer | Dr. A. M. Willner, Heinz Reichert |
-| bookwriter | Dorothy Donnelly |
-| source material (based on arrangements) | Heinrich Berte |
-| source material (based on music) | Franz Schubert |
-| source material (based on novel) | Rudolf H Bartsch |
-| source material (based on operetta) | AM Willner |
 
 ## Box Office
 

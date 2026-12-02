@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edwin B Self"
+      person_id: "28429"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin B Self"
+      person_id: "28429"
     - department: "direction"
       role: "director (staging)"
       name: "Egon Brecher"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edwin B Self |
-| playwright | Edwin B Self |
+No other credits credits recorded.
 
 ## Box Office
 

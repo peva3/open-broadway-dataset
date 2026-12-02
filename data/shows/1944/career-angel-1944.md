@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gerard M Murray"
+      person_id: "40041"
+    - department: "writing"
+      role: "Writer"
+      name: "Gerard M Murray"
+      person_id: "40041"
     - department: "direction"
       role: "director"
       name: "Don Appell"
@@ -350,10 +358,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gerard M Murray |
-| playwright | Gerard M Murray |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -538,6 +538,10 @@ people:
       role: "Vocal arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
     - department: "direction"
       role: "associate choreographer"
       name: "Niki Harris"
@@ -946,10 +950,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1184,7 +1188,6 @@ No guest appearances recorded.
 | assistant to mr. arnone | Dan Kuchar |
 | assistant to mr. fisher | Jeffrey Whitsett |
 | assistant to mr. mackie | Scott Traugott |
-| bookwriter | Peter Masterson |
 | music preparation | Peter R Miller |
 | musical coordinator | "Red" Seymour Press |
 | production supervisor | Gene O'Donovan |

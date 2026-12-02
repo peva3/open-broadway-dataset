@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edouard Bourdet"
+      person_id: "27595"
+    - department: "writing"
+      role: "Writer"
+      name: "Edouard Bourdet"
+      person_id: "27595"
     - department: "direction"
       role: "director (staging)"
       name: "Auriol Lee"
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Louis Bromfield |
-| Writer | Edouard Bourdet |
-| playwright | Edouard Bourdet |
 
 ## Box Office
 

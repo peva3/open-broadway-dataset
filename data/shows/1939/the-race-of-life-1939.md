@@ -38,6 +38,22 @@ people:
       role: "composer"
       name: "Vivian Fine"
       person_id: "108148"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "writing"
+      role: "Writer"
+      name: "Doris Humphrey"
+      person_id: "24694"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "writing"
+      role: "Source Material (from the drawings)"
+      name: "Thurman"
+      person_id: "pbp-thurman"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -179,9 +195,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Vivian Fine |
-| Source Material (from the drawings) | Thurman |
-| Writer | Charles Weidman, Doris Humphrey |
-| playwright | Charles Weidman |
 
 ## Box Office
 

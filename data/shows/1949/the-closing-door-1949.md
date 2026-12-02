@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Knox"
+      person_id: "2650"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Knox"
+      person_id: "2650"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexander Knox |
-| playwright | Alexander Knox |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gretchen Damrosch"
+      person_id: "42064"
+    - department: "writing"
+      role: "Writer"
+      name: "Gretchen Damrosch"
+      person_id: "42064"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -266,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gretchen Damrosch |
-| playwright | Gretchen Damrosch |
+No other credits credits recorded.
 
 ## Box Office
 

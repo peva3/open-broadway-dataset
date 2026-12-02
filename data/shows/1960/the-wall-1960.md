@@ -359,6 +359,14 @@ people:
       role: "Musical Supervisor"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "writing"
+      role: "playwright"
+      name: "Millard Lampell"
+      person_id: "79955"
+    - department: "writing"
+      role: "Writer"
+      name: "Millard Lampell"
+      person_id: "79955"
     - department: "direction"
       role: "director"
       name: "Morton Da Costa"
@@ -656,11 +664,9 @@ No orchestra credits recorded.
 | Based on the novel by | John Hersey |
 | Featured Songs | Robert DeCormier |
 | Featured Songs with Lyrics | Millard Lampell |
-| Writer | Millard Lampell |
 | assistant to mr. bay | Robert Randolph |
 | assistant to mr. da costa | Robert Merriman |
 | assistant to mr. taylor | George Sullivan |
-| playwright | Millard Lampell |
 
 ## Box Office
 

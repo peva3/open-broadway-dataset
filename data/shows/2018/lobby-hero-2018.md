@@ -101,6 +101,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Kenneth Lonergan"
+      person_id: "63392"
     - department: "direction"
       role: "producer (founder & artistic director, second stage theater)"
       name: "Carole Rothman"
@@ -504,10 +508,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -638,7 +642,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Kate Wilson |
-| Playwright | Kenneth Lonergan |
 | Production Photographer | Joan Marcus |
 
 ## Box Office

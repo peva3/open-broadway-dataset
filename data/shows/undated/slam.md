@@ -33,6 +33,10 @@ people:
       role: "composer/lyricist"
       name: "Mark Mothersbaugh"
       person_id: "74741"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Kyle Jarrow"
+      person_id: "64270"
     - department: "direction"
       role: "producer/skate choreographer"
       name: "Tony Hawk"
@@ -185,7 +189,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Kyle Jarrow |
 | original novel | Nick Hornby |
 
 ## Box Office

@@ -146,6 +146,10 @@ people:
       role: "Music Supervisor & Arranger"
       name: "Bryan Carter"
       person_id: "pbp-bryancarter"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lindsey Ferrentino"
+      person_id: "pbp-lindseyferrentino"
     - department: "direction"
       role: "Director"
       name: "David Cromer"
@@ -557,10 +561,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -688,7 +692,6 @@ No orchestra credits recorded.
 | Fight Captain | Joe Joseph |
 | General Management | 101 Productions, Ltd., Christopher Taggart |
 | Music Copying | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden |
-| Playwright | Lindsey Ferrentino |
 | Produced in Association with | The Donmar Warehouse |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Emilio Madrid |

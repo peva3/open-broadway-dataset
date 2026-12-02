@@ -140,6 +140,14 @@ people:
       role: "Incidental Music"
       name: "Bobby Scott"
       person_id: "12333"
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Evslin"
+      person_id: "9590"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Evslin"
+      person_id: "9590"
     - department: "direction"
       role: "Staging"
       name: "Herbert Swope Jr."
@@ -349,10 +357,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard Evslin |
-| playwright | Bernard Evslin |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -251,6 +251,10 @@ people:
       role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "AJ Antoon"
@@ -673,10 +677,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -867,7 +871,6 @@ No orchestra credits recorded.
 | assistant to mr. larkin | William Barclay |
 | assistant to mr. munderloh | Kurt Fischer |
 | assistant to mr. weiss | Susan A White |
-| bookwriter | Terrence McNally |
 | dance captain | Rob Marshall |
 | management associate | Allan Williams |
 | music preparation | Mathilde Pincus |

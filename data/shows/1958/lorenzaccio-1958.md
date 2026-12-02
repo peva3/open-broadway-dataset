@@ -249,6 +249,14 @@ people:
       role: "Incidental Music"
       name: "Maurice Jarre"
       person_id: "77171"
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred De Musset"
+      person_id: "2909"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred De Musset"
+      person_id: "2909"
     - department: "direction"
       role: "director (staging)"
       name: "Gerard Philipe"
@@ -530,8 +538,6 @@ No orchestra credits recorded.
 | General Administrator of Theatre National Populaire | Jean Rouvet |
 | Produced in Association with | Government of the French Republic |
 | Secretary of Administration of Theatre National Populaire | Rejane Bansard |
-| Writer | Alfred De Musset |
-| playwright | Alfred De Musset |
 
 ## Box Office
 

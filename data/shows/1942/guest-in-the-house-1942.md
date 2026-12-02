@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hagar Wilde"
+      person_id: "42844"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Eunson"
+      person_id: "20515"
+    - department: "writing"
+      role: "Writer"
+      name: "Hagar Wilde"
+      person_id: "42844"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -319,8 +331,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Story | Katherine Albert |
-| Writer | Dale Eunson, Hagar Wilde |
-| playwright | Hagar Wilde |
 
 ## Box Office
 

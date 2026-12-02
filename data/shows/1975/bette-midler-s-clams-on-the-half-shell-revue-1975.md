@@ -180,6 +180,10 @@ people:
       role: "Music Orchestrations"
       name: "Jimmie Haskell"
       person_id: "55615"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bruce Vilanch"
+      person_id: "13256"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -446,7 +450,6 @@ No orchestra credits recorded.
 | Featurings songs | Larry Churchill |
 | Produced in association with | Ron Delsener |
 | Production Coordinator | Fritz Holt |
-| bookwriter | Bruce Vilanch |
 | production coordinator | Fritz Holt |
 
 ## Box Office

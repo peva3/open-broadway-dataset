@@ -459,6 +459,10 @@ people:
       role: "conductor"
       name: "John DeMain"
       person_id: "57250"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "choreographer"
       name: "Julie Arenal"
@@ -695,7 +699,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | chorus master | Gary Thor Wedow |
-| librettist | DuBose Heyward |
 | settings | Douglas W Schmidt |
 
 ## Box Office

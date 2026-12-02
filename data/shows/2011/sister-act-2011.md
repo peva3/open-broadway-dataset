@@ -622,6 +622,14 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bill Steinkellner"
+      person_id: "11292"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Joseph Howard"
+      person_id: "59679"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -1754,10 +1762,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2032,9 +2040,7 @@ No guest appearances recorded.
 | Script Associate | Paul Downs Colaizzo |
 | Set Design | Klara Zieglerova |
 | Website/Interactive Media | SpotCo |
-| bookwriter | Bill Steinkellner |
 | script associate | Paul Downs Colaizzo |
-| source material (based on screenplay) | Joseph Howard |
 
 ## Box Office
 

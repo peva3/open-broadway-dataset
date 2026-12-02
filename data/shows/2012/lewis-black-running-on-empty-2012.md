@@ -40,7 +40,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Lewis Black"
+      person_id: "66996"
   producers: []
   crew:
     - role: "Press Representative"
@@ -198,7 +202,6 @@ No orchestra credits recorded.
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Tour Manager | Ben Brewer |
 | Visual Consultant | Susan Hilferty |
-| Writer | Lewis Black |
 | creator | Lewis Black |
 
 ## Box Office

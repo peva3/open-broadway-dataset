@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh White"
+      person_id: "47749"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh White"
+      person_id: "47749"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -285,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hugh White |
-| playwright | Hugh White |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -302,6 +302,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Thompson"
+      person_id: "22341"
     - department: "direction"
       role: "assistant choreographer"
       name: "Eric Santagata"
@@ -1008,10 +1012,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1232,7 +1236,6 @@ No guest appearances recorded.
 | Originally Produced in New York City in February 2010 | Vineyard Theatre |
 | Photographer | Paul Kolnik |
 | This production was further developed at | Guthrie Theater |
-| bookwriter | David Thompson |
 | dance captain | Josh Breckenridge |
 | harmonium | Paul Masse |
 | music copyist | Kaye Houston Music |

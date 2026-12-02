@@ -156,6 +156,14 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "assistant to the managing director"
       name: "Daniel Freudenberger"
@@ -405,10 +413,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 | Assistant Manager | June Renfrow |
 | New English verse translation | Richard Wilbur |
 | Photographer | Van Williams |
-| Writer | Molière |
-| playwright | Molière |
 | production photographer | Van Williams |
 
 ## Box Office

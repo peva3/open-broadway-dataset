@@ -138,7 +138,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William R Doyle"
+      person_id: "111349"
+    - department: "writing"
+      role: "Writer"
+      name: "William R Doyle"
+      person_id: "111349"
   producers:
     - role: "producer"
       name: "Irving Lande"
@@ -291,10 +299,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William R Doyle |
-| playwright | William R Doyle |
+No other credits credits recorded.
 
 ## Box Office
 

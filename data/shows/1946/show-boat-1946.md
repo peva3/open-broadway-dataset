@@ -1311,6 +1311,10 @@ people:
       role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -1842,7 +1846,6 @@ No orchestra credits recorded.
 | book revisions | Oscar Hammerstein II |
 | dance captain | Paula Kaye |
 | orchestra manager | Morris Stonzek |
-| source material (based on novel) | Edna Ferber |
 | theatre owner / operator | Florenz Ziegfeld Jr. |
 
 ## Box Office

@@ -293,6 +293,14 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Nathan Koci"
       person_id: "83927"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lynn Riggs"
+      person_id: "70467"
+    - department: "writing"
+      role: "Source Material"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "director"
       name: "Daniel Fish"
@@ -1329,12 +1337,10 @@ No guest appearances recorded.
 | Music Supervision | Daniel Kluger |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Photography | Little Fang |
-| Source Material | Lynn Riggs |
 | Special Effects | Jeremy Chernick |
 | Technical Supervisor | Hudson Theatrical Associates |
 | Vocal Coach | Barbara Maier Gustern |
 | original chorepgrapher | Agnes de+Mille |
-| source material (based on play) | Lynn Riggs |
 
 ## Box Office
 

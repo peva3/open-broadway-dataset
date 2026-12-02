@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ashley Dukes"
+      person_id: "7475"
+    - department: "writing"
+      role: "Writer"
+      name: "Ashley Dukes"
+      person_id: "7475"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "Alfred Neumann"
+      person_id: "pbp-alfredneumann"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -315,11 +327,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the German) | Alfred Neumann |
-| Writer | Ashley Dukes |
-| playwright | Ashley Dukes |
+No other credits credits recorded.
 
 ## Box Office
 

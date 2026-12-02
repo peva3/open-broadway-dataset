@@ -119,6 +119,14 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Geoffrey Nauffts"
+      person_id: "38213"
+    - department: "writing"
+      role: "Playwright"
+      name: "Geoffrey Nauffts"
+      person_id: "38213"
     - department: "direction"
       role: "fight director"
       name: "Drew Leary"
@@ -588,10 +596,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -734,10 +742,8 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | David Turner, Stuart Thompson Productions |
 | Photographer | Carol Rosegg |
-| Playwright | Geoffrey Nauffts |
 | Produced in Association with | Naked Angels |
 | Production Management | Aurora Productions |
-| playwright | Geoffrey Nauffts |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 

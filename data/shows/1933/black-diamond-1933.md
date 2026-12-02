@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Kimmel"
+      person_id: "100905"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Kimmel"
+      person_id: "100905"
     - department: "direction"
       role: "director (staging)"
       name: "Ralph MacBane"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Stanley Kimmel |
-| playwright | Stanley Kimmel |
+No other credits credits recorded.
 
 ## Box Office
 

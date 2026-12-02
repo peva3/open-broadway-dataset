@@ -105,6 +105,10 @@ people:
       role: "Incidental Music"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "Director"
       name: "Daniel Sullivan"
@@ -555,10 +559,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -686,7 +690,6 @@ No orchestra credits recorded.
 | Photographer | Eric Y. Exit |
 | Produced in Association with | Anita Waxman, Elizabeth Williams, The Goodman Theatre |
 | Technical Supervisor | Gene O'Donovan |
-| Writer | Eugene O'Neill |
 | technical supervisor | Gene O'Donovan |
 
 ## Box Office

@@ -346,6 +346,10 @@ people:
       role: "composer"
       name: "Dan Shapiro"
       person_id: "20747"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lou Walters"
+      person_id: "68947"
     - department: "direction"
       role: "choreographer"
       name: "Natalie Kamarova"
@@ -592,7 +596,6 @@ No orchestra credits recorded.
 | Book | Don Ross, Frank Luther, Lou Walters |
 | Lyrics | Dan Shapiro, Milton Pascal, Philip Charig |
 | Music | Dan Shapiro, Milton Pascal, Philip Charig |
-| bookwriter | Lou Walters |
 
 ## Box Office
 

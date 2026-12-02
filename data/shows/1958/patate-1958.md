@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marcel Achard"
+      person_id: "72073"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcel Achard"
+      person_id: "72073"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Irwin Shaw"
+      person_id: "48841"
     - department: "direction"
       role: "director"
       name: "Jed Horner"
@@ -319,11 +331,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Irwin Shaw |
-| Writer | Marcel Achard |
-| playwright | Marcel Achard |
+No other credits credits recorded.
 
 ## Box Office
 

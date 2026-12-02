@@ -210,6 +210,34 @@ people:
       role: "Musical Director"
       name: "Ruby Zwerling"
       person_id: "pbp-rubyzwerling"
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Zelinka"
+      person_id: "100197"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Zelinka"
+      person_id: "100197"
+    - department: "writing"
+      role: "Sketches"
+      name: "Sidney Zelinka"
+      person_id: "100197"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Harris"
+      person_id: "pbp-howardharris"
+    - department: "writing"
+      role: "Sketches"
+      name: "Howard Harris"
+      person_id: "pbp-howardharris"
+    - department: "writing"
+      role: "Writer"
+      name: "Morey Amsterdam"
+      person_id: "81784"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ken Robey"
+      person_id: "pbp-kenrobey"
     - department: "direction"
       role: "choreographer"
       name: "George Tapps"
@@ -414,10 +442,7 @@ No orchestra credits recorded.
 | Lyrics | Buddy Kaye, Carl Lampl, Stanley Arnold |
 | Music | Buddy Kaye, Carl Lampl, Stanley Arnold |
 | Production Supervisor | Mervyn Nelson |
-| Sketches | Howard Harris, Ken Robey, Sidney Zelinka |
 | Special Music Arrangements | Elliott Jacoby |
-| Writer | Howard Harris, Morey Amsterdam, Sidney Zelinka |
-| playwright | Sidney Zelinka |
 
 ## Box Office
 

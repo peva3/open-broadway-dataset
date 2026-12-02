@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Zindel"
+      person_id: "88108"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Zindel"
+      person_id: "88108"
     - department: "direction"
       role: "director"
       name: "Jeff Bleckner"
@@ -401,11 +409,9 @@ No orchestra credits recorded.
 | Photographer | Bert Andrews |
 | Special music arrangements | Rudolph Bennett |
 | Special sound | James Reichert |
-| Writer | Paul Zindel |
 | assistant to miss robbins | Karen Roston |
 | assistant to mr. loquasto | Leigh Rand |
 | assistant to mr. skelton | Mark Kruger |
-| playwright | Paul Zindel |
 | production photographer | Bert Andrews |
 
 ## Box Office

@@ -387,6 +387,14 @@ people:
       role: "Composer"
       name: "Fritz Kreisler"
       person_id: "37202"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
+    - department: "writing"
+      role: "Source Material"
+      name: "A. N. Nagler"
+      person_id: "pbp-annagler"
     - department: "direction"
       role: "director"
       name: "David Lichine"
@@ -636,8 +644,6 @@ No orchestra credits recorded.
 | Book | Arnold Sundgaard, Leonard Louis Levinson |
 | Lyrics | John Latouche |
 | Produced in Association With | Lorraine Manville Dresselhuys |
-| Source Material | A. N. Nagler |
-| bookwriter | Arnold Sundgaard |
 
 ## Box Office
 

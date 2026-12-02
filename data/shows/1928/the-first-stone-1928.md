@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Ferris"
+      person_id: "109052"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Ferris"
+      person_id: "109052"
+    - department: "writing"
+      role: "Source Material (from the story)"
+      name: "Mary Heaton Vorse"
+      person_id: "pbp-maryheatonvorse"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -270,11 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the story) | Mary Heaton Vorse |
-| Writer | Walter Ferris |
-| playwright | Walter Ferris |
+No other credits credits recorded.
 
 ## Box Office
 

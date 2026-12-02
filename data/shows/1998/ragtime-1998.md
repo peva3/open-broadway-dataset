@@ -929,6 +929,14 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "E L Doctorow"
+      person_id: "26148"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Frank Galati"
@@ -2804,10 +2812,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3187,14 +3195,12 @@ No guest appearances recorded.
 | Technical Supervisor | Robert Whelan |
 | assistant dance captain | Bernard Dotson |
 | assistant fight captain | Colton Green |
-| bookwriter | Terrence McNally |
 | concert master | Paul Woodiel |
 | dance captain | Keith LaMelle Thomas |
 | music contractor | Susan Follari |
 | musical coordinator | John Monaco |
 | production supervisor | Randall Whitescarver |
 | promotions | Keith Hurd |
-| source material (based on novel) | E L Doctorow |
 | synthesizer i | Steve Marzullo |
 | technical supervisor | Robert Whelan |
 

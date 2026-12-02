@@ -512,6 +512,14 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "source material (suggested by play)"
+      name: "Arthur Schnitzler"
+      person_id: "7288"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fay Kanin"
+      person_id: "33515"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -965,9 +973,7 @@ No orchestra credits recorded.
 | assistant to jean rosenthal | Marian Kinsella |
 | assistant to lucinda ballard | Florence Klotz |
 | assistant to oliver smith | Jack Brown |
-| bookwriter | Fay Kanin |
 | orchestra personnel manager | Sol Gusikoff |
-| source material (suggested by play) | Arthur Schnitzler |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

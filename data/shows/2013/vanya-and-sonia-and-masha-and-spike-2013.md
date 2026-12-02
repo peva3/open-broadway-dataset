@@ -154,6 +154,14 @@ people:
       role: "composer & sound designer"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Durang"
+      person_id: "18060"
+    - department: "writing"
+      role: "Playwright"
+      name: "Christopher Durang"
+      person_id: "18060"
     - department: "direction"
       role: "producer (artistic director, lincoln center theater)"
       name: "Andre Bishop"
@@ -758,10 +766,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -901,11 +909,9 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Joey Parnes |
 | Originally Commissioned and Produced by | McCarter Theatre |
-| Playwright | Christopher Durang |
 | Produced in Association with | Lincoln Center Theater, McCarter Theatre |
 | Produced in New York City in 2012 by | Lincoln Center Theater |
 | Production Photographer | Carol Rosegg |
-| playwright | Christopher Durang |
 
 ## Box Office
 

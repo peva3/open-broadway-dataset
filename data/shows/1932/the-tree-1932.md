@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Maibaum"
+      person_id: "92943"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Maibaum"
+      person_id: "92943"
     - department: "direction"
       role: "director"
       name: "Robert Rossen"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Richard Maibaum |
-| playwright | Richard Maibaum |
+No other credits credits recorded.
 
 ## Box Office
 

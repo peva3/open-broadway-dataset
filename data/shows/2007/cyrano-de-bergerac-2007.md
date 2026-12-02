@@ -414,6 +414,18 @@ people:
       role: "Vocal Arrangements"
       name: "Leenya Rideout"
       person_id: "65778"
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Anthony Burgess"
+      person_id: "6137"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -837,10 +849,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1035,7 +1047,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Anthony Burgess |
 | Additional Musical Arrangements | Fred Rose |
 | Cellist | Fred Rose |
 | Dialect and Voice Coach | Deborah Hecht |
@@ -1045,12 +1056,10 @@ No guest appearances recorded.
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Translator | Anthony Burgess |
 | Vocal Coach | Deborah Hecht |
-| Writer | Edmond Rostand |
 | cellist | Fred Rose |
 | dialect and voice coach | Deborah Hecht |
 | fight captain | Carman Lacivita |
 | management associate | Abigail Rose Solomon |
-| playwright | Edmond Rostand |
 | production photographer | Carol Rosegg |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

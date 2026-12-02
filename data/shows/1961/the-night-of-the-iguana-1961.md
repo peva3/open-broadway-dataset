@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -376,10 +384,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -508,8 +516,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Audio Effects | Edward Beyer |
 | Produced in Association with | Viola Rubber |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

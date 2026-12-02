@@ -297,6 +297,10 @@ people:
       role: "Conductor"
       name: "Richard Cordova"
       person_id: "92617"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Julie Taymor"
+      person_id: "61244"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -804,10 +808,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -999,7 +1003,6 @@ No guest appearances recorded.
 | Pyrotechnics | Bill Horton |
 | Rehearsal Pianist | Richard Martinez |
 | Special Effects | Gregory Meeh |
-| bookwriter | Julie Taymor |
 | dialect coach | Nico Castel |
 | didjeridu, wind instruments | Susan Rawcliffe |
 | music preparation | Emily Grishman |

@@ -421,6 +421,14 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Ring Lardner Jr."
+      person_id: "93424"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Ed Nolfi"
@@ -820,10 +828,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1039,10 +1047,8 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Promotional Consultant | Sheila Tronn Cooper |
 | animation | Michael Sporn |
-| bookwriter | Peter Stone |
 | music contractor | John Monaco |
 | production photographer | Martha Swope |
-| source material (based on film) | Ring Lardner Jr. |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

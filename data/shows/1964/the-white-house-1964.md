@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A E Hotchner"
+      person_id: "168"
+    - department: "writing"
+      role: "Writer"
+      name: "AE Hotchner"
+      person_id: "393"
     - department: "direction"
       role: "director"
       name: "Henry Kaplan"
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Composition and Selection | Lee Hoiby |
 | Original Lyrics | AE Hotchner |
-| Writer | AE Hotchner |
-| playwright | A E Hotchner |
 
 ## Box Office
 

@@ -553,6 +553,14 @@ people:
       role: "Assistant Composer"
       name: "David Ganon"
       person_id: "21755"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "associate director"
       name: "Benjamin Endsley Klein"
@@ -1150,12 +1158,10 @@ No guest appearances recorded.
 | LCT Dramaturg | Anne Cattaneo |
 | Original Music & Sound | Mark Bennett |
 | Photographer | Paul Kolnik |
-| Playwright | Tom Stoppard |
 | Produced in Association with | Bob Boyett |
 | Set Design | Bob Crowley, Scott Pask |
 | Voice, Speech Consultant | Elizabeth Smith |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Tom Stoppard |
 | production photographer | Paul Kolnik |
 | videographer | Fresh Produce Productions |
 | voice and speech consultant | Elizabeth Smith |

@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norma Mitchell"
+      person_id: "85322"
+    - department: "writing"
+      role: "Writer"
+      name: "Russell Medcraft"
+      person_id: "96981"
+    - department: "writing"
+      role: "Writer"
+      name: "Norma Mitchell"
+      person_id: "85322"
     - department: "direction"
       role: "director (staging)"
       name: "Russell Medcraft"
@@ -310,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norma Mitchell, Russell Medcraft |
-| playwright | Norma Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

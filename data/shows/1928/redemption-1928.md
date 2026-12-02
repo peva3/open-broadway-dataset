@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leo Nikolayevitch Tolstoy"
+      person_id: "66123"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Nikolayevitch Tolstoy"
+      person_id: "66123"
+    - department: "writing"
+      role: "Adaptation"
+      name: "August Scholz"
+      person_id: "pbp-augustscholz"
     - department: "direction"
       role: "director (staging)"
       name: "Max Reinhardt"
@@ -398,11 +410,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | August Scholz |
-| Writer | Leo Nikolayevitch Tolstoy |
-| playwright | Leo Nikolayevitch Tolstoy |
+No other credits credits recorded.
 
 ## Box Office
 

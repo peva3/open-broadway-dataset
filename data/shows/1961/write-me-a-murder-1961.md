@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Knott"
+      person_id: "36962"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Knott"
+      person_id: "36962"
     - department: "direction"
       role: "director"
       name: "George Schaefer"
@@ -402,10 +410,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Knott |
-| playwright | Frederick Knott |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -365,6 +365,14 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
@@ -653,8 +661,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement With | The American National Theatre and Academy |
 | Production Assistant | Bill Capobiano |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 | production assistant | Bill Capobiano |
 
 ## Box Office

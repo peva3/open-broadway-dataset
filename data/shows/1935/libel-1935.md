@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Wooll"
+      person_id: "28399"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Wooll"
+      person_id: "28399"
     - department: "direction"
       role: "director (staging)"
       name: "Otto Ludwig Preminger"
@@ -353,10 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Wooll |
-| playwright | Edward Wooll |
+No other credits credits recorded.
 
 ## Box Office
 

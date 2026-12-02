@@ -82,6 +82,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laird Koenig"
+      person_id: "64518"
+    - department: "writing"
+      role: "Writer"
+      name: "Laird Koenig"
+      person_id: "64518"
     - department: "direction"
       role: "director"
       name: "Edward Parone"
@@ -284,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Laird Koenig |
-| playwright | Laird Koenig |
+No other credits credits recorded.
 
 ## Box Office
 

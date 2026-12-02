@@ -531,6 +531,10 @@ people:
       role: "Music Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -1259,10 +1263,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1505,7 +1509,6 @@ No orchestra credits recorded.
 | assistant to mr. haines | Nina Skriloff |
 | assistant to mr. jacob | Larry Spurgeon |
 | assistant to mr. o'brien and ms. firth | Donna Thomas |
-| bookwriter | Tim Rice |
 | dance captain | Kenneth W Urmston |
 | music contractor | Paul Gemignani |
 | music preparation | Mathilde Pincus |

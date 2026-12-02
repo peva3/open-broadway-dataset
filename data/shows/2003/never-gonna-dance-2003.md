@@ -468,6 +468,18 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Erwin Gelsey"
+      person_id: "31692"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "George Stevens"
+      person_id: "39440"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeffrey Hatcher"
+      person_id: "54300"
     - department: "direction"
       role: "assistant choreographer"
       name: "Greg Graham"
@@ -1035,10 +1047,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1282,13 +1294,10 @@ No guest appearances recorded.
 | Technical Supervisor | Full Stage Productions, LLC |
 | Web Design | Damian Bazadona, Situation Interactive |
 | automated lighting programmer | David Arch |
-| bookwriter | Jeffrey Hatcher |
 | dance captain | Denis Jones |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
-| source material (based on film) | George Stevens |
-| source material (based on story) | Erwin Gelsey |
 | technical supervisor | Theatresmith Inc |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

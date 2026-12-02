@@ -421,6 +421,18 @@ people:
       role: "Music and Vocal Arrangements"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Eden Philpotts"
+      person_id: "26864"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Roos"
+      person_id: "111413"
+    - department: "writing"
+      role: "Source Material (from the play \"The Farmer's Wife\")"
+      name: "Eden Phillpotts"
+      person_id: "26863"
     - department: "direction"
       role: "director (staging)"
       name: "Alfred Drake"
@@ -723,10 +735,7 @@ No guest appearances recorded.
 | Dance Captain | Audrey Keane |
 | Lyrics | Don Walker, Jack Lawrence |
 | Music | Don Walker, Jack Lawrence |
-| Source Material (from the play "The Farmer's Wife") | Eden Phillpotts |
-| bookwriter | William Roos |
 | dance captain | Audrey Keane |
-| source material (based on play) | Eden Philpotts |
 | vocal/incidental arrangements | Don Walker |
 
 ## Box Office

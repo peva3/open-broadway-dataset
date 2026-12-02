@@ -223,6 +223,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emjo Basshe"
+      person_id: "30815"
     - department: "direction"
       role: "director"
       name: "Emjo Basshe"
@@ -390,9 +394,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Emjo Basshe |
+No other credits credits recorded.
 
 ## Box Office
 

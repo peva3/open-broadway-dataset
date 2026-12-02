@@ -140,6 +140,10 @@ people:
       role: "lyricist (additional)"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "writing"
+      role: "source material (original author)"
+      name: "St Matthew"
+      person_id: "100734"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -334,7 +338,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | conceiver | John Michael Tebelak |
-| source material (original author) | St Matthew |
 
 ## Box Office
 

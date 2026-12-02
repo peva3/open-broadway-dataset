@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Scott Zigler"
@@ -570,11 +578,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | David Mamet |
 | Production Photographer | Brigitte Lacombe, Joan Marcus |
 | Production Supervisor | Gene O'Donovan |
 | Technical Supervisor | Aurora Productions |
-| playwright | David Mamet |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

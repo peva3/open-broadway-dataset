@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "John C Brownell"
+      person_id: "57014"
     - department: "direction"
       role: "director (staging)"
       name: "Pauline Frederick"
@@ -265,9 +269,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John C Brownell |
+No other credits credits recorded.
 
 ## Box Office
 

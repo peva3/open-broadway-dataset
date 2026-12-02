@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "assistant director"
       name: "Cat Williams"
@@ -545,11 +553,9 @@ No orchestra credits recorded.
 | Dialect Coach | Deborah Hecht |
 | Original Music | Obadiah Eaves |
 | Photographer | Carol Rosegg |
-| Playwright | David Mamet |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | World Premiere Presented in February 1977 by | The Goodman Theatre |
 | dialect coach | Deborah Hecht |
-| playwright | David Mamet |
 | production photographer | Brigitte Lacombe |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

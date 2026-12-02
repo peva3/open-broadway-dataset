@@ -595,6 +595,22 @@ people:
       role: "Musical Director"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Labiche"
+      person_id: "32378"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Edwin Denby"
+      person_id: "pbp-edwindenby"
+    - department: "writing"
+      role: "Source Material (\"Un Chapeau de Paille D'Italie\")"
+      name: "Eugene Labiche"
+      person_id: "32378"
     - department: "direction"
       role: "director"
       name: "Orson Welles"
@@ -856,13 +872,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Edwin Denby, Orson Welles |
 | Arrangements | Virgil Thomson |
 | Horses | Bill Baird |
 | Music | Paul Bowles |
-| Source Material ("Un Chapeau de Paille D'Italie") | Eugene Labiche |
 | Ted Thomas | Ted Thomas |
-| playwright | Eugene Labiche |
 
 ## Box Office
 

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elizabeth McFadden"
+      person_id: "29675"
+    - department: "writing"
+      role: "Writer"
+      name: "Elizabeth McFadden"
+      person_id: "29675"
     - department: "direction"
       role: "director (staging)"
       name: "H C Potter"
@@ -309,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elizabeth McFadden |
-| playwright | Elizabeth McFadden |
+No other credits credits recorded.
 
 ## Box Office
 

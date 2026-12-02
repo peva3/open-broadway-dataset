@@ -52,6 +52,10 @@ people:
       role: "composer"
       name: "Mel Mercier"
       person_id: "78019"
+    - department: "writing"
+      role: "playwright"
+      name: "Colm TÃ³ibÃ­n"
+      person_id: "19384"
     - department: "direction"
       role: "director"
       name: "Deborah Warner"
@@ -378,10 +382,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -495,7 +499,6 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions |
 | Production Photographer | Paul Kolnik |
 | Set Design | Tom Pye |
-| playwright | Colm TÃ³ibÃ­n |
 
 ## Box Office
 

@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "direction"
       role: "director"
       name: "Rene Claire"
@@ -382,10 +394,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jerome Chodorov, Joseph A Fields |
-| playwright | Joseph A Fields |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Murfin"
+      person_id: "52701"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Murfin"
+      person_id: "52701"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Atwill"
@@ -242,10 +250,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jane Murfin |
-| playwright | Jane Murfin |
+No other credits credits recorded.
 
 ## Box Office
 

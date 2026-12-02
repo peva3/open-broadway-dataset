@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Harwood"
+      person_id: "95766"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Harwood"
+      person_id: "95766"
     - department: "direction"
       role: "director"
       name: "David Jones"
@@ -542,9 +550,7 @@ No orchestra credits recorded.
 | Dialect Coach | Deborah Hecht |
 | Original Presenter | Minerva Theatre |
 | Photographer | Joan Marcus |
-| Writer | Ronald Harwood |
 | dialect coach | Deborah Hecht |
-| playwright | Ronald Harwood |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

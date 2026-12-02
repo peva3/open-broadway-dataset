@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Royce Ryton"
+      person_id: "96678"
+    - department: "writing"
+      role: "Writer"
+      name: "Royce Ryton"
+      person_id: "96678"
     - department: "direction"
       role: "director"
       name: "Peter Dews"
@@ -405,9 +413,7 @@ No orchestra credits recorded.
 | --- | --- |
 | American Production Design Supervised | Neil Peter Jampolis |
 | Produced in association with | Michael Codron |
-| Writer | Royce Ryton |
 | assistant to mr. jampolis | Karen Roston |
-| playwright | Royce Ryton |
 
 ## Box Office
 

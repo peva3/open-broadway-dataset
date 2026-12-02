@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Helena Dayton"
+      person_id: "45728"
+    - department: "writing"
+      role: "Writer"
+      name: "Louise Bascom Baratt"
+      person_id: "pbp-louisebascombaratt"
+    - department: "writing"
+      role: "Writer"
+      name: "Helena Dayton"
+      person_id: "45728"
     - department: "direction"
       role: "director"
       name: "Lucille La+Verne"
@@ -282,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Helena Dayton, Louise Bascom Baratt |
-| playwright | Helena Dayton |
+No other credits credits recorded.
 
 ## Box Office
 

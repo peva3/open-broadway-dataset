@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Leguizamo"
+      person_id: "57967"
+    - department: "writing"
+      role: "Writer"
+      name: "John Leguizamo"
+      person_id: "57967"
     - department: "direction"
       role: "director"
       name: "Peter Askin"
@@ -291,9 +299,7 @@ No orchestra credits recorded.
 | Additional Material | Rob Tannenbaum, Stephen Chbosky |
 | Costume Consultant | Santiago |
 | Music Consultant | Tony Touch |
-| Writer | John Leguizamo |
 | additional material | Rob Tattenbaum |
-| playwright | John Leguizamo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

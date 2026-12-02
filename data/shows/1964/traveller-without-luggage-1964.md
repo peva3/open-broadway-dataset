@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director"
       name: "Robert Lewis"
@@ -453,8 +461,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | The American National Theatre and Academy |
 | Translator | Lucienne Hill |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
 
 ## Box Office
 

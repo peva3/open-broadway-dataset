@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Dickens"
+      person_id: "16173"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "director (staging)"
       name: "Patrick Stewart"
@@ -261,8 +269,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Patrick Stewart |
-| Writer | Charles Dickens |
-| playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

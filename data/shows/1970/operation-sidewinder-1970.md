@@ -324,6 +324,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Shepard"
+      person_id: "98196"
     - department: "direction"
       role: "director"
       name: "Michael Schultz"
@@ -583,8 +591,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music composed and performed by | The Holy Modal Rounders |
-| Writer | Sam Shepard |
-| playwright | Sam Shepard |
 
 ## Box Office
 

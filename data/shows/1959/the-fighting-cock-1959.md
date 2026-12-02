@@ -162,6 +162,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Lucienne Hill"
+      person_id: "69810"
     - department: "direction"
       role: "director"
       name: "Peter Brook"
@@ -420,11 +432,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Lucienne Hill |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -133,6 +133,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Ossie Davis"
+      person_id: "86291"
     - department: "direction"
       role: "Director"
       name: "Kenny Leon"
@@ -794,10 +798,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -922,7 +926,6 @@ No orchestra credits recorded.
 | Digital Content & Community | Super Awesome Friends |
 | General Management | Allan Williams, Andrew Joy, Foresight Theatrical |
 | Original Music | Guy Davis |
-| Playwright | Ossie Davis |
 | Production Photographer | Marc J. Franklin |
 | Technical Supervisor | Hudson Theatrical Associates |
 

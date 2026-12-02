@@ -68,7 +68,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Duffy"
+      person_id: "9585"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Duffy"
+      person_id: "9585"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,8 +222,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Elbert A Wickes |
-| Writer | Bernard Duffy |
-| playwright | Bernard Duffy |
 | presenter | Elbert A Wickes |
 
 ## Box Office

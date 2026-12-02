@@ -1189,6 +1189,18 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "writing"
+      role: "sketches"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Friedman"
@@ -1560,10 +1572,7 @@ No orchestra credits recorded.
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
 | Produced in Association with | George S Kaufman, Moss Hart |
-| Sketches | Charles Friedman |
 | Uncredited Book Doctoring | George S Kaufman, Moss Hart |
-| bookwriter | Charles Friedman |
-| sketches | George S Kaufman |
 
 ## Box Office
 

@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Artzybashell"
+      person_id: "pbp-artzybashell"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes Morgan"
@@ -295,8 +303,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Madame Strindberg |
-| Writer | Artzybashell |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

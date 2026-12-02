@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A J Minor"
+      person_id: "238"
+    - department: "writing"
+      role: "Writer"
+      name: "A J Minor"
+      person_id: "238"
     - department: "direction"
       role: "director (staging)"
       name: "Paul E Martin"
@@ -258,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A J Minor |
-| playwright | A J Minor |
+No other credits credits recorded.
 
 ## Box Office
 

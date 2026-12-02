@@ -147,6 +147,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -374,8 +382,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Shirley Jackson |
-| Writer | Hugh Wheeler |
-| playwright | Hugh Wheeler |
 
 ## Box Office
 

@@ -601,6 +601,14 @@ people:
       role: "Vocal Arrangements"
       name: "Gershon Kingsley"
       person_id: "40131"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Erich Segal"
+      person_id: "31325"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Sammy Gronemann"
+      person_id: "98278"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -948,8 +956,6 @@ No orchestra credits recorded.
 | Lyrics | Anne Croswell |
 | Music | Ernest Gold |
 | Special Material | Bill Weeden, David Finkle |
-| bookwriter | Erich Segal |
-| source material (based on play) | Sammy Gronemann |
 
 ## Box Office
 

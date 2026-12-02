@@ -78,6 +78,14 @@ people:
       role: "composer (incidental music)"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "writing"
+      role: "playwright"
+      name: "Keith Huff"
+      person_id: "62986"
+    - department: "writing"
+      role: "Playwright"
+      name: "Keith Huff"
+      person_id: "62986"
     - department: "direction"
       role: "director"
       name: "John Crowley"
@@ -540,9 +548,7 @@ No guest appearances recorded.
 | Original Presenter | New York Stage and Film Company, Powerhouse Theater |
 | Originating Theatre | Chicago Dramatists |
 | Photographer | Joan Marcus |
-| Playwright | Keith Huff |
 | dialect coach | Jess Platt |
-| playwright | Keith Huff |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

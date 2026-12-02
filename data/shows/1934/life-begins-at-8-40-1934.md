@@ -1024,6 +1024,42 @@ people:
       role: "Additional Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "sketches"
+      name: "David Freeman"
+      person_id: "21743"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Henry Clapp Smith"
+      person_id: "46048"
+    - department: "writing"
+      role: "Writer"
+      name: "David Freedman"
+      person_id: "21742"
+    - department: "writing"
+      role: "Sketches"
+      name: "H I Phillips"
+      person_id: "42624"
+    - department: "writing"
+      role: "Sketches"
+      name: "Alan Baxter"
+      person_id: "90485"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Clapp Smith"
+      person_id: "46048"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "writing"
+      role: "Sketches"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "writing"
+      role: "Sketches"
+      name: "Frank Gabrielson"
+      person_id: "35470"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -1438,11 +1474,7 @@ No orchestra credits recorded.
 | Entire Production Devised by | John Murray Anderson |
 | Lyrics | EY Harburg, Ira Gershwin |
 | Music | Harold Arlen |
-| Sketches | Alan Baxter, EY Harburg, Frank Gabrielson, H I Phillips, Ira Gershwin |
-| Writer | David Freedman, Henry Clapp Smith |
 | assistant to john murray anderson | George Chihles |
-| bookwriter | Henry Clapp Smith |
-| sketches | David Freeman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

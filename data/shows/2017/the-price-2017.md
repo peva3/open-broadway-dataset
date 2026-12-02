@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -603,13 +611,11 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Fight Consultant | Thomas Schall |
 | Original Music | Jesse Tabish |
-| Playwright | Arthur Miller |
 | Production Management | Aurora Productions |
 | Set Design | Derek McLane |
 | dialect coach | Stephen Gabis |
 | fight consultant | Thomas Schall |
 | original music | Jessie Tabish |
-| playwright | Arthur Miller |
 
 ## Box Office
 

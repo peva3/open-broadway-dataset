@@ -510,6 +510,10 @@ people:
       role: "Music Orchestrations"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sidney Skolsky"
+      person_id: "100174"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -778,7 +782,6 @@ No orchestra credits recorded.
 | Lyrics | EY Harburg, Jay Gorney |
 | Music | EY Harburg, Jay Gorney |
 | Production Supervisor | Earl Carroll |
-| bookwriter | Sidney Skolsky |
 
 ## Box Office
 

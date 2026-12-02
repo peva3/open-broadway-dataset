@@ -51,6 +51,14 @@ people:
       role: "composer"
       name: "John Kander"
       person_id: "57857"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Friedrich Durrenmatt"
+      person_id: "37178"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "choreographer"
       name: "Ann Reinking"
@@ -272,10 +280,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Terrence McNally |
-| source material (based on play) | Friedrich Durrenmatt |
+No other credits credits recorded.
 
 ## Box Office
 

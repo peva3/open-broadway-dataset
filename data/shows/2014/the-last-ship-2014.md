@@ -468,6 +468,10 @@ people:
       role: "Orchestrations and Arrangements"
       name: "Rob Mathes"
       person_id: "93610"
+    - department: "writing"
+      role: "co-bookwriter"
+      name: "Brian Yorkey"
+      person_id: "12971"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -965,10 +969,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1186,7 +1190,6 @@ No guest appearances recorded.
 | Special Effects Design Assistant | Megan Lang |
 | Synthesizer Programming | Karl Mansfield |
 | book | Brian Yorkey |
-| co-bookwriter | Brian Yorkey |
 | music and lyrics | Sting |
 
 ## Box Office

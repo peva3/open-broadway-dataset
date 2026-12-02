@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Roos"
+      person_id: "111413"
+    - department: "writing"
+      role: "Writer"
+      name: "William Roos"
+      person_id: "111413"
     - department: "direction"
       role: "director"
       name: "Roy Hargrave"
@@ -317,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Roos |
-| playwright | William Roos |
+No other credits credits recorded.
 
 ## Box Office
 

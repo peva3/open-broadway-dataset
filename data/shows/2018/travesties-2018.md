@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "producer (artistic director, menier chocolate factory)"
       name: "David Babani"
@@ -615,10 +623,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -764,12 +772,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Movement | Polly Bennett |
-| Playwright | Tom Stoppard |
 | Produced in association with | Sonia Friedman Productions, The Menier Chocolate Factory |
 | Production Photographer | Joan Marcus |
 | Russian Dialect Coach | Iolanta O'Neill |
 | movement | Polly Bennett |
-| playwright | Tom Stoppard |
 
 ## Box Office
 

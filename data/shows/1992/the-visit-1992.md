@@ -208,6 +208,14 @@ people:
       role: "Incidental Music"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
     - department: "direction"
       role: "assistant director"
       name: "Cathie D Quigley"
@@ -507,10 +515,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -656,8 +664,6 @@ No orchestra credits recorded.
 | Book Adaptor | Maurice Valency |
 | Mask Design | Michael Curry |
 | Technical | Mitch Christenson |
-| Writer | Friedrich Duerrenmatt |
-| playwright | Friedrich Duerrenmatt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
+    - department: "writing"
+      role: "Playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -527,10 +535,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -676,11 +684,9 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Dialect Consultant | Stephen Gabis |
 | Fight Consultant | Robert Westley |
-| Playwright | Theresa Rebeck |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Beowulf Boritt |
-| playwright | Theresa Rebeck |
 
 ## Box Office
 

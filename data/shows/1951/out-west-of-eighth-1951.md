@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -424,10 +432,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenyon Nicholson |
-| playwright | Kenyon Nicholson |
+No other credits credits recorded.
 
 ## Box Office
 

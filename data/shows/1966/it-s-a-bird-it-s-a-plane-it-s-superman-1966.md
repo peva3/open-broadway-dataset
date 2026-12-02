@@ -433,6 +433,10 @@ people:
       role: "Music Orchestrator"
       name: "Eddie Sauter"
       person_id: "26814"
+    - department: "writing"
+      role: "source material (based on the comic strip)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Carl Jablonski"
@@ -868,7 +872,6 @@ No orchestra credits recorded.
 | assistant to mr. randolph | Jay Moore |
 | copyist supervisor | Mathilde Pincus |
 | dance captain | John Smolko |
-| source material (based on the comic strip) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

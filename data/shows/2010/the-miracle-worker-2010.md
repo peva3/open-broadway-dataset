@@ -203,6 +203,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Gibson"
+      person_id: "110676"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "assistant director"
       name: "Andrew Russell"
@@ -724,7 +732,6 @@ No orchestra credits recorded.
 | General Management | Aaron Lustbader, Alan Wasser, Allan Williams |
 | Photographer | Joan Marcus |
 | Physical Coaching & Movement | Lee Sher |
-| Playwright | William Gibson |
 | President, Circle in the Square Theatre School | Paul Libin |
 | Produced in Association with | Connie Bartlow Kristan, Jamie deRoy, Remmel T. Dickinson |
 | Production Management | Juniper Street Productions, Kevin Broomell |
@@ -733,7 +740,6 @@ No orchestra credits recorded.
 | dialect coach | Deborah Hecht |
 | fight consultant | Ron Piretti |
 | physical trainer | Lee Sher |
-| playwright | William Gibson |
 | production photographer | Joan Marcus |
 | sign language consultant | Anne Tomasetti |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

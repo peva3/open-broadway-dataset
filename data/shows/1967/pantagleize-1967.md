@@ -199,6 +199,14 @@ people:
       role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
+    - department: "writing"
+      role: "playwright"
+      name: "Michel De Ghelderode"
+      person_id: "79336"
+    - department: "writing"
+      role: "Writer"
+      name: "Michel De Ghelderode"
+      person_id: "79336"
     - department: "direction"
       role: "assistant director"
       name: "Jack O'Brien"
@@ -456,8 +464,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Incidental Lyrics | Jack O'Brien |
 | Translator | George Hauger |
-| Writer | Michel De Ghelderode |
-| playwright | Michel De Ghelderode |
 
 ## Box Office
 

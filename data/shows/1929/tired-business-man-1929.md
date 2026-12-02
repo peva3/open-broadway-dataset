@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lyle Weaver Hall"
+      person_id: "70346"
+    - department: "writing"
+      role: "Writer"
+      name: "Lyle Weaver Hall"
+      person_id: "70346"
     - department: "direction"
       role: "director (staging)"
       name: "Marion Gering"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lyle Weaver Hall |
-| playwright | Lyle Weaver Hall |
+No other credits credits recorded.
 
 ## Box Office
 

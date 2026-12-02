@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kate Parsons"
+      person_id: "62103"
+    - department: "writing"
+      role: "Writer"
+      name: "Kate Parsons"
+      person_id: "62103"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -309,8 +317,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From "Peregrine Pickle" by | Tobias George G. Smollett |
-| Writer | Kate Parsons |
-| playwright | Kate Parsons |
 
 ## Box Office
 

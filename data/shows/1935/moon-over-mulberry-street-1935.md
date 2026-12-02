@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nicholas Cosentino"
+      person_id: "84548"
+    - department: "writing"
+      role: "Writer"
+      name: "Nicholas Cosentino"
+      person_id: "84548"
     - department: "direction"
       role: "director"
       name: "William Muir"
@@ -283,10 +291,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nicholas Cosentino |
-| playwright | Nicholas Cosentino |
+No other credits credits recorded.
 
 ## Box Office
 

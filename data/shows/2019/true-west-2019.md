@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
     - department: "direction"
       role: "director"
       name: "James Macdonald"
@@ -497,10 +505,8 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Dialect Consultant | Kate Wilson |
 | Fight Captain | Stephen Milosevich |
-| Playwright | Sam Shepard |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| playwright | Sam Shepard |
 | set design | Mimi Lien |
 
 ## Box Office

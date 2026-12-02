@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Francis Swann"
+      person_id: "35087"
+    - department: "writing"
+      role: "Writer"
+      name: "Francis Swann"
+      person_id: "35087"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Kirkland"
@@ -328,10 +336,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Francis Swann |
-| playwright | Francis Swann |
+No other credits credits recorded.
 
 ## Box Office
 

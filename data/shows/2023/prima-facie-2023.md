@@ -47,6 +47,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Suzie Miller"
+      person_id: "pbp-suziemiller"
     - department: "direction"
       role: "Director"
       name: "Justin Martin"
@@ -480,10 +484,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -589,7 +593,6 @@ No orchestra credits recorded.
 | Associate Video | Brad Peterson |
 | Design Supervisor | Edward Pierce |
 | Original Score | Rebecca Lucy Taylor |
-| Playwright | Suzie Miller |
 | Set Design | Miriam Buether |
 | Social Media | Paul Goodman |
 | U.K. General Management | Empire Street Productions |

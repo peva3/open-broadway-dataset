@@ -272,6 +272,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Writer"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Davis"
+      person_id: "24219"
+    - department: "writing"
+      role: "Source Material"
+      name: "Pearl S Buck"
+      person_id: "88405"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -474,11 +490,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Pearl S Buck |
-| Writer | Donald Davis, Owen Davis |
-| playwright | Owen Davis |
+No other credits credits recorded.
 
 ## Box Office
 

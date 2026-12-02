@@ -242,6 +242,10 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Milton Granger"
       person_id: "80078"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "assistant choreographer"
       name: "Deanna Dys"
@@ -1009,10 +1013,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1220,7 +1224,6 @@ No guest appearances recorded.
 | Production Photographer | Carol Rosegg |
 | Rehearsal Pianist | Stan Tucker |
 | Suggested by the Letters of | Kurt Weill, Lotte Lenya |
-| bookwriter | Alfred Uhry |
 | dance captain | Ann Morrison |
 | dialect consultant | Stephen Gabis |
 | moving light programmer | Hillary Knox |

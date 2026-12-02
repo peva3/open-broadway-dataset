@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman MacOwan"
+      person_id: "85444"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman MacOwan"
+      person_id: "85444"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
@@ -332,8 +340,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Michael Hillman |
-| Writer | Norman MacOwan |
-| playwright | Norman MacOwan |
 
 ## Box Office
 

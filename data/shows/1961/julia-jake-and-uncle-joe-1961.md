@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Teichmann"
+      person_id: "47554"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Teichmann"
+      person_id: "47554"
     - department: "direction"
       role: "director"
       name: "Richard Whorf"
@@ -424,8 +432,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on <i>Over at Uncle Joe's</i> | Oriana Atkinson |
 | Produced in Association with | Sherman S Krellberg |
-| Writer | Howard Teichmann |
-| playwright | Howard Teichmann |
 
 ## Box Office
 

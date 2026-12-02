@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -346,8 +354,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Andre Goulston, Gabriel Katzka |
-| Writer | Terence Rattigan |
-| playwright | Terence Rattigan |
 
 ## Box Office
 

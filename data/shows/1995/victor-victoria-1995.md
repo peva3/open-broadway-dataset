@@ -591,6 +591,10 @@ people:
       role: "Vocal Arrangements"
       name: "Ian Fraser"
       person_id: "47915"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Blake Edwards"
+      person_id: "11711"
     - department: "direction"
       role: "fight director"
       name: "BH Barry"
@@ -1692,10 +1696,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1984,7 +1988,6 @@ No guest appearances recorded.
 | musical coordinator | John Miller |
 | production photographer | Carol Rosegg |
 | production supervisor | Arthur Siccardi |
-| source material (based on film) | Blake Edwards |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

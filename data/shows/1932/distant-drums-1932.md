@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dan Totheroh"
+      person_id: "20758"
+    - department: "writing"
+      role: "Writer"
+      name: "Dan Totheroh"
+      person_id: "20758"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -337,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dan Totheroh |
-| playwright | Dan Totheroh |
+No other credits credits recorded.
 
 ## Box Office
 

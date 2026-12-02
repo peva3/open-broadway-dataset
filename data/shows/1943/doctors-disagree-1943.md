@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose Franken"
+      person_id: "96105"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
@@ -257,8 +265,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Associate | Buford Armitage, Peter Davis |
-| Writer | Rose Franken |
-| playwright | Rose Franken |
 | production associate | Peter Davis |
 
 ## Box Office

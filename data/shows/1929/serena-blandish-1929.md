@@ -166,7 +166,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
   producers:
     - role: "producer"
       name: "Jed Harris"
@@ -323,10 +331,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | SN Behrman |
-| playwright | SN Behrman |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -634,6 +634,14 @@ people:
       role: "Musical Director"
       name: "Albert Stoessel"
       person_id: "2256"
+    - department: "writing"
+      role: "librettist"
+      name: "John Erskine"
+      person_id: "57398"
+    - department: "writing"
+      role: "Libretto"
+      name: "John Erskine"
+      person_id: "57398"
     - department: "direction"
       role: "director (staging)"
       name: "Alfredo Valenti"
@@ -883,10 +891,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | John Erskine |
 | Music | Louis Gruenberg |
 | Presenter | Julliard School of Music |
-| librettist | John Erskine |
 
 ## Box Office
 

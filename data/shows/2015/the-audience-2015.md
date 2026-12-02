@@ -242,6 +242,14 @@ people:
       role: "Composer"
       name: "Paul Englishby"
       person_id: "87587"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Morgan"
+      person_id: "89345"
+    - department: "writing"
+      role: "Playwright"
+      name: "Peter Morgan"
+      person_id: "89345"
     - department: "direction"
       role: "director"
       name: "Stephen Daldry"
@@ -786,10 +794,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -940,12 +948,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Animal Trainer | Bill Berloni |
-| Playwright | Peter Morgan |
 | Supervising Dialect Coach | William Conacher |
 | Technical Supervisor | Hudson Theatrical Associates |
 | U.S. Dialect & Vocal Coach | Kate Wilson |
 | music | Paul Englishby |
-| playwright | Peter Morgan |
 
 ## Box Office
 

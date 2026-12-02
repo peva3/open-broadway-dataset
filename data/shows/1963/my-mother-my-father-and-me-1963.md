@@ -308,6 +308,14 @@ people:
       role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director (staging)"
       name: "Gower Champion"
@@ -547,8 +555,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the book <i>How Much?</i> | Burt Blechman |
-| Writer | Lillian Hellman |
-| playwright | Lillian Hellman |
 
 ## Box Office
 

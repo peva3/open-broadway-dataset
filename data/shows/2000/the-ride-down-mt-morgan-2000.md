@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "David Esbjornson"
@@ -537,10 +545,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -696,13 +704,11 @@ No music credits recorded.
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus |
 | Pianist | Glen Pearson |
-| Playwright | Arthur Miller |
 | Production Supervisor | Fred Gallo Jr. |
 | Technical Supervisor | Fred Gallo Jr. |
 | World premiere presented at Wyndham's Theatre, London, England in 1991 | Robert Fox Ltd |
 | dialect coach | Deborah Hecht |
 | pianist | Glen Pearson |
-| playwright | Arthur Miller |
 | production supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

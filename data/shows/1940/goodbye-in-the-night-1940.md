@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Mayer"
+      person_id: "54825"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Mayer"
+      person_id: "54825"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -325,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jerome Mayer |
-| playwright | Jerome Mayer |
+No other credits credits recorded.
 
 ## Box Office
 

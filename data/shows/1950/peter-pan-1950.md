@@ -414,6 +414,14 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Barrie"
+      person_id: "51201"
+    - department: "writing"
+      role: "Writer"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director (staging)"
       name: "John Burrell"
@@ -854,8 +862,6 @@ No orchestra credits recorded.
 | Musical Contractor | Gerald Rudy |
 | Musical Coordinator | Trude Rittman |
 | Produced By Arrangement With | The Hospital for Sick Children, London - "Peter Pan's Hospital" |
-| Writer | James M Barrie |
-| bookwriter | James Barrie |
 | musical coordinator | Trude Rittman |
 | orchestra personnel manager | Gerald Rudy |
 | theatre operator | Select Operating Corporation |

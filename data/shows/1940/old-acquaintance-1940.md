@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director (staging)"
       name: "Auriol Lee"
@@ -307,9 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | John Van+Druten |
 | assistant to miss lee | Kermit Love |
-| playwright | John Van+Druten |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

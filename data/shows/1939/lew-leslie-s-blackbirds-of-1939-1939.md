@@ -617,6 +617,10 @@ people:
       role: "lyricist"
       name: "Johnny Mercer"
       person_id: "58958"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "direction"
       role: "choreographer"
       name: "Rube Bloom"
@@ -875,7 +879,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Lew Leslie |
 | Lyrics | Johnny Mercer |
-| bookwriter | Lew Leslie |
 
 ## Box Office
 

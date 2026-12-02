@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Irving Young"
+      person_id: "47440"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Irving Young"
+      person_id: "47440"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -388,10 +396,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard Irving Young |
-| playwright | Howard Irving Young |
+No other credits credits recorded.
 
 ## Box Office
 

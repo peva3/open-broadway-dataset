@@ -231,6 +231,18 @@ people:
       role: "Musical Director"
       name: "Paul Van Loan"
       person_id: "88061"
+    - department: "writing"
+      role: "playwright"
+      name: "George Manker Watters"
+      person_id: "39084"
+    - department: "writing"
+      role: "Writer"
+      name: "George Manker Watters"
+      person_id: "39084"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "direction"
       role: "director"
       name: "Arthur Hopkins"
@@ -434,8 +446,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Chorus Dances arranged | Mary Jennings |
 | Featured Songs | Albert Von Tilzer, Joe Trent, Peter De Rose |
-| Writer | Arthur Hopkins, George Manker Watters |
-| playwright | George Manker Watters |
 
 ## Box Office
 

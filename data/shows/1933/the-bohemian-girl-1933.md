@@ -116,6 +116,10 @@ people:
       role: "composer"
       name: "Michael Balfe"
       person_id: "78438"
+    - department: "writing"
+      role: "libretto"
+      name: "Alfred Bunn"
+      person_id: "2887"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -286,7 +290,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Michael Balfe |
-| libretto | Alfred Bunn |
 
 ## Box Office
 

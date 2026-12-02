@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Hagan"
+      person_id: "51607"
+    - department: "writing"
+      role: "Writer"
+      name: "James Hagan"
+      person_id: "51607"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -367,10 +375,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Hagan |
-| playwright | James Hagan |
+No other credits credits recorded.
 
 ## Box Office
 

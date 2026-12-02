@@ -515,6 +515,22 @@ people:
       role: "Incidental Music"
       name: "Harry Brant"
       person_id: "43787"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "writing"
+      role: "Writer"
+      name: "Aristophanes"
+      person_id: "pbp-aristophanes"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Gilbert Seldes"
+      person_id: "40503"
     - department: "direction"
       role: "choreographer"
       name: "Felicia Sorel"
@@ -776,12 +792,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Gilbert Seldes |
-| Writer | Aristophanes |
-| bookwriter | Michael Cacoyannis |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

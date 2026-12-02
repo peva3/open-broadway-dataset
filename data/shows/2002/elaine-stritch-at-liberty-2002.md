@@ -61,6 +61,14 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter (reconstruction)"
+      name: "Elaine Stritch"
+      person_id: "28929"
+    - department: "writing"
+      role: "bookwriter (construction)"
+      name: "John Lahr"
+      person_id: "57940"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -699,8 +707,6 @@ No guest appearances recorded.
 | Script Construction | John Lahr |
 | Script Reconstruction | Elaine Stritch |
 | Technical Supervisor | O'Donovan &amp; Bradford |
-| bookwriter (construction) | John Lahr |
-| bookwriter (reconstruction) | Elaine Stritch |
 | creative consultant | Larry Grossman |
 | music contractor | "Red" Seymour Press |
 | music copyist | Emily Grishman Music Preparation |

@@ -426,6 +426,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "publicity director"
       name: "Merle Debuskey"
@@ -844,10 +856,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1060,10 +1072,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Ted Croner |
 | Produced in Association with | Margo Jones |
-| Writer | Jerome Lawrence, Robert E Lee |
 | assistant to miss morley | Jean Vaughn |
 | assistant to mr. larkin | Blanche Wise |
-| playwright | Robert E Lee |
 | production photographer | Ted Croner |
 | theatre owner / operator | Select Operating Corporation |
 

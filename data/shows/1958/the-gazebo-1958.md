@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alec Coppel"
+      person_id: "2383"
+    - department: "writing"
+      role: "Writer"
+      name: "Alec Coppel"
+      person_id: "2383"
     - department: "direction"
       role: "director"
       name: "Jerome Chodorov"
@@ -455,8 +463,6 @@ No orchestra credits recorded.
 | Minuet by | Zoya Leporska |
 | Production Design | Jo Mielziner |
 | Production Supervisor | Fred Hebert |
-| Writer | Alec Coppel |
-| playwright | Alec Coppel |
 | production supervisor | Fred Hebert |
 
 ## Box Office

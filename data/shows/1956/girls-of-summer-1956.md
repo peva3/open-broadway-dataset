@@ -98,6 +98,14 @@ people:
       role: "composer (\"girls of summer\")"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "writing"
+      role: "playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Writer"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "director"
       name: "Jack Garfein"
@@ -353,9 +361,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Featured Music for the song "Girls of Summer" | Stephen Sondheim |
-| Writer | N Richard Nash |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | N Richard Nash |
 | production assistant | Sylvia Drulie |
 
 ## Box Office

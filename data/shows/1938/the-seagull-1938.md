@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Robert Milton"
@@ -354,7 +358,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Stark Young |
-| Writer | Anton Chekhov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

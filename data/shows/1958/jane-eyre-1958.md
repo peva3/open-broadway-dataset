@@ -214,6 +214,14 @@ people:
       role: "music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Huntington Hartford"
+      person_id: "47813"
+    - department: "writing"
+      role: "Writer"
+      name: "Huntington Hartford"
+      person_id: "47813"
     - department: "direction"
       role: "director"
       name: "Demetrios Vilan"
@@ -477,9 +485,7 @@ No orchestra credits recorded.
 | Based on the novel by | Charlotte Brontë |
 | Music Arrangements | Lehman Engel |
 | Produced in Association With | Sterling Productions |
-| Writer | Huntington Hartford |
 | assistant to mr. edwards | Richard Mason |
-| playwright | Huntington Hartford |
 
 ## Box Office
 

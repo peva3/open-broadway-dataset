@@ -263,6 +263,10 @@ people:
       role: "Musical Director"
       name: "Howard Barlow"
       person_id: "47355"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "direction"
       role: "director (staging)"
       name: "The Neighborhood Playhouse"
@@ -482,7 +486,6 @@ No orchestra credits recorded.
 | Featured Song Lyrics | Albert J Carroll, Dorothy Sands, Marc Loebell |
 | Lyrics | Agnes Morgan |
 | Music | Max Ewing |
-| bookwriter | Agnes Morgan |
 
 ## Box Office
 

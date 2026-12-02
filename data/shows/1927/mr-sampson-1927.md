@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Lee"
+      person_id: "16636"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Lee"
+      person_id: "16636"
     - department: "direction"
       role: "director"
       name: "C B Purdom"
@@ -209,10 +217,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Lee |
-| playwright | Charles Lee |
+No other credits credits recorded.
 
 ## Box Office
 

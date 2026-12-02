@@ -776,6 +776,38 @@ people:
       role: "Incidental Music for Dances"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "writing"
+      role: "source material (suggested by book)"
+      name: "John Gunther"
+      person_id: "57607"
+    - department: "writing"
+      role: "director (sketches director)"
+      name: "Robert H Gordon"
+      person_id: "94187"
+    - department: "writing"
+      role: "Sketches"
+      name: "Arnold M. Auerbach"
+      person_id: "pbp-arnoldmauerbach"
+    - department: "writing"
+      role: "Additional Sketch Material"
+      name: "Arnold M. Auerbach"
+      person_id: "pbp-arnoldmauerbach"
+    - department: "writing"
+      role: "Sketches"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Sketches"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "writing"
+      role: "Sketches Director"
+      name: "Robert H Gordon"
+      person_id: "94187"
     - department: "direction"
       role: "director"
       name: "Arnold B Horwitt"
@@ -784,14 +816,6 @@ people:
       role: "choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
-    - department: "direction"
-      role: "director (sketches director)"
-      name: "Robert H Gordon"
-      person_id: "94187"
-    - department: "direction"
-      role: "Sketches Director"
-      name: "Robert H Gordon"
-      person_id: "94187"
     - department: "direction"
       role: "Dances And Musical Numbers Staging"
       name: "Helen Tamiris"
@@ -1160,10 +1184,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dances And Musical Numbers Staging | Helen Tamiris |
-| Sketches Director | Robert H Gordon |
 | choreographer | Helen Tamiris |
 | director | Arnold B Horwitt |
-| director (sketches director) | Robert H Gordon |
 
 ## Design
 
@@ -1203,24 +1225,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Sketch Material | Arnold M. Auerbach |
 | Lyrics | Howard Dietz |
 | Mask Design | John Robert Lloyd |
 | Miss Lillie's Costumes and Gowns | Castillo |
 | Music | Arthur Schwartz |
 | Music Contractor | Sol Gusikoff |
 | Production Design | Lemuel Ayers |
-| Sketches | Arnold B Horwitt, Arnold M. Auerbach, Moss Hart |
 | Suggested By The Book By | John Gunther |
 | Vocal Coach | Jay Blackton |
 | additional material | Arnold Auerbach |
-| bookwriter | Arnold B Horwitt |
 | masks | John Robert Lloyd |
 | music contractor | Sol Gusikoff |
 | production assistant | David Yellin |
 | production associate | Victor Samrock |
 | settings | Lemuel Ayers |
-| source material (suggested by book) | John Gunther |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -95,6 +95,18 @@ people:
       role: "Musical Director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "writing"
+      role: "librettist"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
+    - department: "writing"
+      role: "Writer"
+      name: "Guido Menasci"
+      person_id: "pbp-guidomenasci"
+    - department: "writing"
+      role: "Writer"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
     - department: "direction"
       role: "director (staging)"
       name: "William Wymetal"
@@ -255,8 +267,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Pietro Mascagni |
-| Writer | Giovanni Targioni Tozzetti, Guido Menasci |
-| librettist | Giovanni Targioni Tozzetti |
 
 ## Box Office
 

@@ -129,6 +129,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gwen Davis"
+      person_id: "42398"
+    - department: "writing"
+      role: "Writer"
+      name: "Gwen Davis"
+      person_id: "42398"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -354,8 +362,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Donald J Mitchell |
 | Production Supervisor | Michael Thoma |
-| Writer | Gwen Davis |
-| playwright | Gwen Davis |
 | production supervisor | Michael Thoma |
 
 ## Box Office

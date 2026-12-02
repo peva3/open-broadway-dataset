@@ -156,6 +156,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Teichmann"
+      person_id: "47554"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Teichmann"
+      person_id: "47554"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -361,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard Teichmann |
-| playwright | Howard Teichmann |
+No other credits credits recorded.
 
 ## Box Office
 

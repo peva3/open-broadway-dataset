@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emmet Lavery"
+      person_id: "30945"
+    - department: "writing"
+      role: "Writer"
+      name: "Emmet Lavery"
+      person_id: "30945"
     - department: "direction"
       role: "Director"
       name: "Arthur Hopkins"
@@ -362,8 +370,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Emmet Lavery |
-| playwright | Emmet Lavery |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

@@ -96,6 +96,14 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Charles S. Gilbert Jr."
+      person_id: "16933"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Weidman"
+      person_id: "58806"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -339,10 +347,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | John Weidman |
-| source material (based on idea) | Charles S. Gilbert Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

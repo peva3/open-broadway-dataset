@@ -275,6 +275,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Schiller"
+      person_id: "37182"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Schiller"
+      person_id: "37182"
     - department: "direction"
       role: "director"
       name: "Jules Irving"
@@ -522,8 +530,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Stephen Spender |
-| Writer | Friedrich Schiller |
-| playwright | Friedrich Schiller |
 
 ## Box Office
 

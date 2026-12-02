@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leo De Valery"
+      person_id: "66058"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo De Valery"
+      person_id: "66058"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leo De Valery |
-| playwright | Leo De Valery |
+No other credits credits recorded.
 
 ## Box Office
 

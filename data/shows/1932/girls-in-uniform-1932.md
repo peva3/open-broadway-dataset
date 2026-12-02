@@ -384,6 +384,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christa Winsloe"
+      person_id: "17800"
+    - department: "writing"
+      role: "Writer"
+      name: "Christa Winsloe"
+      person_id: "17800"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Barbara Burnham"
+      person_id: "pbp-barbaraburnham"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Gregory"
@@ -596,11 +608,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Barbara Burnham |
-| Writer | Christa Winsloe |
-| playwright | Christa Winsloe |
+No other credits credits recorded.
 
 ## Box Office
 

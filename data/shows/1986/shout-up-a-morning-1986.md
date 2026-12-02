@@ -254,6 +254,10 @@ people:
       role: "composer"
       name: "Nathaniel Adderley"
       person_id: "83959"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Avila Mayer"
+      person_id: "87438"
   producers: []
   crew: []
   orchestra: []
@@ -423,9 +427,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Paul Avila Mayer |
+No other credits credits recorded.
 
 ## Box Office
 

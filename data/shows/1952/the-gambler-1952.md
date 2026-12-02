@@ -98,6 +98,22 @@ people:
       role: "Incidental Music"
       name: "David Beekman"
       person_id: "21531"
+    - department: "writing"
+      role: "playwright"
+      name: "Ugo Betti"
+      person_id: "106386"
+    - department: "writing"
+      role: "Writer"
+      name: "Ugo Betti"
+      person_id: "106386"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Alfred Drake"
+      person_id: "2918"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Edward Eager"
+      person_id: "27836"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -297,11 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Alfred Drake, Edward Eager |
-| Writer | Ugo Betti |
-| playwright | Ugo Betti |
+No other credits credits recorded.
 
 ## Box Office
 

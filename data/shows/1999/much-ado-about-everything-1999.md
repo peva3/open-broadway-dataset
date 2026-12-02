@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
+      role: "Writer"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "direction"
       role: "director"
       name: "Jackie Mason"
@@ -472,8 +480,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | HPS/ Entolo |
-| Writer | Jackie Mason |
-| playwright | Jackie Mason |
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "JB Priestley"
+      person_id: "49863"
     - department: "direction"
       role: "director (staging)"
       name: "George Schaefer"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | JB Priestley |
-| playwright | JB Priestley |
+No other credits credits recorded.
 
 ## Box Office
 

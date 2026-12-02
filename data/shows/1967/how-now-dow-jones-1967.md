@@ -544,6 +544,10 @@ people:
       role: "Vocal Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Max Shulman"
+      person_id: "77411"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -1049,7 +1053,6 @@ No orchestra credits recorded.
 | Musician | Robert Van Hooton |
 | Produced by arrangement with | Edwin H. Morris &amp; Co. |
 | assistant to mr. merrick | Helen Nickerson |
-| bookwriter | Max Shulman |
 | copyist | Thomas Brown |
 | dance captain | Patricia Cope |
 | music contractor | Morris Stonzek |

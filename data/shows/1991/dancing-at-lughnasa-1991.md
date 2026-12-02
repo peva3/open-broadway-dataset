@@ -204,6 +204,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Friel"
+      person_id: "12854"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director"
       name: "Patrick Mason"
@@ -944,10 +952,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1091,8 +1099,6 @@ No orchestra credits recorded.
 | Production Photographer | Tom Lawlor |
 | Production Supervisor | Jeremiah J Harris |
 | Technical Supervisor | Harris Production Services |
-| Writer | Brian Friel |
-| playwright | Brian Friel |
 | production supervisor | Jeremiah J Harris |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

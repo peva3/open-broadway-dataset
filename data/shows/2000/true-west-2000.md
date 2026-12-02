@@ -131,6 +131,14 @@ people:
       role: "Composer"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
     - department: "direction"
       role: "director"
       name: "Matthew Warchus"
@@ -590,10 +598,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -728,9 +736,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | Rick Sordelet |
 | Photographer | Joan Marcus |
-| Playwright | Sam Shepard |
 | Production Supervisor | Aurora Productions, Gene O'Donovan |
-| playwright | Sam Shepard |
 | production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

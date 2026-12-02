@@ -563,6 +563,22 @@ people:
       role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "writing"
+      role: "sketches"
+      name: "George White"
+      person_id: "39604"
+    - department: "writing"
+      role: "Sketches"
+      name: "Matt Brooks"
+      person_id: "76556"
+    - department: "writing"
+      role: "Sketches"
+      name: "Eddie Davis"
+      person_id: "26719"
+    - department: "writing"
+      role: "Sketches"
+      name: "George White"
+      person_id: "39604"
     - department: "direction"
       role: "director (dialogue director)"
       name: "William K Wells"
@@ -825,8 +841,6 @@ No orchestra credits recorded.
 | Direction of Dialogue | William K Wells |
 | Lyrics | Jack Yellen |
 | Music | Sammy Fain |
-| Sketches | Eddie Davis, George White, Matt Brooks |
-| sketches | George White |
 
 ## Box Office
 

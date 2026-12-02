@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Playwright"
+      name: "James Goldman"
+      person_id: "51569"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -623,9 +631,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Playwright | James Goldman |
 | Set Design | David Gallo |
-| playwright | James Goldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

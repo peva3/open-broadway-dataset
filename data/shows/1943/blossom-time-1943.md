@@ -316,6 +316,38 @@ people:
       role: "Musical Director"
       name: "Pierre Dereeder"
       person_id: "90164"
+    - department: "writing"
+      role: "source material (based on operetta)"
+      name: "AM Willner"
+      person_id: "425"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
+    - department: "writing"
+      role: "source material (based on music)"
+      name: "Franz Schubert"
+      person_id: "36254"
+    - department: "writing"
+      role: "source material (based on arrangements)"
+      name: "Heinrich Berte"
+      person_id: "44941"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Rudolf H Bartsch"
+      person_id: "96777"
+    - department: "writing"
+      role: "Source Material"
+      name: "Rainer Bartsch"
+      person_id: "pbp-rainerbartsch"
+    - department: "writing"
+      role: "Source Material"
+      name: "Dr. A. M. Willner"
+      person_id: "pbp-dramwillner"
+    - department: "writing"
+      role: "Source Material"
+      name: "Heinz Reichert"
+      person_id: "44953"
     - department: "direction"
       role: "director"
       name: "J J Shubert"
@@ -551,12 +583,6 @@ No orchestra credits recorded.
 | Lyrics | Dorothy Donnelly |
 | Music | Sigmund Romberg |
 | Music Selection and Arrangement | Heinrich Berte |
-| Source Material | Dr. A. M. Willner, Heinz Reichert, Rainer Bartsch |
-| bookwriter | Dorothy Donnelly |
-| source material (based on arrangements) | Heinrich Berte |
-| source material (based on music) | Franz Schubert |
-| source material (based on novel) | Rudolf H Bartsch |
-| source material (based on operetta) | AM Willner |
 
 ## Box Office
 

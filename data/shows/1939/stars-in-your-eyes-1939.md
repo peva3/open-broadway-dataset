@@ -544,6 +544,10 @@ people:
       role: "Orchestrations"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "JP McEvoy"
+      person_id: "49972"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -873,7 +877,6 @@ No orchestra credits recorded.
 | assistant to carl randall | Edward Brinkman |
 | assistant to jo mielziner | George Jenkins |
 | assistant to john hambleton | Rose Bogdanoff |
-| bookwriter | JP McEvoy |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

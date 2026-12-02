@@ -235,6 +235,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Heller"
+      person_id: "59665"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Heller"
+      person_id: "59665"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -567,9 +575,7 @@ No orchestra credits recorded.
 | Lyrics for the song "Bomb, Bomb, Bombing Along" | Joseph Heller |
 | Music for the song "Bomb, Bomb, Bombing Along" | Burton Lane |
 | Photographer | Bert Andrews |
-| Writer | Joseph Heller |
 | assistant to mr. stein | Sadie Stein |
-| playwright | Joseph Heller |
 | production photographer | Bert Andrews |
 | theatre owner / operator | The Shubert Organization |
 

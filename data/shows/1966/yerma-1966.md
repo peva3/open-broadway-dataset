@@ -152,6 +152,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederico Garcia Lorca"
+      person_id: "37109"
+    - department: "writing"
+      role: "Writer"
+      name: "Federico Garcia Lorca"
+      person_id: "33570"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -351,8 +359,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | W. S. Merwin |
-| Writer | Federico Garcia Lorca |
-| playwright | Frederico Garcia Lorca |
 
 ## Box Office
 

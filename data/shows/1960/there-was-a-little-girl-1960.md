@@ -181,6 +181,18 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Daniel Taradash"
+      person_id: "21076"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Taradash"
+      person_id: "21076"
+    - department: "writing"
+      role: "Source Material"
+      name: "Christopher Davis"
+      person_id: "pbp-christopherdavis"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -364,10 +376,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -496,10 +508,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material | Christopher Davis |
-| Writer | Daniel Taradash |
 | assistant to mr. logan | Joseph Curtis |
-| playwright | Daniel Taradash |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

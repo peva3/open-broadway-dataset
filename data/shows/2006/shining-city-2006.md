@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "writing"
+      role: "Playwright"
+      name: "Conor McPherson"
+      person_id: "19490"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -479,10 +487,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,11 +642,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | First Presented on June 4, 2004 | The Dublin Gate Theatre, The Royal Court Theatre |
-| Playwright | Conor McPherson |
 | Produced by Special Arrangement with | Debra Black, Roger Berlind, Scott Rudin |
 | Production Photographer | Joan Marcus |
 | dialect coach | Deborah Hecht |
-| playwright | Conor McPherson |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

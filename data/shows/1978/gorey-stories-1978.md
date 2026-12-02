@@ -181,6 +181,18 @@ people:
       role: "Music Orchestrations"
       name: "David Aldrich"
       person_id: "21486"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Stephen Currens"
+      person_id: "101234"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Gorey"
+      person_id: "27922"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Stephen Currens"
+      person_id: "101234"
     - department: "direction"
       role: "director"
       name: "Tony Tanner"
@@ -445,7 +457,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Stephen Currens |
 | Costumes Supervised | David Murin |
 | Lyrics | David Aldrich |
 | Music | David Aldrich |
@@ -454,8 +465,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Design | Edward Gorey |
 | Scenery Supervisor | Lynn Pecktal |
-| Writer | Edward Gorey |
-| bookwriter | Stephen Currens |
 | costumes supervisor | David Murin |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

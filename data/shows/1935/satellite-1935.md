@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kerry Shaw"
+      person_id: "63567"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Mitchell"
+      person_id: "59860"
+    - department: "writing"
+      role: "Writer"
+      name: "Kerry Shaw"
+      person_id: "63567"
     - department: "direction"
       role: "director (staging)"
       name: "John Cameron"
@@ -332,10 +344,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Mitchell, Kerry Shaw |
-| playwright | Kerry Shaw |
+No other credits credits recorded.
 
 ## Box Office
 

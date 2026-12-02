@@ -337,6 +337,22 @@ people:
       role: "Orchestrations"
       name: "Marc Blitzstein"
       person_id: "71981"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "librettist"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "writing"
+      role: "Libretto"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "writing"
+      role: "Libretto Based On \"The Little Foxes\""
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Lewis"
@@ -535,10 +551,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -682,14 +698,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Marc Blitzstein |
-| Libretto Based On "The Little Foxes" | Lillian Hellman |
 | Music | Marc Blitzstein |
 | Pianist | Marion Carley |
 | Produced In Association with | Clinton Wilder |
-| librettist | Marc Blitzstein |
 | pianist | Marion Carley |
-| source material (based on play) | Lillian Hellman |
 | theatre manager | Louis A Lotito |
 | theatre owner / operator | Robert Dowling |
 

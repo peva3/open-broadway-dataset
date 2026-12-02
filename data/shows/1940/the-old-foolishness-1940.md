@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
     - department: "direction"
       role: "director"
       name: "Rachel Crothers"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Vincent Carroll |
-| playwright | Paul Vincent Carroll |
+No other credits credits recorded.
 
 ## Box Office
 

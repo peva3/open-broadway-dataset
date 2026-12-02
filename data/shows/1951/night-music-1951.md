@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "Peter Kass"
@@ -415,8 +423,6 @@ No orchestra credits recorded.
 | Sleeping Man | Michael V Gazzo |
 | Steve Takis | Leonard Barry |
 | Teddy | Vincent Beck |
-| Writer | Clifford Odets |
-| playwright | Clifford Odets |
 
 ## Box Office
 

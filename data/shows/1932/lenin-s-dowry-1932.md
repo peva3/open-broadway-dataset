@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Vardi"
+      person_id: "22378"
+    - department: "writing"
+      role: "Writer"
+      name: "David Vardi"
+      person_id: "22378"
     - department: "direction"
       role: "director"
       name: "David Vardi"
@@ -194,10 +202,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | David Vardi |
-| playwright | David Vardi |
+No other credits credits recorded.
 
 ## Box Office
 

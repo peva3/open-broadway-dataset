@@ -220,6 +220,10 @@ people:
       role: "composer"
       name: "Stanley Bate"
       person_id: "100841"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director"
       name: "Shepard Traube"
@@ -461,7 +465,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Stanley Bate |
-| Writer | Sidney Kingsley |
 
 ## Box Office
 

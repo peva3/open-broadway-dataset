@@ -102,6 +102,14 @@ people:
       role: "Musical Director"
       name: "Chavalier Lovreiglio"
       person_id: "17450"
+    - department: "writing"
+      role: "Libretto"
+      name: "Clement Giglio"
+      person_id: "18963"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "F. Marion Crawford"
+      person_id: "pbp-fmarioncrawford"
     - department: "direction"
       role: "director (staging)"
       name: "Clement Giglio"
@@ -264,9 +272,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Clement Giglio |
 | Music | Clement Giglio |
-| Source Material (from the novel) | F. Marion Crawford |
 
 ## Box Office
 

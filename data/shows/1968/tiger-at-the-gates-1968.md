@@ -346,6 +346,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
     - department: "direction"
       role: "director"
       name: "Anthony Quayle"
@@ -586,10 +594,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jean Giraudoux |
-| playwright | Jean Giraudoux |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Ridley"
+      person_id: "6735"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Merivale"
+      person_id: "pbp-bernardmerivale"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Ridley"
+      person_id: "6735"
     - department: "direction"
       role: "Director"
       name: "Guy Bates Post"
@@ -326,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arnold Ridley, Bernard Merivale |
-| playwright | Arnold Ridley |
+No other credits credits recorded.
 
 ## Box Office
 

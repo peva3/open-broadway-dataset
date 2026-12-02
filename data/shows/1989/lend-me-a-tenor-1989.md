@@ -170,6 +170,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ken Ludwig"
+      person_id: "63187"
+    - department: "writing"
+      role: "Writer"
+      name: "Ken Ludwig"
+      person_id: "63187"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -902,10 +910,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1042,9 +1050,7 @@ No orchestra credits recorded.
 | Musical Coordinator | Edward Strauss |
 | Photographer | Martha Swope |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Ken Ludwig |
 | musical coordinator | Edward Strauss |
-| playwright | Ken Ludwig |
 | production photographer | Martha Swope |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

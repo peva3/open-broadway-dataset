@@ -321,6 +321,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Gold"
+      person_id: "78706"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Gold"
+      person_id: "78706"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -510,10 +518,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Gold |
-| playwright | Michael Gold |
+No other credits credits recorded.
 
 ## Box Office
 

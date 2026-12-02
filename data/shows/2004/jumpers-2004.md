@@ -226,6 +226,14 @@ people:
       role: "Incidental Music"
       name: "Corin Buckeridge"
       person_id: "19759"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "choreographer"
       name: "Aidan Treays"
@@ -671,10 +679,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -843,11 +851,9 @@ No guest appearances recorded.
 | Playbill Cover Photo | Hugo Glendinning |
 | Technical Supervisor | David Benken |
 | Video Design | Dick Straker, Mesmer, Sven Ortel |
-| Writer | Tom Stoppard |
 | costume supervisor (uk) | Claire Murphy |
 | dance captain | Joseph P McDonnell |
 | musical coordinator | Michael Keller |
-| playwright | Tom Stoppard |
 | production assistant | Melanie T Morgan |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

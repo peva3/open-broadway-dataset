@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Victor Borge"
+      person_id: "107135"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
@@ -248,7 +252,6 @@ No orchestra credits recorded.
 | Exclusive Representation | Gurtman &amp; Murtha Associates |
 | Tour Manager | Ronald Borge |
 | assistant to mr. borge | Jim Colias |
-| bookwriter | Victor Borge |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

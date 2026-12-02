@@ -228,6 +228,22 @@ people:
       role: "Composer"
       name: "Barrington Pheloung"
       person_id: "pbp-barringtonpheloung"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Calder Willingham"
+      person_id: "13989"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Webb"
+      person_id: "17131"
+    - department: "writing"
+      role: "playwright"
+      name: "Terry Johnson"
+      person_id: "103555"
+    - department: "writing"
+      role: "Writer"
+      name: "Terry Johnson"
+      person_id: "103555"
     - department: "direction"
       role: "director"
       name: "Terry Johnson"
@@ -857,12 +873,8 @@ No orchestra credits recorded.
 | Production Supervisor | Peter Lawrence |
 | Technical Supervisor | O'Donovan &amp; Bradford |
 | Vocal Coach | Kate Wilson |
-| Writer | Terry Johnson |
-| playwright | Terry Johnson |
 | production photographer | Joan Marcus |
 | production supervisor | Peter Lawrence |
-| source material (based on novel) | Charles Webb |
-| source material (based on screenplay) | Calder Willingham |
 | technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Kate Wilson |

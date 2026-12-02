@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lemist Esler"
+      person_id: "65911"
+    - department: "writing"
+      role: "Writer"
+      name: "Lemist Esler"
+      person_id: "65911"
     - department: "direction"
       role: "director"
       name: "Lemist Esler"
@@ -341,10 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lemist Esler |
-| playwright | Lemist Esler |
+No other credits credits recorded.
 
 ## Box Office
 

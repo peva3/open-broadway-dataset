@@ -795,6 +795,18 @@ people:
       role: "Composer & Arranger"
       name: "Imogen Heap"
       person_id: "48181"
+    - department: "writing"
+      role: "original story"
+      name: "JK Rowling"
+      person_id: "49943"
+    - department: "writing"
+      role: "original story and playwright"
+      name: "John Tiffany"
+      person_id: "58679"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jack Thorne"
+      person_id: "50705"
     - department: "direction"
       role: "us resident director"
       name: "Benjamin Shaw"
@@ -4118,10 +4130,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4501,7 +4513,6 @@ No orchestra credits recorded.
 | Movement/Fight Captain | Adeola Role, Benjamin Wheelwright |
 | Music Editor | Phij Adams |
 | Music Production | Imogen Heap |
-| Playwright | Jack Thorne |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Manuel Harlan, Matthew Murphy |
 | Production Supervisor | Rolt Smith |
@@ -4521,8 +4532,6 @@ No orchestra credits recorded.
 | illusions and magic associate | Chris Fisher |
 | movement | Steven Hoggett |
 | music | Imogen Heap |
-| original story | JK Rowling |
-| original story and playwright | John Tiffany |
 | scenic supervisor | Brett J Banakis |
 | us general management | Bespoke Theatricals |
 

@@ -472,6 +472,14 @@ people:
       role: "Incidental Music"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Book from an adaptation"
+      name: "Harry Rigby"
+      person_id: "44342"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -913,10 +921,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1146,7 +1154,6 @@ No orchestra credits recorded.
 | Assistant to Mr. Segal | Patrika Brown |
 | Based upon the play "Irene O\'Dare" | James Montgomery |
 | Book | Hugh Wheeler, Joseph Stein |
-| Book from an adaptation | Harry Rigby |
 | Costume Assistant | David Toser |
 | Dance Arrangements | Wally Harper |
 | Dance Captain | Mary Ann Niles |
@@ -1168,7 +1175,6 @@ No orchestra credits recorded.
 | assistant to mr. du bois | Mason Arvold |
 | assistant to mr. segal | Patrika Brown |
 | book revisions | Hugh Wheeler |
-| bookwriter | Hugh Wheeler |
 | costume assistant | David Toser |
 | costumes (additional) | Irene Sharaff |
 | lyrics (additional) | Jack Lloyd |

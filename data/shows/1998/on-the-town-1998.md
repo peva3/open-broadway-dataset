@@ -563,6 +563,10 @@ people:
       role: "Music Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -1090,10 +1094,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1352,7 +1356,6 @@ No guest appearances recorded.
 | musical coordinator | "Red" Seymour Press |
 | production supervisor | Bonnie Panson |
 | rehearsal pianist | Matthew Sklar |
-| source material (based on idea) | Jerome Robbins |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

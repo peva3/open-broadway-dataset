@@ -482,6 +482,10 @@ people:
       role: "Orchestration"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -795,7 +799,6 @@ No orchestra credits recorded.
 | Sheriff | Frank Dobson |
 | Stage Doorman | George Marshall |
 | The Albertina Rasch Dancers | Betty Eisner, Janet Carver, Martha Merrill, Peggy Dell, Vera Fredericks |
-| bookwriter | Moss Hart |
 
 ## Box Office
 

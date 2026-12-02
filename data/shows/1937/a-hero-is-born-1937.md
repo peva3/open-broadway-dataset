@@ -890,6 +890,14 @@ people:
       role: "Orchestrations"
       name: "Alexander Saron"
       person_id: "2693"
+    - department: "writing"
+      role: "playwright"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - department: "writing"
+      role: "Writer"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes Morgan"
@@ -1190,8 +1198,6 @@ No orchestra credits recorded.
 | Lyrics | Agnes Morgan |
 | Music | Lehman Engel |
 | Production Supervision | Edward Goodman |
-| Writer | Theresa Helburn |
-| playwright | Theresa Helburn |
 | production supervisor | Edward Goodman |
 
 ## Box Office

@@ -165,6 +165,14 @@ people:
       role: "Associate Music Director"
       name: "Justin Hornback"
       person_id: "pbp-justinhornback"
+    - department: "writing"
+      role: "playwright"
+      name: "Tarell Alvin McCraney"
+      person_id: "103095"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tarell Alvin McCraney"
+      person_id: "103095"
     - department: "direction"
       role: "producer (executive director, manhattan theatre club)"
       name: "Barry Grove"
@@ -652,10 +660,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -807,11 +815,9 @@ No orchestra credits recorded.
 | Fight Direction | Thomas Schall |
 | Music Direction | Jason Michael Webb |
 | Original Music | Jason Michael Webb |
-| Playwright | Tarell Alvin McCraney |
 | Production Photographer | Matthew Murphy |
 | Song Captain | Nicholas L Ashe |
 | music direction, arrangements, & original music | Jason Michael Webb |
-| playwright | Tarell Alvin McCraney |
 
 ## Box Office
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margery Sharp"
+      person_id: "72794"
+    - department: "writing"
+      role: "Writer"
+      name: "Margery Sharp"
+      person_id: "72794"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Margery Sharp |
-| playwright | Margery Sharp |
+No other credits credits recorded.
 
 ## Box Office
 

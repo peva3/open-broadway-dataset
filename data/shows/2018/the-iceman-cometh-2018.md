@@ -272,6 +272,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -854,9 +862,7 @@ No music credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | General Management | Joey+Parnes+Productions |
-| Playwright | Eugene O'Neill |
 | Production Photographer | Brigitte Lacombe |
-| playwright | Eugene O'Neill |
 
 ## Box Office
 

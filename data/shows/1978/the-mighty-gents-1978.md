@@ -143,6 +143,14 @@ people:
       role: "Incidental Music"
       name: "Peter Link"
       person_id: "89299"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Wesley"
+      person_id: "93254"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Wesley"
+      person_id: "93254"
     - department: "direction"
       role: "director"
       name: "Harold Scott"
@@ -352,10 +360,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -485,8 +493,6 @@ No orchestra credits recorded.
 | Produced In Association with | The Shubert Organization |
 | Produced in Association with | Ron Dante |
 | Special Movement Consultant | John Parks |
-| Writer | Richard Wesley |
-| playwright | Richard Wesley |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

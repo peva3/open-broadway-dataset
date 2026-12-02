@@ -170,6 +170,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Clurman"
@@ -436,8 +444,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Suggested by "The Worcester Account" by | SN Behrman |
-| Writer | SN Behrman |
-| playwright | SN Behrman |
 
 ## Box Office
 

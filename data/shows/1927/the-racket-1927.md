@@ -173,7 +173,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bartlett Cormack"
+      person_id: "8627"
+    - department: "writing"
+      role: "Writer"
+      name: "Bartlett Cormack"
+      person_id: "8627"
   producers:
     - role: "producer"
       name: "Alexander McKaig"
@@ -345,10 +353,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bartlett Cormack |
-| playwright | Bartlett Cormack |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -207,6 +207,14 @@ people:
       role: "composer (original music)"
       name: "\"Tex\" Andrew Allen"
       person_id: "4635"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Debbie Allen"
@@ -749,10 +757,8 @@ No guest appearances recorded.
 | In Association with | Al Wilson, Anthony Lacavera, Clarence J. Chandran, Edward J. Jones, Jovan Vitagliano, Michael Fuchs, Norm Nixon, Sheanna Pang |
 | Original Music | Andrew "Tex" Allen |
 | Photographer | Joan Marcus |
-| Playwright | Tennessee Williams |
 | Production Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | dialect coach | Barbara Montgomery |
-| playwright | Tennessee Williams |
 | production photographer | Joan Marcus |
 | production supervisor | Theatresmith Inc |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

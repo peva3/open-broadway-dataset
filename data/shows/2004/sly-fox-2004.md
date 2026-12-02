@@ -305,6 +305,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "playwright"
+      name: "Larry Gelbart"
+      person_id: "64702"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -910,12 +922,9 @@ No orchestra credits recorded.
 | Fight Captain | Gordon Joseph Weiss |
 | Photographer | Carol Rosegg |
 | Technical Supervisor | Kenneth G Keneally, Teckeneally, Inc. |
-| Writer | Larry Gelbart |
 | logo artwork | Chava Ben Amos |
-| playwright | Larry Gelbart |
 | pre-show announcement | Don LaFontaine |
 | production photographer | Carol Rosegg |
-| source material (based on play) | Ben Jonson |
 | technical supervisor | Inc. Teckeneally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

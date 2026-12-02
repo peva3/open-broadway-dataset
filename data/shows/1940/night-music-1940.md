@@ -259,6 +259,14 @@ people:
       role: "Incidental Music"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Clurman"
@@ -505,8 +513,6 @@ No orchestra credits recorded.
 | Steve Takis | Elia Kazan |
 | Teddy | Lou Polan |
 | Waiter | Will Lee |
-| Writer | Clifford Odets |
-| playwright | Clifford Odets |
 
 ## Box Office
 

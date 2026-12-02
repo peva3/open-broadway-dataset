@@ -210,6 +210,14 @@ people:
       role: "Incidental Music"
       name: "David Diamond"
       person_id: "21671"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director (staging)"
       name: "Daniel Mann"
@@ -451,10 +459,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -586,9 +594,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Frank Kutak, Jack Linx, Michael Danzi |
-| Writer | Tennessee Williams |
 | musician | Jack Linx |
-| playwright | Tennessee Williams |
 | production assistant | Paul Bigelow |
 | production associate | Bea Lawrence |
 

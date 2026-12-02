@@ -288,6 +288,14 @@ people:
       role: "Incidental Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "playwright"
+      name: "S J Perelman"
+      person_id: "97621"
+    - department: "writing"
+      role: "Writer"
+      name: "SJ Perelman"
+      person_id: "97701"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
@@ -642,10 +650,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Contractor | Emory Davis |
 | Produced in Association with | Edmund Anderson |
-| Writer | SJ Perelman |
 | assistant to mr. willman | William Strom |
 | music contractor | Emory Davis |
-| playwright | S J Perelman |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

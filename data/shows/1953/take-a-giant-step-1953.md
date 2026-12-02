@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Peterson"
+      person_id: "69224"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Peterson"
+      person_id: "69224"
     - department: "direction"
       role: "director"
       name: "John Stix"
@@ -374,10 +382,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Peterson |
-| playwright | Louis Peterson |
+No other credits credits recorded.
 
 ## Box Office
 

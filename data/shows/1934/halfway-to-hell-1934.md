@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Crane Wilbur"
+      person_id: "20016"
+    - department: "writing"
+      role: "Writer"
+      name: "Crane Wilbur"
+      person_id: "20016"
     - department: "direction"
       role: "director (staging)"
       name: "Crane Wilbur"
@@ -313,8 +321,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Van R Schuyler |
-| Writer | Crane Wilbur |
-| playwright | Crane Wilbur |
 
 ## Box Office
 

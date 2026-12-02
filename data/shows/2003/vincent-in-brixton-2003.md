@@ -112,6 +112,14 @@ people:
       role: "composer (incidental music)"
       name: "Dominic Muldowney"
       person_id: "23875"
+    - department: "writing"
+      role: "playwright"
+      name: "Nicholas Wright"
+      person_id: "84629"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nicholas Wright"
+      person_id: "84629"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -545,10 +553,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -697,12 +705,10 @@ No orchestra credits recorded.
 | LCT Dramaturg | Anne Cattaneo |
 | Music | Dominic Muldowney |
 | Photographer | Joan Marcus |
-| Playwright | Nicholas Wright |
 | Production Staff | Actors' Equity Association |
 | Technical Supervisor | Neil A Mazzella |
 | Vocal Coach | Deborah Hecht |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Nicholas Wright |
 | production photographer | Joan Marcus |
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

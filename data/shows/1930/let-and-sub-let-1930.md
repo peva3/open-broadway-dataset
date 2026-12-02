@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Martha M Stanley"
+      person_id: "75118"
     - department: "direction"
       role: "director"
       name: "Paul Edouard Martin"
@@ -302,9 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martha M Stanley |
+No other credits credits recorded.
 
 ## Box Office
 

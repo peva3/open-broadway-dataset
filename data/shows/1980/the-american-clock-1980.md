@@ -276,6 +276,14 @@ people:
       role: "Incidental Music"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Vivian Matalon"
@@ -602,8 +610,6 @@ No orchestra credits recorded.
 | Cover Design | Gilbert Lesser |
 | Inspired by <i>Hard Times</i> | Studs Terkel |
 | Produced in May 1980 at | Spoleto Festival USA |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

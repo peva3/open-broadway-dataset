@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clyde North"
+      person_id: "19220"
+    - department: "writing"
+      role: "Writer"
+      name: "Clyde North"
+      person_id: "19220"
+    - department: "writing"
+      role: "Writer"
+      name: "Dodson Mitchell"
+      person_id: "23704"
     - department: "direction"
       role: "Director"
       name: "Clyde North"
@@ -300,10 +312,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clyde North, Dodson Mitchell |
-| playwright | Clyde North |
+No other credits credits recorded.
 
 ## Box Office
 

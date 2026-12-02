@@ -407,6 +407,14 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "writing"
+      role: "source material (translation)"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "choreographer"
       name: "Agnes de+Mille"
@@ -636,10 +644,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on play) | Ferenc Molnár |
-| source material (translation) | Benjamin F Glazer |
+No other credits credits recorded.
 
 ## Box Office
 

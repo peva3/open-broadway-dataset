@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Middlemass"
+      person_id: "94541"
+    - department: "writing"
+      role: "Writer"
+      name: "Holworthy Hall"
+      person_id: "pbp-holworthyhall"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Middlemass"
+      person_id: "94541"
     - department: "direction"
       role: "director"
       name: "Philip Gross"
@@ -242,10 +254,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Holworthy Hall, Robert Middlemass |
-| playwright | Robert Middlemass |
+No other credits credits recorded.
 
 ## Box Office
 

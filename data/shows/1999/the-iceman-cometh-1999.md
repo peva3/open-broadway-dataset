@@ -262,6 +262,14 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Howard Davies"
@@ -808,10 +816,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -969,8 +977,6 @@ No orchestra credits recorded.
 | Original Music | Paddy Cunneen |
 | Photographer | Joan Marcus |
 | Technical Supervisor | Unitech II, Corp |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis S Bardoly"
+      person_id: "69247"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis S Bardoly"
+      person_id: "69247"
     - department: "direction"
       role: "director (staging)"
       name: "Adelyn Bushell"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis S Bardoly |
-| playwright | Louis S Bardoly |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -466,6 +466,10 @@ people:
       role: "Musical Director"
       name: "Gene Salzer"
       person_id: "38032"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "director (staging)"
       name: "Allan Dinehart"
@@ -723,7 +727,6 @@ No orchestra credits recorded.
 | Book | Howard Dietz, Morrie Ryskind |
 | Lyrics | Howard Dietz, Morrie Ryskind |
 | Music | Henry Souvaine, Jay Gorney |
-| bookwriter | Morrie Ryskind |
 
 ## Box Office
 

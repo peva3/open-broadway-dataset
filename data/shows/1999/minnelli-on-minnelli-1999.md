@@ -170,6 +170,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Ebb"
+      person_id: "36386"
     - department: "direction"
       role: "director"
       name: "Fred Ebb"
@@ -772,7 +776,6 @@ No guest appearances recorded.
 | Songs from the movies of | Vincente Minnelli |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Vice President Entertainment Finance, RCE | Bob Garcia |
-| bookwriter | Fred Ebb |
 | concert master | Lisa Brooke |
 | dance captain | Alec Timerman |
 | moving light programmer | Richard Tyndall |

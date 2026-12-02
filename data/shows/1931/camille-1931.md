@@ -237,6 +237,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fils Alexandre Dumas"
+      person_id: "2776"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandre Dumas"
+      person_id: "pbp-alexandredumas"
+    - department: "writing"
+      role: "Writer"
+      name: "Henriette Metcalf"
+      person_id: "pbp-henriettemetcalf"
     - department: "direction"
       role: "director"
       name: "Constance Collier"
@@ -414,10 +426,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexandre Dumas, Henriette Metcalf |
-| playwright | Fils Alexandre Dumas |
+No other credits credits recorded.
 
 ## Box Office
 

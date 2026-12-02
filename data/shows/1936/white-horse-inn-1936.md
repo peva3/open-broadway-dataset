@@ -1183,6 +1183,14 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hans Mueller"
+      person_id: "43117"
+    - department: "writing"
+      role: "Adaptation"
+      name: "David Freedman"
+      person_id: "21742"
     - department: "direction"
       role: "choreographer"
       name: "Max Rivers"
@@ -1572,7 +1580,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | David Freedman |
 | Additional Music | Eric Coates, Jara Benes, Richard Fall |
 | Additional music | Irving Caesar, Norman Zeno, Robert Stolz, Vivian Ellis, Will Irwin |
 | Book | Hans Mueller |
@@ -1584,7 +1591,6 @@ No orchestra credits recorded.
 | Suggestion | G. Kandelburg, Oskar Blumenthal |
 | Theatre Owned / Operated | The Rockefellers |
 | assistant to mr. erik charell | Frank Hall |
-| bookwriter | Hans Mueller |
 | theatre owner / operator | The Rockefellers |
 
 ## Box Office

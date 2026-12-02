@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Sheldon"
+      person_id: "28291"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Ayer Barnes"
+      person_id: "72281"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Sheldon"
+      person_id: "28291"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -281,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Sheldon, Margaret Ayer Barnes |
-| playwright | Edward Sheldon |
+No other credits credits recorded.
 
 ## Box Office
 

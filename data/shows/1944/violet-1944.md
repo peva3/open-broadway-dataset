@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Whitfield Cook"
+      person_id: "109794"
+    - department: "writing"
+      role: "Writer"
+      name: "Whitfield Cook"
+      person_id: "109794"
     - department: "direction"
       role: "director"
       name: "Whitfield Cook"
@@ -347,10 +355,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Whitfield Cook |
-| playwright | Whitfield Cook |
+No other credits credits recorded.
 
 ## Box Office
 

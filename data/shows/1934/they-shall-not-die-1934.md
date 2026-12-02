@@ -664,6 +664,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Wexley"
+      person_id: "58822"
+    - department: "writing"
+      role: "Writer"
+      name: "John Wexley"
+      person_id: "58822"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -913,10 +921,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Wexley |
-| playwright | John Wexley |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -409,6 +409,10 @@ people:
       role: "Associate Music Director"
       name: "Emily Marshall"
       person_id: "30742"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Diablo Cody"
+      person_id: "23232"
     - department: "direction"
       role: "director"
       name: "Diane Paulus"
@@ -1353,10 +1357,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1579,7 +1583,6 @@ No guest appearances recorded.
 | Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
 | Video Design | Lucy Mackinnon |
-| bookwriter | Diablo Cody |
 
 ## Box Office
 

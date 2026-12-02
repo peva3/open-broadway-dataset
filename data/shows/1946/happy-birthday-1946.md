@@ -213,6 +213,14 @@ people:
       role: "Incidental Music"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "playwright"
+      name: "Anita Loos"
+      person_id: "5134"
+    - department: "writing"
+      role: "Writer"
+      name: "Anita Loos"
+      person_id: "5134"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -575,10 +583,8 @@ No orchestra credits recorded.
 | Featured Songs | Richard Rodgers |
 | Featured Songs with Lyrics | James Livingston, Oscar Hammerstein II |
 | Orchestra Personnel Manager | Sol Gusikoff |
-| Writer | Anita Loos |
 | assistant to miss ballard | Frank Thompson |
 | orchestra personnel manager | Sol Gusikoff |
-| playwright | Anita Loos |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

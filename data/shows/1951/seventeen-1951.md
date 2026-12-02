@@ -430,6 +430,10 @@ people:
       role: "Choral Arrangements"
       name: "Crane Calder"
       person_id: "20015"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Booth Tarkington"
+      person_id: "12465"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -845,7 +849,6 @@ No orchestra credits recorded.
 | assistant to mr. short | William Strahlman |
 | dance captain | Richard France |
 | music contractor | Jack Maisell |
-| source material (based on novel) | Booth Tarkington |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margaret Bland"
+      person_id: "72301"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Bland"
+      person_id: "72301"
     - department: "direction"
       role: "director"
       name: "Frances K Gooch"
@@ -217,10 +225,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Margaret Bland |
-| playwright | Margaret Bland |
+No other credits credits recorded.
 
 ## Box Office
 

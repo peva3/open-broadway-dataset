@@ -140,6 +140,22 @@ people:
       role: "Orchestrations"
       name: "Justin Craig"
       person_id: "61564"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Adjmi"
+      person_id: "pbp-davidadjmi"
+    - department: "writing"
+      role: "Artistic Director, Playwrights Horizons"
+      name: "Adam Greenfield"
+      person_id: "781"
+    - department: "writing"
+      role: "Managing Director, Playwrights Horizons"
+      name: "Leslie Marcus"
+      person_id: "pbp-lesliemarcus"
+    - department: "writing"
+      role: "General Manager, Playwrights Horizons"
+      name: "Carol Fishman"
+      person_id: "pbp-carolfishman"
     - department: "direction"
       role: "Director"
       name: "Daniel Aukin"
@@ -152,14 +168,6 @@ people:
       role: "Fight Director"
       name: "Drew Leary"
       person_id: "25824"
-    - department: "direction"
-      role: "Artistic Director, Playwrights Horizons"
-      name: "Adam Greenfield"
-      person_id: "781"
-    - department: "direction"
-      role: "Managing Director, Playwrights Horizons"
-      name: "Leslie Marcus"
-      person_id: "pbp-lesliemarcus"
     - department: "design"
       role: "Scenic Design"
       name: "David Zinn"
@@ -423,9 +431,6 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
-    - role: "General Manager, Playwrights Horizons"
-      name: "Carol Fishman"
-      person_id: "pbp-carolfishman"
     - role: "Production Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
@@ -1383,10 +1388,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1461,11 +1466,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Artistic Director, Playwrights Horizons | Adam Greenfield |
 | Associate Director | Onyekachi Iwu |
 | Director | Daniel Aukin |
 | Fight Director | Drew Leary |
-| Managing Director, Playwrights Horizons | Leslie Marcus |
 
 ## Design
 
@@ -1502,7 +1505,6 @@ No guest appearances recorded.
 | Casting | Alaine Alldaffer, Taylor Williams |
 | Company Manager | Celina Lam, Lizbeth Cone |
 | General Manager | Megan Curren, Wagner Johnson Productions |
-| General Manager, Playwrights Horizons | Carol Fishman |
 | General Press Representative | DKC/O&amp;M |
 | Original Props Supervision | Matt Carlin, Sean Frank |
 | Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
@@ -1523,7 +1525,6 @@ No orchestra credits recorded.
 | Music Coordinator | Kimberlee Wertz |
 | Original Songs | Will Butler |
 | Originating Theatre | Playwrights Horizons |
-| Playwright | David Adjmi |
 | Production Management | Juniper Street Productions |
 | Social Media | Marathon Digital |
 | Vocal, Text & Dialect Coach | Gigi Buffington |

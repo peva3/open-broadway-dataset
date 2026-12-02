@@ -96,6 +96,14 @@ people:
       role: "musical director/vocal arrangements"
       name: "Steve Marzullo"
       person_id: "101550"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Martin Casella"
+      person_id: "75229"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Peter Bogdanovich"
+      person_id: "89031"
     - department: "direction"
       role: "choreographer"
       name: "Alan Johnson"
@@ -275,10 +283,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Martin Casella |
-| source material (based on film) | Peter Bogdanovich |
+No other credits credits recorded.
 
 ## Box Office
 

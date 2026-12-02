@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Victorien Sardou"
+      person_id: "107328"
+    - department: "writing"
+      role: "Writer"
+      name: "Victorien Sardou"
+      person_id: "107328"
     - department: "direction"
       role: "director (staging)"
       name: "Campbell Gullan"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Victorien Sardou |
-| playwright | Victorien Sardou |
+No other credits credits recorded.
 
 ## Box Office
 

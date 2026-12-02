@@ -975,6 +975,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Edna Ferber"
+      person_id: "27428"
+    - department: "writing"
+      role: "Source Material (based on \"Show Boat\")"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
@@ -1320,8 +1328,6 @@ No orchestra credits recorded.
 | Music | Jerome Kern |
 | Music and Lyrics for "After the Ball" | Charles K. Harris |
 | Music and Lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
-| Source Material (based on "Show Boat") | Edna Ferber |
-| source material (based on novel) | Edna Ferber |
 
 ## Box Office
 

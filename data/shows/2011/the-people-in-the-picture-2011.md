@@ -324,6 +324,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Alex Lacamoire"
       person_id: "2509"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Iris Rainer Dart"
+      person_id: "48632"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Andy Blankenbuehler"
@@ -967,10 +971,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1222,7 +1226,6 @@ No guest appearances recorded.
 | Set Design | Riccardo Hernandez |
 | Synth | Mark Mitchell |
 | Synthesizer Programmer | Randy Cohen |
-| bookwriter | Iris Rainer Dart |
 | concert master | Sylvia D'Avanzo |
 | dance captain | Rachel Bress |
 | moving light programmer | Gregory Bloxham |

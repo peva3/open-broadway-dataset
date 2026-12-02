@@ -258,6 +258,18 @@ people:
       role: "Musical Director"
       name: "Roland Gagnon"
       person_id: "95495"
+    - department: "writing"
+      role: "adaptation"
+      name: "Michael Feingold"
+      person_id: "78655"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Michael Feingold"
+      person_id: "78655"
+    - department: "writing"
+      role: "Lyrics Adaptation"
+      name: "Michael Feingold"
+      person_id: "78655"
     - department: "direction"
       role: "director (staging)"
       name: "Patricia Birch"
@@ -504,10 +516,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -653,15 +665,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Michael Feingold |
 | Chelsea Theater Center Production Newly Conceived | Robert Kalfin |
 | Lyrics | Bertolt Brecht |
-| Lyrics Adaptation | Michael Feingold |
 | Music | Kurt Weill |
 | Original German Play | Elisabeth Hauptmann |
 | Photographer | Martha Swope |
 | Technical Supervisor | Mitch Miller |
-| adaptation | Michael Feingold |
 | production photographer | Martha Swope |
 | technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

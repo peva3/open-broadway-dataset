@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anthony Kimmins"
+      person_id: "6196"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Kimmins"
+      person_id: "6196"
     - department: "direction"
       role: "director (staging)"
       name: "William A Brady"
@@ -268,8 +276,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Leon M Lion |
-| Writer | Anthony Kimmins |
-| playwright | Anthony Kimmins |
 
 ## Box Office
 

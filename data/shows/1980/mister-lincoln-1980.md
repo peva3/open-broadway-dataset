@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herbert Mitgang"
+      person_id: "46676"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Mitgang"
+      person_id: "46676"
     - department: "direction"
       role: "director"
       name: "Peter Coe"
@@ -259,9 +267,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Supervisor | Richard Winkler |
-| Writer | Herbert Mitgang |
 | lighting supervisor | Richard Winkler |
-| playwright | Herbert Mitgang |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lester Osterman |
 

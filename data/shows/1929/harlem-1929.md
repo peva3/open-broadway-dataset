@@ -461,6 +461,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wallace Thurman"
+      person_id: "108854"
+    - department: "writing"
+      role: "Writer"
+      name: "William Jourdan Rapp"
+      person_id: "110969"
+    - department: "writing"
+      role: "Writer"
+      name: "Wallace Thurman"
+      person_id: "108854"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -670,10 +682,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Wallace Thurman, William Jourdan Rapp |
-| playwright | Wallace Thurman |
+No other credits credits recorded.
 
 ## Box Office
 

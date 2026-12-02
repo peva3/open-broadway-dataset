@@ -589,6 +589,34 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Knepler"
+      person_id: "87758"
+    - department: "writing"
+      role: "Libretto Adaptation"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "writing"
+      role: "Libretto Adaptation"
+      name: "Desmond Carter"
+      person_id: "pbp-desmondcarter"
+    - department: "writing"
+      role: "Adaptation (from the German libretto)"
+      name: "Paul Knepler"
+      person_id: "87758"
+    - department: "writing"
+      role: "Adaptation (from the German libretto)"
+      name: "J. M. Willeminsky"
+      person_id: "pbp-jmwilleminsky"
+    - department: "writing"
+      role: "Source Material (\"Grafin Dubarry\")"
+      name: "Richard Genee"
+      person_id: "92757"
+    - department: "writing"
+      role: "Source Material (\"Grafin Dubarry\")"
+      name: "F Zell"
+      person_id: "33309"
     - department: "direction"
       role: "director (stage director)"
       name: "A O Huhn"
@@ -883,16 +911,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation (from the German libretto) | J. M. Willeminsky, Paul Knepler |
 | Book Direction | Rowland Leigh |
-| Libretto Adaptation | Desmond Carter, Rowland Leigh |
 | Lyrics | Rowland Leigh |
 | Music | Carl Millocker |
 | Music Arrangements | Theo Mackaben |
 | Painting | Joseph Teichner Studios |
-| Source Material ("Grafin Dubarry") | F Zell, Richard Genee |
 | Stage Direction | A O Huhn |
-| bookwriter | Paul Knepler |
 
 ## Box Office
 

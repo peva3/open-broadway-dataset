@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Paul Shyre"
+      person_id: "87987"
     - department: "direction"
       role: "director"
       name: "Stuart Vaughan"
@@ -280,11 +292,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Paul Shyre |
 | Flutist | Frances Blaisdell |
-| Writer | Sean O'Casey |
 | flutist | Frances Blaisdell |
-| playwright | Sean O'Casey |
 
 ## Box Office
 

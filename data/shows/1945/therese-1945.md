@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Job"
+      person_id: "104574"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Job"
+      person_id: "104574"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -283,9 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Thomas Job |
 | from "Therese Raguin" | Emile Zola |
-| playwright | Thomas Job |
 | theatre owner / operator | Bernard Klawans |
 
 ## Box Office

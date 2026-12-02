@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "E Temple Thurston"
+      person_id: "26236"
+    - department: "writing"
+      role: "Writer"
+      name: "E Temple Thurston"
+      person_id: "26236"
     - department: "direction"
       role: "director"
       name: "Matheson Lang"
@@ -405,10 +413,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | E Temple Thurston |
-| playwright | E Temple Thurston |
+No other credits credits recorded.
 
 ## Box Office
 

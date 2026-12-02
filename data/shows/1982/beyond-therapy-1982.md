@@ -96,6 +96,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Durang"
+      person_id: "18060"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Durang"
+      person_id: "18060"
     - department: "direction"
       role: "director"
       name: "John Madden"
@@ -380,9 +388,7 @@ No orchestra credits recorded.
 | Commissioned and Originally Produced | The Phoenix Theatre |
 | Musical Coordinator | Jack Feldman |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Christopher Durang |
 | musical coordinator | Jack Feldman |
-| playwright | Christopher Durang |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 

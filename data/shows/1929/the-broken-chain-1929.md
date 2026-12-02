@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William J Perlman"
+      person_id: "110934"
+    - department: "writing"
+      role: "Writer"
+      name: "William J Perlman"
+      person_id: "110934"
     - department: "direction"
       role: "director"
       name: "Mark Schweid"
@@ -430,10 +438,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William J Perlman |
-| playwright | William J Perlman |
+No other credits credits recorded.
 
 ## Box Office
 

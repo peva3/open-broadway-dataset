@@ -623,6 +623,14 @@ people:
       role: "Conductor"
       name: "Alex North"
       person_id: "2530"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -914,8 +922,6 @@ No orchestra credits recorded.
 | In charge of the production | Jean Dalrymple |
 | Music | Alex North |
 | Production Design | Richard Whorf |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

@@ -143,6 +143,14 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "writing"
+      role: "playwright"
+      name: "Sigmund Miller"
+      person_id: "100215"
+    - department: "writing"
+      role: "Writer"
+      name: "Sigmund Miller"
+      person_id: "100215"
     - department: "direction"
       role: "director"
       name: "Jed Horner"
@@ -394,8 +402,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Louis D'Almeida |
-| Writer | Sigmund Miller |
-| playwright | Sigmund Miller |
 
 ## Box Office
 

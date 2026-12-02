@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Judson O'Donnell"
+      person_id: "60754"
+    - department: "writing"
+      role: "Writer"
+      name: "Jo Eisinger"
+      person_id: "pbp-joeisinger"
+    - department: "writing"
+      role: "Writer"
+      name: "Judson O'Donnell"
+      person_id: "60754"
     - department: "direction"
       role: "director"
       name: "Arthur Pierson"
@@ -374,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jo Eisinger, Judson O'Donnell |
-| playwright | Judson O'Donnell |
+No other credits credits recorded.
 
 ## Box Office
 

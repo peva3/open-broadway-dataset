@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Douglas Home"
+      person_id: "110514"
+    - department: "writing"
+      role: "Writer"
+      name: "William Douglas Home"
+      person_id: "110514"
     - department: "direction"
       role: "director (staging)"
       name: "Colin Chandler"
@@ -306,8 +314,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced By Arrangement With | John Krimsky |
-| Writer | William Douglas Home |
-| playwright | William Douglas Home |
 
 ## Box Office
 

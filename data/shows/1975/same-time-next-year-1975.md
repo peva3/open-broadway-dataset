@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Slade"
+      person_id: "9687"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Slade"
+      person_id: "9687"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -402,10 +410,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -534,10 +542,8 @@ No orchestra credits recorded.
 | Assistant to Tharon Musser | Richard Winkler |
 | Photographer | Martha Swope |
 | Propertyman | Barry-Robert Molitch |
-| Writer | Bernard Slade |
 | assistant to jane greenwood | David Charles |
 | assistant to tharon musser | Richard Winkler |
-| playwright | Bernard Slade |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 

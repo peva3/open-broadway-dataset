@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Powys"
+      person_id: "101374"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Powys"
+      person_id: "101374"
     - department: "direction"
       role: "director (staging)"
       name: "Hugh MacMullan"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Stephen Powys |
-| playwright | Stephen Powys |
+No other credits credits recorded.
 
 ## Box Office
 

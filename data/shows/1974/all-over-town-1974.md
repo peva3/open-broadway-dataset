@@ -218,6 +218,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Murray Schisgal"
+      person_id: "83061"
+    - department: "writing"
+      role: "Writer"
+      name: "Murray Schisgal"
+      person_id: "83061"
     - department: "direction"
       role: "director"
       name: "Dustin Hoffman"
@@ -478,10 +486,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Murray Schisgal |
-| playwright | Murray Schisgal |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -352,6 +352,14 @@ people:
       role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Marlowe"
+      person_id: "18113"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Marlowe"
+      person_id: "18113"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -670,8 +678,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Voice Consultant | Elizabeth Smith |
-| Writer | Christopher Marlowe |
-| playwright | Christopher Marlowe |
 | theatre owner / operator | Rebekah Harkness |
 
 ## Box Office

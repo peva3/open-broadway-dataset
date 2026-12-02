@@ -101,6 +101,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "John Patrick Shanley"
+      person_id: "58311"
     - department: "direction"
       role: "Director"
       name: "Doug Hughes"
@@ -491,7 +495,6 @@ No orchestra credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | John Patrick Shanley |
 | Set Design | John Lee Beatty |
 
 ## Box Office

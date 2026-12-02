@@ -202,6 +202,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Viertel"
+      person_id: "89457"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Viertel"
+      person_id: "89457"
+    - department: "writing"
+      role: "Writer"
+      name: "Irwin Shaw"
+      person_id: "48841"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Gabel"
+      person_id: "75255"
     - department: "direction"
       role: "director"
       name: "Martin Gabel"
@@ -453,9 +469,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Irwin Shaw, Martin Gabel, Peter Viertel |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | Peter Viertel |
 
 ## Box Office
 

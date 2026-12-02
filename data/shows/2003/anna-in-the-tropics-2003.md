@@ -110,6 +110,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nilo Cruz"
+      person_id: "84888"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nilo Cruz"
+      person_id: "84888"
     - department: "direction"
       role: "assistant to the director"
       name: "Chris Wendell"
@@ -501,10 +509,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -647,13 +655,11 @@ No orchestra credits recorded.
 | Original Production | McCarter Theatre |
 | Outreach Coordinator | Charles Rice Gonzales |
 | Photographer | Joan Marcus |
-| Playwright | Nilo Cruz |
 | Set Design | Robert Brill |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | Vocal Coach | Kate Wilson |
 | mccarter theatre center dramaturg | Janice Paran |
 | outreach coordinator | Charles Rice Gonzales |
-| playwright | Nilo Cruz |
 | production photographer | Joan Marcus |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

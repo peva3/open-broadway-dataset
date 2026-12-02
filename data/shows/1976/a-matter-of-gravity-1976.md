@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Enid Bagnold"
+      person_id: "31022"
+    - department: "writing"
+      role: "Writer"
+      name: "Enid Bagnold"
+      person_id: "31022"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
@@ -438,11 +446,9 @@ No orchestra credits recorded.
 | Assistant to Mr. Skelton | Shirley Prendergast |
 | Photographer | Sy Freedman |
 | Production Assistant | Katharine Allentuck, Mark Potter |
-| Writer | Enid Bagnold |
 | assistant to miss greenwood | James Corry |
 | assistant to mr. edwards | Christina Weppner |
 | assistant to mr. skelton | Shirley Prendergast |
-| playwright | Enid Bagnold |
 | production assistant | Mark Potter |
 | production photographer | Sy Freedman |
 | theatre owner / operator | The Shubert Organization |

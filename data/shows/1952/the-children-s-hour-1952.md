@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director (staging)"
       name: "Lillian Hellman"
@@ -396,8 +404,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | Del Hughes |
 | Radio and TV Representative | Maxine Keith |
-| Writer | Lillian Hellman |
-| playwright | Lillian Hellman |
 | production supervisor | Del Hughes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

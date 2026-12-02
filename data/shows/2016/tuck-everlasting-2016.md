@@ -393,6 +393,10 @@ people:
       role: "Orchestrations"
       name: "John Clancy"
       person_id: "57126"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Claudia Shear"
+      person_id: "18861"
     - department: "direction"
       role: "director"
       name: "Casey Nicholaw"
@@ -872,10 +876,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1081,7 +1085,6 @@ No guest appearances recorded.
 | Regional Premiere | Alliance Theatre |
 | Special Effect Creatures by | Legacy Effects |
 | book | Claudia Shear |
-| bookwriter | Claudia Shear |
 | lyrics | Nathan Tysen |
 | music | Chris Miller |
 | musical supervision | Rob Berman |

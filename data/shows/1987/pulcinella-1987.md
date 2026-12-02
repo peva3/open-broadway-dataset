@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Manlio Santanelli"
+      person_id: "71868"
+    - department: "writing"
+      role: "Writer"
+      name: "Manlio Santanelli"
+      person_id: "71868"
     - department: "direction"
       role: "director"
       name: "Maurizio Scaparro"
@@ -192,10 +200,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Manlio Santanelli |
-| playwright | Manlio Santanelli |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -447,10 +455,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -593,11 +601,9 @@ No orchestra credits recorded.
 | Assistant Set Design | Eric Renschler, Matthew Myhrum |
 | Dialect Coach | Deborah Hecht, Elizabeth Smith |
 | Photographer | Joan Marcus |
-| Playwright | Harold Pinter |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | John Lee Beatty |
 | dialect coach | Elizabeth Smith |
-| playwright | Harold Pinter |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 

@@ -607,6 +607,10 @@ people:
       role: "Vocal Arrangements"
       name: "Charles Henderson"
       person_id: "16465"
+    - department: "writing"
+      role: "sketches"
+      name: "Dion Titheradge"
+      person_id: "23628"
     - department: "direction"
       role: "choreographer"
       name: "Gene Snyder"
@@ -880,7 +884,6 @@ No orchestra credits recorded.
 | Lyrics | Howard Dietz |
 | Music | Arthur Schwartz |
 | settings/costumes | Vincente Minnelli |
-| sketches | Dion Titheradge |
 
 ## Box Office
 

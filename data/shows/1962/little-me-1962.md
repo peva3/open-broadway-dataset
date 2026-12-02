@@ -519,6 +519,14 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Patrick Dennis"
+      person_id: "87168"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -833,10 +841,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1027,9 +1035,7 @@ No orchestra credits recorded.
 | Lyrics | Carolyn Leigh |
 | Music | Cy Coleman |
 | Orchestra Personnel Manager | Henry Topper |
-| bookwriter | Neil Simon |
 | orchestra personnel manager | Henry Topper |
-| source material (based on novel) | Patrick Dennis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

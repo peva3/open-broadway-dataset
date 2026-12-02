@@ -96,7 +96,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Shiels"
+      person_id: "39400"
+    - department: "writing"
+      role: "Writer"
+      name: "George Shiels"
+      person_id: "39400"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,8 +254,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Elbert A Wickes |
-| Writer | George Shiels |
-| playwright | George Shiels |
 | presenter | Elbert A Wickes |
 
 ## Box Office

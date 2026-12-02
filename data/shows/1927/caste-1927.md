@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas William Robertson"
+      person_id: "104819"
+    - department: "writing"
+      role: "Writer"
+      name: "Cosmo Hamilton"
+      person_id: "19867"
     - department: "direction"
       role: "director (staging)"
       name: "Campbell Gullan"
@@ -323,10 +331,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Cosmo Hamilton |
-| playwright | Thomas William Robertson |
+No other credits credits recorded.
 
 ## Box Office
 

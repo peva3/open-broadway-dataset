@@ -345,6 +345,26 @@ people:
       role: "Musical Director"
       name: "Thomas Martin"
       person_id: "104632"
+    - department: "writing"
+      role: "librettist"
+      name: "Carl Haffner"
+      person_id: "14285"
+    - department: "writing"
+      role: "libretto"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Martin"
+      person_id: "104632"
+    - department: "writing"
+      role: "Libretto"
+      name: "Carl Haffner"
+      person_id: "14285"
+    - department: "writing"
+      role: "Libretto"
+      name: "Richard Genee"
+      person_id: "92757"
     - department: "direction"
       role: "director (staging)"
       name: "Glenn Jordan"
@@ -602,12 +622,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Glenn Jordan |
 | English Book and Lyrics By | Ruth Martin, Thomas Martin |
-| Libretto | Carl Haffner, Richard Genee |
 | Music | Johann Strauss Jr. |
 | Production Assistant | Michael Shurtleff |
-| bookwriter | Thomas Martin |
-| librettist | Carl Haffner |
-| libretto | Gladys Unger |
 | production assistant | Michael Shurtleff |
 
 ## Box Office

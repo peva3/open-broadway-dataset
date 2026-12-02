@@ -172,6 +172,10 @@ people:
       role: "Orchestrations"
       name: "Kris Kukul"
       person_id: "64116"
+    - department: "writing"
+      role: "Playwright"
+      name: "Simon Rich"
+      person_id: "pbp-simonrich"
     - department: "direction"
       role: "Director"
       name: "Alex Timbers"
@@ -653,7 +657,6 @@ No guest appearances recorded.
 | Music Coordinator | Anja Wood, Michael Aarons, M² Music |
 | Music Preparation | Anixter Rice Music Services, Danielle Gimbal |
 | Original Music | Stephen Merritt |
-| Playwright | Simon Rich |
 | Social Media | Marathon Digital |
 | Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
 | Ukulele | Abigail Bengson |

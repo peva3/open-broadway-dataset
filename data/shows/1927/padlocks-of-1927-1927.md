@@ -461,6 +461,10 @@ people:
       role: "Composer"
       name: "Milton Ager"
       person_id: "80048"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
     - department: "direction"
       role: "choreographer"
       name: "John Boyle"
@@ -711,7 +715,6 @@ No orchestra credits recorded.
 | Lyrics | Billy Rose |
 | Music | Henry H Tobias, Jesse Greer, Lee David |
 | Music Arrangements | Joseph Nussbaum |
-| bookwriter | Paul Gerard Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

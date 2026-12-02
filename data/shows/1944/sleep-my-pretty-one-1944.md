@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charlie Garrett"
+      person_id: "17210"
+    - department: "writing"
+      role: "Writer"
+      name: "Charlie Garrett"
+      person_id: "17210"
+    - department: "writing"
+      role: "Writer"
+      name: "Oliver H. P. Garrett"
+      person_id: "pbp-oliverhpgarrett"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
@@ -269,8 +281,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Roger Clark |
-| Writer | Charlie Garrett, Oliver H. P. Garrett |
-| playwright | Charlie Garrett |
 
 ## Box Office
 

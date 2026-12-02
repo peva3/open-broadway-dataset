@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herschel Williams"
+      person_id: "46897"
+    - department: "writing"
+      role: "Writer"
+      name: "Elizabeth Cobb"
+      person_id: "pbp-elizabethcobb"
+    - department: "writing"
+      role: "Writer"
+      name: "Herschel Williams"
+      person_id: "46897"
     - department: "direction"
       role: "director (staging)"
       name: "Martin Manulis"
@@ -312,10 +324,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elizabeth Cobb, Herschel Williams |
-| playwright | Herschel Williams |
+No other credits credits recorded.
 
 ## Box Office
 

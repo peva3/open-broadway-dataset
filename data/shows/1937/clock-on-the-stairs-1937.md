@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Colin H Hazelwood"
+      person_id: "19315"
+    - department: "writing"
+      role: "Writer"
+      name: "Colin H Hazelwood"
+      person_id: "19315"
   producers: []
   crew: []
   orchestra: []
@@ -161,10 +169,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Colin H Hazelwood |
-| playwright | Colin H Hazelwood |
+No other credits credits recorded.
 
 ## Box Office
 

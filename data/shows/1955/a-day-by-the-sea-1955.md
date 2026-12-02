@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "N C Hunter"
+      person_id: "83244"
+    - department: "writing"
+      role: "Writer"
+      name: "N C Hunter"
+      person_id: "83244"
     - department: "direction"
       role: "director (staging)"
       name: "Cedric Hardwicke"
@@ -303,8 +311,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Jay Krause |
-| Writer | N C Hunter |
-| playwright | N C Hunter |
 
 ## Box Office
 

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gordon Sherry"
+      person_id: "41348"
+    - department: "writing"
+      role: "Writer"
+      name: "Gordon Sherry"
+      person_id: "41348"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Milton"
@@ -315,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gordon Sherry |
-| playwright | Gordon Sherry |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -128,6 +128,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -393,7 +397,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Kenyon Festival Theater |
 | Speech and Vocal Consultant | Richard Ericson |
-| Writer | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

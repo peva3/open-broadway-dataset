@@ -92,6 +92,18 @@ people:
       role: "Composer"
       name: "Stephen Warbeck"
       person_id: "101431"
+    - department: "writing"
+      role: "writer"
+      name: "Jez Butterworth"
+      person_id: "55353"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jez Butterworth"
+      person_id: "55353"
     - department: "direction"
       role: "director"
       name: "Ian Rickson"
@@ -490,16 +502,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Jess Platt |
-| Playwright | Jez Butterworth |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Management | Aurora Productions |
 | U.K. General Management | Sonia Friedman Productions |
 | U.S. General Management | Bespoke Theatricals |
 | UK Scenic Associate | Mark Simmonds |
-| bookwriter | Peter Link |
 | design | Ultz |
 | music | Stephen Warbeck |
-| writer | Jez Butterworth |
 
 ## Box Office
 

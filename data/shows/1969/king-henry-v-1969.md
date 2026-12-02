@@ -440,6 +440,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
@@ -739,8 +747,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Choreo-movement | Moni Yakim |
 | Sound Environment | Alvin Lucier |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

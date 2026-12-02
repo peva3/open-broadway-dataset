@@ -94,6 +94,14 @@ people:
       role: "Incidental Music"
       name: "Victor Ziskin"
       person_id: "107270"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert L Joseph"
+      person_id: "94368"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert L Joseph"
+      person_id: "94368"
     - department: "direction"
       role: "director"
       name: "Jules Dassin"
@@ -309,8 +317,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Shirley Bernstein |
-| Writer | Robert L Joseph |
-| playwright | Robert L Joseph |
 
 ## Box Office
 

@@ -510,6 +510,18 @@ people:
       role: "Incidental Music"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "George Tabori"
+      person_id: "39464"
     - department: "direction"
       role: "assistant to the director"
       name: "Elizabeth Roberts"
@@ -908,16 +920,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | George Tabori |
 | Lighting Assistant | Martin Aronstein |
 | Music Contractor | Morris Stonzek |
 | Production Crew | Sylvia Schwartz |
 | Production Design | Rouben Ter Arutunian |
 | Staff Associate | Carol Capelletti, Warren Lyons |
-| Writer | Bertolt Brecht |
 | assistant to mr. schlissel | David Payne |
 | music contractor | Morris Stonzek |
-| playwright | Bertolt Brecht |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

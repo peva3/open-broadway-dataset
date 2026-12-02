@@ -749,6 +749,10 @@ people:
       role: "Musical Director"
       name: "Robert A Goetz"
       person_id: "93666"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fanny Todd Mitchell"
+      person_id: "33465"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -1043,7 +1047,6 @@ No orchestra credits recorded.
 | From the story of "Le Reveillon" | Henri Meilhac |
 | From the story of "Le Reveillon" by | Ludovic Halévy |
 | Music | Johann Strauss Jr. |
-| bookwriter | Fanny Todd Mitchell |
 
 ## Box Office
 

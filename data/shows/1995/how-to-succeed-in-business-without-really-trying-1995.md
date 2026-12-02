@@ -517,6 +517,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Shepherd Mead"
+      person_id: "99751"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -1413,10 +1421,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1674,13 +1682,11 @@ No guest appearances recorded.
 | Production Assistant | Tripp Phillips |
 | Technical Supervisor | Gene O'Donovan |
 | Video Design | batwin + robin productions |
-| bookwriter | Jack Weinstock |
 | concert master | Diane Monroe |
 | dance captain | Aiko Nakasone |
 | musical coordinator | John Miller |
 | production assistant | Tripp Phillips |
 | settings | John Arnone |
-| source material (based on book) | Shepherd Mead |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

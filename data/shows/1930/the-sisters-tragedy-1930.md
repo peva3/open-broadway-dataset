@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Hughes"
+      person_id: "92835"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Hughes"
+      person_id: "92835"
     - department: "direction"
       role: "director"
       name: "Eva M Fry"
@@ -240,8 +248,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Richard Hughes |
-| playwright | Richard Hughes |
 
 ## Box Office
 

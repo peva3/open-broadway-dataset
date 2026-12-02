@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -529,9 +537,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Associate | Virginia Bolen |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| Writer | Arthur Laurents |
 | assistant to mr. clurman | Lewis Allen |
-| playwright | Arthur Laurents |
 | production associate | Virginia Bolen |
 | speech consultant | Simon Mitchneck |
 | theatre owner / operator | Al Hayman |

@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Konstantine Simonov"
+      person_id: "64102"
+    - department: "writing"
+      role: "Writer"
+      name: "Konstantine Simonov"
+      person_id: "64102"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Thelma Schnee"
+      person_id: "104063"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -287,11 +299,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Thelma Schnee |
-| Writer | Konstantine Simonov |
-| playwright | Konstantine Simonov |
+No other credits credits recorded.
 
 ## Box Office
 

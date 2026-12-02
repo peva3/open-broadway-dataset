@@ -249,6 +249,14 @@ people:
       role: "Incidental Music"
       name: "Bernardo Ségall"
       person_id: "9717"
+    - department: "writing"
+      role: "Writer"
+      name: "Georges Feydeau"
+      person_id: "pbp-georgesfeydeau"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Paxton Whitehead"
+      person_id: "88339"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
@@ -568,10 +576,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Paxton Whitehead |
 | Book Adaptor | Suzanne Grossman |
 | Photographer | Van Williams |
-| Writer | Georges Feydeau |
 | assistant to miss potts | Patricia Schwartz |
 | assistant to mr. billington | Judith Binus |
 | assistant to mr. burbridge | John Dapper |

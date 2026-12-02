@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gore Vidal"
+      person_id: "41374"
+    - department: "writing"
+      role: "Writer"
+      name: "Gore Vidal"
+      person_id: "41374"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -506,9 +514,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Gore Vidal |
 | assistant to miss rosenthal | William H Batchelder |
-| playwright | Gore Vidal |
 | production assistant to miss rosenthal | Marian Kinsella |
 
 ## Box Office

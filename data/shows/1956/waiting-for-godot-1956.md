@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Beckett"
+      person_id: "98304"
     - department: "direction"
       role: "director"
       name: "Herbert Berghof"
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement With | Independent Plays Limited |
 | Production Supervisor | John Paul |
-| Writer | Samuel Beckett |
-| playwright | Samuel Beckett |
 | production supervisor | John Paul |
 
 ## Box Office

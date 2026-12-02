@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Austin Major"
+      person_id: "7789"
+    - department: "writing"
+      role: "Writer"
+      name: "Austin Major"
+      person_id: "7789"
     - department: "direction"
       role: "director (staging)"
       name: "Austin Major"
@@ -300,10 +308,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Austin Major |
-| playwright | Austin Major |
+No other credits credits recorded.
 
 ## Box Office
 

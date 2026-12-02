@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Dinehart"
+      person_id: "1800"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Carole"
+      person_id: "pbp-josephcarole"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Dinehart"
+      person_id: "1800"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -296,9 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Alan Dinehart, Joseph Carole |
 | Written in Collaboration With | Alex Gottlieb, Edmond Joseph |
-| playwright | Alan Dinehart |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

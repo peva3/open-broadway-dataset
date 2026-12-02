@@ -147,6 +147,14 @@ people:
       role: "composer (original music)"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "writing"
+      role: "playwright"
+      name: "Marc Camoletti"
+      person_id: "71989"
+    - department: "writing"
+      role: "Playwright"
+      name: "Marc Camoletti"
+      person_id: "71989"
     - department: "direction"
       role: "associate director"
       name: "Mark Schneider"
@@ -782,10 +790,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -942,11 +950,9 @@ No orchestra credits recorded.
 | Literal Translation | Chris Campbell |
 | Original Music | Claire van+Kampen |
 | Photographer | Joan Marcus |
-| Playwright | Marc Camoletti |
 | Translation | Beverley Cross, Francis Evans |
 | UK General Management for SFP | Diane Benjamin, Matthew Gordon |
 | dialect coach | Deborah Hecht |
-| playwright | Marc Camoletti |
 | production photographer | Joan Marcus |
 | translator (literal play translation) | Christ Cambell |
 | translator (play translation) | Francis Evans |

@@ -34,6 +34,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charlotte Chorpenning"
+      person_id: "17277"
+    - department: "writing"
+      role: "Writer"
+      name: "Charlotte Chorpenning"
+      person_id: "17277"
+    - department: "writing"
+      role: "Source Material"
+      name: "Hans Christian Andersen"
+      person_id: "43094"
     - department: "direction"
       role: "choreographer"
       name: "Sylvia Manning"
@@ -210,11 +222,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Hans Christian Andersen |
-| Writer | Charlotte Chorpenning |
-| playwright | Charlotte Chorpenning |
+No other credits credits recorded.
 
 ## Box Office
 

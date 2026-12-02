@@ -709,6 +709,10 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frank Mandel"
+      person_id: "35716"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
@@ -992,7 +996,6 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Music | Sigmund Romberg |
 | Pianist | John Tomney, Robert Emmett Dolan |
-| bookwriter | Frank Mandel |
 | pianist | Robert Emmett Dolan |
 
 ## Box Office

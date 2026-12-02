@@ -118,6 +118,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director (staging)"
       name: "Joseph Fields"
@@ -306,9 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Miller |
+No other credits credits recorded.
 
 ## Box Office
 

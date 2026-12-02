@@ -245,6 +245,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Gordon"
+      person_id: "97178"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Gordon"
+      person_id: "97178"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -475,8 +483,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play by | Philippe Hériat |
-| Writer | Ruth Gordon |
-| playwright | Ruth Gordon |
 
 ## Box Office
 

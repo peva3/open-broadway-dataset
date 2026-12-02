@@ -90,6 +90,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Roman"
+      person_id: "65376"
     - department: "direction"
       role: "director"
       name: "Henry Kaplan"
@@ -272,9 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Lawrence Roman |
+No other credits credits recorded.
 
 ## Box Office
 

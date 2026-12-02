@@ -314,6 +314,14 @@ people:
       role: "Additional Orchestrations"
       name: "Fred Norman"
       person_id: "pbp-frednorman"
+    - department: "writing"
+      role: "bookwriter (narration)"
+      name: "Jeffery V Thompson"
+      person_id: "54263"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Marion Ramsey"
+      person_id: "74179"
     - department: "direction"
       role: "director/choreographer"
       name: "Maurice Hines"
@@ -737,8 +745,6 @@ No orchestra credits recorded.
 | Narrations written | Jeffery V Thompson, Marion Ramsey |
 | Production Supervisor | Beverley Randolph |
 | Promotions | Marketing Entertainment Group of America, Inc. |
-| bookwriter | Marion Ramsey |
-| bookwriter (narration) | Jeffery V Thompson |
 | conceiver | Maurice Hines |
 | dance captain | Sheila D Barker |
 | production supervisor | Beverley Randolph |

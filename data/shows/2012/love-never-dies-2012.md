@@ -33,6 +33,10 @@ people:
       role: "composer"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Glenn Slater"
+      person_id: "40998"
   producers: []
   crew: []
   orchestra: []
@@ -175,9 +179,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Glenn Slater |
+No other credits credits recorded.
 
 ## Box Office
 

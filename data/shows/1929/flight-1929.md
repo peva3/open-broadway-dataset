@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Victor Victor"
+      person_id: "107258"
+    - department: "writing"
+      role: "Writer"
+      name: "Susan Meriwether"
+      person_id: "pbp-susanmeriwether"
+    - department: "writing"
+      role: "Writer"
+      name: "Victor Victor"
+      person_id: "107258"
     - department: "direction"
       role: "director"
       name: "Lemist Esler"
@@ -298,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Susan Meriwether, Victor Victor |
-| playwright | Victor Victor |
+No other credits credits recorded.
 
 ## Box Office
 

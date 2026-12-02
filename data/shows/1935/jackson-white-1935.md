@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Arnold Balch"
+      person_id: "21503"
+    - department: "writing"
+      role: "Writer"
+      name: "David Arnold Balch"
+      person_id: "21503"
     - department: "direction"
       role: "director (staging)"
       name: "David Balch"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | David Arnold Balch |
-| playwright | David Arnold Balch |
+No other credits credits recorded.
 
 ## Box Office
 

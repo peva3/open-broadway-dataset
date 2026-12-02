@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Berkeley"
+      person_id: "75215"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Berkeley"
+      person_id: "75215"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martin Berkeley |
-| playwright | Martin Berkeley |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry J Byron"
+      person_id: "46196"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry J Byron"
+      person_id: "46196"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hartwig"
@@ -315,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry J Byron |
-| playwright | Henry J Byron |
+No other credits credits recorded.
 
 ## Box Office
 

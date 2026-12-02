@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Herendeen"
+      person_id: "36941"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Herendeen"
+      person_id: "36941"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCormack"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Herendeen |
-| playwright | Frederick Herendeen |
+No other credits credits recorded.
 
 ## Box Office
 

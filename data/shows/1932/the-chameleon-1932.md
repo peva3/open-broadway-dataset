@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adam Gostony"
+      person_id: "778"
+    - department: "writing"
+      role: "Writer"
+      name: "Adam Gostony"
+      person_id: "778"
     - department: "direction"
       role: "director"
       name: "Lionel A Hyman"
@@ -238,8 +246,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Giza H. Von Hessen |
-| Writer | Adam Gostony |
-| playwright | Adam Gostony |
 
 ## Box Office
 

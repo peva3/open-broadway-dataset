@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Bruce"
+      person_id: "85364"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Bruce"
+      person_id: "85364"
     - department: "direction"
       role: "director"
       name: "Harry Green"
@@ -244,8 +252,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Give and Take" | Aaron Hoffman |
-| Writer | Norman Bruce |
-| playwright | Norman Bruce |
 
 ## Box Office
 

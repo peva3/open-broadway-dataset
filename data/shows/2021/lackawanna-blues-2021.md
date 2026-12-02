@@ -58,6 +58,10 @@ people:
       role: "Music Director"
       name: "Junior Mack"
       person_id: "pbp-juniormack"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruben Santiago Hudson"
+      person_id: "96701"
     - department: "direction"
       role: "Director"
       name: "Ruben Santiago Hudson"
@@ -385,10 +389,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -505,7 +509,6 @@ No orchestra credits recorded.
 | Original Music | Bill Sims, Jr. |
 | Production Photographer | Marc J. Franklin |
 | Vocal Coach | Kate Wilson |
-| Writer | Ruben Santiago Hudson |
 
 ## Box Office
 

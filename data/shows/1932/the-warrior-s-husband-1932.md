@@ -308,6 +308,14 @@ people:
       role: "Incidental Music"
       name: "Richard Malaby"
       person_id: "92945"
+    - department: "writing"
+      role: "playwright"
+      name: "Julian F Thompson"
+      person_id: "61070"
+    - department: "writing"
+      role: "Writer"
+      name: "Julian F Thompson"
+      person_id: "61070"
     - department: "direction"
       role: "director"
       name: "Burk Symon"
@@ -569,9 +577,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Lighting effects | Louis Hartman |
 | Musical Contractor | Allen Robbins |
-| Writer | Julian F Thompson |
 | music contractor | Allen Robbins |
-| playwright | Julian F Thompson |
 
 ## Box Office
 

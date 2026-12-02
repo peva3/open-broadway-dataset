@@ -129,6 +129,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Georges Feydeau"
+      person_id: "pbp-georgesfeydeau"
     - department: "direction"
       role: "director"
       name: "Basil Langton"
@@ -387,7 +391,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Edward Allen Feilbert, Eric Mawby Green |
 | Translator | Edward Allen Feilbert, Eric Mawby Green |
-| Writer | Georges Feydeau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

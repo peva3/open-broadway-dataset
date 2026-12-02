@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Nichols"
+      person_id: "94594"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice Browne"
+      person_id: "77109"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Nichols"
+      person_id: "94594"
     - department: "direction"
       role: "director"
       name: "Rouben Mamoulian"
@@ -344,10 +356,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Maurice Browne, Robert Nichols |
-| playwright | Robert Nichols |
+No other credits credits recorded.
 
 ## Box Office
 

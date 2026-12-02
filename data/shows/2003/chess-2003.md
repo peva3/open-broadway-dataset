@@ -1191,6 +1191,18 @@ people:
       role: "Music Supervisor"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "writing"
+      role: "adaptation"
+      name: "Tim Pinckney"
+      person_id: "104985"
+    - department: "writing"
+      role: "Concert Adaptation"
+      name: "Tim Pinckney"
+      person_id: "104985"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -1803,7 +1815,6 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to Costume Coordinator | Derek Moreno |
 | Based on an idea by | Tim Rice |
-| Concert Adaptation | Tim Pinckney |
 | Concert Master | Jorge Avila |
 | Costume Coordinator | Michael Growler |
 | Lyrics | Tim Rice |
@@ -1816,8 +1827,6 @@ No guest appearances recorded.
 | Synthesizer 2 | Rob Preuss |
 | Synthesizer 3 | Jesse C Vargas |
 | Synthesizer Programmer | Jesse C Vargas |
-| adaptation | Tim Pinckney |
-| bookwriter | Richard Nelson |
 | costume coordinator | Michael Growler |
 | musical coordinator | Charles Gordon |
 

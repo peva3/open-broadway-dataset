@@ -234,6 +234,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leon Friedman"
+      person_id: "66206"
+    - department: "writing"
+      role: "Writer"
+      name: "Amram Ducovny"
+      person_id: "pbp-amramducovny"
+    - department: "writing"
+      role: "Writer"
+      name: "Leon Friedman"
+      person_id: "66206"
     - department: "direction"
       role: "director"
       name: "Tunc Yalman"
@@ -492,8 +504,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on an idea | Amram Ducovny, Harold Steinberg |
-| Writer | Amram Ducovny, Leon Friedman |
-| playwright | Leon Friedman |
 
 ## Box Office
 

@@ -412,6 +412,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Channing Pollock"
+      person_id: "15811"
+    - department: "writing"
+      role: "Writer"
+      name: "Channing Pollock"
+      person_id: "15811"
     - department: "direction"
       role: "director"
       name: "Richard Boleslavsky"
@@ -605,10 +613,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Channing Pollock |
-| playwright | Channing Pollock |
+No other credits credits recorded.
 
 ## Box Office
 

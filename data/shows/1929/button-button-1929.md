@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maurice Clark"
+      person_id: "77119"
+    - department: "writing"
+      role: "Writer"
+      name: "Maurice Clark"
+      person_id: "77119"
     - department: "direction"
       role: "director"
       name: "H C Potter"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Maurice Clark |
-| playwright | Maurice Clark |
+No other credits credits recorded.
 
 ## Box Office
 

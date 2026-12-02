@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "director"
       name: "\"i\" Ed Berman"
@@ -460,9 +468,7 @@ No orchestra credits recorded.
 | Costume Supervisor | Mhairi McKechnie |
 | Production Design | Norman Coates |
 | Public Relations | Seymour Krawitz &amp; Co. |
-| Writer | Tom Stoppard |
 | costume supervisor | Mhairi McKechnie |
-| playwright | Tom Stoppard |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Paul B Berkowsky |
 

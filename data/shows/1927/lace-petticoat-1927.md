@@ -491,6 +491,10 @@ people:
       role: "Musical Director"
       name: "Leon Rosebrook"
       person_id: "66262"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Stewart St Clair"
+      person_id: "101763"
     - department: "direction"
       role: "choreographer"
       name: "Johnny Hughes"
@@ -734,7 +738,6 @@ No orchestra credits recorded.
 | Book | Stewart St Clair |
 | Lyrics | Howard Johnson |
 | Music | Carl Carlton, Emil Gerstenberger |
-| bookwriter | Stewart St Clair |
 
 ## Box Office
 

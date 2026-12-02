@@ -741,6 +741,10 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "writing"
+      role: "adaptation"
+      name: "William Tracy"
+      person_id: "111618"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -1034,7 +1038,6 @@ No orchestra credits recorded.
 | Book | W S Gilbert |
 | Lyrics | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| adaptation | William Tracy |
 | music arrangements | Charles L Cooke |
 
 ## Box Office

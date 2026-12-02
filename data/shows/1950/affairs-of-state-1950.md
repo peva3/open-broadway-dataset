@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Verneuil"
+      person_id: "69299"
     - department: "direction"
       role: "director (staging)"
       name: "Louis Verneuil"
@@ -326,8 +334,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Associate | John Haggott |
-| Writer | Louis Verneuil |
-| playwright | Louis Verneuil |
 | production associate | John Haggott |
 | theatre owner / operator | The Shubert Organization |
 

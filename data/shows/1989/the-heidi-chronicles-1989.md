@@ -255,6 +255,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
+    - department: "writing"
+      role: "Press Representative for Playwrights Horizons"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -382,9 +390,6 @@ people:
     - role: "General Press Representative"
       name: "Fred Nathan &amp; Associates"
       person_id: "pbp-frednathanampassociates"
-    - role: "Press Representative for Playwrights Horizons"
-      name: "Philip Rinaldi"
-      person_id: "89826"
     - role: "Press Representative"
       name: "Marc Thibodeau"
       person_id: "72062"
@@ -679,10 +684,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -818,7 +823,6 @@ No music credits recorded.
 | General Manager | James Walsh |
 | General Press Representative | Fred Nathan &amp; Associates |
 | Press Representative | Marc Thibodeau |
-| Press Representative for Playwrights Horizons | Philip Rinaldi |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Mary Fran Loftus, Peter B Mumford |
 | advertising | Inc. Serino Coyne |
@@ -843,7 +847,6 @@ No orchestra credits recorded.
 | Produced in Association with | Playwrights Horizons |
 | Production Coordinator | Carl Mulert |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Wendy Wasserstein |
 | assistant to mr. lynch | Thomas Peter Sarr |
 | assistant to ms. von mayrhauser | Connie Singer |
 | associate to wendell harrington | Bo G Eriksson |

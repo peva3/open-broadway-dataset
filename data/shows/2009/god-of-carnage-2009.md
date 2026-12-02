@@ -148,6 +148,14 @@ people:
       role: "composer (original music)"
       name: "Gary Yershon"
       person_id: "37789"
+    - department: "writing"
+      role: "playwright"
+      name: "Yasmina Reza"
+      person_id: "112243"
+    - department: "writing"
+      role: "Playwright"
+      name: "Yasmina Reza"
+      person_id: "112243"
     - department: "direction"
       role: "associate director"
       name: "Beatrice Terry"
@@ -855,10 +863,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -999,11 +1007,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Gary Yershon |
-| Playwright | Yasmina Reza |
 | Production Photographer | Joan Marcus |
 | Translator | Christopher Hampton |
 | Vocal Coach | Deborah Hecht |
-| playwright | Yasmina Reza |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translation | Christopher Hampton |
 

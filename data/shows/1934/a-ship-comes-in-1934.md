@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "direction"
       role: "director (staging)"
       name: "Augustin Duncan"
@@ -324,8 +332,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | John C Mayer |
-| Writer | Joseph Anthony |
-| playwright | Joseph Anthony |
 
 ## Box Office
 

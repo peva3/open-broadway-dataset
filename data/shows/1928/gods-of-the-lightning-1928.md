@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Hickerson"
+      person_id: "43313"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Hickerson"
+      person_id: "43313"
     - department: "direction"
       role: "director (staging)"
       name: "Hamilton MacFadden"
@@ -415,10 +427,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold Hickerson, Maxwell Anderson |
-| playwright | Harold Hickerson |
+No other credits credits recorded.
 
 ## Box Office
 

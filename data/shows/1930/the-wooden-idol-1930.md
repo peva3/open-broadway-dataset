@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard White"
+      person_id: "66469"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard White"
+      person_id: "66469"
     - department: "direction"
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -293,8 +301,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Leonard White |
-| playwright | Leonard White |
 
 ## Box Office
 

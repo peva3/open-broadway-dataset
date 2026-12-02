@@ -152,7 +152,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexandre Bisson"
+      person_id: "2774"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandre Bisson"
+      person_id: "2774"
   producers:
     - role: "producer"
       name: "Murray Phillips"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alexandre Bisson |
-| playwright | Alexandre Bisson |
+No other credits credits recorded.
 
 ## Box Office
 

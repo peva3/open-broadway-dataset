@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bertram Bloch"
+      person_id: "10076"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertram Bloch"
+      person_id: "10076"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -366,10 +374,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertram Bloch |
-| playwright | Bertram Bloch |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -491,6 +491,10 @@ people:
       role: "composer"
       name: "Franz Lehár"
       person_id: "36252"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -734,7 +738,6 @@ No orchestra credits recorded.
 | Lyrics | Adrian Ross |
 | Music | Franz Lehár |
 | book revisions | Sidney Sheldon |
-| bookwriter | Leo Stein |
 | lyrics (new) | Adrian Ross |
 
 ## Box Office

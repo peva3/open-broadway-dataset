@@ -345,6 +345,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gore Vidal"
+      person_id: "41374"
+    - department: "writing"
+      role: "Playwright"
+      name: "Gore Vidal"
+      person_id: "41374"
     - department: "direction"
       role: "director"
       name: "Michael Wilson"
@@ -758,10 +766,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,10 +935,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | General Management | RichardsCliman Inc |
-| Playwright | Gore Vidal |
 | Production Photographer | Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
-| playwright | Gore Vidal |
 
 ## Box Office
 

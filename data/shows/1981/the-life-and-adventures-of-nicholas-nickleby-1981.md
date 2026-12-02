@@ -621,6 +621,14 @@ people:
       role: "RSC Musical Director"
       name: "Alan Gout"
       person_id: "pbp-alangout"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Dickens"
+      person_id: "16173"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "assistant director"
       name: "Leon Rubin"
@@ -989,10 +997,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1212,9 +1220,7 @@ No orchestra credits recorded.
 | Production Photographer and Playbill Cover Photograph | Chris Davies |
 | Special Effects | Chic Silber |
 | Speech Consultant | Elizabeth Smith |
-| Writer | Charles Dickens |
 | music contractor | Mel Rodnon |
-| playwright | Charles Dickens |
 | production coordinator | Brent Peek |
 | speech consultant | Liz Smith |
 

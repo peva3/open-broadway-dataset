@@ -141,6 +141,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -619,10 +627,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -766,12 +774,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Original Music | Bob James |
-| Playwright | Arthur Miller |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Voice Coach | Kate Wilson |
 | original music | Bob James |
-| playwright | Arthur Miller |
 
 ## Box Office
 

@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles K Gordon"
+      person_id: "16546"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles K Gordon"
+      person_id: "16546"
+    - department: "writing"
+      role: "Source Material"
+      name: "George Froeschel"
+      person_id: "pbp-georgefroeschel"
     - department: "direction"
       role: "director (staging)"
       name: "Charles K Gordon"
@@ -367,11 +379,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | George Froeschel |
-| Writer | Charles K Gordon |
-| playwright | Charles K Gordon |
+No other credits credits recorded.
 
 ## Box Office
 

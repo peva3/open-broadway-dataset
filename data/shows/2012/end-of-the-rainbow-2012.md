@@ -98,6 +98,14 @@ people:
       role: "Orchestrations"
       name: "Chris Egan"
       person_id: "pbp-chrisegan"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Quilter"
+      person_id: "89388"
+    - department: "writing"
+      role: "Playwright"
+      name: "Peter Quilter"
+      person_id: "89388"
     - department: "direction"
       role: "director"
       name: "Terry Johnson"
@@ -500,10 +508,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -629,10 +637,8 @@ No guest appearances recorded.
 | Music Copyist | Emily Grishman |
 | Music Direction | Jeffrey Saver |
 | Musical Arrangements | Gareth Valentine |
-| Playwright | Peter Quilter |
 | Produced in Association with | Guthrie Theater |
 | Production Photographer | Carol Rosegg |
-| playwright | Peter Quilter |
 
 ## Box Office
 

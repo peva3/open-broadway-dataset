@@ -514,6 +514,18 @@ people:
       role: "Musical Supervisor"
       name: "Charles H Coleman"
       person_id: "16392"
+    - department: "writing"
+      role: "source material (based on musical)"
+      name: "Charles Lederer"
+      person_id: "16635"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Edward Knoblock"
+      person_id: "28045"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Luther Davis"
+      person_id: "70247"
     - department: "direction"
       role: "assistant to the director"
       name: "Donald Christy"
@@ -772,10 +784,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -975,12 +987,9 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Playbill Cover Illustration | Geoffrey Holder |
 | Produced in Association with | Sarnoff International Enterprises, The John F. Kennedy Center for the Performing Arts, William D. Cunningham |
-| bookwriter | Luther Davis |
 | dance captain | Miguel Godreau |
 | musical coordinator | Earl Shendell |
 | production photographer | Martha Swope |
-| source material (based on musical) | Charles Lederer |
-| source material (based on play) | Edward Knoblock |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

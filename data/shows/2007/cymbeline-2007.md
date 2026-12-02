@@ -367,6 +367,14 @@ people:
       role: "Associate Composer"
       name: "Curtis Moore"
       person_id: "20141"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -903,11 +911,9 @@ No orchestra credits recorded.
 | Photographer | Paul Kolnik |
 | Set Design | Michael Yeargan |
 | Vocal Consultant | Elizabeth Smith |
-| Writer | William Shakespeare |
 | dramaturg | Anne Cattaneo |
 | fight captain | Michael Rossmy |
 | movement consultant | Seán Curran |
-| playwright | William Shakespeare |
 | production photographer | Paul Kolnik |
 | vocal consultant | Elizabeth Smith |
 

@@ -161,6 +161,14 @@ people:
       role: "Incidental Music"
       name: "Tom Eastwood"
       person_id: "105372"
+    - department: "writing"
+      role: "playwright"
+      name: "William Wycherley"
+      person_id: "111733"
+    - department: "writing"
+      role: "Writer"
+      name: "William Wycherley"
+      person_id: "111733"
     - department: "direction"
       role: "director"
       name: "George Devine"
@@ -359,10 +367,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -497,10 +505,8 @@ No orchestra credits recorded.
 | Musical Personnel Manager | Morris Stonzek |
 | Pianist | John Cooke |
 | Production Supervisor | Motley |
-| Writer | William Wycherley |
 | assistant to motley | Betty Coe Armstrong |
 | pianist | John Cooke |
-| playwright | William Wycherley |
 | production assistant | Edward H Davis |
 
 ## Box Office

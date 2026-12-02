@@ -482,6 +482,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eleanor Holmes Hinkley"
+      person_id: "29072"
+    - department: "writing"
+      role: "Writer"
+      name: "Eleanor Holmes Hinkley"
+      person_id: "29072"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -690,10 +698,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eleanor Holmes Hinkley |
-| playwright | Eleanor Holmes Hinkley |
+No other credits credits recorded.
 
 ## Box Office
 

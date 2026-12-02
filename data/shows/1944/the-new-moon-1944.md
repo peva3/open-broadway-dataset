@@ -451,6 +451,10 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -693,7 +697,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
 | Music | Sigmund Romberg |
-| bookwriter | Laurence Schwab |
 
 ## Box Office
 

@@ -164,6 +164,14 @@ people:
       role: "Composer"
       name: "Kathryn Bostic"
       person_id: "62585"
+    - department: "writing"
+      role: "playwright"
+      name: "Rajiv Joseph"
+      person_id: "90985"
+    - department: "writing"
+      role: "Playwright"
+      name: "Rajiv Joseph"
+      person_id: "90985"
     - department: "direction"
       role: "director"
       name: "Moisés Kaufman"
@@ -724,10 +732,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -881,10 +889,8 @@ No orchestra credits recorded.
 | Fight Captain | Brad Fleischer |
 | General Management | RichardsCliman Inc |
 | Photographer | Carol Rosegg |
-| Playwright | Rajiv Joseph |
 | Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | World Premiere Originally Produced by | Center Theatre Group |
-| playwright | Rajiv Joseph |
 | production photographer | Carol Rosegg |
 | technical supervisor | Brian Lynch |
 

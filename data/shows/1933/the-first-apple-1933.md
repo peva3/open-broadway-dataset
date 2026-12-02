@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Starling"
+      person_id: "70474"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Starling"
+      person_id: "70474"
     - department: "direction"
       role: "director (staging)"
       name: "Bela Blau"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lynn Starling |
-| playwright | Lynn Starling |
+No other credits credits recorded.
 
 ## Box Office
 

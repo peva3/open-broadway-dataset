@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -474,8 +482,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Roundabout Artistic Associate | Jim Carnahan |
-| Writer | Herb Gardner |
-| playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

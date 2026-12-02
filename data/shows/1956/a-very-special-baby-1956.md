@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Alan Aurthur"
+      person_id: "93679"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Alan Aurthur"
+      person_id: "93679"
     - department: "direction"
       role: "director"
       name: "Martin Ritt"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Alan Aurthur |
-| playwright | Robert Alan Aurthur |
+No other credits credits recorded.
 
 ## Box Office
 

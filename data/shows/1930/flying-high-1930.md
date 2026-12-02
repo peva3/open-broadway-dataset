@@ -599,6 +599,10 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "\"i\" John Mcgowan"
+      person_id: "58119"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -872,7 +876,6 @@ No orchestra credits recorded.
 | Book | Buddy DeSylva, John McGowan, Lew Brown |
 | Lyrics | Buddy DeSylva, Lew Brown |
 | Music | Ray Henderson |
-| bookwriter | "i" John Mcgowan |
 
 ## Box Office
 

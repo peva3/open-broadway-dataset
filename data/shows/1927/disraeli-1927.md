@@ -103,7 +103,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis N Parker"
+      person_id: "69204"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis N Parker"
+      person_id: "69204"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -263,10 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis N Parker |
-| playwright | Louis N Parker |
+No other credits credits recorded.
 
 ## Box Office
 

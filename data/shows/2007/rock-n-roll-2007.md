@@ -200,6 +200,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "assistant director"
       name: "Seth Sklar Heyn"
@@ -737,10 +745,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -910,14 +918,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Elizabeth Smith |
 | Photographer | Joan Marcus |
-| Playwright | Tom Stoppard |
 | Produced in Association with | Lincoln Center Theater |
 | Production Staff | Actors' Equity Association |
 | Technical Supervisor | Aurora Productions |
 | U.K. General Management for SFP | Diane Benjamin, Matthew Gordon |
 | automated lighting programmer | Marc Polimeni |
 | dialect coach | Elizabeth Smith |
-| playwright | Tom Stoppard |
 | production photographer | Joan Marcus |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

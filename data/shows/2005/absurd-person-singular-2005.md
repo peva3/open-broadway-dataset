@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -609,9 +617,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Charlotte Fleck |
 | Photographer | Joan Marcus |
-| Playwright | Alan Ayckbourn |
 | dialect coach | Charlotte Fleck |
-| playwright | Alan Ayckbourn |
 | production assistant | Anne Michelson |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

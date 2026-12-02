@@ -91,6 +91,14 @@ people:
       role: "Incidental Music"
       name: "Richard Hartley"
       person_id: "92801"
+    - department: "writing"
+      role: "playwright"
+      name: "Nell Dunn"
+      person_id: "84209"
+    - department: "writing"
+      role: "Writer"
+      name: "Nell Dunn"
+      person_id: "84209"
     - department: "direction"
       role: "director"
       name: "Roger Smith"
@@ -323,10 +331,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -459,9 +467,7 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Christopher Malcolm, Eddie Kulukundis, John Wallbank |
 | Violet | Pauline Flanagan |
-| Writer | Nell Dunn |
 | dialect coach | Elizabeth Smith |
-| playwright | Nell Dunn |
 | production associate | Vivian Dreifuss |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |

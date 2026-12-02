@@ -222,6 +222,14 @@ people:
       role: "Incidental Music"
       name: "Philip Glass"
       person_id: "89724"
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Bowles"
+      person_id: "52487"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Bowles"
+      person_id: "52487"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -638,9 +646,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | LCT Dramaturg | Anne Cattaneo |
-| Writer | Jane Bowles |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Jane Bowles |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
     - department: "direction"
       role: "director"
       name: "Miceal Breathnach"
@@ -397,10 +405,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sean O'Casey |
-| playwright | Sean O'Casey |
+No other credits credits recorded.
 
 ## Box Office
 

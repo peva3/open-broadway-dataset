@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Edmond Jones"
@@ -300,8 +308,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Robert Edmond Jones |
-| Writer | Paul Vincent Carroll |
-| playwright | Paul Vincent Carroll |
 
 ## Box Office
 

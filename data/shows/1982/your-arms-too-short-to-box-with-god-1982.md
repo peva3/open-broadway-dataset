@@ -221,6 +221,10 @@ people:
       role: "Dance Music"
       name: "HB Barnum"
       person_id: "42762"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Vinnette Carroll"
+      person_id: "107510"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -663,7 +667,6 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Production Coordinator | Daniel F Kearns |
 | Production Supervisor | Jerry R Moore |
-| bookwriter | Vinnette Carroll |
 | dance captain | Ralf Paul Haze |
 | production coordinator | Daniel F Kearns |
 | production photographer | Martha Swope |

@@ -349,6 +349,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -563,8 +571,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | Ben Hecht |
-| playwright | Ben Hecht |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Armstrong"
+      person_id: "85354"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Armstrong"
+      person_id: "85354"
     - department: "direction"
       role: "director"
       name: "Dudley Digges"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norman Armstrong |
-| playwright | Norman Armstrong |
+No other credits credits recorded.
 
 ## Box Office
 

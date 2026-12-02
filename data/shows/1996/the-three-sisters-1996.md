@@ -241,6 +241,10 @@ people:
       role: "composer (incidental music)"
       name: "Moisey Vainberg"
       person_id: "81479"
+    - department: "writing"
+      role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "assistant director"
       name: "Galina Sokolova"
@@ -534,7 +538,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Moisey Vainberg |
-| Playwright | Anton Chekhov |
 | Production Design | Pytor Kirillov, Vyacheslav Zaitsev |
 | Simultaneous Translation | Erika Warmbrunn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

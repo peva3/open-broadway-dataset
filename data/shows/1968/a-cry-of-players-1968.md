@@ -400,6 +400,14 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "playwright"
+      name: "William Gibson"
+      person_id: "110676"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -694,10 +702,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Sound Effects | Gary Harris |
 | Vocal Coach | Herbert Kaplan, Roland Gagnon |
-| Writer | William Gibson |
 | assistant to mr. gleason | Spencer Mosse |
 | assistant to mr. hays | Doug Schmidt |
-| playwright | William Gibson |
 | vocal coach | Herbert Kaplan |
 
 ## Box Office

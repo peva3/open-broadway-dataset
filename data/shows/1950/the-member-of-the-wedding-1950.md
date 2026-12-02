@@ -152,6 +152,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carson McCullers"
+      person_id: "15187"
+    - department: "writing"
+      role: "Writer"
+      name: "Carson McCullers"
+      person_id: "15187"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -555,8 +563,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Carson McCullers |
-| playwright | Carson McCullers |
 | production associate | Virginia Bolen |
 | theatre owner / operator | Al Hayman |
 

@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Lyman"
+      person_id: "58010"
+    - department: "writing"
+      role: "Writer"
+      name: "Roman Bohnen"
+      person_id: "95579"
+    - department: "writing"
+      role: "Writer"
+      name: "John Lyman"
+      person_id: "58010"
     - department: "direction"
       role: "director (staging)"
       name: "George Burton"
@@ -370,10 +382,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Lyman, Roman Bohnen |
-| playwright | John Lyman |
+No other credits credits recorded.
 
 ## Box Office
 

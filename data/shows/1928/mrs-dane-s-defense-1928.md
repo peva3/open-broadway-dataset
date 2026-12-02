@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Arthur Jones"
+      person_id: "45990"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Arthur Jones"
+      person_id: "45990"
     - department: "direction"
       role: "director"
       name: "Mabel Brownell"
@@ -282,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry Arthur Jones |
-| playwright | Henry Arthur Jones |
+No other credits credits recorded.
 
 ## Box Office
 

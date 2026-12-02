@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "American Negroes"
+      person_id: "4298"
+    - department: "writing"
+      role: "Writer"
+      name: "American Negroes"
+      person_id: "4298"
     - department: "direction"
       role: "director"
       name: "Roscoe Lee Browne"
@@ -368,9 +376,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Flutist | Sheldon Powell |
-| Writer | American Negroes |
 | flutist | Sheldon Powell |
-| playwright | American Negroes |
 
 ## Box Office
 

@@ -524,6 +524,14 @@ people:
       role: "Orchestrator"
       name: "Stephen Jones"
       person_id: "101302"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Source Material (from the play)"
+      name: "Hubert Osborne"
+      person_id: "47617"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
@@ -802,8 +810,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Clifford Grey, Leo Robin |
 | Music | Vincent Youmans |
-| Source Material (from the play) | Hubert Osborne |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

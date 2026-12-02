@@ -339,6 +339,26 @@ people:
       role: "composer/lyricist"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "writing"
+      role: "playwright"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lewis Carroll"
+      person_id: "67003"
+    - department: "writing"
+      role: "Writer"
+      name: "Florida Friebus"
+      person_id: "34345"
+    - department: "writing"
+      role: "Writer"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "writing"
+      role: "Source Material"
+      name: "Lewis Carroll"
+      person_id: "67003"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -597,11 +617,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Orchestra Manager | Sol Gusikoff |
 | Puppet Design | Remo Bufano |
-| Source Material | Lewis Carroll |
-| Writer | Eva LeGallienne, Florida Friebus |
-| bookwriter | Lewis Carroll |
 | orchestra manager | Sol Gusikoff |
-| playwright | Eva Le Gallienne |
 
 ## Box Office
 

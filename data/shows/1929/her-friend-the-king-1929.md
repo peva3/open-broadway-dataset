@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A E Thomas"
+      person_id: "176"
+    - department: "writing"
+      role: "Writer"
+      name: "AE Thomas"
+      person_id: "398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harrison Rhodes"
+      person_id: "43688"
     - department: "direction"
       role: "director"
       name: "F Gatenby Bell"
@@ -262,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | AE Thomas, Harrison Rhodes |
-| playwright | A E Thomas |
+No other credits credits recorded.
 
 ## Box Office
 

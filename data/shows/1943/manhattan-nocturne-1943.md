@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roy Walling"
+      person_id: "96647"
+    - department: "writing"
+      role: "Writer"
+      name: "Roy Walling"
+      person_id: "96647"
     - department: "direction"
       role: "director"
       name: "Stella Adler"
@@ -284,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roy Walling |
-| playwright | Roy Walling |
+No other credits credits recorded.
 
 ## Box Office
 

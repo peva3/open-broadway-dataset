@@ -103,7 +103,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
   producers:
     - role: "producer"
       name: "Irma Kraft"
@@ -259,9 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anton Chekhov |
+No other credits credits recorded.
 
 ## Box Office
 

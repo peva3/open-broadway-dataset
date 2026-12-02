@@ -68,6 +68,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Pielmeier"
+      person_id: "58345"
+    - department: "writing"
+      role: "Writer"
+      name: "John Pielmeier"
+      person_id: "58345"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -393,8 +401,6 @@ No orchestra credits recorded.
 | Produced in association with | Jennifer Manocherian |
 | Production Photographer | Martha Swope and Associates |
 | Special Effects | J&amp;M Special Effects |
-| Writer | John Pielmeier |
-| playwright | John Pielmeier |
 | production assistant | Ann Harada |
 | production associate | Martin Teitel |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

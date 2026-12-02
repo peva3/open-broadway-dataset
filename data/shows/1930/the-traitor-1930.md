@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles H Brown"
+      person_id: "16389"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles H Brown"
+      person_id: "16389"
     - department: "direction"
       role: "director"
       name: "Maurice Barrett"
@@ -251,8 +259,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "The Pavilion on the Links" | Robert Louis Stevenson |
-| Writer | Charles H Brown |
-| playwright | Charles H Brown |
 
 ## Box Office
 

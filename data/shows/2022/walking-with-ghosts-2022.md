@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Gabriel Byrne"
+      person_id: "37429"
     - department: "direction"
       role: "Director"
       name: "Lonny Price"
@@ -401,7 +405,6 @@ No orchestra credits recorded.
 | Production Photography - Ireland | Ros Kavanagh |
 | Production Prop Supervisor | Ray Wetmore |
 | Vocal Coach | Andrea Haring |
-| Writer | Gabriel Byrne |
 
 ## Box Office
 

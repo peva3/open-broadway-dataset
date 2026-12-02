@@ -45,6 +45,10 @@ people:
       role: "orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Bram Stoker"
+      person_id: "12632"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -217,7 +221,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | settings | John Arnone |
-| source material (based on novel) | Bram Stoker |
 
 ## Box Office
 

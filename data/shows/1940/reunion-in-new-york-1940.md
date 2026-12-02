@@ -239,6 +239,26 @@ people:
       role: "Musical Director"
       name: "George Heinz"
       person_id: "pbp-georgeheinz"
+    - department: "writing"
+      role: "sketches"
+      name: "Hans Lefebre"
+      person_id: "43115"
+    - department: "writing"
+      role: "Sketches"
+      name: "Carl Don"
+      person_id: "14259"
+    - department: "writing"
+      role: "Sketches"
+      name: "Richard Alma"
+      person_id: "pbp-richardalma"
+    - department: "writing"
+      role: "Sketches"
+      name: "Richard Holden"
+      person_id: "pbp-richardholden"
+    - department: "writing"
+      role: "Sketches"
+      name: "Hans Lefebre"
+      person_id: "43115"
     - department: "direction"
       role: "Staging"
       name: "Herbert Berghof"
@@ -468,10 +488,8 @@ No stage crew credits recorded.
 | Music | André Singer, Werner Michel |
 | Music for "Stars in Your Eyes" | Fritz Kreisler |
 | Production Supervisor | Ezra Stone, Marc Daniels |
-| Sketches | Carl Don, Hans Lefebre, Richard Alma, Richard Holden |
 | Vocal Coach | Arthur Lessac |
 | production supervisor | Ezra Stone |
-| sketches | Hans Lefebre |
 
 ## Box Office
 

@@ -178,6 +178,14 @@ people:
       role: "Orchestrations"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "writing"
+      role: "playwright"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
+    - department: "writing"
+      role: "Playwright"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
     - department: "direction"
       role: "producer (artistic director, lincoln center theater)"
       name: "Andre Bishop"
@@ -746,10 +754,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -906,12 +914,10 @@ No guest appearances recorded.
 | Music Coordinator | Bruce Doctor |
 | Music Copyist | Anixter Rice Music Services |
 | Original Music | Glen Kelly |
-| Playwright | Douglas Carter Beane |
 | Production Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervision | Patrick Merryman, William Nagle |
-| playwright | Douglas Carter Beane |
 
 ## Box Office
 

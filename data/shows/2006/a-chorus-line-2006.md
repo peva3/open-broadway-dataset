@@ -573,6 +573,18 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Kirkwood"
+      person_id: "51756"
+    - department: "writing"
+      role: "lighting designer (adaptation)"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "writing"
+      role: "Lighting Design Adaptation"
+      name: "Natasha Katz"
+      person_id: "83878"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Baayork Lee"
@@ -634,10 +646,6 @@ people:
       name: "Michael Creason"
       person_id: "78555"
     - department: "design"
-      role: "lighting designer (adaptation)"
-      name: "Natasha Katz"
-      person_id: "83878"
-    - department: "design"
       role: "assistant costume designer"
       name: "Patrick Wiley"
       person_id: "87278"
@@ -673,10 +681,6 @@ people:
       role: "Original Production Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
-    - department: "design"
-      role: "Lighting Design Adaptation"
-      name: "Natasha Katz"
-      person_id: "83878"
     - department: "design"
       role: "Sound Design"
       name: "ACME Sound Partners"
@@ -1697,10 +1701,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1892,7 +1896,6 @@ No guest appearances recorded.
 | Associate Costume Designer | Suzy Benzinger |
 | Associate Lighting Designer | Yael Lubetzky |
 | Costume Design | Theoni V Aldredge |
-| Lighting Design Adaptation | Natasha Katz |
 | Original Production Lighting Design | Tharon Musser |
 | Scenic Design | Robin Wagner |
 | Sound Design | ACME Sound Partners |
@@ -1904,7 +1907,6 @@ No guest appearances recorded.
 | associate lighting designer | Yael Lubetzky |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
-| lighting designer (adaptation) | Natasha Katz |
 | scenic designer | Robin Wagner |
 | sound designer | ACME Sound Partners |
 
@@ -2004,7 +2006,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Bruce Samuels |
 | assistant dance captain | Lyndy Franklin |
 | automated lighting programmer | Matthew Hudson |
-| bookwriter | James Kirkwood |
 | conceiver | Michael Bennett |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Michael Keller |

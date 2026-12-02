@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Congreve"
+      person_id: "110409"
+    - department: "writing"
+      role: "Writer"
+      name: "William Congreve"
+      person_id: "110409"
     - department: "direction"
       role: "director (staging)"
       name: "B Iden Payne"
@@ -358,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Congreve |
-| playwright | William Congreve |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Ewing"
+      person_id: "94072"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Ewing"
+      person_id: "94072"
     - department: "direction"
       role: "director (staging)"
       name: "Carl Johnson"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Ewing |
-| playwright | Robert Ewing |
+No other credits credits recorded.
 
 ## Box Office
 

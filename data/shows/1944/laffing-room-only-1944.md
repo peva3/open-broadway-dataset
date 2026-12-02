@@ -1033,6 +1033,10 @@ people:
       role: "Conductor"
       name: "John L McManus"
       person_id: "57928"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ole Olsen"
+      person_id: "85708"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -1438,7 +1442,6 @@ No orchestra credits recorded.
 | assistant to mr. chaney | Peggy Clark |
 | assistant to mr. livingston | Kasia Spilos |
 | assistant to robert alton | Harry Pogue |
-| bookwriter | Ole Olsen |
 | production supervisor | Harry A Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

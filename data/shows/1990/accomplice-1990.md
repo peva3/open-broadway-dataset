@@ -70,6 +70,14 @@ people:
       role: "Incidental Music"
       name: "Rupert Holmes"
       person_id: "96883"
+    - department: "writing"
+      role: "playwright"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "writing"
+      role: "Writer"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "director"
       name: "Art Wolff"
@@ -423,10 +431,8 @@ No orchestra credits recorded.
 | Pyrotechnist | Tony De Paulo |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | Rupert Holmes |
 | dialect coach | Robert Easton |
 | musician | Deborah Grunfeld |
-| playwright | Rupert Holmes |
 | production associate to mr. cohen | Seymour Herscher |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

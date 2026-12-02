@@ -686,6 +686,10 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "direction"
       role: "assistant to the director"
       name: "Joseph Curtis"
@@ -1169,7 +1173,6 @@ No orchestra credits recorded.
 | Musical Underscoring | Jay Blackton |
 | Orchestra Supervisor | Sol Gusikoff |
 | assistant to miss aldredge | Connie Ross |
-| bookwriter | Howard Lindsay |
 | copyist | Tom Brown |
 | dance captain | Bob Bakanic |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

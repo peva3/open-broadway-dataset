@@ -442,6 +442,10 @@ people:
       role: "Composer"
       name: "Virgilio Ranzato"
       person_id: "107775"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Carlo Lombardo"
+      person_id: "14481"
     - department: "direction"
       role: "choreographer"
       name: "Alex Yakovleff"
@@ -672,7 +676,6 @@ No orchestra credits recorded.
 | Book | Carlo Lombardo |
 | Chorus Mistress | Beatrice Plummer |
 | Lyrics | Carlo Lombardo |
-| bookwriter | Carlo Lombardo |
 
 ## Box Office
 

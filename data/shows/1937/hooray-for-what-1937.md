@@ -694,6 +694,10 @@ people:
       role: "Additional Orchestrations"
       name: "Paul Sterrett"
       person_id: "88025"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "direction"
       role: "director (book staging)"
       name: "Howard Lindsay"
@@ -985,7 +989,6 @@ No orchestra credits recorded.
 | Music Arrangements | Hugh Martin, Kay Thompson |
 | Singing Ensemble Coach | Kay Thompson |
 | Special Effects | Ferry Corwey, George Hanlon, Harry LaMore, Langdon McCormack |
-| bookwriter | Howard Lindsay |
 
 ## Box Office
 

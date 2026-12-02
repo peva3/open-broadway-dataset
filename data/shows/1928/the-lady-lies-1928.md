@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Meehan"
+      person_id: "58140"
+    - department: "writing"
+      role: "Writer"
+      name: "John Meehan"
+      person_id: "58140"
     - department: "direction"
       role: "director (staging)"
       name: "David Burton"
@@ -316,10 +324,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Meehan |
-| playwright | John Meehan |
+No other credits credits recorded.
 
 ## Box Office
 

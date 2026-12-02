@@ -311,6 +311,14 @@ people:
       role: "composer"
       name: "Paul James Prendergast"
       person_id: "87721"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Schenkkan"
+      person_id: "94784"
+    - department: "writing"
+      role: "Playwright"
+      name: "Robert Schenkkan"
+      person_id: "94784"
     - department: "direction"
       role: "director"
       name: "Bill Rauch"
@@ -793,10 +801,8 @@ No orchestra credits recorded.
 | Fight Captain | Ty Jones |
 | General Management | RCI Theatricals |
 | Music | Paul James Prendergast |
-| Playwright | Robert Schenkkan |
 | Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
-| playwright | Robert Schenkkan |
 
 ## Box Office
 

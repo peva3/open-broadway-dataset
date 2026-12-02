@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -586,10 +594,8 @@ No orchestra credits recorded.
 | Fight Captain | Jeb Brown |
 | Photographer | Carol Rosegg |
 | This Production First Presented by | Ford's Theatre, Paper Mill Playhouse, The Coconut Grove Playhouse |
-| Writer | Herb Gardner |
 | assistant to mr. walton | Joanie Schlafer |
 | fight captain | Jeb Brown |
-| playwright | Herb Gardner |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

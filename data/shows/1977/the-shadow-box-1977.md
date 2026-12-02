@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Cristofer"
+      person_id: "78558"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Cristofer"
+      person_id: "78558"
     - department: "direction"
       role: "director"
       name: "Gordon Davidson"
@@ -559,10 +567,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -697,8 +705,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Michael Cristofer |
-| playwright | Michael Cristofer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

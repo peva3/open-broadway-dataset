@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Jourdan Rapp"
+      person_id: "110969"
+    - department: "writing"
+      role: "Writer"
+      name: "William Jourdan Rapp"
+      person_id: "110969"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Marquiss"
+      person_id: "109191"
     - department: "direction"
       role: "director"
       name: "Edwin H Morse"
@@ -302,10 +314,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Walter Marquiss, William Jourdan Rapp |
-| playwright | William Jourdan Rapp |
+No other credits credits recorded.
 
 ## Box Office
 

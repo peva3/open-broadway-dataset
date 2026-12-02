@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael J Molloy"
+      person_id: "78795"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael J Molloy"
+      person_id: "78795"
     - department: "design"
       role: "costume designer"
       name: "Stewart Chaney"
@@ -295,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael J Molloy |
-| playwright | Michael J Molloy |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -248,6 +248,10 @@ people:
       role: "Orchestration"
       name: "Jerome Kern"
       person_id: "54814"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lincoln J Carter"
+      person_id: "67706"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -680,7 +684,6 @@ No guest appearances recorded.
 | Music | Jerome Kern, Otto Harbach |
 | Music Contractor | Al Goodman |
 | Scoring | Robert Russell Bennett |
-| bookwriter | Lincoln J Carter |
 | concert master | Fredric Fradkin |
 | music contractor | Al Goodman |
 

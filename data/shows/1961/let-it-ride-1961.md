@@ -426,6 +426,14 @@ people:
       role: "Orchestrator"
       name: "Ray Jaimes"
       person_id: "pbp-rayjaimes"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Abram S Ginnes"
+      person_id: "631"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "John Cecil Holm"
+      person_id: "57104"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -711,9 +719,7 @@ No orchestra credits recorded.
 | Lyrics | Jay Livingston, Ray Evans |
 | Music | Jay Livingston, Ray Evans |
 | additional material | Ronny Graham |
-| bookwriter | Abram S Ginnes |
 | scenery/lighting | Jean Eckart |
-| source material (based on play) | John Cecil Holm |
 
 ## Box Office
 

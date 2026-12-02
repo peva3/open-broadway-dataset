@@ -63,6 +63,26 @@ people:
       role: "Composer"
       name: "Henry Purcell"
       person_id: "46332"
+    - department: "writing"
+      role: "librettist"
+      name: "Francesca Allinson"
+      person_id: "34891"
+    - department: "writing"
+      role: "Libretto"
+      name: "Francesca Allinson"
+      person_id: "34891"
+    - department: "writing"
+      role: "Arrangements and adaptations"
+      name: "Frederick Woodhouse"
+      person_id: "37100"
+    - department: "writing"
+      role: "Arrangements and adaptations"
+      name: "Geoffrey Dunn"
+      person_id: "38191"
+    - department: "writing"
+      role: "Arrangements and adaptations"
+      name: "Gwenn Knight"
+      person_id: "pbp-gwennknight"
   producers:
     - role: "producer"
       name: "Wendell Phillips Dodge"
@@ -210,11 +230,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Arrangements and adaptations | Frederick Woodhouse, Geoffrey Dunn, Gwenn Knight |
-| Libretto | Francesca Allinson |
-| librettist | Francesca Allinson |
+No other credits credits recorded.
 
 ## Box Office
 

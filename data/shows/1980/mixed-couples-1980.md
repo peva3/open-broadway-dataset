@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Prideaux"
+      person_id: "52035"
+    - department: "writing"
+      role: "Writer"
+      name: "James Prideaux"
+      person_id: "52035"
     - department: "direction"
       role: "director"
       name: "George Schaeffer"
@@ -340,8 +348,6 @@ No orchestra credits recorded.
 | Dance Consultant | Judith Haskell |
 | Produced in Association with | The John F. Kennedy Center for the Performing Arts |
 | Production Supervisor | Stone Widney |
-| Writer | James Prideaux |
-| playwright | James Prideaux |
 | production supervisor | Stone Widney |
 | theatre owner / operator | The Messrs Nederlander |
 

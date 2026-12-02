@@ -189,6 +189,10 @@ people:
       role: "composer (incidental)"
       name: "L Pickford"
       person_id: "64377"
+    - department: "writing"
+      role: "adaptation"
+      name: "Paul Sills"
+      person_id: "87989"
     - department: "design"
       role: "lighting designer"
       name: "H R Poindexter"
@@ -448,10 +452,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -591,7 +595,6 @@ No orchestra credits recorded.
 | Produced in association with | City Center of Music &amp; Drama, TDF |
 | Production Assistant | Gladys Simmons |
 | Production Crew | Lesly Horn |
-| adaptation | Paul Sills |
 | consultant | Viola Spolin |
 | production assistant | Gladys Simmons |
 

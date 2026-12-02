@@ -490,6 +490,14 @@ people:
       role: "Musical Director"
       name: "Herbert P Stothart"
       person_id: "46684"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Middleton"
+      person_id: "39132"
+    - department: "writing"
+      role: "Source Material (\"Polly with a Past\")"
+      name: "David Belasco"
+      person_id: "21533"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Jack Haskell"
@@ -743,8 +751,6 @@ No orchestra credits recorded.
 | Featured Songs | Harry Rosenthal |
 | Lyrics | Irving Caesar |
 | Music | Herbert P Stothart, Philip Charig |
-| Source Material ("Polly with a Past") | David Belasco |
-| bookwriter | George Middleton |
 
 ## Box Office
 

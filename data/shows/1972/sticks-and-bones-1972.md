@@ -168,6 +168,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Rabe"
+      person_id: "22174"
+    - department: "writing"
+      role: "Writer"
+      name: "David Rabe"
+      person_id: "22174"
     - department: "direction"
       role: "director"
       name: "Jeff Bleckner"
@@ -479,10 +487,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -617,9 +625,7 @@ No orchestra credits recorded.
 | Featuring the song "Baby When I Find You" with Lyrics by | David Rabe |
 | Featuring the song "Baby When I Find You" with Music by | Galt MacDermot |
 | Slides Photography | Joseph Linsalata |
-| Writer | David Rabe |
 | assistant to mr. loquasto | Marjorie Kellogg |
-| playwright | David Rabe |
 
 ## Box Office
 

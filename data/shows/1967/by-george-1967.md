@@ -40,7 +40,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Voysey"
+      person_id: "79267"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Voysey"
+      person_id: "79267"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,8 +222,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the non-theatrical works of | George Bernard Shaw |
 | Produced in association with | Santa Fe Productions, Inc. |
-| Writer | Michael Voysey |
-| playwright | Michael Voysey |
 
 ## Box Office
 

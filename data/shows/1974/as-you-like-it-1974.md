@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -475,8 +483,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | National Theatre |
 | Produced in Association with | Diana Shumlin, Herman Shumlin |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

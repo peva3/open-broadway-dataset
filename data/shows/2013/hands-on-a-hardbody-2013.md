@@ -338,6 +338,10 @@ people:
       role: "Vocal Arrangements"
       name: "Carmel Dean"
       person_id: "14595"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Doug Wright"
+      person_id: "25624"
     - department: "direction"
       role: "director"
       name: "Neil Pepe"
@@ -976,10 +980,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1178,7 +1182,6 @@ No guest appearances recorded.
 | Production Management | Juniper Street Productions |
 | Production Photographer | Chad Batka |
 | Synthesizer Programmer | Randy Cohen |
-| bookwriter | Doug Wright |
 
 ## Box Office
 

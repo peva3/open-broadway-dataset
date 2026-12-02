@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Berkeley"
+      person_id: "75215"
+    - department: "writing"
+      role: "Writer"
+      name: "Marie Baumer"
+      person_id: "73337"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Berkeley"
+      person_id: "75215"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -329,10 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Marie Baumer, Martin Berkeley |
-| playwright | Martin Berkeley |
+No other credits credits recorded.
 
 ## Box Office
 

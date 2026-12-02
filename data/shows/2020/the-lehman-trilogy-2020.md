@@ -136,6 +136,18 @@ people:
       role: "Composer & Sound Design"
       name: "Nick Powell"
       person_id: "84699"
+    - department: "writing"
+      role: "playwright"
+      name: "Stefano Massini"
+      person_id: "101021"
+    - department: "writing"
+      role: "Playwright"
+      name: "Stefano Massini"
+      person_id: "101021"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ben Power"
+      person_id: "9273"
     - department: "direction"
       role: "director"
       name: "Sam Mendes"
@@ -892,14 +904,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Ben Power |
 | Associate Musical Coordinator | Kimberlee Wertz |
 | Dialect Coach | Kate Wilson |
 | Digital Consultant | Ian Tarbert, Tyler Fowler |
 | Movement | Polly Bennett |
 | Music Coordinator | Seymour Red Press |
 | Pianist | Candida Caldicot, Gillian Berkowitz |
-| Playwright | Stefano Massini |
 | Production Photographer | Julieta Cervantes |
 | Production Videographer | David Kane |
 | U.K. Dialect Coach | Charmian Hoare |
@@ -907,7 +917,6 @@ No orchestra credits recorded.
 | adaptor | Ben Power |
 | movement | Polly Bennett |
 | music direction | Candida Caldicot |
-| playwright | Stefano Massini |
 | video design | Luke Halls |
 | voice | Charmian Hoare |
 

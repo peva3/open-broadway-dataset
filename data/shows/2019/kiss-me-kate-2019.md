@@ -421,6 +421,14 @@ people:
       role: "Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -1116,10 +1124,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1336,13 +1344,11 @@ No guest appearances recorded.
 | Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
 | Music and Lyrics | Cole Porter |
 | additional material | Amanda Green |
-| bookwriter | Sam Spewack |
 | costumes | Jeff Mahshie |
 | dance arrangments | David Chase |
 | lighting | Donald Holder |
 | sets | David Rockwell |
 | sound | Brian Ronan |
-| source material (based on play) | William Shakespeare |
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "Writer"
+      name: "Gladys Unger"
+      person_id: "40882"
     - department: "direction"
       role: "director (staging)"
       name: "Gladys Unger"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gladys Unger |
-| playwright | Gladys Unger |
+No other credits credits recorded.
 
 ## Box Office
 

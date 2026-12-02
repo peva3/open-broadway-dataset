@@ -263,6 +263,10 @@ people:
       role: "Incidental Music composed and arranged"
       name: "John Cook"
       person_id: "pbp-johncook"
+    - department: "writing"
+      role: "Writer"
+      name: "Jay Presson Allen"
+      person_id: "53337"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
@@ -630,7 +634,6 @@ No orchestra credits recorded.
 | Adapted from the novel by | Muriel Spark |
 | Photographer | Friedman-Abeles |
 | Produced in association with | Robert W Dowling |
-| Writer | Jay Presson Allen |
 | assistant to miss greenwood | Richard Fuhrman |
 | production assistant | Doris Blum |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

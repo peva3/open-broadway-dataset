@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -485,10 +493,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -619,9 +627,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | General Management | Joey+Parnes+Productions |
-| Playwright | Tennessee Williams |
 | Production Photographer | Julieta Cervantes |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

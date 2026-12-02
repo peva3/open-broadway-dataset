@@ -387,6 +387,14 @@ people:
       role: "Vocal Arrangements"
       name: "Joe Moon"
       person_id: "56433"
+    - department: "writing"
+      role: "Sketches"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "writing"
+      role: "Direction of Sketches"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Sidney"
@@ -666,12 +674,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | John Murray Anderson |
-| Direction of Sketches | Margaret Webster |
 | Lyrics | Nancy Hamilton |
 | Music | Morgan Lewis |
 | Music Arrangements | Joe Moon |
 | Musical Continuity | Joe Moon |
-| Sketches | Nancy Hamilton |
 
 ## Box Office
 

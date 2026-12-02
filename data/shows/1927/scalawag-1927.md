@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bennett Musson"
+      person_id: "9477"
+    - department: "writing"
+      role: "Writer"
+      name: "David Higgins"
+      person_id: "21845"
+    - department: "writing"
+      role: "Writer"
+      name: "Bennett Musson"
+      person_id: "9477"
     - department: "direction"
       role: "director (staging)"
       name: "E J Blunkall"
@@ -278,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bennett Musson, David Higgins |
-| playwright | Bennett Musson |
+No other credits credits recorded.
 
 ## Box Office
 

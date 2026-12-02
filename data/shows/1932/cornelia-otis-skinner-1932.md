@@ -40,7 +40,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
+    - department: "writing"
+      role: "Writer"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
   producers:
     - role: "producer"
       name: "James F Reilly"
@@ -179,10 +187,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Cornelia Otis Skinner |
-| playwright | Cornelia Otis Skinner |
+No other credits credits recorded.
 
 ## Box Office
 

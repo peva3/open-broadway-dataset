@@ -112,6 +112,14 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -386,10 +394,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Laurents |
-| playwright | Arthur Laurents |
+No other credits credits recorded.
 
 ## Box Office
 

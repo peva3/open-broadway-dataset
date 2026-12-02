@@ -189,6 +189,10 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "\"ii\" Daniel Keyes"
+      person_id: "20969"
     - department: "direction"
       role: "director"
       name: "Louis W Scheeder"
@@ -520,7 +524,6 @@ No orchestra credits recorded.
 | Lyrics | David Rogers |
 | Music | Charles Strouse |
 | dance captain | Sydney Anderson |
-| source material (based on novel) | "ii" Daniel Keyes |
 | theatre operator | Lester Osterman |
 
 ## Box Office

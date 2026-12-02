@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "IJ Golden"
+      person_id: "47882"
+    - department: "writing"
+      role: "Writer"
+      name: "IJ Golden"
+      person_id: "47882"
     - department: "direction"
       role: "director"
       name: "Walter Hart"
@@ -366,10 +374,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | IJ Golden |
-| playwright | IJ Golden |
+No other credits credits recorded.
 
 ## Box Office
 

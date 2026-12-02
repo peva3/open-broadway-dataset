@@ -151,6 +151,14 @@ people:
       role: "Incidental Music"
       name: "Mitch Leigh"
       person_id: "81171"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -415,9 +423,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Morrison | Richard Burns |
 | Transition Sequences Design | Abner Dean |
-| Writer | George Bernard Shaw |
 | assistant to mr. morrison | Richard Burns |
-| playwright | George Bernard Shaw |
 | production assistant | Jerry Zafer |
 
 ## Box Office

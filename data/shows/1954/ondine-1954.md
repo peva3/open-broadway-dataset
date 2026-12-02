@@ -249,6 +249,18 @@ people:
       role: "Musical Supervisor"
       name: "William Kraft"
       person_id: "111013"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Maurice Valency"
+      person_id: "77245"
     - department: "direction"
       role: "director"
       name: "Alfred Lunt"
@@ -462,10 +474,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -600,16 +612,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Maurice Valency |
 | Costumes | Richard Whorf |
 | Lighting | Jean Rosenthal |
 | Music | Virgil Thomson |
 | Music Contractor | Morris Stonzek |
 | Produced by arrangement with | Schuyler Watts |
 | Settings | Peter Larkin |
-| Writer | Jean Giraudoux |
 | music contractor | Morris Stonzek |
-| playwright | Jean Giraudoux |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

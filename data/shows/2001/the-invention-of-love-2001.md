@@ -301,6 +301,14 @@ people:
       role: "composer (incidental music)"
       name: "Bob James"
       person_id: "12039"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -896,10 +904,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1075,10 +1083,8 @@ No orchestra credits recorded.
 | Dialect Coach | Elizabeth Smith |
 | Original Music | Bob James |
 | Photographer | Paul Kolnik |
-| Playwright | Tom Stoppard |
 | Set Design | Bob Crowley |
 | dialect coach | Elizabeth A Smith |
-| playwright | Tom Stoppard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

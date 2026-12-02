@@ -728,6 +728,14 @@ people:
       role: "Music Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "writing"
+      role: "source material (translation)"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -1780,10 +1788,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2092,8 +2100,6 @@ No guest appearances recorded.
 | dance captain | Rocker Verastique |
 | lct dramaturg | Anne Cattaneo |
 | musical coordinator | "Red" Seymour Press |
-| source material (based on play) | Ferenc Molnár |
-| source material (translation) | Benjamin F Glazer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

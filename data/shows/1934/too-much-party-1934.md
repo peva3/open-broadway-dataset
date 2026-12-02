@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hiram Sherman"
+      person_id: "47087"
+    - department: "writing"
+      role: "Writer"
+      name: "Hiram Sherman"
+      person_id: "47087"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -263,10 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hiram Sherman |
-| playwright | Hiram Sherman |
+No other credits credits recorded.
 
 ## Box Office
 

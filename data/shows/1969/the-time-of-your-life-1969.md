@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Writer"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -482,10 +490,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Saroyan |
-| playwright | William Saroyan |
+No other credits credits recorded.
 
 ## Box Office
 

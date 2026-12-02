@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Montague Glass"
+      person_id: "81727"
+    - department: "writing"
+      role: "Writer"
+      name: "Montague Glass"
+      person_id: "81727"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Jarrett"
+      person_id: "20956"
     - department: "direction"
       role: "director (staging)"
       name: "Dan Jarrett"
@@ -278,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Daniel Jarrett, Montague Glass |
-| playwright | Montague Glass |
+No other credits credits recorded.
 
 ## Box Office
 

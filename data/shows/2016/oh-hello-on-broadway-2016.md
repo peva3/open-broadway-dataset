@@ -48,6 +48,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "John Mulaney"
+      person_id: "58207"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nick Kroll"
+      person_id: "84680"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Mulaney"
+      person_id: "58207"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -472,12 +484,10 @@ No orchestra credits recorded.
 | General Management | 321 Theatrical Management |
 | Movement Consultant | Patrick McCollum |
 | Nightmare Effect Design | Basil Twist |
-| Playwright | John Mulaney, Nick Kroll |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Project Associate | JoEllen Redlingshafer, Richard Carl |
 | Vocal Supervisor | Liz Caplan Vocal Studios, LLC |
-| writer | John Mulaney |
 
 ## Box Office
 

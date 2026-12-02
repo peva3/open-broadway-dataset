@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Maltz"
+      person_id: "77528"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Maltz"
+      person_id: "77528"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Cotes"
@@ -373,8 +381,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on a short story from <i>Doctor Pygmalion</i> | Maxwell Maltz |
 | Lighting Supervisor | Joan Larkey |
-| Writer | Maxwell Maltz |
-| playwright | Maxwell Maltz |
 
 ## Box Office
 

@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Claire Parrish"
+      person_id: "18402"
+    - department: "writing"
+      role: "Writer"
+      name: "Claire Parrish"
+      person_id: "18402"
     - department: "direction"
       role: "director (staging)"
       name: "Jules Pfeiffer"
@@ -280,10 +288,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Claire Parrish |
-| playwright | Claire Parrish |
+No other credits credits recorded.
 
 ## Box Office
 

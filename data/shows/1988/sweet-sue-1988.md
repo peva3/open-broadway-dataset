@@ -88,6 +88,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "AR Gurney"
+      person_id: "429"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -370,7 +374,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Creative Photography | FPG International, New York |
 | Produced by arrangement with | The Williamstown Theatre Festival |
-| Writer | AR Gurney |
 | assistant to mr. billington | John McKernon |
 | theatre owner / operator | Irving Berlin |
 

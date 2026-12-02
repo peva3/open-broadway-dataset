@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Hackett"
+      person_id: "2097"
+    - department: "writing"
+      role: "Writer"
+      name: "Frances Goodrich"
+      person_id: "34643"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Hackett"
+      person_id: "2097"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Craven"
@@ -286,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Hackett, Frances Goodrich |
-| playwright | Albert Hackett |
+No other credits credits recorded.
 
 ## Box Office
 

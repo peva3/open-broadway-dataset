@@ -274,6 +274,10 @@ people:
       role: "Dance Music"
       name: "HB Barnum"
       person_id: "42762"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Vinnette Carroll"
+      person_id: "107510"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -683,7 +687,6 @@ No guest appearances recorded.
 | Produced in Association with | James Janek |
 | Production Supervisor | Jerry R Moore, Richard Martini |
 | Technical Consultant | Bob Hungerford |
-| bookwriter | Vinnette Carroll |
 | production photographer | Jay Thompson |
 | production supervisor | Jerry R Moore |
 | technical consultant | Bob Hungerford |

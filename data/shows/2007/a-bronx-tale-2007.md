@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Chazz Palminteri"
+      person_id: "17454"
+    - department: "writing"
+      role: "Playwright"
+      name: "Chazz Palminteri"
+      person_id: "17454"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -521,11 +529,9 @@ No orchestra credits recorded.
 | Assistant to Mr. Zaks | Cat Parker |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| Playwright | Chazz Palminteri |
 | Promotions | HHC Marketing |
 | Technical Supervisor | Aurora Productions |
 | moving light programmer | David Arch |
-| playwright | Chazz Palminteri |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

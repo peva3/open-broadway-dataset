@@ -497,6 +497,14 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Harold Brighouse"
+      person_id: "43224"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Roger O Hirson"
+      person_id: "95437"
     - department: "direction"
       role: "director"
       name: "Cy Feuer"
@@ -889,8 +897,6 @@ No orchestra credits recorded.
 | Lyrics | Sammy Cahn |
 | Music | James Van+Heusen |
 | Produced by arrangement with | Lester Linsk |
-| bookwriter | Roger O Hirson |
-| source material (based on play) | Harold Brighouse |
 
 ## Box Office
 

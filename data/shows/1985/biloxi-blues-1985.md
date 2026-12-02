@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "assistant to the director"
       name: "Bill Molloy"
@@ -914,10 +922,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1076,9 +1084,7 @@ No orchestra credits recorded.
 | Photographer | Jay Thompson, Martha Swope |
 | Produced in Association with | Center Theatre Group |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Neil Simon |
 | consultant | Jose Véga |
-| playwright | Neil Simon |
 | production photographer | Jay Thompson |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |

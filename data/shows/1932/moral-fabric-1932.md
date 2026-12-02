@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "G N Albyn"
+      person_id: "37353"
+    - department: "writing"
+      role: "Writer"
+      name: "G N Albyn"
+      person_id: "37353"
     - department: "direction"
       role: "director (staging)"
       name: "John F Grahame"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | G N Albyn |
-| playwright | G N Albyn |
+No other credits credits recorded.
 
 ## Box Office
 

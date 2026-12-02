@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank B Elser"
+      person_id: "35187"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank B Elser"
+      person_id: "35187"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "direction"
       role: "technical director"
       name: "Isaac Benesch"
@@ -446,8 +458,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel "Rome Haul" | Walter D. Edmonds |
-| Writer | Frank B Elser, Marc Connelly |
-| playwright | Frank B Elser |
 
 ## Box Office
 

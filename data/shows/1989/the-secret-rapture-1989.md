@@ -130,6 +130,14 @@ people:
       role: "Incidental Music"
       name: "Nick Bicât"
       person_id: "84644"
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "David Hare"
@@ -490,9 +498,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Elizabeth Himelstein |
 | First Performed at | National Theatre |
-| Writer | David Hare |
 | dialect coach | Elizabeth Himelstein |
-| playwright | David Hare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

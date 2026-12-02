@@ -605,6 +605,18 @@ people:
       role: "Vocal Arrangements"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Saidy"
+      person_id: "36625"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Arthur Partington"
@@ -797,10 +809,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1015,11 +1027,8 @@ No orchestra credits recorded.
 | Musical Research | Jay Gorney |
 | Story by | EY Harburg |
 | assistant to mr. ritchard | Bill Penn |
-| bookwriter | Fred Saidy |
 | music contractor | Sol Gusikoff |
 | settings/lighting | Jean Eckart |
-| source material (based on play) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on stories) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

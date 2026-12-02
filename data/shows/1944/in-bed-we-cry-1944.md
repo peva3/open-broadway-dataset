@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ilka Chase"
+      person_id: "48140"
+    - department: "writing"
+      role: "Writer"
+      name: "Ilka Chase"
+      person_id: "48140"
     - department: "direction"
       role: "director (staging)"
       name: "John C Wilson"
@@ -325,8 +333,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Ilka Chase |
-| Writer | Ilka Chase |
-| playwright | Ilka Chase |
 
 ## Box Office
 

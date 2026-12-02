@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "R C Sherriff"
+      person_id: "90640"
+    - department: "writing"
+      role: "Writer"
+      name: "R C Sherriff"
+      person_id: "90640"
     - department: "direction"
       role: "director (staging)"
       name: "Leonard Sillman"
@@ -309,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | R C Sherriff |
-| playwright | R C Sherriff |
+No other credits credits recorded.
 
 ## Box Office
 

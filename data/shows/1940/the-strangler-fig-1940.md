@@ -118,6 +118,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Adaptation"
+      name: "Edith Meiser"
+      person_id: "27143"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Coletti"
@@ -291,7 +295,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Edith Meiser |
 | Based on a Book | John Stephen Strange |
 
 ## Box Office

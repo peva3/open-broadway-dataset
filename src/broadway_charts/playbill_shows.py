@@ -371,6 +371,12 @@ _CANONICAL = {
     "lyrics": "Lyricist",
     "lyrics and music": "Composer and Lyricist",
     "songs": "Composer",
+    "book": "Book Writer",
+    "book adaptation": "Book Writer",
+    "libretto": "Librettist",
+    "play adaptation": "Adapter",
+    "adaptation": "Adapter",
+    "original story": "Source Material",
 }
 
 

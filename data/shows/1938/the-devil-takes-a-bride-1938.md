@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joe Bates Smith"
+      person_id: "56228"
+    - department: "writing"
+      role: "Writer"
+      name: "Joe Bates Smith"
+      person_id: "56228"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joe Bates Smith |
-| playwright | Joe Bates Smith |
+No other credits credits recorded.
 
 ## Box Office
 

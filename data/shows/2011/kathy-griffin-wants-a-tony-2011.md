@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kathy Griffin"
+      person_id: "62720"
     - department: "design"
       role: "Lighting Design"
       name: "Matt Berman"
@@ -228,7 +232,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Digital Outreach | Art Meets Commerce |
 | Presenter | Eva Price, MEP, Manny Kladitis, Robert Ahrens |
-| playwright | Kathy Griffin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

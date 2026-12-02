@@ -327,6 +327,14 @@ people:
       role: "Incidental Music"
       name: "Brian Easdale"
       person_id: "12847"
+    - department: "writing"
+      role: "adaptation"
+      name: "Rob Barron"
+      person_id: "93580"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "Bernard Hepton"
@@ -640,11 +648,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Elizabeth Montgomery |
-| Playwright | William Shakespeare |
 | Produced under the management of | S Hurok |
 | Scenic Supervisor | Mordecai Gorelik |
 | Tour Manager | Douglas Morris |
-| adaptation | Rob Barron |
 | costume supervisor | Elizabeth Montgomery |
 | music | Jonathan Sanborn |
 | scenic supervisor | Mordecai Gorelik |

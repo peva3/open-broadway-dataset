@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Writer"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "Staging"
       name: "John Golden"
@@ -327,8 +339,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Material Assistance in Direction | Robert Milton |
 | Technical Assistant to Mr. Oenslager | Isaac Benesch |
-| Writer | Guy Bolton, W Somerset Maugham |
-| playwright | W Somerset Maugham |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Lowenthal"
+      person_id: "53635"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Lowenthal"
+      person_id: "53635"
     - department: "direction"
       role: "director (staging)"
       name: "Basil Langton"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jean Lowenthal |
-| playwright | Jean Lowenthal |
+No other credits credits recorded.
 
 ## Box Office
 

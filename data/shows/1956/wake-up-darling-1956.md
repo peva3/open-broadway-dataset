@@ -140,6 +140,14 @@ people:
       role: "composer"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "writing"
+      role: "playwright"
+      name: "Alex Gottlieb"
+      person_id: "2491"
+    - department: "writing"
+      role: "Writer"
+      name: "Alex Gottlieb"
+      person_id: "2491"
     - department: "direction"
       role: "director (staging)"
       name: "Ezra Stone"
@@ -366,9 +374,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Jule Styne, Leo Robin |
 | Produced in Association with | Lee Segall, Richard Cook |
-| Writer | Alex Gottlieb |
 | assistant to stager | Robert Downing |
-| playwright | Alex Gottlieb |
 
 ## Box Office
 

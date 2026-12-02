@@ -208,6 +208,10 @@ people:
       role: "composer"
       name: "Frank Wildhorn"
       person_id: "36091"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Bram Stoker"
+      person_id: "12632"
     - department: "direction"
       role: "assistant director"
       name: "Daisy Walker"
@@ -543,7 +547,6 @@ No guest appearances recorded.
 | period movement consultant | Elizabeth Keen |
 | production photographer | Joan Marcus |
 | promotions | Margery Singer Company |
-| source material (based on novel) | Bram Stoker |
 | special effects | Chic Silber |
 | technical supervisor | Don S Gilmore |
 

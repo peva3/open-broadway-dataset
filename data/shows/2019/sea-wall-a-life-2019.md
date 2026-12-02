@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Simon Stephens"
+      person_id: "100306"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nick Payne"
+      person_id: "84696"
     - department: "direction"
       role: "director"
       name: "Carrie Cracknell"
@@ -457,10 +465,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -572,7 +580,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Aaron Lustbader, Foresight Theatrical |
 | Original Music | Stuart Earl |
-| Playwright | Nick Payne, Simon Stephens |
 | Production Management | Aurora Productions |
 | Production Photographer | Richard Hubert Smith |
 | original music | Stuart Earl |

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "writing"
+      role: "Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -343,8 +351,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Play Department | Phyllis Anderson |
 | Production Under the Supervision of | Lawrence Langner, Theresa Helburn |
-| Writer | John Patrick |
-| playwright | John Patrick |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Welty"
+      person_id: "97479"
+    - department: "writing"
+      role: "Writer"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Welty"
+      person_id: "97479"
     - department: "direction"
       role: "director"
       name: "Henry Stillman"
@@ -265,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roy Hargrave, Ruth Welty |
-| playwright | Ruth Welty |
+No other credits credits recorded.
 
 ## Box Office
 

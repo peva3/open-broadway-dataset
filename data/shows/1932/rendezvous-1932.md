@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Barton MacLane"
+      person_id: "8640"
+    - department: "writing"
+      role: "Writer"
+      name: "Barton MacLane"
+      person_id: "8640"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -431,8 +439,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Barton MacLane |
-| playwright | Barton MacLane |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Percy Robinson"
+      person_id: "88886"
+    - department: "writing"
+      role: "Writer"
+      name: "Percy Robinson"
+      person_id: "88886"
     - department: "direction"
       role: "director (staging)"
       name: "Albert De Courville"
@@ -340,10 +348,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Percy Robinson |
-| playwright | Percy Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

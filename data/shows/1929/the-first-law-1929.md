@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dmitry Scheglov"
+      person_id: "23681"
+    - department: "writing"
+      role: "Writer"
+      name: "Dmitry Scheglov"
+      person_id: "23681"
     - department: "direction"
       role: "director"
       name: "Leonid Snegoff"
@@ -225,8 +233,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation (from the Russian) | Herman Bernstein, Leonid Snegoff |
-| Writer | Dmitry Scheglov |
-| playwright | Dmitry Scheglov |
 
 ## Box Office
 

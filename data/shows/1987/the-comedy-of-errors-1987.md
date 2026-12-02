@@ -299,6 +299,14 @@ people:
       role: "Incidental music composed with"
       name: "Thaddeus Spae"
       person_id: "pbp-thaddeusspae"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "lct director of development"
       name: "Barbara M Groves"
@@ -632,8 +640,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by the Goodman Theatre in 1984 at | Los Angeles Olympic Arts Festival |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

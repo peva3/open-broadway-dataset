@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
     - department: "direction"
       role: "director"
       name: "Peter Woodthorpe"
@@ -238,7 +242,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Devised by | Emlyn Williams |
 | From the stories of | Saki |
-| playwright | Emlyn Williams |
 
 ## Box Office
 

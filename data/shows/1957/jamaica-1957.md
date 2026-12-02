@@ -602,6 +602,10 @@ people:
       role: "Dance Music and Additional Vocals"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "choreographer"
       name: "Jack Cole"
@@ -1115,7 +1119,6 @@ No orchestra credits recorded.
 | assistant to mr. lewis | Judd Mathison |
 | assistant to mr. merrick | David M Pelham |
 | assistant to oliver smith | Robert O'Hearn |
-| bookwriter | Joseph Stein |
 | orchestra personnel manager | Sol Gusikoff |
 
 ## Box Office

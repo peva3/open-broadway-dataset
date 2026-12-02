@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luigi Pirandello"
+      person_id: "70114"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -315,9 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Luigi Pirandello |
+No other credits credits recorded.
 
 ## Box Office
 

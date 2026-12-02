@@ -126,6 +126,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Auburn"
+      person_id: "21509"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Auburn"
+      person_id: "21509"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -432,10 +440,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -572,9 +580,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Charlotte Fleck |
 | MTC Producing Fund Partner | Andrew Martin Weber |
-| Playwright | David Auburn |
 | Production Photographer | Joan Marcus |
-| playwright | David Auburn |
 
 ## Box Office
 

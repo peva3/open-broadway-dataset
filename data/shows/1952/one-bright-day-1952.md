@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sigmund Miller"
+      person_id: "100215"
+    - department: "writing"
+      role: "Writer"
+      name: "Sigmund Miller"
+      person_id: "100215"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
@@ -381,10 +389,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sigmund Miller |
-| playwright | Sigmund Miller |
+No other credits credits recorded.
 
 ## Box Office
 

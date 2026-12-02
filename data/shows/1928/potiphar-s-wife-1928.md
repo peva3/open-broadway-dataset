@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar C Middleton"
+      person_id: "26886"
+    - department: "writing"
+      role: "Writer"
+      name: "Edgar C Middleton"
+      person_id: "26886"
     - department: "direction"
       role: "director (staging)"
       name: "Horace Sinclair"
@@ -335,10 +343,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edgar C Middleton |
-| playwright | Edgar C Middleton |
+No other credits credits recorded.
 
 ## Box Office
 

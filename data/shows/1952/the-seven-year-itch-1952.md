@@ -147,6 +147,14 @@ people:
       role: "Composer and Arrangements of Incidental Music"
       name: "Dana Suesse"
       person_id: "20818"
+    - department: "writing"
+      role: "playwright"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "writing"
+      role: "Writer"
+      name: "George Axelrod"
+      person_id: "38314"
     - department: "direction"
       role: "director"
       name: "John Gerstad"
@@ -437,9 +445,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Assistant | Gertrude Appelbaum |
 | Production Supervisor | Elliott Nugent |
-| Writer | George Axelrod |
 | assistant to mr. fox | Margery Quitzau |
-| playwright | George Axelrod |
 | production assistant | Gertrude Appelbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

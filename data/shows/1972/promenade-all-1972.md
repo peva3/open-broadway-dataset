@@ -129,6 +129,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David V Robison"
+      person_id: "22371"
+    - department: "writing"
+      role: "Writer"
+      name: "David V Robison"
+      person_id: "22371"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -385,8 +393,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Larc, Inc. |
-| Writer | David V Robison |
-| playwright | David V Robison |
 
 ## Box Office
 

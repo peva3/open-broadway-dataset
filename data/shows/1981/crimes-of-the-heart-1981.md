@@ -164,6 +164,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Beth Henley"
+      person_id: "10306"
     - department: "direction"
       role: "director"
       name: "Melvin Bernhardt"
@@ -531,10 +535,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -678,7 +682,6 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein, Martha Swope |
 | Production Coordinator | Brent Peek |
 | Special Effects | Chic Silber |
-| Writer | Beth Henley |
 | production coordinator | Brent Peek |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

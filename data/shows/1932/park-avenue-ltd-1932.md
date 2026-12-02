@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Deborah Beirne"
+      person_id: "22664"
+    - department: "writing"
+      role: "Writer"
+      name: "Deborah Beirne"
+      person_id: "22664"
     - department: "direction"
       role: "director"
       name: "Harold Southgate"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Deborah Beirne |
-| playwright | Deborah Beirne |
+No other credits credits recorded.
 
 ## Box Office
 

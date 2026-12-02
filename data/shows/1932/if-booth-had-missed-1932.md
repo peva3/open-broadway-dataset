@@ -300,6 +300,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brandon Thomas"
+      person_id: "12672"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Goodman"
+      person_id: "7021"
     - department: "direction"
       role: "director"
       name: "Milton Smith"
@@ -495,10 +503,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Goodman |
-| playwright | Brandon Thomas |
+No other credits credits recorded.
 
 ## Box Office
 

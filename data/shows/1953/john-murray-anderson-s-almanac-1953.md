@@ -645,8 +645,40 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "writing"
+      role: "sketches"
+      name: "Lauri Wylie"
+      person_id: "65169"
+    - department: "writing"
+      role: "Sketches"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Sumner Lock-Elliot"
+      person_id: "pbp-sumnerlockelliot"
+    - department: "writing"
+      role: "Sketches"
+      name: "Arthur Macrae"
+      person_id: "7164"
+    - department: "writing"
+      role: "Sketches"
+      name: "Herbert Farjeon"
+      person_id: "46591"
+    - department: "writing"
+      role: "Sketches"
+      name: "Lauri Wylie"
+      person_id: "65169"
+    - department: "writing"
+      role: "Sketches by"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Sketches Directed"
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "direction"
@@ -912,10 +944,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1092,7 +1124,6 @@ No guest appearances recorded.
 | Staging | John Murray Anderson |
 | choreographer | Donald Saddler |
 | director | John Murray Anderson |
-| director (sketches director) | Cyril Ritchard |
 
 ## Design
 
@@ -1142,10 +1173,6 @@ No orchestra credits recorded.
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
 | Orchestra Personnel Manager | Sol Gusikoff |
-| Sketches | Arthur Macrae, Herbert Farjeon, Jean Kerr, Lauri Wylie |
-| Sketches Directed | Cyril Ritchard |
-| Sketches by | William K Wells |
-| Writer | Sumner Lock-Elliot |
 | assistant to mr. davis | David Sackson |
 | assistant to mr. du bois | Mason Arvold |
 | assistant to mr. gilkey | Gertrude Appelbaum |
@@ -1154,7 +1181,6 @@ No orchestra credits recorded.
 | assistant to mr. saddler | Albia Kavan |
 | orchestra personnel manager | Sol Gusikoff |
 | production assistant | Frank Bradley |
-| sketches | Lauri Wylie |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

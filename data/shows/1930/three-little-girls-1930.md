@@ -463,6 +463,18 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bruno Hardt Warden"
+      person_id: "13278"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Marie Armstrong Hecht"
+      person_id: "73315"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Gertrude Purcell"
+      person_id: "40340"
     - department: "direction"
       role: "director (staging)"
       name: "J J Shubert"
@@ -694,10 +706,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Bruno Hardt Warden, Herman Feiner |
-| Book Adaptation | Gertrude Purcell, Marie Armstrong Hecht |
 | Lyrics | Harry B Smith |
 | Music | Walter Kollo |
-| bookwriter | Bruno Hardt Warden |
 
 ## Box Office
 

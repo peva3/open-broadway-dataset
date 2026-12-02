@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henning Berger"
+      person_id: "45884"
+    - department: "writing"
+      role: "Writer"
+      name: "Henning Berger"
+      person_id: "45884"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -173,10 +181,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henning Berger |
-| playwright | Henning Berger |
+No other credits credits recorded.
 
 ## Box Office
 

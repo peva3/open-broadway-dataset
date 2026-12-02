@@ -397,6 +397,18 @@ people:
       role: "Musical Director"
       name: "Maurice Rubens"
       person_id: "77218"
+    - department: "writing"
+      role: "bookwriter"
+      name: "\"i\" Harry Clarke"
+      person_id: "43841"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "F. Kalbfuss"
+      person_id: "pbp-fkalbfuss"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "R. Wilde"
+      person_id: "pbp-rwilde"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -649,8 +661,6 @@ No orchestra credits recorded.
 | Featured Songs | Berenece Kazounoff, Lee Wainer |
 | Lyrics | Earle Crooker, Edward Eliscu, Lupin Fein, Moe Jaffe |
 | Music | Haskell Brown |
-| Source Material (from the German) | F. Kalbfuss, R. Wilde |
-| bookwriter | "i" Harry Clarke |
 
 ## Box Office
 

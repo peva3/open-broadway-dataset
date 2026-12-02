@@ -139,6 +139,14 @@ people:
       role: "Music Director"
       name: "Bradley Moore"
       person_id: "pbp-bradleymoore"
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Stephen Wadsworth"
@@ -467,10 +475,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -619,10 +627,8 @@ No orchestra credits recorded.
 | Opera Voice Coach | Marlena Malas |
 | Originally Commissioned by | The Circle Repertory Company |
 | Photographer | Joan Marcus |
-| Playwright | Terrence McNally |
 | Produced by the Kennedy Center from March 25 - April 18, 2010 | The John F. Kennedy Center for the Performing Arts |
 | Voice Coach | Kate Wilson |
-| playwright | Terrence McNally |
 | presenter (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

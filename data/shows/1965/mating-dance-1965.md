@@ -201,6 +201,18 @@ people:
       role: "composer"
       name: "Albert A Beach"
       person_id: "1989"
+    - department: "writing"
+      role: "playwright"
+      name: "Helen McAvity"
+      person_id: "45429"
+    - department: "writing"
+      role: "Writer"
+      name: "Eleanor Harris Howard"
+      person_id: "pbp-eleanorharrishoward"
+    - department: "writing"
+      role: "Writer"
+      name: "Helen McAvity"
+      person_id: "45429"
     - department: "direction"
       role: "director"
       name: "Ronny Graham"
@@ -442,8 +454,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Title song | Albert A Beach, Larry Grossman |
-| Writer | Eleanor Harris Howard, Helen McAvity |
-| playwright | Helen McAvity |
 
 ## Box Office
 

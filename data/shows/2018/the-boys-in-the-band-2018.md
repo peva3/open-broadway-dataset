@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mart Crowley"
+      person_id: "75014"
+    - department: "writing"
+      role: "Playwright"
+      name: "Mart Crowley"
+      person_id: "75014"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -523,9 +531,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Bespoke Theatricals |
-| Playwright | Mart Crowley |
 | Production Management | Aurora Productions |
-| playwright | Mart Crowley |
 
 ## Box Office
 

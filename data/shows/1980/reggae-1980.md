@@ -331,6 +331,10 @@ people:
       role: "Associate Musical Director"
       name: "Michael Tschudin"
       person_id: "79242"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
     - department: "direction"
       role: "director (additional)"
       name: "Gin Andrisano"
@@ -702,7 +706,6 @@ No guest appearances recorded.
 | Musical Coordinator | Dennis Lopez |
 | Photographer | Paul Gremmler |
 | Story and book | Kendrew Lascelles |
-| bookwriter | Melvin Van Peebles |
 | conceiver | Michael Butler |
 | dance captain | Lewis Whitlock |
 | music contractor | Joe Wilder |

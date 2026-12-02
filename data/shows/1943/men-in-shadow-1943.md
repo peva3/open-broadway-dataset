@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Hayley Bell"
+      person_id: "75851"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Hayley Bell"
+      person_id: "75851"
     - department: "direction"
       role: "director"
       name: "Roy Hargrave"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary Hayley Bell |
-| playwright | Mary Hayley Bell |
+No other credits credits recorded.
 
 ## Box Office
 

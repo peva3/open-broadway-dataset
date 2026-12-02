@@ -349,6 +349,10 @@ people:
       role: "Music Orchestrations"
       name: "Gerard Calvi"
       person_id: "40027"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Dhéry"
+      person_id: "93983"
     - department: "direction"
       role: "choreographer"
       name: "Colette Brosset"
@@ -634,7 +638,6 @@ No orchestra credits recorded.
 | Book | Robert Dhéry |
 | Lyrics | Harold J Rome |
 | Music | Gerard Calvi |
-| bookwriter | Robert Dhéry |
 
 ## Box Office
 

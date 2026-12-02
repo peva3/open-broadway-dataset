@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "George M Cohan"
+      person_id: "39064"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -338,9 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | George M Cohan |
 | From the Novel By | Earl Derr Biggers |
-| playwright | George M Cohan |
 
 ## Box Office
 

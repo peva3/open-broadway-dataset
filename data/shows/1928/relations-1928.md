@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Clark"
+      person_id: "27769"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Clark"
+      person_id: "27769"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clark"
@@ -250,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Clark |
-| playwright | Edward Clark |
+No other credits credits recorded.
 
 ## Box Office
 

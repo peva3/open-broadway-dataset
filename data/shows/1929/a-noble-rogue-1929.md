@@ -364,6 +364,10 @@ people:
       role: "Musical Director"
       name: "Jack Press"
       person_id: "50572"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Kenyon Scott"
+      person_id: "63540"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Gilmore"
@@ -583,7 +587,6 @@ No orchestra credits recorded.
 | Lyrics | Kenyon Scott |
 | Music | Kenyon Scott |
 | Production Supervisor | Adrian S Perrin |
-| bookwriter | Kenyon Scott |
 | production supervisor | Adrian S Perrin |
 
 ## Box Office

@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Rossen"
+      person_id: "94757"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Rossen"
+      person_id: "94757"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Rossen"
@@ -373,10 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Rossen |
-| playwright | Robert Rossen |
+No other credits credits recorded.
 
 ## Box Office
 

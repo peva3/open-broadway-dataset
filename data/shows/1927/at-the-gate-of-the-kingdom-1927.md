@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Knut Hamsun"
+      person_id: "64087"
+    - department: "writing"
+      role: "Writer"
+      name: "Knut Hamsun"
+      person_id: "64087"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Boleslavsky"
@@ -259,10 +267,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Knut Hamsun |
-| playwright | Knut Hamsun |
+No other credits credits recorded.
 
 ## Box Office
 

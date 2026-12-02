@@ -160,6 +160,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Grunwald"
+      person_id: "2951"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Engel"
+      person_id: "2612"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Grunwald"
+      person_id: "2951"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Fanny Hatton"
+      person_id: "33445"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Frederic Hatton"
+      person_id: "36805"
     - department: "direction"
       role: "director (staging)"
       name: "David Belasco"
@@ -322,11 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Fanny Hatton, Frederic Hatton |
-| Writer | Alexander Engel, Alfred Grunwald |
-| playwright | Alfred Grunwald |
+No other credits credits recorded.
 
 ## Box Office
 

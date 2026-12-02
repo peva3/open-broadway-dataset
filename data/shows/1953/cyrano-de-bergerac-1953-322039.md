@@ -363,6 +363,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Spanish adaptation"
+      name: "Señor Vila"
+      person_id: "pbp-senorvila"
+    - department: "writing"
+      role: "Spanish adaptation"
+      name: "Señor Tintore"
+      person_id: "pbp-senortintore"
     - department: "direction"
       role: "director (staging)"
       name: "Alejandro Ulloa"
@@ -586,11 +602,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Spanish adaptation | Señor Tintore, Señor Vila |
-| Writer | Edmond Rostand |
-| playwright | Edmond Rostand |
+No other credits credits recorded.
 
 ## Box Office
 

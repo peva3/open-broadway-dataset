@@ -655,6 +655,14 @@ people:
       role: "Assistant Conductor"
       name: "Teresa Montes"
       person_id: "103450"
+    - department: "writing"
+      role: "source material (suggested by life and works)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -1174,10 +1182,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1433,13 +1441,11 @@ No guest appearances recorded.
 | Music Contractor | Martin Grupp |
 | Suggested by the life and works of | Miguel de Cervantes |
 | Technical Advisor | John Higgins |
-| Writer | Dale Wasserman |
 | assistant to mr. bay | John Braden |
 | assistant to mr. marre | Edward Roll |
 | dance captain | Eddie Roll |
 | production assistant | Dwight Frye |
 | settings/lighting | Howard Bay |
-| source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical advisor | John Higgins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

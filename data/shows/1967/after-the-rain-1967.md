@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Bowen"
+      person_id: "56941"
+    - department: "writing"
+      role: "Writer"
+      name: "John Bowen"
+      person_id: "56941"
     - department: "direction"
       role: "director"
       name: "Vivian Matalon"
@@ -420,10 +428,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | John Roberts |
 | Sets executed | Paul Morrison |
-| Writer | John Bowen |
 | assistant to miss musser | Ken Billington |
 | assistant to mr. rodriguez | Robert Pusilo |
-| playwright | John Bowen |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

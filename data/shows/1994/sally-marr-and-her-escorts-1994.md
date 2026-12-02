@@ -81,6 +81,18 @@ people:
       role: "Incidental Music"
       name: "Tim Weil"
       person_id: "105010"
+    - department: "writing"
+      role: "playwright"
+      name: "Erin Sanders"
+      person_id: "31391"
+    - department: "writing"
+      role: "Writer"
+      name: "Joan Rivers"
+      person_id: "56011"
+    - department: "writing"
+      role: "Writer"
+      name: "Lonny Price"
+      person_id: "68495"
     - department: "direction"
       role: "director"
       name: "Lonny Price"
@@ -392,10 +404,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -537,8 +549,6 @@ No guest appearances recorded.
 | Suggested by the life of | Sally Marr |
 | Technical Supervisor | Neil A Mazzella |
 | Writen | Erin Sanders |
-| Writer | Joan Rivers, Lonny Price |
-| playwright | Erin Sanders |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Donald Tick |
 

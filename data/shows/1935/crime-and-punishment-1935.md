@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fyodor Mikhaylovitch Dostoyevsky"
+      person_id: "37249"
+    - department: "writing"
+      role: "Writer"
+      name: "Fyodor Mikhaylovitch Dostoyevsky"
+      person_id: "37249"
     - department: "direction"
       role: "director (staging)"
       name: "Victor Wolfson"
@@ -383,8 +391,6 @@ No orchestra credits recorded.
 | Adapted from the Dramatization | Victor Trivas, Victor Wolfson |
 | From the Dramatization | Georg Schdanoff, Victor Trivas |
 | Translator | Sonia Gordon Brown |
-| Writer | Fyodor Mikhaylovitch Dostoyevsky |
-| playwright | Fyodor Mikhaylovitch Dostoyevsky |
 
 ## Box Office
 

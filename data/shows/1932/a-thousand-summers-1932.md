@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Merrill Rogers"
+      person_id: "78291"
+    - department: "writing"
+      role: "Writer"
+      name: "Merrill Rogers"
+      person_id: "78291"
     - department: "direction"
       role: "technical director"
       name: "Isaac Benisch"
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Technical Staff | Isaac Benisch |
-| Writer | Merrill Rogers |
-| playwright | Merrill Rogers |
 | theatre owner / operator | The Selwyns |
 
 ## Box Office

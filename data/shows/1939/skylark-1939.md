@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samson Raphelson"
+      person_id: "98292"
+    - department: "writing"
+      role: "Writer"
+      name: "Samson Raphelson"
+      person_id: "98292"
     - department: "direction"
       role: "director (staging)"
       name: "Samson Raphelson"
@@ -307,9 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Samson Raphelson |
 | assistant to mr. oenslager | Isaac Benesch |
-| playwright | Samson Raphelson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

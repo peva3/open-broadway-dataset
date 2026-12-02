@@ -518,6 +518,14 @@ people:
       role: "Orchestrator"
       name: "Carroll Huxley"
       person_id: "pbp-carrollhuxley"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Hans Christian Andersen"
+      person_id: "43094"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jay Thompson"
+      person_id: "53360"
     - department: "direction"
       role: "publicity director"
       name: "Ben Kornzweig"
@@ -846,10 +854,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1070,10 +1078,8 @@ No orchestra credits recorded.
 | assistant to the eckarts (costumes) | Hazel Roy |
 | assistant to the eckarts (scenery) | Peter Harvey |
 | assistant to the manager | Paul B Berkowsky |
-| bookwriter | Jay Thompson |
 | dance captain | David Neuman |
 | settings/costumes | William Eckart |
-| source material (based on story) | Hans Christian Andersen |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

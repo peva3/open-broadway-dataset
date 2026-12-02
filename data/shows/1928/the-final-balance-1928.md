@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Pinski"
+      person_id: "22142"
+    - department: "writing"
+      role: "Writer"
+      name: "David Pinski"
+      person_id: "22142"
     - department: "direction"
       role: "director"
       name: "Theodore Viehman"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | David Pinski |
-| playwright | David Pinski |
+No other credits credits recorded.
 
 ## Box Office
 

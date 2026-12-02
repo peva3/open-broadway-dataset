@@ -649,6 +649,10 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (staging)"
       name: "John Kennedy"
@@ -945,7 +949,6 @@ No orchestra credits recorded.
 | Book | Dorothy Fields, Herbert Fields |
 | Lyrics | Dorothy Fields |
 | Music | Sigmund Romberg |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

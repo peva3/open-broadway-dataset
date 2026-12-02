@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Bennett"
+      person_id: "6698"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Bennett"
+      person_id: "6698"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblock"
+      person_id: "28045"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Stillman"
@@ -333,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arnold Bennett, Edward Knoblock |
-| playwright | Arnold Bennett |
+No other credits credits recorded.
 
 ## Box Office
 

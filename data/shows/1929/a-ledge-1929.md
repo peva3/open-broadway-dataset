@@ -96,7 +96,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,8 +254,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a Short Story by | Henry Holt |
-| Writer | Paul Osborn |
-| playwright | Paul Osborn |
 
 ## Box Office
 

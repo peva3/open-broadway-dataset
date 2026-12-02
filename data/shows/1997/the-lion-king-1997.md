@@ -2076,6 +2076,10 @@ people:
       role: "Music Supervisor"
       name: "Sean Mayes"
       person_id: "pbp-seanmayes"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Linda Woolverton"
+      person_id: "67840"
     - department: "direction"
       role: "resident director"
       name: "Brian Hill"
@@ -11782,10 +11786,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -12589,7 +12593,6 @@ No guest appearances recorded.
 | production photographer | Joan Marcus |
 | project manager | Todd Lacy |
 | resident dance supervisor | Ruthlyn Salomons |
-| source material (based on screenplay) | Linda Woolverton |
 
 ## Box Office
 

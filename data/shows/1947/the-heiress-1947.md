@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustus Goetz"
+      person_id: "7731"
     - department: "direction"
       role: "director"
       name: "Jed Harris"
@@ -447,8 +459,6 @@ No orchestra credits recorded.
 | Executive in Charge | Shirley Berick |
 | Manager | Rube Bernstein |
 | Suggested by the novel <i>Washington Square</i> | Henry James |
-| Writer | Augustus Goetz, Ruth Goetz |
-| playwright | Ruth Goetz |
 
 ## Box Office
 

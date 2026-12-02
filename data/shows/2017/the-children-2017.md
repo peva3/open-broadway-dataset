@@ -88,6 +88,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Lucy Kirkwood"
+      person_id: "pbp-lucykirkwood"
     - department: "direction"
       role: "director"
       name: "James Macdonald"
@@ -519,7 +523,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Ben Furey |
 | Fight Consultant | Lisa Kopitsky |
-| Playwright | Lucy Kirkwood |
 | Producing Fund Partner | Andrew Martin Weber |
 | Production Photography | Matthew Murphy |
 

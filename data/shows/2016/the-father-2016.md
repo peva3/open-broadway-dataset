@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Playwright"
+      name: "Florian Zeller"
+      person_id: "34341"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -455,10 +463,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -586,12 +594,10 @@ No orchestra credits recorded.
 | Illusion Consultant | Jim Steinmeyer |
 | MTC Production | Bethany Weinstein Stewert, Joshua Helman |
 | Original Production | Theatre Royal Bath |
-| Playwright | Florian Zeller |
 | Producing Fund Partner | Andrew Martin Weber |
 | Production Photographer | Joan Marcus |
 | Translated by | Christopher Hampton |
 | illusion consultant | Jim Steinmeyer |
-| playwright | August Strindberg |
 | producing fund partner | Andrew Martin Weber |
 
 ## Box Office

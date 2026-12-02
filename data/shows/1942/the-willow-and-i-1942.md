@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "writing"
+      role: "Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "director"
       name: "Donald Blackwell"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Patrick |
-| playwright | John Patrick |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -281,6 +281,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -623,10 +631,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -794,11 +802,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | Original Music | Bill Frisell |
-| Playwright | George Bernard Shaw |
 | Production Photography | Joan Marcus |
 | Production in association with | Eddie Marks/Ostar |
 | Weapons Consultant | Thomas Schall |
-| playwright | George Bernard Shaw |
 
 ## Box Office
 

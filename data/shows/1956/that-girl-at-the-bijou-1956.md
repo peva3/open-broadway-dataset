@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Iva Kitchell"
+      person_id: "49083"
     - department: "direction"
       role: "director"
       name: "Gene Perlowin"
@@ -215,7 +219,6 @@ No orchestra credits recorded.
 | Book | Iva Kitchell |
 | Featured songs | Harvey Brown |
 | Pianist | Harvey Brown |
-| bookwriter | Iva Kitchell |
 
 ## Box Office
 

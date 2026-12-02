@@ -300,6 +300,10 @@ people:
       role: "Orchestration"
       name: "William G Moore"
       person_id: "110651"
+    - department: "writing"
+      role: "bookwriter"
+      name: "H C Greene"
+      person_id: "42535"
     - department: "direction"
       role: "choreographer"
       name: "Russell Markert"
@@ -525,7 +529,6 @@ No orchestra credits recorded.
 | Music | Harry Archer |
 | Orchestra | Count Berni Vici and his Symphonic Girls |
 | Pickings Club Orchestra | Peek-A-Boo Jimmie and His Band |
-| bookwriter | H C Greene |
 
 ## Box Office
 

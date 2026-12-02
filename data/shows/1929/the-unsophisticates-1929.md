@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Delf"
+      person_id: "43902"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Delf"
+      person_id: "43902"
     - department: "direction"
       role: "director (staging)"
       name: "Ralph Murphy"
@@ -439,10 +447,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Delf |
-| playwright | Harry Delf |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -60,6 +60,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Coble"
+      person_id: "31132"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eric Coble"
+      person_id: "31132"
     - department: "direction"
       role: "director"
       name: "Molly Smith"
@@ -361,10 +369,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -481,11 +489,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Eric Coble |
 | Produced in Association with | Franklin Theatrical, James Seiler and David Smith, James Simon &amp; Stephen Ganns, James Valletti, Jonathan Demar, Neal Rubinstein, R Erin Craig, Tony McAnany |
 | Production Photographer | Joan Marcus |
 | Special Promotions | Jeffrey Solis |
-| playwright | Eric Coble |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

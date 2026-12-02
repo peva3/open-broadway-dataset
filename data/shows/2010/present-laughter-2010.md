@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -541,10 +549,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -709,12 +717,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | Photographer | Joan Marcus |
-| Playwright | Noel Coward |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Alexander Dodge |
 | dialect coach | Deborah Hecht |
-| playwright | Noel Coward |
 | production photographer | Joan Marcus |
 
 ## Box Office

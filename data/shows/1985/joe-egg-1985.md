@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Nichols"
+      person_id: "89357"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Nichols"
+      person_id: "89357"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -467,10 +475,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -601,9 +609,7 @@ No music credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Peter Nichols |
 | ms. gleason's fur | The Dunham Brothers |
-| playwright | Peter Nichols |
 | production photographer | Martha Swope |
 | technical supervisor | Inc. Theatrical Services |
 

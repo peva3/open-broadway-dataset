@@ -158,6 +158,10 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Burns"
+      person_id: "6887"
     - department: "direction"
       role: "director (staging)"
       name: "Gerald Freedman"
@@ -350,7 +354,6 @@ No orchestra credits recorded.
 | Book | Arthur Burns |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| bookwriter | Arthur Burns |
 
 ## Box Office
 

@@ -403,6 +403,18 @@ people:
       role: "Choral Music Director"
       name: "Eva Jessye"
       person_id: "32612"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "George Gershwin"
+      person_id: "38779"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -643,10 +655,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Dorothy Heyward, DuBose Heyward |
-| Book Adaptation | DuBose Heyward, George Gershwin |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
-| librettist | DuBose Heyward |
 
 ## Box Office
 

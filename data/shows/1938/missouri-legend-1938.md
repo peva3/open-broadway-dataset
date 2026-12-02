@@ -175,6 +175,14 @@ people:
       role: "Musical Director"
       name: "Albert Pearl"
       person_id: "2191"
+    - department: "writing"
+      role: "playwright"
+      name: "E B Ginty"
+      person_id: "26034"
+    - department: "writing"
+      role: "Writer"
+      name: "E B Ginty"
+      person_id: "26034"
     - department: "direction"
       role: "Staging"
       name: "Guthrie McClintic"
@@ -408,8 +416,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Max Gordon |
 | Production Design | John Koenig |
-| Writer | E B Ginty |
-| playwright | E B Ginty |
 
 ## Box Office
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Raymond Bond"
+      person_id: "91675"
+    - department: "writing"
+      role: "Writer"
+      name: "Raymond Bond"
+      person_id: "91675"
     - department: "direction"
       role: "Staging"
       name: "Harry Hayden"
@@ -256,10 +264,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Raymond Bond |
-| playwright | Raymond Bond |
+No other credits credits recorded.
 
 ## Box Office
 

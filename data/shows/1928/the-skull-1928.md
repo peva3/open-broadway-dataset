@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard J McOwen"
+      person_id: "9620"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry E Humphrey"
+      person_id: "43930"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard J McOwen"
+      person_id: "9620"
     - department: "direction"
       role: "director (staging)"
       name: "Victor Morley"
@@ -262,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernard J McOwen, Harry E Humphrey |
-| playwright | Bernard J McOwen |
+No other credits credits recorded.
 
 ## Box Office
 

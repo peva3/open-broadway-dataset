@@ -274,6 +274,10 @@ people:
       role: "Musical Director"
       name: "Jerry Goldberg"
       person_id: "54933"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sandy Wilson"
+      person_id: "98564"
     - department: "direction"
       role: "choreographer"
       name: "Buddy Schwab"
@@ -460,10 +464,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -607,7 +611,6 @@ No orchestra credits recorded.
 | Book | Sandy Wilson |
 | Lyrics | Sandy Wilson |
 | Music | Sandy Wilson |
-| bookwriter | Sandy Wilson |
 | production assistant | Ronald Snyder |
 | settings/costumes | Margaret Brownfoot |
 

@@ -626,6 +626,18 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (translation)"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Adaptation from \"Liliom\" by"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -1073,7 +1085,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation from "Liliom" by | Benjamin F Glazer |
 | Based on the Play "Liliom" | Ferenc Molnár |
 | Book | Oscar Hammerstein II |
 | Dance Arrangements | Trude Rittman |
@@ -1085,8 +1096,6 @@ No orchestra credits recorded.
 | assistant to mr. white | John Birchenall |
 | orchestra personnel manager | Sol Gusikoff |
 | production assistant | Bea Lawrence |
-| source material (based on play) | Ferenc Molnár |
-| source material (translation) | Benjamin F Glazer |
 | theatre operator | Magoro Operating Corporation |
 
 ## Box Office

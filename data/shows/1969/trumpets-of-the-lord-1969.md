@@ -145,6 +145,14 @@ people:
       role: "Musical Director"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Howard A Roberts"
+      person_id: "47344"
     - department: "direction"
       role: "director"
       name: "Theodore Mann"
@@ -378,9 +386,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Vinnette Carroll |
-| Music Adaptation | Howard A Roberts |
 | Music Arrangements | Howard A Roberts |
-| bookwriter | Vinnette Carroll |
 
 ## Box Office
 

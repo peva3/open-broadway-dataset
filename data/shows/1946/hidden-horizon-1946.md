@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Agatha Christie"
+      person_id: "pbp-agathachristie"
     - department: "direction"
       role: "Staging"
       name: "Albert De Courville"
@@ -326,7 +330,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Book "Murder on the Nile" by | Agatha Christie |
 | Produced in Association with | Albert De Courville |
-| Writer | Agatha Christie |
 
 ## Box Office
 

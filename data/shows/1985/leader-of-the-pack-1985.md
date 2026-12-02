@@ -353,6 +353,14 @@ people:
       role: "Vocal Arrangements"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Melanie Mintz"
+      person_id: "78047"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Jimmy Vivino"
+      person_id: "55716"
     - department: "direction"
       role: "assistant to the director"
       name: "Geneva Burke"
@@ -798,14 +806,12 @@ No orchestra credits recorded.
 | Dance Captain | Keith McDaniel |
 | Featured Songs | Ellen Foley, Ellie Greenwich, George "Shadow" Morton, Jeff Barry, Jeff Kent, Phil Spector, Tony Powers |
 | Liner Notes | Anne Beatts |
-| Music Adaptation | Jimmy Vivino |
 | Musical Coordinator | Mel Rodnon |
 | Opening Dance Sequence Composed | Harold Wheeler |
 | Photographer | Martha Swope |
 | Production Coordinator | Mary T Nealon |
 | Production Logo and Playbill Cover Design | Tony Walton |
 | Special Effects | Chic Silber |
-| bookwriter | Melanie Mintz |
 | dance captain | Keith McDaniel |
 | musical coordinator | Mel Rodnon |
 | production associate | Alan Palmer |

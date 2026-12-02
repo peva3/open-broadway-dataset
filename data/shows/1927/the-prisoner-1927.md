@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emil Bernhard"
+      person_id: "30572"
+    - department: "writing"
+      role: "Writer"
+      name: "Emil Bernhard"
+      person_id: "30572"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -258,8 +266,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Alexander Berkman |
-| Writer | Emil Bernhard |
-| playwright | Emil Bernhard |
 
 ## Box Office
 

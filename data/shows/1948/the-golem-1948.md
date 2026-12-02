@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H Levik"
+      person_id: "42651"
+    - department: "writing"
+      role: "Writer"
+      name: "H Levik"
+      person_id: "42651"
     - department: "direction"
       role: "director"
       name: "B Varshilov"
@@ -231,10 +239,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | H Levik |
-| playwright | H Levik |
+No other credits credits recorded.
 
 ## Box Office
 

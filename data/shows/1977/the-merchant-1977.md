@@ -267,6 +267,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Wesker"
+      person_id: "6754"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Wesker"
+      person_id: "6754"
     - department: "direction"
       role: "director"
       name: "John Dexter"
@@ -602,9 +610,7 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | SRO Productions, Ltd. |
 | Sound Consultant | Otts Munderloh |
-| Writer | Arnold Wesker |
 | lighting supervisor | Andrea Wilson |
-| playwright | Arnold Wesker |
 | production photographer | Martha Swope |
 | sound consultant | Otts Munderloh |
 

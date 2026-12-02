@@ -310,22 +310,34 @@ people:
       role: "Orchestrator"
       name: "Cornell Tamassey"
       person_id: "19832"
+    - department: "writing"
+      role: "sketches"
+      name: "JB Rosenberg"
+      person_id: "49864"
+    - department: "writing"
+      role: "director (sketches director)"
+      name: "Lawrence Hurdle"
+      person_id: "65317"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "JB Rosenberg"
+      person_id: "49864"
+    - department: "writing"
+      role: "Sketch Director"
+      name: "Lawrence Hurdle"
+      person_id: "65317"
     - department: "direction"
       role: "choreographer"
       name: "John Wray"
       person_id: "58864"
     - department: "direction"
-      role: "director (sketches director)"
-      name: "Lawrence Hurdle"
-      person_id: "65317"
-    - department: "direction"
       role: "orchestra director"
       name: "Lee Wainer"
       person_id: "65759"
-    - department: "direction"
-      role: "Sketch Director"
-      name: "Lawrence Hurdle"
-      person_id: "65317"
     - department: "direction"
       role: "Choreographer"
       name: "Charles Weidman"
@@ -529,9 +541,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Charles Weidman, John Wray |
-| Sketch Director | Lawrence Hurdle |
 | choreographer | John Wray |
-| director (sketches director) | Lawrence Hurdle |
 | orchestra director | Lee Wainer |
 
 ## Design
@@ -572,13 +582,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | JB Rosenberg, June Carroll |
-| Additional Sketches | JB Rosenberg, June Carroll |
 | Book | John Lund |
 | Lighting Consultant | Carlton Winkler |
 | Lyrics | John Lund |
 | Music | Lee Wainer |
 | Orchestra Direction | Lee Wainer |
-| sketches | JB Rosenberg |
 
 ## Box Office
 

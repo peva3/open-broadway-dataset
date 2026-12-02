@@ -232,6 +232,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "Director"
       name: "Kenny Leon"
@@ -786,7 +790,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Captain | Neal Bledsoe |
 | General Management | 101 Productions, Ltd., Christopher Taggart |
-| Playwright | William Shakespeare |
 | Production Management | Neil A Mazzella |
 | Production Photography | Julieta Cervantes |
 | Shakespeare Consultant | James Shapiro |

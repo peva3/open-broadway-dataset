@@ -516,6 +516,10 @@ people:
       role: "Musical Director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert T Tarrant"
+      person_id: "94870"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -789,7 +793,6 @@ No orchestra credits recorded.
 | Book | Herman Meyer, Joe Frisco, Paul Gerard Smith, Robert T Tarrant, WC Fields |
 | Lyrics | Grace Henry |
 | Music | Morris Hamilton |
-| bookwriter | Robert T Tarrant |
 
 ## Box Office
 

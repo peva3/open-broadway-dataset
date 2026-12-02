@@ -229,6 +229,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -759,11 +767,9 @@ No music credits recorded.
 | Photographer | Joan Marcus |
 | Production Staff | Peter Jay Sharp |
 | Set Design | John Lee Beatty |
-| Writer | Richard Brinsley Sheridan |
 | dance captain | Sarah Zimmerman |
 | dialect coach | Elizabeth A Smith |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Richard Brinsley Sheridan |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

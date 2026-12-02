@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Bart"
+      person_id: "53433"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Bart"
+      person_id: "53433"
+    - department: "writing"
+      role: "Source Material (from the Italian)"
+      name: "Gennaro Mario Curci"
+      person_id: "38157"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Elmore"
@@ -246,11 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the Italian) | Gennaro Mario Curci |
-| Writer | Jean Bart |
-| playwright | Jean Bart |
+No other credits credits recorded.
 
 ## Box Office
 

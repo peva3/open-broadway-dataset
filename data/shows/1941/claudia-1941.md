@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose Franken"
+      person_id: "96105"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "direction"
       role: "director"
       name: "Rose Franken"
@@ -310,8 +318,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Rose Franken |
-| playwright | Rose Franken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

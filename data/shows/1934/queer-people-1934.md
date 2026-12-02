@@ -307,6 +307,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Floyd"
+      person_id: "57464"
+    - department: "writing"
+      role: "Writer"
+      name: "John Floyd"
+      person_id: "57464"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -517,8 +525,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a Novel by | Carroll Graham, Garrett Graham |
-| Writer | John Floyd |
-| playwright | John Floyd |
 
 ## Box Office
 

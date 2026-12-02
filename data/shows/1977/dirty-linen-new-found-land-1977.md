@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "director"
       name: "\"i\" Ed Berman"
@@ -441,8 +449,6 @@ No orchestra credits recorded.
 | Production Crew | Daniel Ostroff |
 | Scenery and Costumes Supervised | Lawrence S King |
 | Scenery and Costumes Supervisor | Michael Yeargan |
-| Writer | Tom Stoppard |
-| playwright | Tom Stoppard |
 | production associate | Marjorie Martin |
 | production coordinator | Daniel Ostroff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "AR Gurney"
+      person_id: "429"
+    - department: "writing"
+      role: "Writer"
+      name: "AR Gurney"
+      person_id: "429"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -519,8 +527,6 @@ No orchestra credits recorded.
 | Originally Presented | The Long Wharf Theatre |
 | Photographer | Anita Shevett, Steve Shevett |
 | Scenic Consultant | John Lee Beatty |
-| Writer | AR Gurney |
-| playwright | AR Gurney |
 | production photographer | Steve Shevett |
 | scenic consultant | John Lee Beatty |
 | theatre operator | Inc. Maria Productions |

@@ -377,6 +377,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Harris"
+      person_id: "30157"
+    - department: "writing"
+      role: "Source Material"
+      name: "Philip Van Doren Stern"
+      person_id: "pbp-philipvandorenstern"
     - department: "direction"
       role: "director (staging)"
       name: "Felix Brentano"
@@ -585,10 +593,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Philip Van Doren Stern |
-| Writer | Elmer Harris |
+No other credits credits recorded.
 
 ## Box Office
 

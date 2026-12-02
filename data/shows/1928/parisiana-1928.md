@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Vincent Valentini"
+      person_id: "107481"
     - department: "direction"
       role: "director"
       name: "Vincent Valentini"
@@ -305,7 +309,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Vincent Valentini |
-| bookwriter | Vincent Valentini |
 
 ## Box Office
 

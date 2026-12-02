@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "Director"
       name: "James Light"
@@ -302,8 +310,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Narrator's Text | Eugene O'Neill Jr., Harry G. Alsberg |
-| Playwright | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

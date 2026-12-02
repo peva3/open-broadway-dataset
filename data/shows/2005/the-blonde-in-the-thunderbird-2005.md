@@ -61,6 +61,18 @@ people:
       role: "Orchestrations"
       name: "Doug Walter"
       person_id: "25622"
+    - department: "writing"
+      role: "source material (based on books)"
+      name: "Suzanne Somers"
+      person_id: "102387"
+    - department: "writing"
+      role: "Writer"
+      name: "Mitzie Welch"
+      person_id: "81244"
+    - department: "writing"
+      role: "Writer"
+      name: "Ken Welch"
+      person_id: "63247"
     - department: "direction"
       role: "director"
       name: "Mitzie Welch"
@@ -331,12 +343,10 @@ No orchestra credits recorded.
 | Production Photography | Joan Marcus |
 | Production Supervisor | Roger Ball |
 | Technical Supervision | Overlap Productions, Tony Hauser |
-| Writer | Ken Welch, Mitzie Welch |
 | musical coordinator | John Miller |
 | production assistant | Cyrille Blackburn |
 | production photographer | Joan Marcus |
 | production supervisor | Roger Ball |
-| source material (based on books) | Suzanne Somers |
 | technical supervisor | Overlap Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -300,6 +300,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "S Tretyakov"
+      person_id: "97682"
+    - department: "writing"
+      role: "Writer"
+      name: "S Tretyakov"
+      person_id: "97682"
+    - department: "writing"
+      role: "Source Material"
+      name: "Leo Lania"
+      person_id: "pbp-leolania"
     - department: "direction"
       role: "director"
       name: "Herbert J Biberman"
@@ -486,11 +498,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Leo Lania |
-| Writer | S Tretyakov |
-| playwright | S Tretyakov |
+No other credits credits recorded.
 
 ## Box Office
 

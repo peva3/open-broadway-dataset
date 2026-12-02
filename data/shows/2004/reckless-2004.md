@@ -158,6 +158,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Craig Lucas"
+      person_id: "19977"
+    - department: "writing"
+      role: "playwright assistant"
+      name: "Marc Parees"
+      person_id: "72037"
+    - department: "writing"
+      role: "Playwright"
+      name: "Craig Lucas"
+      person_id: "19977"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -537,10 +549,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -705,11 +717,8 @@ No orchestra credits recorded.
 | MTC Literary Manager | Emily Shooltz |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | Craig Lucas |
 | Set Design | Allen Moyer |
 | Sign Language Consultant | Lewis Merkin |
-| playwright | Craig Lucas |
-| playwright assistant | Marc Parees |
 | production assistant | Christine Zinno |
 
 ## Box Office

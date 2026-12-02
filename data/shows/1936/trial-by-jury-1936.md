@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Moulan"
@@ -226,11 +238,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | W S Gilbert |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -196,6 +196,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "Director"
       name: "Charles Grodin"
@@ -505,10 +513,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herb Gardner |
-| playwright | Herb Gardner |
+No other credits credits recorded.
 
 ## Box Office
 

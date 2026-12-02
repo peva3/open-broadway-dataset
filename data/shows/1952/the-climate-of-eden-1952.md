@@ -196,6 +196,14 @@ people:
       role: "Incidental Music"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "playwright"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "director (staging)"
       name: "Moss Hart"
@@ -453,8 +461,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Shadows More Among Them" | Edgar Mittelholzer |
-| Writer | Moss Hart |
-| playwright | Moss Hart |
 
 ## Box Office
 

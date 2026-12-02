@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Divine"
+      person_id: "16180"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Divine"
+      person_id: "16180"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hart"
@@ -340,10 +348,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Divine |
-| playwright | Charles Divine |
+No other credits credits recorded.
 
 ## Box Office
 

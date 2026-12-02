@@ -154,6 +154,14 @@ people:
       role: "Incidental Music"
       name: "Alan Hovhaness"
       person_id: "1842"
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Odets"
@@ -367,10 +375,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clifford Odets |
-| playwright | Clifford Odets |
+No other credits credits recorded.
 
 ## Box Office
 

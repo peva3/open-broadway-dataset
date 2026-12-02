@@ -34,6 +34,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Victor Victor"
+      person_id: "107258"
     - department: "direction"
       role: "director"
       name: "Ira Silberstein"
@@ -194,9 +198,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Victor Victor |
+No other credits credits recorded.
 
 ## Box Office
 

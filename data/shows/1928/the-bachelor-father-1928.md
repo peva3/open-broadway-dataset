@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
     - department: "direction"
       role: "director (staging)"
       name: "David Belasco"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Childs Carpenter |
-| playwright | Edward Childs Carpenter |
+No other credits credits recorded.
 
 ## Box Office
 

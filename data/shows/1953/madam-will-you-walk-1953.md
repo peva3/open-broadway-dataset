@@ -203,6 +203,14 @@ people:
       role: "Incidental Music"
       name: "Max Marlin"
       person_id: "77367"
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -426,9 +434,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costumes Supervised | Alvin Colt |
-| Writer | Sidney Howard |
 | costumes supervisor | Alvin Colt |
-| playwright | Sidney Howard |
 
 ## Box Office
 

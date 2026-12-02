@@ -326,6 +326,10 @@ people:
       role: "Musical Director"
       name: "Julie McBride"
       person_id: "61218"
+    - department: "writing"
+      role: "original bookwriter"
+      name: "Jeff Whitty"
+      person_id: "54242"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -1189,7 +1193,6 @@ No guest appearances recorded.
 | Songs by | The Go-Go's |
 | Synthesizer Programmer | Randy Cohen |
 | adapted book | James Magruder |
-| original bookwriter | Jeff Whitty |
 
 ## Box Office
 

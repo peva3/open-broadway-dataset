@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Hackett"
+      person_id: "109092"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Hackett"
+      person_id: "109092"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar Selwyn"
@@ -251,10 +259,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Walter Hackett |
-| playwright | Walter Hackett |
+No other credits credits recorded.
 
 ## Box Office
 

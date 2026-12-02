@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jay Mallory"
+      person_id: "53314"
+    - department: "writing"
+      role: "Writer"
+      name: "Jay Mallory"
+      person_id: "53314"
     - department: "direction"
       role: "director (staging)"
       name: "Tyrone Guthrie"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jay Mallory |
-| playwright | Jay Mallory |
+No other credits credits recorded.
 
 ## Box Office
 

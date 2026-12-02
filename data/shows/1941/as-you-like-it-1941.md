@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - department: "direction"
       role: "director"
       name: "Eugene S Bryden"
@@ -414,10 +426,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Ben A Boyar |
 | Music | Henry Holt |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

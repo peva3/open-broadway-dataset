@@ -260,6 +260,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - department: "writing"
+      role: "Writer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
     - department: "direction"
       role: "director"
       name: "Richard Foreman"
@@ -580,8 +588,6 @@ No orchestra credits recorded.
 | Photographer | Roger Greenawalt |
 | Poster Design | Maurice Sendak |
 | Sound Consultant | Abe Jacob |
-| Writer | Stuart Ostrow |
-| playwright | Stuart Ostrow |
 | production photographer | Roger Greenawalt |
 | sound consultant | Abe Jacob |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

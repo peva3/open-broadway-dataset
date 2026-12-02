@@ -204,6 +204,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "associate director"
       name: "Anna Linstrum"
@@ -840,10 +848,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1015,9 +1023,7 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Production Assistant | Lisa Gilbar |
 | Technical Supervisor | Unitech II, Corp |
-| Writer | Michael Frayn |
 | dialectician | Elizabeth Smith |
-| playwright | Michael Frayn |
 | production assistant | Kelly McGrath |
 | production photographer | Joan Marcus |
 | technical supervisor | Unitech |

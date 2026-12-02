@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "George Roy Hill"
@@ -445,9 +453,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Bessie is trained and supplied by Howard Finkelstein of | Animal Artists |
-| Writer | Tennessee Williams |
 | assistant to miss zipprodt | Joe Codori |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

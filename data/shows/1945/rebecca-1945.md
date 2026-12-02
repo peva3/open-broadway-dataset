@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Daphne Du Maurier"
+      person_id: "21233"
+    - department: "writing"
+      role: "Writer"
+      name: "Daphne Du Maurier"
+      person_id: "21233"
     - department: "direction"
       role: "director"
       name: "Clarence Derwent"
@@ -301,8 +309,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Gilda Dahlberg |
-| Writer | Daphne Du Maurier |
-| playwright | Daphne Du Maurier |
 
 ## Box Office
 

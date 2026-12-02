@@ -475,6 +475,14 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "source material (from plays)"
+      name: "Arnold Bennett"
+      person_id: "6698"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nunnally Johnson"
+      person_id: "85575"
     - department: "direction"
       role: "assistant to the director"
       name: "Fred Hebert"
@@ -836,9 +844,7 @@ No orchestra credits recorded.
 | Orchestra Personnel Manager | Morris Stonzek |
 | assistant to mr. du bois | Waldo Angelo |
 | assistant to mr. smith | Jack Brown |
-| bookwriter | Nunnally Johnson |
 | orchestra personnel manager | Morris Stonzek |
-| source material (from plays) | Arnold Bennett |
 
 ## Box Office
 

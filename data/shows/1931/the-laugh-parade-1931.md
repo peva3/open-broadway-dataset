@@ -601,6 +601,10 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ed Wynn"
+      person_id: "26649"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -897,7 +901,6 @@ No orchestra credits recorded.
 | Conception | Ed Wynn |
 | Lyrics | Joseph Young, Mort Dixon |
 | Music | Harry Warren |
-| bookwriter | Ed Wynn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

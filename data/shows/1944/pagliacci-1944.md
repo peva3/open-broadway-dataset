@@ -130,6 +130,10 @@ people:
       role: "Musical Director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
     - department: "direction"
       role: "director (staging)"
       name: "William Wymetal"
@@ -285,9 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ruggiero Leoncavallo |
+No other credits credits recorded.
 
 ## Box Office
 

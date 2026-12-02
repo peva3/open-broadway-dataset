@@ -179,6 +179,10 @@ people:
       role: "Composer"
       name: "Rafail Khozaik"
       person_id: "90949"
+    - department: "writing"
+      role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "assistant director"
       name: "Aleksander Savostyanov"
@@ -493,7 +497,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Aleksander Aizenshtadt |
-| Playwright | Anton Chekhov |
 | The Russian-American Arts Foundation President | Marina Kovalyov |
 | The Russian-American Arts Foundation Vice-President | Rina Kovalyov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

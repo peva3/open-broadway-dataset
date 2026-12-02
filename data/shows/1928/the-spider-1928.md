@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fulton Oursler"
+      person_id: "37238"
+    - department: "writing"
+      role: "Writer"
+      name: "Lowell Brentano"
+      person_id: "pbp-lowellbrentano"
+    - department: "writing"
+      role: "Writer"
+      name: "Fulton Oursler"
+      person_id: "37238"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Lewis"
@@ -381,10 +393,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fulton Oursler, Lowell Brentano |
-| playwright | Fulton Oursler |
+No other credits credits recorded.
 
 ## Box Office
 

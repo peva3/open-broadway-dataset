@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alice Gerstenberg"
+      person_id: "3277"
+    - department: "writing"
+      role: "Writer"
+      name: "Alice Gerstenberg"
+      person_id: "3277"
     - department: "direction"
       role: "director"
       name: "Henry Adrian"
@@ -325,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alice Gerstenberg |
-| playwright | Alice Gerstenberg |
+No other credits credits recorded.
 
 ## Box Office
 

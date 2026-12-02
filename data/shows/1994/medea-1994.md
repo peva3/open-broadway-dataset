@@ -178,6 +178,10 @@ people:
       role: "Incidental Music"
       name: "Jonathan Dove"
       person_id: "59122"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
@@ -533,10 +537,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -677,7 +681,6 @@ No orchestra credits recorded.
 | Produced in Association with | The Liverpool Playhouse |
 | Technical Supervisor | Gene O'Donovan |
 | UK Assistant Set Design | Giles Cadle |
-| Writer | Euripides |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

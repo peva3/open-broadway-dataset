@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Alexander"
+      person_id: "95721"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Alexander"
+      person_id: "95721"
     - department: "direction"
       role: "Director"
       name: "Shepard Traube"
@@ -366,8 +374,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced In Association with | Don Hershey |
 | Production Assistant | Virginia Volland |
-| Writer | Ronald Alexander |
-| playwright | Ronald Alexander |
 | production assistant | Virginia Volland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

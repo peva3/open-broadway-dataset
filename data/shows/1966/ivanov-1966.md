@@ -249,6 +249,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -541,8 +549,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the original translation by | Ariadne Nicolaeff |
-| Book Adaptation | John Gielgud |
-| Writer | Anton Chekhov |
 | production associate | Hildy Parks |
 | theatre owner / operator | The Shubert Organization |
 

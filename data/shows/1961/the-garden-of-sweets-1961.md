@@ -157,6 +157,14 @@ people:
       role: "composer"
       name: "John Balamos"
       person_id: "56823"
+    - department: "writing"
+      role: "playwright"
+      name: "Waldemar Hansen"
+      person_id: "108772"
+    - department: "writing"
+      role: "Writer"
+      name: "Waldemar Hansen"
+      person_id: "108772"
     - department: "direction"
       role: "director"
       name: "Milton Katselas"
@@ -381,8 +389,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | John Balamos |
 | Production Coordinator | Pat Fowler |
-| Writer | Waldemar Hansen |
-| playwright | Waldemar Hansen |
 | production coordinator | Pat Fowler |
 
 ## Box Office

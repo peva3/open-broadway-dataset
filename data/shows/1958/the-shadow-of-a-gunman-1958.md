@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
     - department: "direction"
       role: "director"
       name: "Jack Garfein"
@@ -381,8 +389,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | The Actors Studio |
-| Writer | Sean O'Casey |
-| playwright | Sean O'Casey |
 
 ## Box Office
 

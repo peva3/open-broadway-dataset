@@ -1241,6 +1241,26 @@ people:
       role: "Composer"
       name: "Samuel Pokrass"
       person_id: "98402"
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Turgend"
+      person_id: "44470"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Turgend"
+      person_id: "44470"
+    - department: "writing"
+      role: "Sketches"
+      name: "H.I. Philips"
+      person_id: "pbp-hiphilips"
+    - department: "writing"
+      role: "Sketches"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "writing"
+      role: "Sketches"
+      name: "David Freedman"
+      person_id: "21742"
     - department: "direction"
       role: "director"
       name: "Bobby Connolly"
@@ -1650,12 +1670,9 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Ballard MacDonald, Billy Hill, Billy Rose, Edward Heyman |
 | Lyrics | EY Harburg |
 | Music | Ballard MacDonald, Billy Hill, Fred Allen, H I Phillips, Harry Tugend, Vernon Duke |
-| Sketches | David Freedman, Fred Allen, H.I. Philips |
-| Writer | Harry Turgend |
 | assistant to john murray anderson | Carlton Winckler |
 | lyrics | E Y Harburg |
 | music | Harry Tugend |
-| playwright | Harry Turgend |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

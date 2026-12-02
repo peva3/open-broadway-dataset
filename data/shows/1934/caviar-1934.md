@@ -395,6 +395,10 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Randole"
+      person_id: "66130"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brooke"
@@ -628,7 +632,6 @@ No orchestra credits recorded.
 | Book | Leo Randole |
 | Lyrics | Edward Heyman |
 | Music | Harden Church |
-| bookwriter | Leo Randole |
 
 ## Box Office
 

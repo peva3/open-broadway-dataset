@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Macken"
+      person_id: "109186"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Macken"
+      person_id: "109186"
     - department: "direction"
       role: "director (staging)"
       name: "Worthington Miner"
@@ -289,8 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Entire Production Design | Marvin Reiss |
-| Writer | Walter Macken |
-| playwright | Walter Macken |
 
 ## Box Office
 

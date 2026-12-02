@@ -538,6 +538,10 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sidney Sheldon"
+      person_id: "100169"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -820,7 +824,6 @@ No stage crew credits recorded.
 | Lyrics | Howard Dietz |
 | Music | Vernon Duke |
 | Musical Arrangement | Hans Spialek, Robert Russell Bennett, Vernon Duke |
-| bookwriter | Sidney Sheldon |
 
 ## Box Office
 

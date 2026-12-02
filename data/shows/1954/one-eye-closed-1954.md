@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Justin Sturm"
+      person_id: "61602"
+    - department: "writing"
+      role: "Writer"
+      name: "Justin Sturm"
+      person_id: "61602"
     - department: "direction"
       role: "director (staging)"
       name: "Romney Brent"
@@ -336,10 +344,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Justin Sturm |
-| playwright | Justin Sturm |
+No other credits credits recorded.
 
 ## Box Office
 

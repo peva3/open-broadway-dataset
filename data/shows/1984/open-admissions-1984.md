@@ -208,6 +208,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Shirley Lauro"
+      person_id: "99927"
+    - department: "writing"
+      role: "Writer"
+      name: "Shirley Lauro"
+      person_id: "99927"
     - department: "direction"
       role: "director"
       name: "Elinor Renfield"
@@ -451,10 +459,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -600,8 +608,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Presented in the fall of 1982 at | The Long Wharf Theatre |
 | Produced in Association with | Universal Theatrical Group |
-| Writer | Shirley Lauro |
-| playwright | Shirley Lauro |
 | production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |
 

@@ -201,6 +201,10 @@ people:
       role: "Composer"
       name: "Joseph Rumshinsky"
       person_id: "59981"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harry Thomashefsky"
+      person_id: "44451"
     - department: "direction"
       role: "director (staging)"
       name: "William E Morris"
@@ -421,7 +425,6 @@ No orchestra credits recorded.
 | Dance and Ensemble Arrangement | Florenz Ames |
 | Lyrics | L Wolfe Gilbert |
 | Music | Harry Lubin |
-| bookwriter | Harry Thomashefsky |
 
 ## Box Office
 

@@ -119,6 +119,14 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Margo Jones"
@@ -374,8 +382,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Tennessee Williams |
-| playwright | Tennessee Williams |
 | theatre owner / operator | Harry Fromkes |
 
 ## Box Office

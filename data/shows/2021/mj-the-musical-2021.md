@@ -275,6 +275,10 @@ people:
       role: "Orchestrations"
       name: "Jason Michael Webb"
       person_id: "53163"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lynn Nottage"
+      person_id: "70461"
     - department: "direction"
       role: "director and choreographer"
       name: "Christopher Wheeldon"
@@ -3089,7 +3093,6 @@ No guest appearances recorded.
 | Tito Jackson | Apollo Levine |
 | Tour Dancer | Carina-Kay Louchiey, Kali May Grinder, Kyle R. Robinson, Michelle Mercedes, Raymond Baynard, Ryan VanDenBoom, Zelig Williams |
 | Tour Singer | Apollo Levine, John Edwards, Tavon Olds-Sample |
-| bookwriter | Lynn Nottage |
 | music & lyrics | Michael Jackson |
 
 ## Box Office

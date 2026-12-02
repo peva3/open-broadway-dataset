@@ -210,6 +210,14 @@ people:
       role: "Music Orchestrations"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "writing"
+      role: "playwright"
+      name: "Gore Vidal"
+      person_id: "41374"
+    - department: "writing"
+      role: "Writer"
+      name: "Gore Vidal"
+      person_id: "41374"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -538,8 +546,6 @@ No orchestra credits recorded.
 | Music Arrangements | Charles Gross |
 | Production Supervisor | Michael Thoma |
 | Visuals | Marjorie Morris |
-| Writer | Gore Vidal |
-| playwright | Gore Vidal |
 | production supervisor | Michael Thoma |
 
 ## Box Office

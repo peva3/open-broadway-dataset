@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Groucho Marx"
+      person_id: "42122"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "writing"
+      role: "Writer"
+      name: "Groucho Marx"
+      person_id: "42122"
     - department: "direction"
       role: "director (staging)"
       name: "Norman Krasna"
@@ -325,10 +337,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Groucho Marx, Norman Krasna |
-| playwright | Groucho Marx |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Heathfield"
+      person_id: "75855"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Heathfield"
+      person_id: "75855"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -313,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mary Heathfield |
-| playwright | Mary Heathfield |
+No other credits credits recorded.
 
 ## Box Office
 

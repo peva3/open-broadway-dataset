@@ -527,6 +527,14 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ernest Kinoy"
+      person_id: "31524"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Joseph Mitchell"
+      person_id: "59860"
     - department: "direction"
       role: "choreographer"
       name: "Peter Gennaro"
@@ -936,9 +944,7 @@ No orchestra credits recorded.
 | Music | Walter Marks |
 | Music Contractor | Morris Stonzek |
 | Musical Numbers Staged | Peter Gennaro |
-| bookwriter | Ernest Kinoy |
 | music contractor | Morris Stonzek |
-| source material (based on stories) | Joseph Mitchell |
 
 ## Box Office
 

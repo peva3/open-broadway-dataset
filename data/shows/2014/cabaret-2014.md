@@ -375,6 +375,18 @@ people:
       role: "Vocal Arranger"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Christopher Isherwood"
+      person_id: "18094"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -1159,10 +1171,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1401,11 +1413,8 @@ No guest appearances recorded.
 | Roundabout Technical Supervisor | Steve Beers |
 | Set and Club Design | Robert Brill |
 | book | Joe Masteroff |
-| bookwriter | Joe Masteroff |
 | dialect coach | Deborah Hecht |
 | music and lyrics | John Kander |
-| source material (based on play) | John Van+Druten |
-| source material (based on stories) | Christopher Isherwood |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

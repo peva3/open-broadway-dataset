@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Chester Erskin"
+      person_id: "17538"
+    - department: "writing"
+      role: "Writer"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Chester Erskin |
-| playwright | Chester Erskin |
+No other credits credits recorded.
 
 ## Box Office
 

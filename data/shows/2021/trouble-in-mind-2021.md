@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Alice Childress"
+      person_id: "3198"
     - department: "direction"
       role: "Director"
       name: "Charles Randolph Wright"
@@ -575,10 +579,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -709,7 +713,6 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Dialect Coach | Kate Wilson |
 | Original Music | Nona Hendryx |
-| Playwright | Alice Childress |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Arnulfo Maldonado |

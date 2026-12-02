@@ -307,6 +307,10 @@ people:
       role: "Musical Supervisor"
       name: "Fran Liebergall"
       person_id: "34496"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "assistant to the director"
       name: "George Rondo"
@@ -756,10 +760,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -947,7 +951,6 @@ No orchestra credits recorded.
 | Photographer | Jay Thompson |
 | Production Supervisor | Philip Cusack |
 | World Premiere | Center Theatre Group |
-| bookwriter | Neil Simon |
 | dance captain | Lani Sundsten |
 | musical coordinator | Earl Shendell |
 | production photographer | Jay Thompson |

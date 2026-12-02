@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margaret Crosby Munn"
+      person_id: "72354"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Crosby Munn"
+      person_id: "72354"
     - department: "direction"
       role: "director (staging)"
       name: "Howard Inches"
@@ -338,10 +346,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Margaret Crosby Munn |
-| playwright | Margaret Crosby Munn |
+No other credits credits recorded.
 
 ## Box Office
 

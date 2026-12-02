@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George A Birmingham"
+      person_id: "38251"
+    - department: "writing"
+      role: "Writer"
+      name: "George A Birmingham"
+      person_id: "38251"
+    - department: "writing"
+      role: "Writer"
+      name: "Canon Hannay"
+      person_id: "pbp-canonhannay"
     - department: "direction"
       role: "director"
       name: "Joseph Augustus Keough"
@@ -294,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Canon Hannay, George A Birmingham |
-| playwright | George A Birmingham |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Parker"
+      person_id: "25317"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Parker"
+      person_id: "25317"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnaud D'Usseau"
+      person_id: "pbp-arnauddusseau"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -406,8 +418,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Radio-TV Representative | Maxine Keith |
-| Writer | Arnaud D'Usseau, Dorothy Parker |
-| playwright | Dorothy Parker |
 
 ## Box Office
 

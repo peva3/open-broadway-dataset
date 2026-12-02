@@ -83,6 +83,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -281,7 +285,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Gilbert Miller |
-| Writer | George Bernard Shaw |
 
 ## Box Office
 

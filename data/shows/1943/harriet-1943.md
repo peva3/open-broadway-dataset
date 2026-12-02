@@ -270,6 +270,18 @@ people:
       role: "Orchestrations"
       name: "Roland Haas"
       person_id: "95500"
+    - department: "writing"
+      role: "playwright"
+      name: "Florence Ryerson"
+      person_id: "34242"
+    - department: "writing"
+      role: "Writer"
+      name: "Florence Ryerson"
+      person_id: "34242"
+    - department: "writing"
+      role: "Writer"
+      name: "Colin Clements"
+      person_id: "19304"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -529,8 +541,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Alexander Haas, Roland Haas |
-| Writer | Colin Clements, Florence Ryerson |
-| playwright | Florence Ryerson |
 
 ## Box Office
 

@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rudolf Lothar"
+      person_id: "96778"
+    - department: "writing"
+      role: "Writer"
+      name: "Hans Adler"
+      person_id: "pbp-hansadler"
+    - department: "writing"
+      role: "Writer"
+      name: "Rudolf Lothar"
+      person_id: "96778"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -345,8 +357,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Jessie Hein Ernst |
 | Produced in Association with | 20th Century Fox |
-| Writer | Hans Adler, Rudolf Lothar |
-| playwright | Rudolf Lothar |
 
 ## Box Office
 

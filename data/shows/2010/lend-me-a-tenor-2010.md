@@ -150,6 +150,10 @@ people:
       role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "writing"
+      role: "playwright"
+      name: "Ken Ludwig"
+      person_id: "63187"
     - department: "direction"
       role: "assistant director"
       name: "Kristin McLaughlin"
@@ -644,10 +648,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -805,7 +809,6 @@ No orchestra credits recorded.
 | Produced in Association with | Jamie deRoy, Lisa Cartwright, Richard Winkler, Spring Sirkin, Wendy Federman, Zeilinger Productions |
 | Production Management | Juniper Street Productions, Kevin Broomell |
 | dialect coach | Stephen Gabis |
-| playwright | Ken Ludwig |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -363,6 +363,14 @@ people:
       role: "Incidental Music"
       name: "Louis Applebaum"
       person_id: "68985"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "design"
       role: "make-up designer"
       name: "Brad Scott"
@@ -621,10 +629,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -790,10 +798,8 @@ No orchestra credits recorded.
 | Photographer | Henry Grossman, Robert C Ragsdale |
 | Produced by arrangement with | The Baltimore Center for the Performing Arts, Inc. |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | William Shakespeare |
 | assistant to the fight captain | Bruce Gooch |
 | fight captain | Thomas Schall |
-| playwright | William Shakespeare |
 | production photographer | Robert C Ragsdale |
 | technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

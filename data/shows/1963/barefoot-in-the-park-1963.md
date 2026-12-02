@@ -205,6 +205,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -547,10 +555,8 @@ No orchestra credits recorded.
 | Production Assistant | James Turner |
 | Production Assistant to Jean Rosenthal | Marian Kinsella |
 | Production Supervisor | Harvey Medlinsky |
-| Writer | Neil Simon |
 | assistant to mr. brooks | Bill Hargate |
 | assistant to oliver smith | Jack Brown |
-| playwright | Neil Simon |
 | production assistant | James Turner |
 | production assistant to jean rosenthal | Marian Kinsella |
 | production supervisor | Harvey Medlinsky |

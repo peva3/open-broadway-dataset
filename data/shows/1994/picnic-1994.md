@@ -190,6 +190,14 @@ people:
       role: "Incidental Music"
       name: "Louis Rosen"
       person_id: "69241"
+    - department: "writing"
+      role: "playwright"
+      name: "William Inge"
+      person_id: "110894"
+    - department: "writing"
+      role: "Writer"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -623,9 +631,7 @@ No orchestra credits recorded.
 | Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Gloria Muzio |
 | Technical Supervisor | Larry Morley |
-| Writer | William Inge |
 | dialect coach | Deborah Hecht |
-| playwright | William Inge |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Larry Morley |

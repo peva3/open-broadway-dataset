@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thornton Wilder"
+      person_id: "104851"
+    - department: "writing"
+      role: "Writer"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "director (staging)"
       name: "Max Reinhardt"
@@ -348,8 +356,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Comedy by | Johann Nestroy |
-| Writer | Thornton Wilder |
-| playwright | Thornton Wilder |
 
 ## Box Office
 

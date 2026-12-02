@@ -793,6 +793,38 @@ people:
       role: "Vocal Arrangements"
       name: "Earl Rogers"
       person_id: "26430"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "writing"
+      role: "sketches"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "writing"
+      role: "Sketches"
+      name: "Arnie Rosen"
+      person_id: "pbp-arnierosen"
+    - department: "writing"
+      role: "Sketches"
+      name: "Coleman Jacoby"
+      person_id: "pbp-colemanjacoby"
+    - department: "writing"
+      role: "Sketches"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "writing"
+      role: "Sketches"
+      name: "Alan Jeffreys"
+      person_id: "pbp-alanjeffreys"
+    - department: "writing"
+      role: "Sketches"
+      name: "Maxwell Grant"
+      person_id: "pbp-maxwellgrant"
+    - department: "writing"
+      role: "Sketch Editor"
+      name: "Arnold M. Auerbach"
+      person_id: "pbp-arnoldmauerbach"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Frank Wagner"
@@ -1207,15 +1239,11 @@ No orchestra credits recorded.
 | Lyrics | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
 | Music | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
 | Orchestra Personnel Manager | Henri Berchmann |
-| Sketch Editor | Arnold M. Auerbach |
-| Sketches | Alan Jeffreys, Arnie Rosen, Coleman Jacoby, David Rogers, Maxwell Grant |
 | additional material | Beatrice Lillie |
 | assistant to mr. du bois (costumes) | Waldo Angelo |
 | assistant to mr. du bois (scenery) | Robert Randolph |
-| bookwriter | David Rogers |
 | music/lyrics | Tony Velone |
 | orchestra personnel manager | Henri Berchmann |
-| sketches | David Rogers |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

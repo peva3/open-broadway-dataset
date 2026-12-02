@@ -230,6 +230,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Ade"
+      person_id: "38278"
+    - department: "writing"
+      role: "Writer"
+      name: "George Ade"
+      person_id: "38278"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -425,10 +433,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Ade |
-| playwright | George Ade |
+No other credits credits recorded.
 
 ## Box Office
 

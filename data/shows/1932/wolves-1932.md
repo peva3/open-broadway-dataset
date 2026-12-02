@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Romain Rolland"
+      person_id: "95570"
+    - department: "writing"
+      role: "Writer"
+      name: "Romain Rolland"
+      person_id: "95570"
     - department: "direction"
       role: "director (staging)"
       name: "Maurice Schwartz"
@@ -382,8 +390,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Barrett H. Clark |
-| Writer | Romain Rolland |
-| playwright | Romain Rolland |
 
 ## Box Office
 

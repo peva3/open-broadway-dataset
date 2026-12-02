@@ -373,6 +373,14 @@ people:
       role: "Music Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Patrick Dennis"
+      person_id: "87168"
     - department: "direction"
       role: "associate choreographer"
       name: "Cynthia Onrubia"
@@ -918,10 +926,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1139,11 +1147,9 @@ No guest appearances recorded.
 | Rehearsal Pianist | David Krane, Robert Berman |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Synthesizer Programmer | Bruce Samuels |
-| bookwriter | Neil Simon |
 | dance captain | Joey Pizzi |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
-| source material (based on novel) | Patrick Dennis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

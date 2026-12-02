@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Stillman"
+      person_id: "46399"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Stillman"
+      person_id: "46399"
     - department: "direction"
       role: "director (staging)"
       name: "John D Williams"
@@ -323,10 +331,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry Stillman |
-| playwright | Henry Stillman |
+No other credits credits recorded.
 
 ## Box Office
 

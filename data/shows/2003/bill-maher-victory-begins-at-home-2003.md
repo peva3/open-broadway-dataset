@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (inspired by book)"
+      name: "Bill Maher"
+      person_id: "11199"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Maher"
+      person_id: "11199"
     - department: "design"
       role: "poster designer"
       name: "Bill Maher"
@@ -332,10 +340,8 @@ No orchestra credits recorded.
 | Photographer | Bruce Glikas |
 | Production Coordinator | David Hatton |
 | Production Supervisor | PRF Productions, Peter R Feuchtwanger |
-| Writer | Bill Maher |
 | production coordinator | David Hatton |
 | production supervisor | PRF Productions |
-| source material (inspired by book) | Bill Maher |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

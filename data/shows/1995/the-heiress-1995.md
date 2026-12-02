@@ -191,6 +191,18 @@ people:
       role: "Incidental Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustus Goetz"
+      person_id: "7731"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -727,10 +739,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -889,9 +901,7 @@ No orchestra credits recorded.
 | LCT Dramaturg | Anne Cattaneo |
 | Original Music | Robert Waldman |
 | Photographer | T Charles Erickson |
-| Writer | Augustus Goetz, Ruth Goetz |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Ruth Goetz |
 | production assistant | Bob E Gasper |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

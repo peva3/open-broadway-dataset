@@ -295,6 +295,14 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "writing"
+      role: "source material (based on poem)"
+      name: "Joseph Moncure March"
+      person_id: "59863"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -982,10 +990,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1214,12 +1222,10 @@ No guest appearances recorded.
 | Musical Coordinator | Seymour Red Press |
 | NYSF Dramaturg | Wiley Hausam |
 | Technical Supervisor | David Benken |
-| bookwriter | George C Wolfe |
 | dance captain | Adrian Bailey |
 | moving light programmer | Richard Tyndall |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | "Red" Seymour Press |
-| source material (based on poem) | Joseph Moncure March |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

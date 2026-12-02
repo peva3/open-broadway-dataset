@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ward Morehouse"
+      person_id: "109439"
+    - department: "writing"
+      role: "Writer"
+      name: "Ward Morehouse"
+      person_id: "109439"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -451,10 +459,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ward Morehouse |
-| playwright | Ward Morehouse |
+No other credits credits recorded.
 
 ## Box Office
 

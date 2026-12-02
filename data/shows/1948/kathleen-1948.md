@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Sayers"
+      person_id: "79148"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Sayers"
+      person_id: "79148"
     - department: "direction"
       role: "director (staging)"
       name: "Coby Ruskin"
@@ -275,10 +283,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Sayers |
-| playwright | Michael Sayers |
+No other credits credits recorded.
 
 ## Box Office
 

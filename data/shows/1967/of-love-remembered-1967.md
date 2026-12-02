@@ -116,6 +116,14 @@ people:
       role: "Incidental Music"
       name: "Michel Legrand"
       person_id: "79352"
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -356,8 +364,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Santa Fe Productions, Inc. |
-| Writer | Arnold Sundgaard |
-| playwright | Arnold Sundgaard |
 
 ## Box Office
 

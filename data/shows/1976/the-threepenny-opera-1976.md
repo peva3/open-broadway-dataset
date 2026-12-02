@@ -277,6 +277,14 @@ people:
       role: "musical director"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "source material (based on translation)"
+      name: "Elisabeth Hauptmann"
+      person_id: "29396"
+    - department: "writing"
+      role: "source material (based on operetta)"
+      name: "John Gay"
+      person_id: "57539"
     - department: "direction"
       role: "director"
       name: "Richard Foreman"
@@ -603,8 +611,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| source material (based on operetta) | John Gay |
-| source material (based on translation) | Elisabeth Hauptmann |
 | translation | John Willett |
 
 ## Box Office

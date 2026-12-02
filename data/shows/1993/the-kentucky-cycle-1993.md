@@ -376,6 +376,14 @@ people:
       role: "Incidental Music"
       name: "Jerome Ragland"
       person_id: "54834"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Schenkkan"
+      person_id: "94784"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Schenkkan"
+      person_id: "94784"
     - department: "direction"
       role: "fight director"
       name: "Randy Kovitz"
@@ -630,10 +638,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -802,10 +810,8 @@ No orchestra credits recorded.
 | In Association with | Benjamin Mordecai |
 | Production Supervisor | Bonnie Panson |
 | Technical Supervisor | Christopher C Smith |
-| Writer | Robert Schenkkan |
 | dialect coach | Judi Dickerson |
 | dramaturg | Tom Bryant |
-| playwright | Robert Schenkkan |
 | production supervisor | Bonnie Panson |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

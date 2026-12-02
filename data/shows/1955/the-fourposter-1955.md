@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jan De+Hartog"
+      person_id: "52385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jan De+Hartog"
+      person_id: "52385"
     - department: "direction"
       role: "director (staging)"
       name: "José Ferrer"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jan De+Hartog |
-| playwright | Jan De+Hartog |
+No other credits credits recorded.
 
 ## Box Office
 

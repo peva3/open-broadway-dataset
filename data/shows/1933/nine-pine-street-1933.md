@@ -146,6 +146,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carlton Miles"
+      person_id: "14568"
+    - department: "writing"
+      role: "Writer"
+      name: "John Colton"
+      person_id: "57150"
+    - department: "writing"
+      role: "Writer"
+      name: "Carlton Miles"
+      person_id: "14568"
+    - department: "writing"
+      role: "Source Material (from a play)"
+      name: "Donald Blackwell"
+      person_id: "24178"
+    - department: "writing"
+      role: "Source Material (from a play)"
+      name: "William Miles"
+      person_id: "111183"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -321,11 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from a play) | Donald Blackwell, William Miles |
-| Writer | Carlton Miles, John Colton |
-| playwright | Carlton Miles |
+No other credits credits recorded.
 
 ## Box Office
 

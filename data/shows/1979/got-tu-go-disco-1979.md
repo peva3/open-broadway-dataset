@@ -399,6 +399,10 @@ people:
       role: "Incidental Music"
       name: "Mitch Kerper"
       person_id: "pbp-mitchkerper"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Zodrow"
+      person_id: "58882"
     - department: "direction"
       role: "choreographer"
       name: "Jo Jo Smith"
@@ -757,7 +761,6 @@ No orchestra credits recorded.
 | Physical Supervision | James Hamilton |
 | Special Effects | Chris Langhart, Dolphin Productions |
 | Vocal Direction | Kenny Lehman, Mitch Kerper |
-| bookwriter | John Zodrow |
 | dance captain | Jack Magradey |
 | film sequences | Robert Rabinowitz |
 | settings | James Hamilton |

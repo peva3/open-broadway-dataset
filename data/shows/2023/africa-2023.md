@@ -148,6 +148,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Jocelyn Bioh"
+      person_id: "56161"
     - department: "direction"
       role: "Director"
       name: "Whitney White"
@@ -557,10 +561,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -697,7 +701,6 @@ No orchestra credits recorded.
 | Intimacy Coordinator | David Anzuelo |
 | Nail Consultant | Kirk Cambridge-Del Pesche |
 | Original Music | Justin Ellington |
-| Playwright | Jocelyn Bioh |
 | Production Managment | Sightline Productions |
 | Production Photography | Matthew Murphy |
 | Video Design | Stefania Bulbarella |

@@ -364,6 +364,10 @@ people:
       role: "Dance Music"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Anita Loos"
+      person_id: "5134"
     - department: "direction"
       role: "director"
       name: "Charles Repole"
@@ -748,7 +752,6 @@ No orchestra credits recorded.
 | Production Supervisor | Technical Theater Services, Ltd. |
 | production coordinator | Jennifer Gelick |
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on novel) | Anita Loos |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

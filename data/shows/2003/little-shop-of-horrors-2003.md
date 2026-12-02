@@ -333,6 +333,14 @@ people:
       role: "Original Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Charles Griffith"
+      person_id: "16374"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Roger Corman"
+      person_id: "95369"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -1142,10 +1150,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1381,8 +1389,6 @@ No guest appearances recorded.
 | musical coordinator | John Miller |
 | musician | David Spier |
 | production photographer | Paul Kolnik |
-| source material (based on film) | Roger Corman |
-| source material (based on screenplay) | Charles Griffith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

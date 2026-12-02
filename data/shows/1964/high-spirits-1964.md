@@ -486,6 +486,10 @@ people:
       role: "Dance Music"
       name: "Billy Goldenberg"
       person_id: "11523"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Danny Daniels"
@@ -1035,7 +1039,6 @@ No orchestra credits recorded.
 | dance captain | Anne Wallace |
 | music copyist supervisor | Bert Clayton Williams |
 | orchestra personnel manager | Sol Gusikoff |
-| source material (based on play) | Noel Coward |
 | vocal coach | Hugh Martin |
 
 ## Box Office

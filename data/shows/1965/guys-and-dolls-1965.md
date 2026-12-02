@@ -578,6 +578,22 @@ people:
       role: "Conductor"
       name: "Irving Actman"
       person_id: "48714"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Damon Runyon"
+      person_id: "20593"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "writing"
+      role: "settings (adaptation)"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "writing"
+      role: "Scenic Design Adaptation"
+      name: "Peter Wolf"
+      person_id: "89484"
     - department: "direction"
       role: "director"
       name: "Gus Schirmer Jr."
@@ -602,10 +618,6 @@ people:
       role: "Original Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
-    - department: "design"
-      role: "Scenic Design Adaptation"
-      name: "Peter Wolf"
-      person_id: "89484"
     - department: "design"
       role: "Costume Design"
       name: "Frank Thompson"
@@ -869,7 +881,6 @@ No guest appearances recorded.
 | Costume Design | Frank Thompson |
 | Lighting Design | Peggy Clark |
 | Original Scenic Design | Jo Mielziner |
-| Scenic Design Adaptation | Peter Wolf |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
@@ -902,9 +913,6 @@ No orchestra credits recorded.
 | Book | Abe Burrows, Jo Swerling |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| bookwriter | Jo Swerling |
-| settings (adaptation) | Peter Wolf |
-| source material (based on material) | Damon Runyon |
 
 ## Box Office
 

@@ -217,6 +217,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anita Loos"
+      person_id: "5134"
+    - department: "writing"
+      role: "Writer"
+      name: "Anita Loos"
+      person_id: "5134"
     - department: "direction"
       role: "director"
       name: "Robert Lewis"
@@ -476,11 +484,9 @@ No orchestra credits recorded.
 | Assistant to Mr. Smith | Peggy Clark, William Pitkin |
 | Assistant to Mr. White | Ann Roth |
 | Based on the novels "Chéri" and "The Last of Chéri " by | Colette |
-| Writer | Anita Loos |
 | assistant to mr. lewis | Judd Mathison |
 | assistant to mr. smith | William Pitkin |
 | assistant to mr. white | Ann Roth |
-| playwright | Anita Loos |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

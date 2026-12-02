@@ -89,6 +89,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Woody Allen"
+      person_id: "112112"
+    - department: "writing"
+      role: "Writer"
+      name: "Woody Allen"
+      person_id: "112112"
     - department: "direction"
       role: "technical director"
       name: "Jack Lines"
@@ -338,10 +346,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -466,8 +474,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Magic Design | Robert Aberdeen |
 | Photographer | Roger Greenawalt |
-| Writer | Woody Allen |
-| playwright | Woody Allen |
 | production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

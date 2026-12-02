@@ -157,6 +157,10 @@ people:
       role: "composer"
       name: "Deems Taylor"
       person_id: "22783"
+    - department: "writing"
+      role: "Source Material (\"Le Viol De Lucrece\")"
+      name: "André Obey"
+      person_id: "4844"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -376,7 +380,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Deems Taylor |
-| Source Material ("Le Viol De Lucrece") | André Obey |
 | Translation | Thornton Wilder |
 
 ## Box Office

@@ -499,6 +499,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "adaptation"
+      name: "\"US\" Charlotte Moore"
+      person_id: "17353"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Michael Kidd"
@@ -805,7 +809,6 @@ No orchestra credits recorded.
 | Costume Supervisor | Frank Spencer |
 | Lyrics | EY Harburg |
 | Music | Burton Lane |
-| adaptation | "US" Charlotte Moore |
 | assistant to mr. hammerstein | Michael Shurtleff |
 | costume supervisor | Frank Spencer |
 

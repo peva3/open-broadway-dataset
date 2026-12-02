@@ -303,6 +303,10 @@ people:
       role: "Incidental Music"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -672,7 +676,6 @@ No orchestra credits recorded.
 | Fight Direction | BH Barry |
 | Founder | Tony Randall |
 | Production Supervisor | Thomas A Kelly |
-| Writer | Arthur Miller |
 | production supervisor | Thomas A Kelly |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

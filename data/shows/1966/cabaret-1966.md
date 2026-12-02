@@ -652,6 +652,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Christopher Isherwood"
+      person_id: "18094"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "choreographer"
       name: "Ronald Field"
@@ -1072,10 +1084,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1300,10 +1312,7 @@ No orchestra credits recorded.
 | Music | John Kander |
 | Produced in association with | Ruth Mitchell |
 | assistant to miss. rosenthal | William H Batchelder |
-| bookwriter | Joe Masteroff |
 | dance captain | Bonnie Walker |
-| source material (based on play) | John Van+Druten |
-| source material (based on stories) | Christopher Isherwood |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

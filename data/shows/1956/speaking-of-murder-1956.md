@@ -120,6 +120,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Audrey Roos"
+      person_id: "7644"
+    - department: "writing"
+      role: "Writer"
+      name: "Audrey Roos"
+      person_id: "7644"
+    - department: "writing"
+      role: "Writer"
+      name: "William Roos"
+      person_id: "111413"
     - department: "direction"
       role: "director"
       name: "Delbert Mann"
@@ -349,10 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Audrey Roos, William Roos |
-| playwright | Audrey Roos |
+No other credits credits recorded.
 
 ## Box Office
 

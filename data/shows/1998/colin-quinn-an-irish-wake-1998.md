@@ -41,6 +41,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Colin Quinn"
+      person_id: "19335"
+    - department: "writing"
+      role: "Writer"
+      name: "Colin Quinn"
+      person_id: "19335"
+    - department: "writing"
+      role: "Writer"
+      name: "Lou DiMaggio"
+      person_id: "pbp-loudimaggio"
     - department: "direction"
       role: "director"
       name: "Bobby Moresco"
@@ -305,8 +317,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Produced at | The Irish Arts Theater |
-| Writer | Colin Quinn, Lou DiMaggio |
-| playwright | Colin Quinn |
 | production supervisor | Anne Marie Paolucci |
 | theatre owner / operator | Donald Tick |
 

@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "writing"
+      role: "Writer"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "direction"
       role: "Staging"
       name: "Elliott Nugent"
@@ -310,8 +318,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association With | Robert Montgomery |
 | Produced in Association with | Elliott Nugent |
-| Writer | Elliott Nugent |
-| playwright | Elliott Nugent |
 
 ## Box Office
 

@@ -119,6 +119,14 @@ people:
       role: "Incidental Music"
       name: "Phyllis Flanigan"
       person_id: "90039"
+    - department: "writing"
+      role: "playwright"
+      name: "Dion Boucicault"
+      person_id: "23623"
+    - department: "writing"
+      role: "Writer"
+      name: "Dion Boucicault"
+      person_id: "23623"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Bell"
@@ -307,8 +315,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lyrics | Ethel Barrymore Colt |
-| Writer | Dion Boucicault |
-| playwright | Dion Boucicault |
 
 ## Box Office
 

@@ -154,6 +154,14 @@ people:
       role: "Conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "James Bridie"
+      person_id: "51253"
+    - department: "writing"
+      role: "Writer"
+      name: "James Bridie"
+      person_id: "51253"
     - department: "direction"
       role: "director"
       name: "Murray MacDonald"
@@ -436,8 +444,6 @@ No orchestra credits recorded.
 | Dame Edith Evans' dresses | Molyneux |
 | Furs | David Stark |
 | Produced in association with | Laurence Olivier |
-| Writer | James Bridie |
-| playwright | James Bridie |
 | theatre owner / operator | Lee Shubert |
 
 ## Box Office

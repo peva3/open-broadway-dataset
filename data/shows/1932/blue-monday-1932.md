@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benson Inge"
+      person_id: "9509"
+    - department: "writing"
+      role: "Writer"
+      name: "Benson Inge"
+      person_id: "9509"
     - department: "direction"
       role: "director"
       name: "Barnett Warren"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Benson Inge |
-| playwright | Benson Inge |
+No other credits credits recorded.
 
 ## Box Office
 

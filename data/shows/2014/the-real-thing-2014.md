@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -580,12 +588,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Kate Wilson |
-| Playwright | Tom Stoppard |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | David Zinn |
 | dialect coach | Kate Wilson |
-| playwright | Tom Stoppard |
 | set design | David Zinn |
 
 ## Box Office

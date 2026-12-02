@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Pierce Johns"
+      person_id: "90143"
+    - department: "writing"
+      role: "Writer"
+      name: "Pierce Johns"
+      person_id: "90143"
+    - department: "writing"
+      role: "Writer"
+      name: "Hendrik Booraem"
+      person_id: "45877"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Salkow"
@@ -297,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hendrik Booraem, Pierce Johns |
-| playwright | Pierce Johns |
+No other credits credits recorded.
 
 ## Box Office
 

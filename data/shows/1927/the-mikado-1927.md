@@ -347,6 +347,18 @@ people:
       role: "conductor"
       name: "Sepp Morscher"
       person_id: "99270"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "choreographer"
       name: "Michio Ito"
@@ -574,11 +586,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conducted | Sepp Morscher |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
 | Pitti-Sing | Suissabell Sterling |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
 
 ## Box Office
 

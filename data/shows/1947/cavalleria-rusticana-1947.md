@@ -92,6 +92,18 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "writing"
+      role: "librettist"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
+    - department: "writing"
+      role: "Writer"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
+    - department: "writing"
+      role: "Writer"
+      name: "Guido Menasci"
+      person_id: "pbp-guidomenasci"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -282,8 +294,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Pietro Mascagni |
-| Writer | Giovanni Targioni Tozzetti, Guido Menasci |
-| librettist | Giovanni Targioni Tozzetti |
 
 ## Box Office
 

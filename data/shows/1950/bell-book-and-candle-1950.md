@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director"
       name: "John Van+Druten"
@@ -363,8 +371,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Palmer's costumes | Valentina |
 | Other costumes designed | Anna Hill Johnstone |
-| Writer | John Van+Druten |
-| playwright | John Van+Druten |
 | production assistant | Ethel Wald |
 | theatre owner / operator | The Shubert Organization |
 

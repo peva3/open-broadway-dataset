@@ -226,6 +226,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -602,11 +610,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Neil Simon |
 | assistant to miss rosenthal | William H Batchelder |
 | assistant to miss zipprodt | Patricia Quinn Stuart |
 | assistant to mr. smith | Jack Brown |
-| playwright | Neil Simon |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

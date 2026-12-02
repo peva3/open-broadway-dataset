@@ -234,6 +234,10 @@ people:
       role: "composer"
       name: "James Shelton"
       person_id: "52147"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Locke"
+      person_id: "98148"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Andrews"
@@ -449,7 +453,6 @@ No orchestra credits recorded.
 | Book | Max Liebman, Sam Locke |
 | Lyrics | James Shelton, Sylvia Fine |
 | Music | James Shelton, Sylvia Fine |
-| bookwriter | Sam Locke |
 
 ## Box Office
 

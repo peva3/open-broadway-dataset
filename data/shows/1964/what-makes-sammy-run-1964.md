@@ -494,6 +494,10 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Budd Schulberg"
+      person_id: "13399"
     - department: "direction"
       role: "assistant to the director"
       name: "Evelyn Greene"
@@ -912,7 +916,6 @@ No orchestra credits recorded.
 | music contractor | Morris Stonzek |
 | production supervisor | Robert Weiner |
 | settings/lighting | Herbert Senn |
-| source material (based on novel) | Budd Schulberg |
 
 ## Box Office
 

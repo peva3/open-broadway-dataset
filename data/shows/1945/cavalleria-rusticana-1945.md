@@ -106,6 +106,18 @@ people:
       role: "Musical Director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "writing"
+      role: "librettist"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
+    - department: "writing"
+      role: "Libretto"
+      name: "Giovanni Targioni Tozzetti"
+      person_id: "40669"
+    - department: "writing"
+      role: "Libretto"
+      name: "Guido Menasci"
+      person_id: "pbp-guidomenasci"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
@@ -266,9 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Giovanni Targioni Tozzetti, Guido Menasci |
 | Music | Pietro Mascagni |
-| librettist | Giovanni Targioni Tozzetti |
 
 ## Box Office
 

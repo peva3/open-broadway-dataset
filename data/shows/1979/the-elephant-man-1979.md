@@ -333,6 +333,14 @@ people:
       role: "Incidental Music"
       name: "Heiss"
       person_id: "pbp-heiss"
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Pomerance"
+      person_id: "9668"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Pomerance"
+      person_id: "9668"
     - department: "direction"
       role: "director"
       name: "Jack Hofsiss"
@@ -850,10 +858,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1029,8 +1037,6 @@ No orchestra credits recorded.
 | Originally produced in London | The Hampstead Theatre |
 | Production Supervisor | Brent Peek |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
-| Writer | Bernard Pomerance |
-| playwright | Bernard Pomerance |
 | production supervisor | Brent Peek |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

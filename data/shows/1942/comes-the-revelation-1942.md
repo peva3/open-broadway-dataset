@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Vittes"
+      person_id: "69300"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Vittes"
+      person_id: "69300"
     - department: "direction"
       role: "director"
       name: "Herman Rosten"
@@ -364,10 +372,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Vittes |
-| playwright | Louis Vittes |
+No other credits credits recorded.
 
 ## Box Office
 

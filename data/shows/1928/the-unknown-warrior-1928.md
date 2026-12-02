@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Raynal"
+      person_id: "87931"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Raynal"
+      person_id: "87931"
     - department: "direction"
       role: "Staging"
       name: "Charles Hopkins"
@@ -246,8 +254,6 @@ No orchestra credits recorded.
 | Aude's Costumes | Henri Bendel, Inc. |
 | Furnishing | Jones and Erwin |
 | Translation | Cecil Lewis |
-| Writer | Paul Raynal |
-| playwright | Paul Raynal |
 | theatre owner / operator | Charles Hopkins |
 
 ## Box Office

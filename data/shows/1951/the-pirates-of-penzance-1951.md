@@ -180,6 +180,14 @@ people:
       role: "Assistant Conductor"
       name: "Eugene Kusmiak"
       person_id: "32375"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "libretto"
+      name: "William S Gilbert"
+      person_id: "111432"
     - department: "direction"
       role: "director"
       name: "Eleanor Evans"
@@ -380,8 +388,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Sir Arthur Sullivan |
 | Music | W S Gilbert |
-| librettist | W S Gilbert |
-| libretto | William S Gilbert |
 
 ## Box Office
 

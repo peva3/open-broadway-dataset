@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Grismaijer"
+      person_id: "78733"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Grismaijer"
+      person_id: "78733"
     - department: "direction"
       role: "director"
       name: "Don Mullally"
@@ -462,10 +470,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Grismaijer |
-| playwright | Michael Grismaijer |
+No other credits credits recorded.
 
 ## Box Office
 

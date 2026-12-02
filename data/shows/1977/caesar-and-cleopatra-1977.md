@@ -347,6 +347,14 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -698,8 +706,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | James M Nederlander |
 | Speech Consultant | Edith Skinner |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 | speech consultant | Edith Skinner |
 | theatre owner / operator | The Messrs Nederlander |
 

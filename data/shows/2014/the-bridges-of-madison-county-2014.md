@@ -313,6 +313,10 @@ people:
       role: "Orchestrations"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -984,10 +988,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1182,7 +1186,6 @@ No guest appearances recorded.
 | Prop Supervisor | Kathy FabianPropstar |
 | Technical Supervisor | Hudson Theatrical Associates |
 | World premiere production presented in August 2013 by | The Williamstown Theatre Festival |
-| bookwriter | Marsha Norman |
 | music and lyrics | Jason Robert Brown |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

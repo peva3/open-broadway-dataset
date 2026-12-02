@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aurania Rouverol"
+      person_id: "7758"
+    - department: "writing"
+      role: "Writer"
+      name: "Aurania Rouverol"
+      person_id: "7758"
     - department: "direction"
       role: "director"
       name: "Paul Martin"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aurania Rouverol |
-| playwright | Aurania Rouverol |
+No other credits credits recorded.
 
 ## Box Office
 

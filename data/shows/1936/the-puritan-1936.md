@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Chester Erskin"
+      person_id: "17538"
+    - department: "writing"
+      role: "Source Material"
+      name: "Liam O'Flaherty"
+      person_id: "pbp-liamoflaherty"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -365,10 +373,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Chester Erskin |
-| Source Material | Liam O'Flaherty |
+No other credits credits recorded.
 
 ## Box Office
 

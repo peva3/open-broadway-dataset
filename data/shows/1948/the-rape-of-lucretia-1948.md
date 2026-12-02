@@ -192,6 +192,14 @@ people:
       role: "composer"
       name: "Benjamin Britten"
       person_id: "9378"
+    - department: "writing"
+      role: "librettist"
+      name: "Ronald Duncan"
+      person_id: "95748"
+    - department: "writing"
+      role: "Libretto"
+      name: "Ronald Duncan"
+      person_id: "95748"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes De Mille"
@@ -411,9 +419,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Ronald Duncan |
 | Music | Benjamin Britten |
-| librettist | Ronald Duncan |
 
 ## Box Office
 

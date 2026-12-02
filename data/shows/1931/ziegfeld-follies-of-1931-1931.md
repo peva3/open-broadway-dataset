@@ -1421,6 +1421,22 @@ people:
       role: "Orchestration"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "writing"
+      role: "bookwriter"
+      name: "JP Murray"
+      person_id: "49973"
+    - department: "writing"
+      role: "Sketches"
+      name: "Gene Buck"
+      person_id: "37905"
+    - department: "writing"
+      role: "Sketches"
+      name: "Mark Hellinger"
+      person_id: "74661"
+    - department: "writing"
+      role: "Sketches"
+      name: "JP Murray"
+      person_id: "49973"
     - department: "direction"
       role: "director (staging)"
       name: "Florenz Ziegfeld Jr."
@@ -1816,8 +1832,6 @@ No orchestra credits recorded.
 | Music ("(Who Paid the Rent for Mrs.) Rip Van Winkle") | Alfred Bryan |
 | Music ("Pink Lady Waltz") | Ivan Caryll |
 | Music ("You Made Me Love You" Dance) | Mack Gordon |
-| Sketches | Gene Buck, JP Murray, Mark Hellinger |
-| bookwriter | JP Murray |
 
 ## Box Office
 

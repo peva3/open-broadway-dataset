@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Federico Garcia Lorca"
+      person_id: "33570"
+    - department: "writing"
+      role: "Writer"
+      name: "Federico Garcia Lorca"
+      person_id: "33570"
     - department: "direction"
       role: "director"
       name: "Boris Tumarin"
@@ -319,8 +327,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Boris Tumarin, Lily Turner, The American National Theatre and Academy |
 | Translator | James Graham Lujan, Richard L. O'Connell |
-| Writer | Federico Garcia Lorca |
-| playwright | Federico Garcia Lorca |
 
 ## Box Office
 

@@ -231,6 +231,18 @@ people:
       role: "Musical Supervisor"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Christopher Fry"
+      person_id: "18073"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -636,10 +648,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -806,7 +818,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | Tom Fay |
-| Book Adaptation | Christopher Fry |
 | Music | Francis Poulenc |
 | Photographer | Joan Marcus, T Charles Erickson |
 | Produced in Association with | The Laura Pels International Foundation |
@@ -814,8 +825,6 @@ No guest appearances recorded.
 | Production Supervisor, Electrics | Patrick Merryman |
 | Set Design | John Lee Beatty |
 | Vocal Coach | Elizabeth Smith |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Elizabeth Smith |
 

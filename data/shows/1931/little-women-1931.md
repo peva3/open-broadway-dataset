@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marian De Forest"
+      person_id: "73194"
+    - department: "writing"
+      role: "Writer"
+      name: "Marian De Forest"
+      person_id: "73194"
+    - department: "writing"
+      role: "Source Material"
+      name: "Louisa May Alcott"
+      person_id: "69326"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -294,11 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Louisa May Alcott |
-| Writer | Marian De Forest |
-| playwright | Marian De Forest |
+No other credits credits recorded.
 
 ## Box Office
 

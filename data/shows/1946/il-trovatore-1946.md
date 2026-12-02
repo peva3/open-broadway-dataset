@@ -94,6 +94,14 @@ people:
       role: "composer"
       name: "Giuseppe Verdi"
       person_id: "40699"
+    - department: "writing"
+      role: "librettist"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
+    - department: "writing"
+      role: "Libretto"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
   producers:
     - role: "producer"
       name: "Fortune Gallo"
@@ -253,9 +261,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "El Trovador" | Antonio García Gutiérrez |
-| Libretto | Salvatore Cammarano |
 | Music | Giuseppe Verdi |
-| librettist | Salvatore Cammarano |
 
 ## Box Office
 

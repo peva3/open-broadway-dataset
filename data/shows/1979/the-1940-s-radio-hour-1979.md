@@ -374,6 +374,14 @@ people:
       role: "Vocal Arrangements"
       name: "Paul Schierhorn"
       person_id: "87971"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Walton Jones"
+      person_id: "109383"
+    - department: "writing"
+      role: "Writer"
+      name: "Walton Jones"
+      person_id: "109383"
     - department: "direction"
       role: "director"
       name: "Walton Jones"
@@ -837,8 +845,6 @@ No orchestra credits recorded.
 | Music Contractor | Mel Rodnon |
 | Poster Art | Paul dePass |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Walton Jones |
-| bookwriter | Walton Jones |
 | music contractor | Mel Rodnon |
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

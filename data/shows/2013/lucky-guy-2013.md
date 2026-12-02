@@ -224,6 +224,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nora Ephron"
+      person_id: "85185"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nora Ephron"
+      person_id: "85185"
     - department: "direction"
       role: "casting director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -774,10 +782,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -942,11 +950,9 @@ No music credits recorded.
 | Dialect Coach | Stephen Gabis |
 | Fight Captain | Dustyn Gulledge |
 | General Management | 101 Productions, Ltd. |
-| Playwright | Nora Ephron |
 | Produced in Association with | Sonia Friedman Productions, The Shubert Organization |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| playwright | Nora Ephron |
 
 ## Box Office
 

@@ -48,6 +48,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dudley Moore"
+      person_id: "25888"
+    - department: "writing"
+      role: "Writer"
+      name: "Dudley Moore"
+      person_id: "25888"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Cook"
+      person_id: "89076"
     - department: "direction"
       role: "director"
       name: "Jerry Adler"
@@ -262,8 +274,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Film Sequences Directed by | Joe McGrath |
 | Produced in Association with | Hemdale, Ltd. |
-| Writer | Dudley Moore, Peter Cook |
-| playwright | Dudley Moore |
 | production assistant | Jane Tishman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

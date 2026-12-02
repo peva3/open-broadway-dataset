@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Charles Laughton"
@@ -496,10 +504,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Oenslager | Klaus Holm |
-| Playwright | George Bernard Shaw |
 | Production Coordinator | Ira Bernstein |
 | assistant to mr. oenslager | Klaus Holm |
-| playwright | George Bernard Shaw |
 | production assistant | Shirley Farmer |
 | production coordinator | Ira Bernstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

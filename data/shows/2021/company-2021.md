@@ -306,6 +306,10 @@ people:
       role: "Orchestrations"
       name: "David Cullen"
       person_id: "21650"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "choreographer"
       name: "Liam Steel"
@@ -1274,10 +1278,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1491,7 +1495,6 @@ No guest appearances recorded.
 | Reed 4 | Jonathan Levine |
 | Synthesizer Technician | Randy Cohen, Randy Cohen Keyboards |
 | Voice Coach | Julie Congress |
-| bookwriter | George Furth |
 | illusions | Chris Fisher |
 
 ## Box Office

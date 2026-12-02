@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Blanche Yurka"
+      person_id: "11886"
+    - department: "writing"
+      role: "Writer"
+      name: "Blanche Yurka"
+      person_id: "11886"
+    - department: "writing"
+      role: "Writer"
+      name: "Nene Belmonte"
+      person_id: "pbp-nenebelmonte"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -316,8 +328,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Spanish of | Gregorio Martinez Sierra |
-| Writer | Blanche Yurka, Nene Belmonte |
-| playwright | Blanche Yurka |
 
 ## Box Office
 

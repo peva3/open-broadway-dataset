@@ -530,6 +530,10 @@ people:
       role: "Vocal Arrangements"
       name: "Neil Warner"
       person_id: "84176"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Kelli Barclay"
@@ -817,10 +821,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1026,7 +1030,6 @@ No guest appearances recorded.
 | Musical Coordinator | Bill Meade |
 | Produced by | Tra La La, Inc. |
 | Production Supervisor | Jeremiah J Harris |
-| bookwriter | Thomas Meehan |
 | musical coordinator | Bill Meade |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

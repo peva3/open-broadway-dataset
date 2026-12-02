@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph R Fleisler"
+      person_id: "59937"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph R Fleisler"
+      person_id: "59937"
     - department: "direction"
       role: "director"
       name: "David Barr"
@@ -230,10 +238,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph R Fleisler |
-| playwright | Joseph R Fleisler |
+No other credits credits recorded.
 
 ## Box Office
 

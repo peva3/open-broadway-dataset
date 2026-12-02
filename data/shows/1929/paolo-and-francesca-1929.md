@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Phillips"
+      person_id: "101368"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Phillips"
+      person_id: "101368"
     - department: "direction"
       role: "director (staging)"
       name: "Jane Cowl"
@@ -385,10 +393,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Stephen Phillips |
-| playwright | Stephen Phillips |
+No other credits credits recorded.
 
 ## Box Office
 

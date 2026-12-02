@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Logan"
+      person_id: "57995"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Logan"
+      person_id: "57995"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -499,10 +507,7 @@ No music credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Playwright | John Logan |
-| playwright | John Logan |
+No other credits credits recorded.
 
 ## Box Office
 

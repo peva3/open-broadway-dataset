@@ -265,6 +265,14 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant to the director"
       name: "Elliott Woodruff"
@@ -543,10 +551,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -713,12 +721,10 @@ No orchestra credits recorded.
 | Produced in Association with | CBS |
 | Production Coordinator | Alecia Parker |
 | Vocal and Interpretive Coach | Brendan Barry |
-| Writer | William Shakespeare |
 | assistant to mr. chapman | John Rabolvsky |
 | assistant to mr. fletcher | John Boyt |
 | assistant to mr. weiss | Carol Rubinstein |
 | fight captain | Randy Kovitz |
-| playwright | William Shakespeare |
 | production coordinator | Alecia A Parker |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

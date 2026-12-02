@@ -860,6 +860,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "John La Touche"
+      person_id: "57937"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -1187,7 +1191,6 @@ No orchestra credits recorded.
 | Book | Charlotte Kent, David Lesan, Harold Hecht, John Latouche, Turner Bullock |
 | Lyrics | Robert Sour |
 | Music | Lee Wainer, Ned Lehac |
-| bookwriter | John La Touche |
 
 ## Box Office
 

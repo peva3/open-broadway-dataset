@@ -104,6 +104,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rachel Crothers"
+      person_id: "90835"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Burton"
@@ -284,7 +288,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Rachel Crothers |
-| playwright | Rachel Crothers |
 
 ## Box Office
 

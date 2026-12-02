@@ -129,6 +129,14 @@ people:
       role: "composer"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Teichmann"
+      person_id: "47554"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Teichmann"
+      person_id: "47554"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -402,8 +410,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Nathanael West |
 | Café music | Jule Styne |
-| Writer | Howard Teichmann |
-| playwright | Howard Teichmann |
 
 ## Box Office
 

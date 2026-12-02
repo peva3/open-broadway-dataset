@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward J. Foran"
+      person_id: "pbp-edwardjforan"
+    - department: "writing"
+      role: "Writer"
+      name: "Willard Keefe"
+      person_id: "110103"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -337,10 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward J. Foran, Willard Keefe |
-| playwright | Willard Keefe |
+No other credits credits recorded.
 
 ## Box Office
 

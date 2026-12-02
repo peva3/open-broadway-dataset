@@ -164,6 +164,14 @@ people:
       role: "Incidental Music"
       name: "Ted Simons"
       person_id: "103280"
+    - department: "writing"
+      role: "playwright"
+      name: "John Bishop"
+      person_id: "56911"
+    - department: "writing"
+      role: "Writer"
+      name: "John Bishop"
+      person_id: "56911"
     - department: "direction"
       role: "director"
       name: "John Bishop"
@@ -545,10 +553,8 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg, Martha Swope |
 | Roger Hopewell | Richard Seff+ |
 | Technical Supervisor | Technical Theater Services, Ltd. |
-| Writer | John Bishop |
 | dialect coach | Curt Vogelsang |
 | dramaturg | Joe Mathewson |
-| playwright | John Bishop |
 | production photographer | Martha Swope |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

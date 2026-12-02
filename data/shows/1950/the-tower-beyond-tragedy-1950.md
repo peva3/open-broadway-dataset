@@ -314,6 +314,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robinson Jeffers"
+      person_id: "95203"
+    - department: "writing"
+      role: "Writer"
+      name: "Robinson Jeffers"
+      person_id: "95203"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -529,8 +537,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the poem | Robinson Jeffers |
-| Writer | Robinson Jeffers |
-| playwright | Robinson Jeffers |
 
 ## Box Office
 

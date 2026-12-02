@@ -331,6 +331,14 @@ people:
       role: "musical director"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nunnally Johnson"
+      person_id: "85575"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Truman Capote"
+      person_id: "106272"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -572,10 +580,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Nunnally Johnson |
-| source material (based on novel) | Truman Capote |
+No other credits credits recorded.
 
 ## Box Office
 

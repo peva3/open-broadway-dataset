@@ -88,6 +88,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Williams"
+      person_id: "47751"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Williams"
+      person_id: "47751"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Williams"
+      person_id: "72721"
     - department: "direction"
       role: "director"
       name: "Fred Hebert"
@@ -306,8 +318,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Michael Codron |
-| Writer | Hugh Williams, Margaret Williams |
-| playwright | Hugh Williams |
 
 ## Box Office
 

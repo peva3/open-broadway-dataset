@@ -537,6 +537,18 @@ people:
       role: "Additional orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Père Alexandre Dumas"
+      person_id: "2777"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Kirk Nurock"
+      person_id: "63931"
     - department: "direction"
       role: "choreographer"
       name: "Lester Wilson"
@@ -932,7 +944,6 @@ No orchestra credits recorded.
 | Fight Direction | Steve Dunnington |
 | Lyrics | Clifford Grey, P G Wodehouse |
 | Music | Rudolf Friml |
-| Music Adaptation | Kirk Nurock |
 | Music arrangements | Kirk Nurock |
 | New book | Mark Bramble |
 | Photographer | Martha Swope |
@@ -941,12 +952,10 @@ No orchestra credits recorded.
 | assistant to mr. wittop | Elizabeth Shelton |
 | assistant to ms. winters | "ii" Alan Muraoka |
 | book revisions | Mark Bramble |
-| bookwriter | William Anthony McGuire |
 | dance captain | De Dwight Baxter |
 | music contractor | "Red" Seymour Press |
 | production assistant | Jonathan Stuart Cerullo |
 | production photographer | Martha Swope |
-| source material (based on novel) | Père Alexandre Dumas |
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

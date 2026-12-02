@@ -151,6 +151,14 @@ people:
       role: "composer (original music)"
       name: "Matt McKenzie"
       person_id: "76609"
+    - department: "writing"
+      role: "playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "fight director"
       name: "J David Brimmer"
@@ -613,10 +621,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -767,13 +775,11 @@ No orchestra credits recorded.
 | Music | Matt McKenzie |
 | Originally Produced by Special Arrangement with | Dede Harris, Randall L Wreghitt |
 | Originally Produced on February 27th, 2006 | Atlantic Theater Company |
-| Playwright | Martin McDonagh |
 | Production Management | Aurora Productions |
 | Production Photographer | Monique Carboni |
 | Set Design | Scott Pask |
 | dialect coach | Stephen Gabis |
 | fight captain | Jeff Binder |
-| playwright | Martin McDonagh |
 | production photographer | Monique Carboni |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

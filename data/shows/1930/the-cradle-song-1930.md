@@ -33,7 +33,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gregorio Martinez Sierra"
+      person_id: "41942"
+    - department: "writing"
+      role: "Writer"
+      name: "Maria Martinez Sierra"
+      person_id: "pbp-mariamartinezsierra"
+    - department: "writing"
+      role: "Writer"
+      name: "Gregorio Martinez Sierra"
+      person_id: "41942"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,8 +185,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | John Garrett Underhill |
-| Writer | Gregorio Martinez Sierra, Maria Martinez Sierra |
-| playwright | Gregorio Martinez Sierra |
 
 ## Box Office
 

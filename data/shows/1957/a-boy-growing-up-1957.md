@@ -40,7 +40,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Emlyn Williams"
+      person_id: "30817"
   producers:
     - role: "producer (in association with)"
       name: "Roger L Stevens"
@@ -226,7 +230,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on stories by | Dylan Thomas |
-| Book Adaptation | Emlyn Williams |
 | Produced in Association With | Roger L Stevens |
 
 ## Box Office

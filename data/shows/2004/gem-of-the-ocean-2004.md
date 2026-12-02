@@ -159,6 +159,14 @@ people:
       role: "Composer"
       name: "Kathryn Bostic"
       person_id: "62585"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "assistant director"
       name: "Derrick Sanders"
@@ -597,10 +605,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -754,14 +762,12 @@ No orchestra credits recorded.
 | Dramaturg | Todd Kreidler |
 | Music Arrangements | Kathryn Bostic |
 | Photographer | T Charles Erickson |
-| Playwright | August Wilson |
 | Presented at | Huntington Theatre Company |
 | Production Staff | Actors' Equity Association |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
 | World Premiere | Mark Taper Forum, The Goodman Theatre |
 | assistant to mr. wilson | Dana Levitin |
 | dramaturg | Todd Kreidler |
-| playwright | August Wilson |
 | production photographer | T Charles Erickson |
 | production supervisor | Gene O'Donovan |
 

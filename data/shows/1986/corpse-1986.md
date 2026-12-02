@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gerald Moon"
+      person_id: "39915"
+    - department: "writing"
+      role: "Writer"
+      name: "Gerald Moon"
+      person_id: "39915"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -476,8 +484,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced at the Apollo Theatre in association with | EEE Productions, Michael Medwin |
 | Produced by Robert Fox and Gary Leaverton at | Apollo Theatre |
-| Writer | Gerald Moon |
-| playwright | Gerald Moon |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

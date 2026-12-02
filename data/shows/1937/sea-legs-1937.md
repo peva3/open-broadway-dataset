@@ -313,6 +313,22 @@ people:
       role: "Orchestration"
       name: "Joe Jordan"
       person_id: "56356"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+    - department: "writing"
+      role: "Source Material (\"The Cat Came Back\")"
+      name: "Avery Hopwood"
+      person_id: "7831"
+    - department: "writing"
+      role: "Source Material (\"The Cat Came Back\")"
+      name: "Laurence E Johnson"
+      person_id: "65114"
+    - department: "writing"
+      role: "Source Material (\"The Cat Came Back\")"
+      name: "Beula King"
+      person_id: "pbp-beulaking"
     - department: "direction"
       role: "director (book staging)"
       name: "Bertram Harrison"
@@ -574,8 +590,6 @@ No orchestra credits recorded.
 | Book | Arthur Swanstrom |
 | Lyrics | Arthur Swanstrom |
 | Music | Michael H Cleary |
-| Source Material ("The Cat Came Back") | Avery Hopwood, Beula King, Laurence E Johnson |
-| bookwriter | Arthur Swanstrom |
 
 ## Box Office
 

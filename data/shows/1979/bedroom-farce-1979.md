@@ -204,6 +204,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "director"
       name: "Peter Hall"
@@ -502,10 +510,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -642,8 +650,6 @@ No orchestra credits recorded.
 | Photographer | Anthony Crickmay, John Haynes, Richard Braaten Photography |
 | Production Design | Tazeena Firth, Timothy O'Brien |
 | Scenery and Lighting Supervisor | Marc B Weiss |
-| Writer | Alan Ayckbourn |
-| playwright | Alan Ayckbourn |
 | production photographer | Richard Braaten Photography |
 | theatre owner / operator | The Nederlander Organization |
 

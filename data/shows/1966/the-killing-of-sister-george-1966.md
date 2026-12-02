@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Marcus"
+      person_id: "35722"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Marcus"
+      person_id: "35722"
     - department: "direction"
       role: "director"
       name: "Val May"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Bernard Delfont, Michael Codron |
-| Writer | Frank Marcus |
-| playwright | Frank Marcus |
 
 ## Box Office
 

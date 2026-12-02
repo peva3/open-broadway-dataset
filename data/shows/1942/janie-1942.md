@@ -287,6 +287,18 @@ people:
       role: "Musical Director"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Herschel Williams"
+      person_id: "46897"
+    - department: "writing"
+      role: "Writer"
+      name: "Herschel Williams"
+      person_id: "46897"
+    - department: "writing"
+      role: "Writer"
+      name: "Josephine Bentham"
+      person_id: "pbp-josephinebentham"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
@@ -537,8 +549,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics for the Song "Janie" | Josephine Bentham |
 | Music for the Song "Janie" | D Nick Raymond |
-| Writer | Herschel Williams, Josephine Bentham |
-| playwright | Herschel Williams |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herbert Polesie"
+      person_id: "46689"
+    - department: "writing"
+      role: "Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Polesie"
+      person_id: "46689"
     - department: "direction"
       role: "Staging"
       name: "Arthur Hurley"
@@ -354,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert Polesie, John McGowan |
-| playwright | Herbert Polesie |
+No other credits credits recorded.
 
 ## Box Office
 

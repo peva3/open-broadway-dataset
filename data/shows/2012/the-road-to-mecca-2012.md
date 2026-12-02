@@ -87,6 +87,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "writing"
+      role: "Playwright"
+      name: "Athol Fugard"
+      person_id: "7539"
     - department: "direction"
       role: "director"
       name: "Gordon Edelstein"
@@ -396,10 +404,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -530,12 +538,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Barbara Rubin |
-| Playwright | Athol Fugard |
 | Produced by Special Arrangement with | Signature Theatre Company |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Michael Yeargan |
-| playwright | Athol Fugard |
 
 ## Box Office
 

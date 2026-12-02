@@ -231,6 +231,14 @@ people:
       role: "Incidental Music"
       name: "Raffaello De Banfield"
       person_id: "90955"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Antony Eustrel"
@@ -471,8 +479,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Jerry Tishman |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

@@ -202,6 +202,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Rosso di San Secondo"
+      person_id: "pbp-rossodisansecondo"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Ernest Boyd"
+      person_id: "31456"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Eduardo Ciannelli"
+      person_id: "27619"
     - department: "direction"
       role: "director (staging)"
       name: "David Burton"
@@ -370,11 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Eduardo Ciannelli, Ernest Boyd |
-| Writer | Rosso di San Secondo |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -288,6 +288,22 @@ people:
       role: "Additional Orchestrations"
       name: "Danny Troob"
       person_id: "21214"
+    - department: "writing"
+      role: "bookwriter (adaptation)"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "bookwriter (editor)"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Burt Shevelove"
+      person_id: "13562"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -531,10 +547,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -701,7 +717,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play "Holiday" | Philip Barry |
-| Book Adaptation | Burt Shevelove |
 | Costume Supervisor | John Falabella |
 | Dance Arrangements | Charles H Coleman |
 | Dance Captain | Terry Rieser |
@@ -713,13 +728,10 @@ No guest appearances recorded.
 | Production Supervisor | David Taylor |
 | Songs edited | Buster Davis |
 | Speech Consultant | Robert Williams |
-| bookwriter (adaptation) | Burt Shevelove |
-| bookwriter (editor) | Buster Davis |
 | costume supervisor | John Falabella |
 | dance captain | Terry Rieser |
 | production photographer | Roger Greenawalt |
 | production supervisor | David Taylor |
-| source material (based on play) | Philip Barry |
 | speech consultant | Robert Williams |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lester Osterman |

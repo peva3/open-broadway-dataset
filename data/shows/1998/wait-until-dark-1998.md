@@ -176,6 +176,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Knott"
+      person_id: "36962"
+    - department: "writing"
+      role: "Playwright"
+      name: "Frederick Knott"
+      person_id: "36962"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
@@ -597,11 +605,9 @@ No orchestra credits recorded.
 | --- | --- |
 | First Fight Captain | Ritchie Coster |
 | Photographer | Carol Rosegg, Joan Marcus |
-| Playwright | Frederick Knott |
 | Second Fight Captain | Danny Mastrogiorgio |
 | Set Design | Michael McGarty |
 | Technical Supervisor | Neil A Mazzella |
-| playwright | Frederick Knott |
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

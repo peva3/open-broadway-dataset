@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -551,10 +559,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Adaptor | Richard Nelson |
 | Assistant to Mr. Pakledinaz | Johann A. Stegmeir, Michael Zecker |
-| Playwright | August Strindberg |
 | Production Photographer | Joan Marcus |
 | Roundabout Artistic Associate | Jim Carnahan |
-| playwright | August Strindberg |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

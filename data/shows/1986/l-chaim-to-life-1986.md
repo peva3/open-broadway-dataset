@@ -120,6 +120,10 @@ people:
       role: "musical director"
       name: "Renee Solomon"
       person_id: "92231"
+    - department: "writing"
+      role: "sketches"
+      name: "Neil Steinberg"
+      person_id: "84168"
     - department: "direction"
       role: "choreographer"
       name: "Eber Lobato"
@@ -285,9 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | Neil Steinberg |
+No other credits credits recorded.
 
 ## Box Office
 

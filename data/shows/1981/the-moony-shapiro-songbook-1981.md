@@ -256,6 +256,10 @@ people:
       role: "Musical Supervisor"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Monty Norman"
+      person_id: "81758"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "George Faison"
@@ -621,7 +625,6 @@ No orchestra credits recorded.
 | Produced in association with | TAT Communications Company |
 | Technical Supervisor | Jeremiah J Harris |
 | associate to messrs. harris / bernstein | Nancy Simmons |
-| bookwriter | Monty Norman |
 | dance captain | Maureen Moore |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah J Harris |

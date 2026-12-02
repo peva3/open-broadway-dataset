@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - department: "writing"
+      role: "Writer"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - department: "direction"
       role: "director"
       name: "Melville Burke"
@@ -303,8 +311,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Work | Andre Birabeau |
-| Writer | Theresa Helburn |
-| playwright | Theresa Helburn |
 
 ## Box Office
 

@@ -147,6 +147,14 @@ people:
       role: "Conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "direction"
       role: "director"
       name: "Moss Hart"
@@ -382,9 +390,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Supervisor | Bianca Stroock |
 | Music Arrangement | Alexander Haas |
-| Writer | Norman Krasna |
 | costume supervisor | Bianca Stroock |
-| playwright | Norman Krasna |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

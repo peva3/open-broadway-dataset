@@ -395,6 +395,14 @@ people:
       role: "lyricist"
       name: "John La Touche"
       person_id: "57937"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Writer"
+      name: "Dawn Powell"
+      person_id: "22491"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -639,8 +647,6 @@ No orchestra credits recorded.
 | Lyrics | John Latouche |
 | Music | Vernon Duke |
 | Production Supervisor | Morrie Ryskind |
-| Writer | Dawn Powell |
-| bookwriter | Fred Thompson |
 | production supervisor | Morrie Ryskind |
 
 ## Box Office

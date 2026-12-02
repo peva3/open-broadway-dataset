@@ -594,6 +594,10 @@ people:
       role: "Music Supervisor"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "assistant choreographer"
       name: "Chad Schiro"
@@ -1381,7 +1385,6 @@ No guest appearances recorded.
 | Set Design | Andrew Jackness |
 | Synthesizer Programmer | Bruce Samuels |
 | Vocal and Dance Arrangements | David Chase |
-| bookwriter | Michael Stewart |
 | dance captain | Julia Knitel |
 | music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
 | musical coordinator | Howard Joines |

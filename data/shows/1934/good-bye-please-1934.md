@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Burt Clifton"
+      person_id: "13545"
+    - department: "writing"
+      role: "Writer"
+      name: "Burt Clifton"
+      person_id: "13545"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Mendelsohn"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Burt Clifton |
-| playwright | Burt Clifton |
+No other credits credits recorded.
 
 ## Box Office
 

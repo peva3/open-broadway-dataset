@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Sibbald"
+      person_id: "39404"
+    - department: "writing"
+      role: "Writer"
+      name: "George Sibbald"
+      person_id: "39404"
     - department: "direction"
       role: "director"
       name: "Carroll O'Connor"
@@ -362,8 +370,6 @@ No orchestra credits recorded.
 | Poster Art | Paul Davis |
 | Produced in Association with | Carnan Productions, Inc., Orion Television Inc |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | George Sibbald |
-| playwright | George Sibbald |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Irving Berlin |

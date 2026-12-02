@@ -146,6 +146,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -321,7 +325,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Constance Garnett |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

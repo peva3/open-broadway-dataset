@@ -1017,6 +1017,18 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Source Material (from \"The Nervous Wreck\")"
+      name: "Owen Davis"
+      person_id: "86400"
     - department: "direction"
       role: "choreographer"
       name: "Seymour Felix"
@@ -1356,9 +1368,6 @@ No orchestra credits recorded.
 | Book | William Anthony McGuire |
 | Lyrics | Gus Kahn |
 | Music | Walter Donaldson |
-| Source Material (from "The Nervous Wreck") | Owen Davis |
-| bookwriter | William Anthony McGuire |
-| source material (based on play) | Owen Davis |
 
 ## Box Office
 

@@ -475,6 +475,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Marquis"
+      person_id: "24030"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Marquis"
+      person_id: "24030"
     - department: "direction"
       role: "director (staging)"
       name: "Marjorie Marquis"
@@ -697,10 +705,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Don Marquis |
-| playwright | Don Marquis |
+No other credits credits recorded.
 
 ## Box Office
 

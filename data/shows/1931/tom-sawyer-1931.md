@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Kester"
+      person_id: "87751"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Kester"
+      person_id: "87751"
+    - department: "writing"
+      role: "Source Material"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "director (staging)"
       name: "Glenna Tinnin"
@@ -354,11 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Mark Twain |
-| Writer | Paul Kester |
-| playwright | Paul Kester |
+No other credits credits recorded.
 
 ## Box Office
 

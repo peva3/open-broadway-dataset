@@ -261,6 +261,10 @@ people:
       role: "Orchestrations"
       name: "Ben Ludlow"
       person_id: "9247"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Carlo Goldoni"
+      person_id: "14478"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -520,7 +524,6 @@ No orchestra credits recorded.
 | Book | Alfred Drake, Edward Eager |
 | Lyrics | Edward Eager |
 | Music | John Mundy |
-| source material (based on book) | Carlo Goldoni |
 
 ## Box Office
 

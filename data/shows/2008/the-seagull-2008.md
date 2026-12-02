@@ -197,6 +197,10 @@ people:
       role: "Composer"
       name: "Stephen Warbeck"
       person_id: "101431"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Ian Rickson"
@@ -746,7 +750,6 @@ No orchestra credits recorded.
 | Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | U.K. General Management | Sonia Friedman Productions |
-| Writer | Anton Chekhov |
 | general management (uk) | Sonia Friedman Productions |
 | production photographer | Joan Marcus |
 | translation | Christopher Hampton |

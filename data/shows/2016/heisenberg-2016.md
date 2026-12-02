@@ -74,6 +74,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Simon Stephens"
+      person_id: "100306"
     - department: "direction"
       role: "producer (artistic director, manhattan theatre club)"
       name: "Lynne Meadow"
@@ -501,7 +505,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Consultant | Stephen Gabis |
-| Playwright | Simon Stephens |
 | Production Photographer | Joan Marcus |
 | author | Simon Stephens |
 | dialect consultant | Stephen Gabis |

@@ -410,6 +410,18 @@ people:
       role: "Conductor"
       name: "Fen Watkin"
       person_id: "33645"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "assistant to the director"
       name: "Anne Wooten"
@@ -843,10 +855,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Lyrics | John Banks |
 | Additional musical arrangements | Berthold Carrière |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
 | settings | Douglas McLean |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

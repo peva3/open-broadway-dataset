@@ -200,6 +200,10 @@ people:
       role: "Conductor"
       name: "Richard De Mone"
       person_id: "92648"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Ann Corio"
+      person_id: "5227"
     - department: "direction"
       role: "director"
       name: "Ann Corio"
@@ -468,7 +472,6 @@ No orchestra credits recorded.
 | --- | --- |
 | A Musical Satire Based on Recollections of | Ann Corio |
 | conceiver | Joe Dimona |
-| source material (based on material) | Ann Corio |
 | theatre owner / operator | Orator Theatre Productions |
 
 ## Box Office

@@ -269,6 +269,14 @@ people:
       role: "music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director"
       name: "Martin Ritt"
@@ -475,9 +483,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Lehman Engel |
-| Writer | Sidney Howard |
 | Written in Collaboration with | Paul De Kruif |
-| playwright | Sidney Howard |
 
 ## Box Office
 

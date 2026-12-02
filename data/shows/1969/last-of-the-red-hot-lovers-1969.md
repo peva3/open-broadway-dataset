@@ -156,6 +156,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "publicity director"
       name: "Lee Solters"
@@ -528,10 +536,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Neil Simon |
 | assistant to mr. brooks | Connie Wexler |
 | assistant to mr. smith | David Guthrie |
-| playwright | Neil Simon |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

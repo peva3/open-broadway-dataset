@@ -183,6 +183,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard T Johnson"
+      person_id: "93186"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard T Johnson"
+      person_id: "93186"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Hollywood"
+      person_id: "pbp-danielhollywood"
     - department: "direction"
       role: "director"
       name: "John Gerstad"
@@ -402,8 +414,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Wally Peterson |
-| Writer | Daniel Hollywood, Richard T Johnson |
-| playwright | Richard T Johnson |
 | production supervisor | Wally Peterson |
 
 ## Box Office

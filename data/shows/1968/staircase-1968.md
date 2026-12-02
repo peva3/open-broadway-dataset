@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Dyer"
+      person_id: "16206"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Dyer"
+      person_id: "16206"
     - department: "direction"
       role: "director"
       name: "Barry Morse"
@@ -282,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Dyer |
-| playwright | Charles Dyer |
+No other credits credits recorded.
 
 ## Box Office
 

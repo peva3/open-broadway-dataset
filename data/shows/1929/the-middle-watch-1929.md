@@ -138,7 +138,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen King Hall"
+      person_id: "101313"
+    - department: "writing"
+      role: "Writer"
+      name: "Ian Hay"
+      person_id: "47920"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen King Hall"
+      person_id: "101313"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
@@ -307,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ian Hay, Stephen King Hall |
-| playwright | Stephen King Hall |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -209,6 +209,10 @@ people:
       role: "Choral music"
       name: "Michael Small"
       person_id: "pbp-michaelsmall"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
     - department: "direction"
       role: "director"
       name: "Minos Volanakis"
@@ -495,7 +499,6 @@ No orchestra credits recorded.
 | Book Adaptor | Minos Volanakis |
 | Electronic environment | Tempi |
 | Production Associate | EJ Oshins |
-| Writer | Euripides |
 | production associate | EJ Oshins |
 
 ## Box Office

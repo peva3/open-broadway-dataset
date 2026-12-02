@@ -202,6 +202,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philo Higley"
+      person_id: "89949"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - department: "writing"
+      role: "Writer"
+      name: "Philo Higley"
+      person_id: "89949"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -393,10 +405,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Philip Dunning, Philo Higley |
-| playwright | Philo Higley |
+No other credits credits recorded.
 
 ## Box Office
 

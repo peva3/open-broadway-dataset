@@ -485,6 +485,10 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
@@ -728,10 +732,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -923,7 +927,6 @@ No orchestra credits recorded.
 | Music | George M Cohan |
 | Production Supervisor | Jose Véga |
 | assistant to mr. layton | Wakefield Poole |
-| bookwriter | Michael Stewart |
 | production assistant | Paula Lorge |
 | production supervisor | Jose Véga |
 

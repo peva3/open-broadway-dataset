@@ -156,6 +156,14 @@ people:
       role: "Musical Director"
       name: "June Shellene"
       person_id: "61503"
+    - department: "writing"
+      role: "playwright"
+      name: "Jim Cartwright"
+      person_id: "55456"
+    - department: "writing"
+      role: "Writer"
+      name: "Jim Cartwright"
+      person_id: "55456"
     - department: "direction"
       role: "director"
       name: "Simon Curtis"
@@ -526,9 +534,7 @@ No orchestra credits recorded.
 | Produced in association with | Matt Garfield |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Jim Cartwright |
 | dialect coach | Gillian Lane Plescia |
-| playwright | Jim Cartwright |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

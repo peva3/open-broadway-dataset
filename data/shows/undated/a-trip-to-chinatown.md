@@ -33,6 +33,10 @@ people:
       role: "composer"
       name: "Percy Gaunt"
       person_id: "88854"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles H Hoyt"
+      person_id: "16404"
   producers: []
   crew: []
   orchestra: []
@@ -176,9 +180,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Charles H Hoyt |
+No other credits credits recorded.
 
 ## Box Office
 

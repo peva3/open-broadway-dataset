@@ -120,6 +120,14 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Fry"
+      person_id: "18073"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Fry"
+      person_id: "18073"
     - department: "direction"
       role: "director"
       name: "Laurence Olivier"
@@ -440,8 +448,6 @@ No orchestra credits recorded.
 | Produced By Arrangement With | Laurence Olivier Productions, Ltd. |
 | Production Design | Roger K Furse |
 | Scenery Supervisor | Eldon Elder |
-| Writer | Christopher Fry |
-| playwright | Christopher Fry |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

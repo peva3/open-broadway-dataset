@@ -1540,6 +1540,18 @@ people:
       role: "Musical Supervisor"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "writing"
+      role: "bookwriter (original french text)"
+      name: "Jean Marc Natel"
+      person_id: "53834"
+    - department: "writing"
+      role: "adaptation"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Victor Hugo"
+      person_id: "107179"
     - department: "direction"
       role: "resident director"
       name: "Jason Moore"
@@ -7980,10 +7992,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -8690,9 +8702,7 @@ No guest appearances recorded.
 | Rehearsal Pianist | Lawrence Yurman |
 | Synthesizer | Jeffrey Silverman |
 | U.S. Lighting Coordinator | Betsy Pool |
-| adaptation | Trevor Nunn |
 | additional material | James Fenton |
-| bookwriter (original french text) | Jean Marc Natel |
 | concertmistress | Marilyn Reynolds |
 | dance captain | Randy Glass |
 | music contractor | Mel Rodnon |
@@ -8700,7 +8710,6 @@ No guest appearances recorded.
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production technical manager | Jake Bell |
 | promotions | The Walton Group |
-| source material (based on novel) | Victor Hugo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

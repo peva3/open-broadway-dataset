@@ -104,6 +104,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A E Thomas"
+      person_id: "176"
     - department: "direction"
       role: "director (staging)"
       name: "Miriam Doyle"
@@ -276,7 +280,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a Novel by | AE Thomas, Georgette Heyer |
-| playwright | A E Thomas |
 
 ## Box Office
 

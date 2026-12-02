@@ -510,6 +510,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Brian Hooker"
+      person_id: "12874"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hampden"
@@ -742,11 +754,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Brian Hooker |
-| Writer | Edmond Rostand |
-| playwright | Edmond Rostand |
+No other credits credits recorded.
 
 ## Box Office
 

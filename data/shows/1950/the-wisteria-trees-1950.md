@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -541,11 +549,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On "The Cherry Orchard" by | Anton Chekhov |
 | Musical Arrangements | Lehman Engel |
-| Writer | Joshua Logan |
 | assistant to miss ballard | Ellen Freeman |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Joshua Logan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

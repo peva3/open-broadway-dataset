@@ -84,6 +84,18 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Milton Lewis"
+      person_id: "80102"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Lewis"
+      person_id: "80102"
+    - department: "writing"
+      role: "Writer"
+      name: "Julian Funt"
+      person_id: "61073"
     - department: "direction"
       role: "director"
       name: "Everett Sloane"
@@ -247,10 +259,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Julian Funt, Milton Lewis |
-| playwright | Milton Lewis |
+No other credits credits recorded.
 
 ## Box Office
 

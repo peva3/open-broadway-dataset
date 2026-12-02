@@ -239,6 +239,14 @@ people:
       role: "Incidental Music"
       name: "Tom Bennett"
       person_id: "105295"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -494,8 +502,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

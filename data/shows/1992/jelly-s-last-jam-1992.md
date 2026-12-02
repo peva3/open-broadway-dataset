@@ -504,6 +504,14 @@ people:
       role: "Musical Supervisor"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "writing"
+      role: "music adaptation"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -1623,10 +1631,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1848,9 +1856,7 @@ No guest appearances recorded.
 | Produced in Association with | 126 Second Avenue Corporation, Hal Luftig, Herb Alpert, Jujamcyn Theaters, PolyGram Diversified Entertainment, Rodger Hess, TV Asahi |
 | Puppet Design | Barbara Pollitt |
 | Technical Supervisor | Francis A Hauser |
-| bookwriter | George C Wolfe |
 | dance captain | Ken Roberson |
-| music adaptation | Luther Henderson |
 | musical coordinator | John Miller |
 | technical supervisor | Francis A Hauser |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

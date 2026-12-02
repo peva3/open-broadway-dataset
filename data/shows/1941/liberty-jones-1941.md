@@ -339,6 +339,10 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "orchestra director"
       name: "Daniel Mendelsohn"
@@ -574,7 +578,6 @@ No orchestra credits recorded.
 | Lyrics | Paul Bowles |
 | Music | Paul Bowles |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| bookwriter | Philip Barry |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

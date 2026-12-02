@@ -405,6 +405,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James M Barrie"
+      person_id: "51833"
+    - department: "writing"
+      role: "Writer"
+      name: "James M Barrie"
+      person_id: "51833"
+    - department: "writing"
+      role: "Writer"
+      name: "John Stix"
+      person_id: "58612"
     - department: "direction"
       role: "director (staging)"
       name: "John Koenig"
@@ -650,8 +662,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Selected and Arranged By | Max Marlin |
-| Writer | James M Barrie, John Stix |
-| playwright | James M Barrie |
 
 ## Box Office
 

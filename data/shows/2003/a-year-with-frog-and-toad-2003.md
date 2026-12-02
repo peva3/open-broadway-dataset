@@ -144,6 +144,14 @@ people:
       role: "Orchestrator"
       name: "Irwin Fisch"
       person_id: "48829"
+    - department: "writing"
+      role: "source material (based on books)"
+      name: "Arnold Lobel"
+      person_id: "6718"
+    - department: "writing"
+      role: "Writer's Associate"
+      name: "Becky Browder"
+      person_id: "pbp-beckybrowder"
     - department: "direction"
       role: "choreographer"
       name: "Daniel Pelzig"
@@ -542,10 +550,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -714,12 +722,10 @@ No guest appearances recorded.
 | Promotions | HHC Marketing |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | World Premiere Production | The Children's Theatre Company |
-| Writer's Associate | Becky Browder |
 | assistant to mr. pakledinaz | Janine McCabe |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Kimberlee Wertz |
 | production photographer | Don Perdue |
-| source material (based on books) | Arnold Lobel |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

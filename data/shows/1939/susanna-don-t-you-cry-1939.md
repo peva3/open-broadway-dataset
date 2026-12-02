@@ -670,6 +670,18 @@ people:
       role: "Conductor"
       name: "Andre Polah"
       person_id: "4548"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sarah Newmeyer"
+      person_id: "98777"
+    - department: "writing"
+      role: "Writer"
+      name: "Sarah Newmeyer"
+      person_id: "98777"
+    - department: "writing"
+      role: "Writer"
+      name: "Clarence Loomis"
+      person_id: "pbp-clarenceloomis"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -940,8 +952,6 @@ No orchestra credits recorded.
 | Music | Stephen Foster |
 | Produced in Association with | The League of Composers |
 | Special Arrangements | Hans Spialek |
-| Writer | Clarence Loomis, Sarah Newmeyer |
-| bookwriter | Sarah Newmeyer |
 
 ## Box Office
 

@@ -428,6 +428,18 @@ people:
       role: "Vocal Arrangements"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "writing"
+      role: "playwright"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "writing"
+      role: "Writer"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
     - department: "direction"
       role: "choreographer"
       name: "Edward Caton"
@@ -724,8 +736,6 @@ No orchestra credits recorded.
 | Lyrics | Howard Dietz |
 | Miss Havoc's costumes from the Painting of "Sadie Thompson" | Azadia Newman |
 | Music | Vernon Duke |
-| Writer | Howard Dietz, Rouben Mamoulian |
-| playwright | Rouben Mamoulian |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

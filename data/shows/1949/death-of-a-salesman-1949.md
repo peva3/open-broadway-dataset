@@ -161,6 +161,14 @@ people:
       role: "Incidental Music"
       name: "Alex North"
       person_id: "2530"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -695,10 +703,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -835,10 +843,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to Mr. Mielziner | John Harvey |
 | Musical Contractor | Joseph Haber |
-| Writer | Arthur Miller |
 | assistant to mr. mielziner | John Harvey |
 | music contractor | Joseph Haber |
-| playwright | Arthur Miller |
 | production assistant | Ethel Winant |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -498,6 +498,10 @@ people:
       role: "Vocal Arrangements"
       name: "Jane Pickens"
       person_id: "52719"
+    - department: "writing"
+      role: "bookwriter"
+      name: "H I Phillips"
+      person_id: "42624"
     - department: "direction"
       role: "director"
       name: "Edward Clarke Lilley"
@@ -791,7 +795,6 @@ No orchestra credits recorded.
 | Book | Alan Baxter, H I Phillips, Harold Atteridge |
 | Lyrics | Ballard MacDonald, Earle Crooker |
 | Music | Henry Sullivan, James Hanley |
-| bookwriter | H I Phillips |
 
 ## Box Office
 

@@ -243,6 +243,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David Steffen"
@@ -688,12 +696,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Tennessee Williams |
 | Production Photographer | Joan Marcus |
 | Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Special Effects Design | Jeff Muskavan |
-| playwright | Tennessee Williams |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

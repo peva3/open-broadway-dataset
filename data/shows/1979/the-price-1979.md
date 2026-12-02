@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "John Stix"
@@ -389,8 +397,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Poster Design | Gilbert Lesser |
 | Produced in Association With | Jack Clark |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 | theatre owner / operator | Paramount Pictures Corporation |
 
 ## Box Office

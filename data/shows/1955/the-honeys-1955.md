@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roald Dahl"
+      person_id: "93575"
+    - department: "writing"
+      role: "Writer"
+      name: "Roald Dahl"
+      person_id: "93575"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -306,8 +314,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Roald Dahl |
-| playwright | Roald Dahl |
 | production assistant | Geoffrey Barr |
 | theatre owner / operator | The Shubert Organization |
 

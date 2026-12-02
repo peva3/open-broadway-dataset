@@ -377,6 +377,14 @@ people:
       role: "Conductor"
       name: "Steven Landau"
       person_id: "101672"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Mark Twain"
+      person_id: "74829"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Hauptman"
+      person_id: "110824"
     - department: "direction"
       role: "assistant to the director"
       name: "Dan Dinero"
@@ -859,10 +867,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1079,11 +1087,9 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
 | Special Musical Arrangements | Steven Landau |
-| bookwriter | William Hauptman |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on novel) | Mark Twain |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

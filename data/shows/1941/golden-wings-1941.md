@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Jay"
+      person_id: "110951"
+    - department: "writing"
+      role: "Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Writer"
+      name: "William Jay"
+      person_id: "110951"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Milton"
@@ -333,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Guy Bolton, William Jay |
-| playwright | William Jay |
+No other credits credits recorded.
 
 ## Box Office
 

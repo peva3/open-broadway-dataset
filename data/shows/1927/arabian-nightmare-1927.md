@@ -117,7 +117,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Tearle"
+      person_id: "22336"
+    - department: "writing"
+      role: "Writer"
+      name: "Dominick Colaizzi"
+      person_id: "pbp-dominickcolaizzi"
+    - department: "writing"
+      role: "Writer"
+      name: "David Tearle"
+      person_id: "22336"
   producers:
     - role: "producer"
       name: "Clarke Painter"
@@ -267,10 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | David Tearle, Dominick Colaizzi |
-| playwright | David Tearle |
+No other credits credits recorded.
 
 ## Box Office
 

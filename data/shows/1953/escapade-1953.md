@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roger MacDougall"
+      person_id: "95418"
+    - department: "writing"
+      role: "Playwright"
+      name: "Roger MacDougall"
+      person_id: "95418"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,10 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Roger MacDougall |
 | Produced in Collaboration with | Henry Sherek |
 | Production Design | Donald Oenslager |
-| playwright | Roger MacDougall |
 
 ## Box Office
 

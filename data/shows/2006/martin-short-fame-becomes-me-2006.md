@@ -185,6 +185,14 @@ people:
       role: "Additional Orchestrations"
       name: "Peter Myers"
       person_id: "89350"
+    - department: "writing"
+      role: "bookwriter (additional material)"
+      name: "Alan Zweibel"
+      person_id: "1972"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Martin Short"
+      person_id: "75363"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bethany Pettigrew"
@@ -775,10 +783,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -971,8 +979,6 @@ No guest appearances recorded.
 | Music Preparation | Chelsea Music Services, Inc. |
 | Production Photographer | Paul Kolnik |
 | automated lighting programmer | Richard Tyndall |
-| bookwriter | Martin Short |
-| bookwriter (additional material) | Alan Zweibel |
 | flying effects | Inc. Zfx |
 | management associate | Connie Yung |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

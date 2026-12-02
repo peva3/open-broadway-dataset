@@ -113,6 +113,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -547,7 +551,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Peter Golub |
-| Playwright | Donald Margulies |
 | Produced in Association with | Geffen Playhouse |
 | Production Photographer | Joan Marcus |
 | Website Design | AKA |

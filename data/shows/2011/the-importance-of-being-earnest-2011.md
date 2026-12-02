@@ -208,6 +208,14 @@ people:
       role: "composer (original music)"
       name: "Berthold Carrière"
       person_id: "10057"
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
+    - department: "writing"
+      role: "Playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director"
       name: "Brian Bedford"
@@ -807,10 +815,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -985,12 +993,10 @@ No orchestra credits recorded.
 | Original Music | Berthold Carrière |
 | Original Presenter | The+Stratford+Shakespeare+Festival |
 | Photographer | Joan Marcus |
-| Playwright | Oscar Wilde |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Desmond Heeley |
 | dialect consultant | Elizabeth Smith |
-| playwright | Oscar Wilde |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

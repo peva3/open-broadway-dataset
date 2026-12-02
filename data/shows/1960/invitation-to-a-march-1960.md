@@ -176,6 +176,14 @@ people:
       role: "Incidental Music"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -339,10 +347,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -466,9 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Arthur Laurents |
 | assistant to william pitkin | Jack Brown |
-| playwright | Arthur Laurents |
 
 ## Box Office
 

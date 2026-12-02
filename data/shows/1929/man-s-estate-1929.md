@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bruce Gould"
+      person_id: "13174"
+    - department: "writing"
+      role: "Writer"
+      name: "Beatrice Blackmar"
+      person_id: "pbp-beatriceblackmar"
+    - department: "writing"
+      role: "Writer"
+      name: "Bruce Gould"
+      person_id: "13174"
     - department: "direction"
       role: "director (staging)"
       name: "Dudley Digges"
@@ -278,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Beatrice Blackmar, Bruce Gould |
-| playwright | Bruce Gould |
+No other credits credits recorded.
 
 ## Box Office
 

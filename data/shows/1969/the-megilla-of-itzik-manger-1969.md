@@ -122,6 +122,10 @@ people:
       role: "composer"
       name: "Dov Seltzer"
       person_id: "25778"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Samuel Bunim"
+      person_id: "98311"
     - department: "direction"
       role: "director"
       name: "Shmuel Bunim"
@@ -287,7 +291,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Samuel Bunim |
 | Book | Dov Seltzer, Hayim Hefer, Itzik Manger, Samuel Bunim |
 | English Commentaries | Joe Darion |
 | Lyrics | Dov Seltzer, Hayim Hefer, Itzik Manger, Samuel Bunim |

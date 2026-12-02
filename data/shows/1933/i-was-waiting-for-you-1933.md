@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Melville Baker"
+      person_id: "78143"
+    - department: "writing"
+      role: "Writer"
+      name: "Melville Baker"
+      person_id: "78143"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur J Beckhard"
@@ -348,8 +356,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the French of | Jacques Natanson |
-| Writer | Melville Baker |
-| playwright | Melville Baker |
 
 ## Box Office
 

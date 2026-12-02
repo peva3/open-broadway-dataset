@@ -314,6 +314,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"iii\" Leslie Stevens"
+      person_id: "66773"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Stevens"
+      person_id: "66771"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
@@ -589,8 +597,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical Researched and Supervised by | Clois Ensor |
-| Writer | Leslie Stevens |
-| playwright | "iii" Leslie Stevens |
 
 ## Box Office
 

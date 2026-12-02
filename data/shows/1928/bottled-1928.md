@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alice Timoney"
+      person_id: "3479"
+    - department: "writing"
+      role: "Writer"
+      name: "Anne Collins"
+      person_id: "pbp-annecollins"
+    - department: "writing"
+      role: "Writer"
+      name: "Alice Timoney"
+      person_id: "3479"
     - department: "direction"
       role: "director"
       name: "Herman Gantvoort"
@@ -250,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alice Timoney, Anne Collins |
-| playwright | Alice Timoney |
+No other credits credits recorded.
 
 ## Box Office
 

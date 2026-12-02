@@ -573,6 +573,14 @@ people:
       role: "Orchestrations"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -2099,10 +2107,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2399,12 +2407,10 @@ No guest appearances recorded.
 | Uncredited contributions | John Guare |
 | additional material | John Guare |
 | assistant to mr. pakledinaz | Juliet Ouyoung |
-| bookwriter | Sam Spewack |
 | concertmistress | Suzanne Ornstein |
 | dance captain | Carol Lee Meadows |
 | moving light programmer | Josh Weitzman |
 | production supervisor | Steven Zweigbaum |
-| source material (based on play) | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

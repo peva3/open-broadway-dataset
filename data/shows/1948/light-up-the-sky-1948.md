@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "director"
       name: "Moss Hart"
@@ -471,8 +479,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Moss Hart |
-| playwright | Moss Hart |
 | production assistant | Ann Brooks Oakman |
 | theatre owner / operator | Magoro Operating Corporation |
 

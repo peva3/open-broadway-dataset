@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Spewack"
@@ -431,10 +439,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sam Spewack |
-| playwright | Sam Spewack |
+No other credits credits recorded.
 
 ## Box Office
 

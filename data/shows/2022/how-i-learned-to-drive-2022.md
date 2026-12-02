@@ -104,6 +104,10 @@ people:
       role: "Music Direction & Vocal Arrangements"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "writing"
+      role: "Playwright"
+      name: "Paula Vogel"
+      person_id: "88192"
     - department: "direction"
       role: "Director"
       name: "Mark Brokaw"
@@ -515,10 +519,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -646,7 +650,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Artistic Advisor, Manhattan Theatre Club | Ruben Santiago Hudson |
 | Dialect Coach | Deborah Hecht |
-| Playwright | Paula Vogel |
 | Produced in Association with | Vineyard Theatre |
 | Production Photographer | Jeremy Daniel |
 | Video Design | Lucy Mackinnon |

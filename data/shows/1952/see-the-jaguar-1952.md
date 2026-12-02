@@ -161,6 +161,14 @@ people:
       role: "Incidental Music"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "writing"
+      role: "playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Writer"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
@@ -348,8 +356,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Helen Jacobson |
-| Writer | N Richard Nash |
-| playwright | N Richard Nash |
 
 ## Box Office
 

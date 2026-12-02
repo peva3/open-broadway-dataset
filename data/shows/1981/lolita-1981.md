@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Frank Dunlop"
@@ -481,8 +489,6 @@ No orchestra credits recorded.
 | Cover Photograph of Donald Sutherland | Herb Ritts |
 | Photographer | Martha Swope |
 | Stunt Coordinator | Colette Alexander |
-| Writer | Edward Albee |
-| playwright | Edward Albee |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 

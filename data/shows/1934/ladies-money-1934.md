@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -377,8 +385,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Previously Written By | Lawrence Hazard, Richard F Flournoy |
-| Writer | George Abbott |
-| playwright | George Abbott |
 
 ## Box Office
 

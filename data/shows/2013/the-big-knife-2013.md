@@ -152,6 +152,14 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -478,10 +486,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -626,11 +634,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Consultant | J David Brimmer |
-| Playwright | Clifford Odets |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| playwright | Clifford Odets |
 
 ## Box Office
 

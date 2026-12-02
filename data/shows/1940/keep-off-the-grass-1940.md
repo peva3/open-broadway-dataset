@@ -763,6 +763,30 @@ people:
       role: "Vocal Arrangements"
       name: "Anthony R Morelli"
       person_id: "6245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Lipscott"
+      person_id: "1866"
+    - department: "writing"
+      role: "Sketches"
+      name: "Mort Lewis"
+      person_id: "pbp-mortlewis"
+    - department: "writing"
+      role: "Sketches"
+      name: "Parke Levy"
+      person_id: "pbp-parkelevy"
+    - department: "writing"
+      role: "Sketches"
+      name: "Alan Lipscott"
+      person_id: "1866"
+    - department: "writing"
+      role: "Sketches"
+      name: "S Jay Kaufman"
+      person_id: "97624"
+    - department: "writing"
+      role: "Sketches"
+      name: "Panama &amp; Frank"
+      person_id: "pbp-panamaampfrank"
     - department: "direction"
       role: "director (book direction)"
       name: "Edward Duryea Dowling"
@@ -1111,9 +1135,7 @@ No orchestra credits recorded.
 | Lyrics | Al Dubin, Howard Dietz |
 | Miss O'Brien's Arrangements | Arthur Wilson |
 | Music | Jimmy McHugh |
-| Sketches | Alan Lipscott, Mort Lewis, Panama &amp; Frank, Parke Levy, S Jay Kaufman |
 | assistant to mr. balancine | Edward Sinclair |
-| bookwriter | Alan Lipscott |
 
 ## Box Office
 

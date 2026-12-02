@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter McClellan"
+      person_id: "109200"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter McClellan"
+      person_id: "109200"
     - department: "direction"
       role: "director"
       name: "Colin Clements"
@@ -201,10 +209,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Walter McClellan |
-| playwright | Walter McClellan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Weitzenkorn"
+      person_id: "69306"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Weitzenkorn"
+      person_id: "69306"
     - department: "direction"
       role: "Director"
       name: "Worthington Miner"
@@ -424,10 +432,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Weitzenkorn |
-| playwright | Louis Weitzenkorn |
+No other credits credits recorded.
 
 ## Box Office
 

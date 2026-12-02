@@ -407,6 +407,14 @@ people:
       role: "Incidental Music"
       name: "Bernardo Ségall"
       person_id: "9717"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "assistant to the director"
       name: "Anna Sokolow"
@@ -675,8 +683,6 @@ No orchestra credits recorded.
 | Produced in Association with | Walter P. Chrysler, Jr. |
 | Production Assistant | Hope Abelson |
 | Production Associate | Anderson Lawler |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | production assistant | Hope Abelson |
 | production associate | Anderson Lawler |
 | theatre owner / operator | Select Theatres Corporation |

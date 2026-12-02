@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patterson Greene"
+      person_id: "87329"
+    - department: "writing"
+      role: "Writer"
+      name: "Patterson Greene"
+      person_id: "87329"
     - department: "direction"
       role: "director"
       name: "Agnes Morgan"
@@ -258,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Patterson Greene |
-| playwright | Patterson Greene |
+No other credits credits recorded.
 
 ## Box Office
 

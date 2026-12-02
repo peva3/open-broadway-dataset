@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Writer"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "direction"
       role: "Director"
       name: "Carmen Capalbo"
@@ -417,8 +425,6 @@ No music credits recorded.
 | --- | --- |
 | Leader/Pianist | Norman Secon |
 | Music | Bernardo Ségall |
-| Writer | William Saroyan |
-| playwright | William Saroyan |
 
 ## Box Office
 

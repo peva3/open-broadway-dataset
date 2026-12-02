@@ -163,6 +163,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joshua Harmon"
+      person_id: "60356"
+    - department: "writing"
+      role: "Playwright"
+      name: "Joshua Harmon"
+      person_id: "60356"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -636,11 +644,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Joshua Harmon |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | general management | RichardsCliman Inc |
-| playwright | Joshua Harmon |
 | production management | Aurora Productions |
 
 ## Box Office

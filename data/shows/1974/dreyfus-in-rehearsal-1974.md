@@ -156,6 +156,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Claude Grumberg"
+      person_id: "53819"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Claude Grumberg"
+      person_id: "53819"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -406,10 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Garson Kanin |
 | Translation Consultant | Daphne Swabey |
-| Writer | Jean Claude Grumberg |
-| playwright | Jean Claude Grumberg |
 
 ## Box Office
 

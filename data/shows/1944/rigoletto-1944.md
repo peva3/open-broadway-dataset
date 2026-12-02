@@ -99,6 +99,14 @@ people:
       role: "Conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "writing"
+      role: "librettist"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
+    - department: "writing"
+      role: "Libretto"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -282,9 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Francesco Maria Piave |
 | Music | Giuseppe Verdi |
-| librettist | Francesco Maria Piave |
 
 ## Box Office
 

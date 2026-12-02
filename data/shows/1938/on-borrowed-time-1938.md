@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -356,8 +364,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Novel by | Lawrence Edward Watkin |
-| Writer | Paul Osborn |
-| playwright | Paul Osborn |
 
 ## Box Office
 

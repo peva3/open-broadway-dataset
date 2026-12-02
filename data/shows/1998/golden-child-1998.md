@@ -178,6 +178,14 @@ people:
       role: "Incidental Music"
       name: "Lucia Hwong"
       person_id: "69760"
+    - department: "writing"
+      role: "playwright"
+      name: "David Henry Hwang"
+      person_id: "21838"
+    - department: "writing"
+      role: "Writer"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -567,10 +575,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -728,8 +736,6 @@ No orchestra credits recorded.
 | Produced in Association with | American Conservatory Theatre, South Coast Repertory, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Technical Supervisor | Unitech II, Corp |
 | Voice and Speech | Deborah Hecht |
-| Writer | David Henry Hwang |
-| playwright | David Henry Hwang |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

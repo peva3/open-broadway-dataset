@@ -539,6 +539,18 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Kenny Solms"
+      person_id: "63512"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenny Solms"
+      person_id: "63512"
+    - department: "writing"
+      role: "Writer"
+      name: "Gail Parent"
+      person_id: "pbp-gailparent"
     - department: "direction"
       role: "choreographer"
       name: "Ernest O Flatt"
@@ -1038,10 +1050,8 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in association with | Charles Lowe Productions, Inc. |
 | Property Master | Irving Pasternack |
-| Writer | Gail Parent, Kenny Solms |
 | assistant to mr. colt | Ben Benson |
 | assistant to mr. gleason | Judy Binus |
-| bookwriter | Kenny Solms |
 | dance captain | Linda Lee MacArthur |
 | orchestra personnel manager | Earl Shendell |
 | production photographer | Martha Swope |

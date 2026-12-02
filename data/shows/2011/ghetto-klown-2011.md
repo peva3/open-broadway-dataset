@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Leguizamo"
+      person_id: "57967"
     - department: "direction"
       role: "director"
       name: "Fisher Stevens"
@@ -521,7 +525,6 @@ No orchestra credits recorded.
 | Technical Supervision | Hudson Theatrical Associates |
 | movement consultant | Marlyn Ortiz |
 | moving light programmer | Sean Beach |
-| playwright | John Leguizamo |
 | production photographer | Carol Rosegg |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -112,6 +112,14 @@ people:
       role: "composer (original music & arrangement)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "assistant director"
       name: "Derrick Sanders"
@@ -594,10 +602,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -740,12 +748,10 @@ No orchestra credits recorded.
 | First Produced in April 2005 in New Haven, CT | Yale Repertory Theatre |
 | Music Arrangement | Dan Moses Schreier |
 | Music Composition | Dan Moses Schreier |
-| Playwright | August Wilson |
 | Production Photographer | Carol Rosegg |
 | Technical Supervisor | Aurora Productions |
 | Vocal Coach | Erin Annarella |
 | dramaturg | Todd Kreidler |
-| playwright | August Wilson |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Erin Annarella |

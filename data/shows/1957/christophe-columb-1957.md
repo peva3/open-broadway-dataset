@@ -112,6 +112,10 @@ people:
       role: "musical director"
       name: "Pierre Boulez"
       person_id: "90155"
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Claudel"
+      person_id: "87518"
     - department: "direction"
       role: "director"
       name: "Jean Louis Barrault"
@@ -296,7 +300,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Paul Claudel |
 | scenic consultant | Wolfgang Roth |
 | theatre owner / operator | The Shubert Organization |
 

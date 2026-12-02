@@ -307,6 +307,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Cumming"
+      person_id: "24975"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Cumming"
+      person_id: "24975"
     - department: "direction"
       role: "director (staging)"
       name: "Dorothy Cumming"
@@ -505,10 +513,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Cumming |
-| playwright | Dorothy Cumming |
+No other credits credits recorded.
 
 ## Box Office
 

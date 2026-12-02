@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allan Wood"
+      person_id: "3731"
+    - department: "writing"
+      role: "Writer"
+      name: "Allan Wood"
+      person_id: "3731"
     - department: "direction"
       role: "director (staging)"
       name: "Chester Erskin"
@@ -276,10 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allan Wood |
-| playwright | Allan Wood |
+No other credits credits recorded.
 
 ## Box Office
 

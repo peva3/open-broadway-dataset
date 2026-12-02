@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Forbes"
+      person_id: "51521"
+    - department: "writing"
+      role: "Writer"
+      name: "James Forbes"
+      person_id: "51521"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Forbes |
-| playwright | James Forbes |
+No other credits credits recorded.
 
 ## Box Office
 

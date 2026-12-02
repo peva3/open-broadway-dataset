@@ -253,6 +253,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -1057,10 +1065,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1205,9 +1213,7 @@ No orchestra credits recorded.
 | Originally Presented | Seattle Repertory Theatre |
 | Photographer | Martha Swope |
 | Technical Coordinator | Robert Scales |
-| Writer | Herb Gardner |
 | fight direction | BH Barry |
-| playwright | Herb Gardner |
 | poster & logo design | Tony Walton |
 | production photographer | Martha Swope |
 | technical coordinator | Robert Scales |

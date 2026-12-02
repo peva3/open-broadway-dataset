@@ -68,6 +68,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rob Bartlett"
+      person_id: "93581"
+    - department: "writing"
+      role: "Writer"
+      name: "Rob Bartlett"
+      person_id: "93581"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -417,8 +425,6 @@ No orchestra credits recorded.
 | Production Supervisor | Christopher C Smith |
 | Set Design | David Gallo |
 | Songs | Michael Pagano, Rob Bartlett |
-| Writer | Rob Bartlett |
-| playwright | Rob Bartlett |
 | production supervisor | Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -321,6 +321,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director"
       name: "Robert B Sinclair"
@@ -551,7 +555,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the novel by | Sinclair Lewis |
-| playwright | Sidney Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

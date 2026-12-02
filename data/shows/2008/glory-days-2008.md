@@ -139,6 +139,10 @@ people:
       role: "Vocal Arrangements"
       name: "Jesse C Vargas"
       person_id: "55097"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Gardiner"
+      person_id: "51549"
     - department: "direction"
       role: "director"
       name: "Eric D Schaeffer"
@@ -555,7 +559,6 @@ No guest appearances recorded.
 | Photographer | Scott Suchman |
 | Portrait Photography | Carmelita Watkinson |
 | Produced in Association with | Signature Theatre |
-| bookwriter | James Gardiner |
 | music contractor | Michael Keller |
 | music copyist | Kaye Houston Music |
 | production photographer | Scott Suchman |

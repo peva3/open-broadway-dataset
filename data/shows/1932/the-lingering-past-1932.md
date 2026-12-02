@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard J Tynan"
+      person_id: "66395"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard J Tynan"
+      person_id: "66395"
     - department: "direction"
       role: "director (staging)"
       name: "Edwin Hopkins"
@@ -329,10 +337,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leonard J Tynan |
-| playwright | Leonard J Tynan |
+No other credits credits recorded.
 
 ## Box Office
 

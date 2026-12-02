@@ -210,6 +210,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Writer"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "lct director of development"
       name: "Barbara M Groves"
@@ -768,10 +776,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -923,8 +931,6 @@ No music credits recorded.
 | Featured Songs | John Guare |
 | Featured Songs with Lyrics | John Guare |
 | Original Presenter in NYC | Truck and Warehouse Theater |
-| Writer | John Guare |
-| playwright | John Guare |
 
 ## Box Office
 

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roger Wheeler"
+      person_id: "95472"
+    - department: "writing"
+      role: "Writer"
+      name: "Roger Wheeler"
+      person_id: "95472"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Sargent Brown"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roger Wheeler |
-| playwright | Roger Wheeler |
+No other credits credits recorded.
 
 ## Box Office
 

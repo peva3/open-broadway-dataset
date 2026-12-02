@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Jackson"
+      person_id: "36948"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Jackson"
+      person_id: "36948"
     - department: "direction"
       role: "director"
       name: "Frederick Jackson"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on an Idea | Roland Bottomley |
 | Produced in Association With | Thomas McQuillan |
-| Writer | Frederick Jackson |
-| playwright | Frederick Jackson |
 
 ## Box Office
 

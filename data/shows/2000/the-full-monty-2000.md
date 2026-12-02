@@ -456,6 +456,14 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Simon Beaufoy"
+      person_id: "100272"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -1718,10 +1726,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1943,12 +1951,10 @@ No guest appearances recorded.
 | Musical Coordinator | Ronald Sell |
 | Production Supervisor | Gene O'Donovan |
 | World Premiere | The Old Globe Theatre |
-| bookwriter | Terrence McNally |
 | dance captain | Denis Jones |
 | music copyist | Emily Grishman Music Preparation |
 | production assistant | Stephen R Gruse |
 | production supervisor | Gene O'Donovan |
-| source material (based on screenplay) | Simon Beaufoy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

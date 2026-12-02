@@ -240,6 +240,14 @@ people:
       role: "composer (incidental music)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "roundabout casting director"
       name: "Amy Christopher"
@@ -768,9 +776,7 @@ No orchestra credits recorded.
 | Original Music | Dan Moses Schreier |
 | Production Coordinator | Kelly A Saxon |
 | Technical Supervisor | Steve Beers |
-| Writer | George Bernard Shaw |
 | dialect coach | Kate Wilson |
-| playwright | George Bernard Shaw |
 | production coordinator | Kelly A Saxon |
 | technical supervisor | Steve Beers |
 

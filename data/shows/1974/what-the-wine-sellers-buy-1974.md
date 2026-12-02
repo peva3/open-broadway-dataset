@@ -329,6 +329,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ron Milner"
+      person_id: "95655"
+    - department: "writing"
+      role: "Writer"
+      name: "Ron Milner"
+      person_id: "95655"
     - department: "direction"
       role: "assistant to the director"
       name: "Aketa Jamal"
@@ -560,10 +568,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -730,13 +738,11 @@ No orchestra credits recorded.
 | NYSF Production Supervisor | David Eidenberg |
 | Photographer | George E Joseph |
 | Produced in association with | Woodie King |
-| Writer | Ron Milner |
 | assistant to miss dearing | Eugene Davis Caron |
 | assistant to mr. loquasto | Edward Pisoni |
 | associate to mr. aronstein | Lawrence Metzler |
 | costume supervisor | Edward Burbridge |
 | nysf production supervisor | David Eidenberg |
-| playwright | Ron Milner |
 | production photographer | George E Joseph |
 | staff assistant | Roger Gindi |
 

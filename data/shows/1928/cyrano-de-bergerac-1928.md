@@ -391,6 +391,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hampden"
@@ -598,8 +606,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Brian Hooker |
-| Writer | Edmond Rostand |
-| playwright | Edmond Rostand |
 
 ## Box Office
 

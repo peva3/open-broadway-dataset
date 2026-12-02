@@ -174,6 +174,14 @@ people:
       role: "Vocal Arrangements"
       name: "Jack Lee"
       person_id: "50412"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Burt L Standish"
+      person_id: "13554"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Skip Redwine"
+      person_id: "100388"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bonnie Ano"
@@ -458,9 +466,7 @@ No orchestra credits recorded.
 | Music | Larry Frank, Skip Redwine |
 | Produced in association with | Nathan Friedman |
 | Production Coordinator | Don Eckstein |
-| bookwriter | Skip Redwine |
 | production coordinator | Don Eckstein |
-| source material (based on novel) | Burt L Standish |
 
 ## Box Office
 

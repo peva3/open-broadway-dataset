@@ -120,6 +120,14 @@ people:
       role: "Musical Director"
       name: "Jonathan Holtzman"
       person_id: "59150"
+    - department: "writing"
+      role: "Writer"
+      name: "Susan Cooper"
+      person_id: "pbp-susancooper"
+    - department: "writing"
+      role: "Writer"
+      name: "Hume Cronyn"
+      person_id: "47793"
     - department: "direction"
       role: "director"
       name: "David Trainer"
@@ -398,10 +406,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -534,7 +542,6 @@ No guest appearances recorded.
 | Management Assistant | Ron Gubin |
 | Music | Jonathan Holtzman |
 | Photographer | Albert N. Bray, Zoë Dominic |
-| Writer | Hume Cronyn, Susan Cooper |
 | assistant to mr. mitchell | Raymond Kluga |
 | assistant to ms. fisher | Sam Fleming |
 | dialect coach | Katherine Lenel |

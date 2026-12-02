@@ -96,6 +96,14 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Corwin"
+      person_id: "85386"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Corwin"
+      person_id: "85386"
     - department: "direction"
       role: "director"
       name: "Norman Corwin"
@@ -363,10 +371,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norman Corwin |
-| playwright | Norman Corwin |
+No other credits credits recorded.
 
 ## Box Office
 

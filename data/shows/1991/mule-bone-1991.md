@@ -415,6 +415,18 @@ people:
       role: "Musical Supervisor"
       name: "Taj Mahal"
       person_id: "102941"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Zora Neale Hurston"
+      person_id: "112636"
+    - department: "writing"
+      role: "Writer"
+      name: "Langston Hughes"
+      person_id: "64592"
+    - department: "writing"
+      role: "Writer"
+      name: "Zora Neale Hurston"
+      person_id: "112636"
     - department: "direction"
       role: "casting director"
       name: "Aisha Coley"
@@ -899,8 +911,6 @@ No orchestra credits recorded.
 | LCT Dramaturg | Anne Cattaneo |
 | Movement Consultant | Guy Davis |
 | Prologue and Epilogue | George Houston Bass |
-| Writer | Langston Hughes, Zora Neale Hurston |
-| bookwriter | Zora Neale Hurston |
 | consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

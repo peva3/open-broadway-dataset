@@ -182,6 +182,10 @@ people:
       role: "Incidental Music"
       name: "Alexander Steinert"
       person_id: "2707"
+    - department: "writing"
+      role: "Writer"
+      name: "Ouida Bergère"
+      person_id: "86390"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -393,7 +397,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the original stories | Arthur Conan Doyle |
-| Writer | Ouida Bergère |
 
 ## Box Office
 

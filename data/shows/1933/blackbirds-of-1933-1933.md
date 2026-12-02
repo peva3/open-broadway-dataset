@@ -147,6 +147,10 @@ people:
       role: "lyricist"
       name: "Victor Young"
       person_id: "107268"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "direction"
       role: "director (staging)"
       name: "Lew Leslie"
@@ -338,7 +342,6 @@ No orchestra credits recorded.
 | Book | Lew Leslie, Mann Holiner, Nat N Dorfman |
 | Lyrics | Alberta Nichols, Joseph Young, Mann Holiner, Ned Washington, Victor Young |
 | Music | Alberta Nichols, Joseph Young, Mann Holiner, Ned Washington, Victor Young |
-| bookwriter | Lew Leslie |
 
 ## Box Office
 

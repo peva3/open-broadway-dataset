@@ -265,6 +265,14 @@ people:
       role: "Resident Music Supervisor"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Christopher Bond"
+      person_id: "18020"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "director"
       name: "John Doyle"
@@ -1140,10 +1148,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1324,11 +1332,9 @@ No orchestra credits recorded.
 | Music Copying | Kaye Houston Music |
 | Originally Produced on Broadway in Association with | Dean Manos, Judy Manos |
 | Photography | Nigel Perry, Paul Kolnik |
-| bookwriter | Hugh Wheeler |
 | music preparation | Kaye Houston Music |
 | musical coordinator | John Miller |
 | production photographer | Nigel Perry |
-| source material (based on play) | Christopher Bond |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

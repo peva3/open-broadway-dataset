@@ -491,6 +491,18 @@ people:
       role: "Assistant Musical Director"
       name: "Janet Aycock"
       person_id: "52829"
+    - department: "writing"
+      role: "playwright"
+      name: "Bruce Vilanch"
+      person_id: "13256"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Writer"
+      name: "Bruce Vilanch"
+      person_id: "13256"
     - department: "direction"
       role: "Director"
       name: "Barry M Brown"
@@ -768,9 +780,7 @@ No orchestra credits recorded.
 | Presenter | The American Foundation for AIDS Research |
 | Produced in Association with | Broadway Cares / Equity Fights AIDS |
 | Program Artwork | Al Hirschfeld |
-| Writer | Arthur Laurents, Bruce Vilanch |
 | creative consultant | Arthur Laurents |
-| playwright | Bruce Vilanch |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 

@@ -822,6 +822,10 @@ people:
       role: "Musical Supervisor"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Margaret Landon"
+      person_id: "72510"
     - department: "direction"
       role: "director"
       name: "Christopher Renshaw"
@@ -2286,10 +2290,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2654,7 +2658,6 @@ No guest appearances recorded.
 | music preparation | Miller Music Services |
 | musical coordinator | John Miller |
 | production supervisor | Aurora Productions |
-| source material (based on novel) | Margaret Landon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

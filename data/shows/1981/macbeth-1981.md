@@ -323,6 +323,14 @@ people:
       role: "Musical Supervisor"
       name: "Edward Barnes"
       person_id: "27683"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -718,9 +726,7 @@ No guest appearances recorded.
 | Poster Illustration | Ken Lubin |
 | Special Effects | Chic Silber |
 | Technical Coordinator | Jack Lines |
-| Writer | William Shakespeare |
 | fight captain | Randy Kovitz |
-| playwright | William Shakespeare |
 | production photographer | Roger Greenawalt |
 | technical coordinator | Jack Lines |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

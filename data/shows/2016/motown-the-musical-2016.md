@@ -373,6 +373,10 @@ people:
       role: "Associate Music Supervisor"
       name: "Darren Ledbetter"
       person_id: "21327"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Berry Gordy"
+      person_id: "9809"
     - department: "direction"
       role: "director"
       name: "Charles Randolph Wright"
@@ -894,7 +898,6 @@ No guest appearances recorded.
 | Young Berry Gordy | JJ Batteast, Leon Outlaw Jr. |
 | Young Michael Jackson | JJ Batteast, Leon Outlaw Jr. |
 | Young Stevie Wonder | JJ Batteast, Leon Outlaw Jr. |
-| bookwriter | Berry Gordy |
 | music licensing | SonyATV+Music+Publishing |
 | script consultant | Dick Scanlan |
 

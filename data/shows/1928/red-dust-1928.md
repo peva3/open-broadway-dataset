@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wilson Collison"
+      person_id: "111879"
+    - department: "writing"
+      role: "Writer"
+      name: "Wilson Collison"
+      person_id: "111879"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -239,10 +247,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Wilson Collison |
-| playwright | Wilson Collison |
+No other credits credits recorded.
 
 ## Box Office
 

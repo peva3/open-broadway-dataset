@@ -161,6 +161,14 @@ people:
       role: "composer"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -387,8 +395,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Hanns Eisler, Stanley Silverman |
-| Writer | Bertolt Brecht |
-| playwright | Bertolt Brecht |
 
 ## Box Office
 

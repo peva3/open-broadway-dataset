@@ -237,6 +237,14 @@ people:
       role: "Associate Music Director"
       name: "Joe Block"
       person_id: "pbp-joeblock"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Clooney"
+      person_id: "pbp-georgeclooney"
+    - department: "writing"
+      role: "Playwright"
+      name: "Grant Heslov"
+      person_id: "pbp-grantheslov"
     - department: "direction"
       role: "Director"
       name: "David Cromer"
@@ -811,10 +819,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -971,7 +979,6 @@ No guest appearances recorded.
 | Music Copyist | J&amp;J Music Preparation, Josephine Bearden |
 | Music Direction | Bryan Carter |
 | Music Supervision | Bryan Carter, Daniel Kluger |
-| Playwright | George Clooney, Grant Heslov |
 | Production Management | Juniper Street Productions |
 | Production Photography | Emilio Madrid |
 | Tenor Sax | Lucas Pino |

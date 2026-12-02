@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Belford Forrest"
+      person_id: "9023"
+    - department: "writing"
+      role: "Writer"
+      name: "Belford Forrest"
+      person_id: "9023"
     - department: "direction"
       role: "director (staging)"
       name: "Marion Gering"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Belford Forrest |
-| playwright | Belford Forrest |
+No other credits credits recorded.
 
 ## Box Office
 

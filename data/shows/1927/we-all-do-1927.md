@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Knud Wiberg"
+      person_id: "64086"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcel Strauss"
+      person_id: "72094"
+    - department: "writing"
+      role: "Writer"
+      name: "Knud Wiberg"
+      person_id: "64086"
     - department: "direction"
       role: "director (staging)"
       name: "Marcel Strauss"
@@ -254,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Knud Wiberg, Marcel Strauss |
-| playwright | Knud Wiberg |
+No other credits credits recorded.
 
 ## Box Office
 

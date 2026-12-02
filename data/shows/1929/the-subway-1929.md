@@ -104,6 +104,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "direction"
       role: "director (staging)"
       name: "Adele Gutman Nathan"
@@ -254,9 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Elmer Rice |
+No other credits credits recorded.
 
 ## Box Office
 

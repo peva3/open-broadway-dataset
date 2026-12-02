@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxim Gorky"
+      person_id: "77452"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxim Gorky"
+      person_id: "77452"
+    - department: "writing"
+      role: "Adaptation"
+      name: "William L Laurence"
+      person_id: "111024"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -326,11 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | William L Laurence |
-| Writer | Maxim Gorky |
-| playwright | Maxim Gorky |
+No other credits credits recorded.
 
 ## Box Office
 

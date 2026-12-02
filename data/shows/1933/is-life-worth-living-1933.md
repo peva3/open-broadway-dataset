@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lennox Robinson"
+      person_id: "65975"
+    - department: "writing"
+      role: "Writer"
+      name: "Lennox Robinson"
+      person_id: "65975"
     - department: "direction"
       role: "director (staging)"
       name: "Lennox Robinson"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lennox Robinson |
-| playwright | Lennox Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

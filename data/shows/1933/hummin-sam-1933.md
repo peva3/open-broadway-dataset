@@ -397,6 +397,14 @@ people:
       role: "Orchestration"
       name: "Arthur Knowlton"
       person_id: "7116"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Eileen Nutter"
+      person_id: "28788"
+    - department: "writing"
+      role: "Source Material (the play \"In Old Kentucky\")"
+      name: "Charles T Dazey"
+      person_id: "17032"
     - department: "direction"
       role: "Dance and Ensemble Staging"
       name: "Carey and Davis"
@@ -611,9 +619,7 @@ No orchestra credits recorded.
 | Book | Eileen Nutter |
 | Lyrics | Alexander Hill |
 | Music | Alexander Hill |
-| Source Material (the play "In Old Kentucky") | Charles T Dazey |
 | Uncredited Direction | Allan K Foster |
-| bookwriter | Eileen Nutter |
 
 ## Box Office
 

@@ -191,6 +191,18 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Originally presented as a staged reading at the 1984 National Playwrights Conference"
+      name: "The Eugene O'Neill Memorial Theatre Center"
+      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -563,10 +575,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -702,10 +714,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Originally presented as a staged reading at the 1984 National Playwrights Conference | The Eugene O'Neill Memorial Theatre Center |
 | Produced in Association with | Yale Repertory Theatre |
-| Writer | August Wilson |
-| playwright | August Wilson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -278,6 +278,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -653,10 +661,8 @@ No orchestra credits recorded.
 | Literary Advisor | Isiah Sheffer |
 | Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Writer | William Shakespeare |
 | dialect coach | Mary Lowry |
 | fight captain | Thomas Schall |
-| playwright | William Shakespeare |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Gloria Muzio |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

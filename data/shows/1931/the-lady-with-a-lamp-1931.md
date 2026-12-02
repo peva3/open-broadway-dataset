@@ -377,6 +377,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Reginald Berkeley"
+      person_id: "92022"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Berkeley"
+      person_id: "92022"
     - department: "direction"
       role: "director (staging)"
       name: "Leslie Banks"
@@ -584,10 +592,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Reginald Berkeley |
-| playwright | Reginald Berkeley |
+No other credits credits recorded.
 
 ## Box Office
 

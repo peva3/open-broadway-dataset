@@ -86,6 +86,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lucas Hnath"
+      person_id: "69739"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lucas Hnath"
+      person_id: "69739"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -400,10 +408,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -524,11 +532,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramaturg | Sarah Lunnie |
-| Playwright | Lucas Hnath |
 | Production Management | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
 | costume desginer | Rita Ryack |
-| playwright | Lucas Hnath |
 
 ## Box Office
 

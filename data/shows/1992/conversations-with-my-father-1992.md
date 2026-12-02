@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "writing"
+      role: "Writer"
+      name: "Herb Gardner"
+      person_id: "46491"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -813,10 +821,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -973,9 +981,7 @@ No orchestra credits recorded.
 | Boxing Coach | Tommy Gallagher |
 | Dancing Coach | Felix Fibich |
 | Dialect Coach | Randi Weiser, Sam Chwat |
-| Writer | Herb Gardner |
 | dialect coach | Randi Weiser |
-| playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

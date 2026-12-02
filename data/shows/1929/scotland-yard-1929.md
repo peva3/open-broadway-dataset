@@ -159,7 +159,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Denison Cliff"
+      person_id: "22989"
+    - department: "writing"
+      role: "Writer"
+      name: "Denison Cliff"
+      person_id: "22989"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -324,10 +332,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Denison Cliff |
-| playwright | Denison Cliff |
+No other credits credits recorded.
 
 ## Box Office
 

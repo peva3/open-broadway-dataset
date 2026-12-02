@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Pedro Calderón de la Barca"
+      person_id: "pbp-pedrocalderondelabarca"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Tomas Borras"
+      person_id: "pbp-tomasborras"
     - department: "direction"
       role: "director (staging)"
       name: "Alejandro Ulloa"
@@ -417,11 +429,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Tomas Borras |
-| Writer | Pedro Calderón de la Barca |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

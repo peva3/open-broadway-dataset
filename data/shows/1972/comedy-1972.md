@@ -108,6 +108,14 @@ people:
       role: "composer/lyricist"
       name: "George David Weiss"
       person_id: "38578"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Basillio Locatelli"
+      person_id: "8686"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lawrence Carra"
+      person_id: "65266"
     - department: "direction"
       role: "director"
       name: "Lawrence Carra"
@@ -271,10 +279,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Lawrence Carra |
-| source material (based on material) | Basillio Locatelli |
+No other credits credits recorded.
 
 ## Box Office
 

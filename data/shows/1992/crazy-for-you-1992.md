@@ -618,6 +618,10 @@ people:
       role: "Incidental Music Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "source material (inspired by material)"
+      name: "\"i\" John Mcgowan"
+      person_id: "58119"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -2554,10 +2558,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2858,7 +2862,6 @@ No guest appearances recorded.
 | orchestra contractor | Ronald Sell |
 | production associate | Diana L Fairbanks |
 | production photographer | Joan Marcus |
-| source material (inspired by material) | "i" John Mcgowan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

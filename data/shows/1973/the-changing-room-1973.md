@@ -247,6 +247,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Storey"
+      person_id: "22323"
+    - department: "writing"
+      role: "Writer"
+      name: "David Storey"
+      person_id: "22323"
     - department: "direction"
       role: "director"
       name: "Michael Rudman"
@@ -532,10 +540,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -677,8 +685,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Coordinator | Diana Shumlin |
-| Writer | David Storey |
-| playwright | David Storey |
 
 ## Box Office
 

@@ -240,6 +240,14 @@ people:
       role: "Incidental Music"
       name: "Michael O'Flaherty"
       person_id: "79021"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "fight director"
       name: "BH Barry"
@@ -533,10 +541,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -681,9 +689,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Captain | Linc Richards |
 | Fight Direction | BH Barry |
-| Writer | Tennessee Williams |
 | fight captain | Linc Richards |
-| playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | "ii" Nancy Lane |
 

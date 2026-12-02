@@ -179,6 +179,10 @@ people:
       role: "composer (incidental music)"
       name: "Tom Kochan"
       person_id: "105473"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -491,10 +495,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -652,7 +656,6 @@ No orchestra credits recorded.
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Steve Beers |
 | Vocal Coach | Kate Wilson |
-| Writer | Arthur Miller |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Kate Wilson |

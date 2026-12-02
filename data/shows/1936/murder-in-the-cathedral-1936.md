@@ -293,6 +293,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "TS Eliot"
+      person_id: "102902"
+    - department: "writing"
+      role: "Writer"
+      name: "TS Eliot"
+      person_id: "102902"
     - department: "direction"
       role: "director (staging)"
       name: "Halstead Welles"
@@ -504,8 +512,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Lehman Engel |
-| Writer | TS Eliot |
-| playwright | TS Eliot |
 
 ## Box Office
 

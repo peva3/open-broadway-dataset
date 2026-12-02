@@ -138,7 +138,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Myron C Fagan"
+      person_id: "83154"
+    - department: "writing"
+      role: "Writer"
+      name: "Myron C Fagan"
+      person_id: "83154"
   producers:
     - role: "producer"
       name: "Leonard Bergman"
@@ -292,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Myron C Fagan |
-| playwright | Myron C Fagan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Henry Hwang"
+      person_id: "21838"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "director"
       name: "Julie Taymor"
@@ -735,12 +743,10 @@ No music credits recorded.
 | Masks & Puppets | Stephen Kaplan |
 | Original Music and Soundscapes Composed by | Elliot Goldenthal |
 | Peking Opera Trainer & Consultant | Kuang-Yu Fong |
-| Playwright | David Henry Hwang |
 | Produced in association with | Alix Ritchie, Jeffrey Sosnick, Kades-Reese, Storyboard Entertainment |
 | Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
 | original music | Elliot Goldenthal |
-| playwright | David Henry Hwang |
 
 ## Box Office
 

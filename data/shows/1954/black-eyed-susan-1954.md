@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A B Sheffrin"
+      person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A B Sheffrin"
+      person_id: "122"
     - department: "direction"
       role: "director (staging)"
       name: "Gregory Ratoff"
@@ -262,8 +270,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Everett Hart, James Goodman |
-| Writer | A B Sheffrin |
-| playwright | A B Sheffrin |
 
 ## Box Office
 

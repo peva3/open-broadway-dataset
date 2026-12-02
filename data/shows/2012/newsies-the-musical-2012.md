@@ -297,6 +297,14 @@ people:
       role: "associate conductor"
       name: "Steven Malone"
       person_id: "101684"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Noni White"
+      person_id: "85159"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -778,7 +786,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant dance captain | Michael Fatica |
-| bookwriter | Harvey Fierstein |
 | dance captain | Ryan Steele |
 | dialect & vocal coach | Shane Ann Younts |
 | electronic music programmer | Jeff Marder |
@@ -787,7 +794,6 @@ No guest appearances recorded.
 | music preparation | Anixter+Rice+Music+Service |
 | musical coordinator | John Miller |
 | production photographer | Deen Van+Meer |
-| source material (based on screenplay) | Noni White |
 | technical supervisor | Geoffrey Quart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

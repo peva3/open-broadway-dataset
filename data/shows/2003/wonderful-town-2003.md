@@ -523,6 +523,18 @@ people:
       role: "Vocal Arrangements"
       name: "Rob Fisher"
       person_id: "93597"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Ruth McKenney"
+      person_id: "97316"
+    - department: "writing"
+      role: "Script Adaptation"
+      name: "David Ives"
+      person_id: "21876"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Chase Brock"
@@ -1573,10 +1585,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1831,14 +1843,11 @@ No guest appearances recorded.
 | Musical Coordinator | Seymour Red Press |
 | Photographer | Paul Kolnik |
 | Production Supervisor | Arthur P Siccardi |
-| Script Adaptation | David Ives |
-| bookwriter | Joseph A Fields |
 | moving light programmer | Josh Weitzman |
 | musical coordinator | "Red" Seymour Press |
 | production assistant | Rachel Zack |
 | production photographer | Paul Kolnik |
 | production supervisor | Arthur Siccardi |
-| source material (based on stories) | Ruth McKenney |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

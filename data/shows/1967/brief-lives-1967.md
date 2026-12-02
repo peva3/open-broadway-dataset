@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Garland"
+      person_id: "87179"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "direction"
       role: "director"
       name: "Patrick Garland"
@@ -235,8 +243,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from works by | John Aubrey |
-| Writer | Patrick Garland |
-| playwright | Patrick Garland |
 
 ## Box Office
 

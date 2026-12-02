@@ -80,6 +80,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Samuel D. Hunter"
+      person_id: "pbp-samueldhunter"
     - department: "direction"
       role: "Director"
       name: "Joe Mantello"
@@ -356,10 +360,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -471,7 +475,6 @@ No orchestra credits recorded.
 | Dramaturg | John Baker |
 | General Management | Alchemy Production Group LLC |
 | Originating Theatre | Steppenwolf Theatre Company |
-| Playwright | Samuel D. Hunter |
 | Production Management | Aurora Productions |
 | Production Photographer | Julieta Cervantes |
 

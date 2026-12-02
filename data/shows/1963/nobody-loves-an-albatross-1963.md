@@ -164,6 +164,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Alexander"
+      person_id: "95721"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Alexander"
+      person_id: "95721"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -415,10 +423,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ronald Alexander |
-| playwright | Ronald Alexander |
+No other credits credits recorded.
 
 ## Box Office
 

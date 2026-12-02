@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "Writer"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "Source Material (from the German)"
+      name: "Wilhelm Sterck"
+      person_id: "pbp-wilhelmsterck"
     - department: "direction"
       role: "director (staging)"
       name: "H C Potter"
@@ -272,11 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the German) | Wilhelm Sterck |
-| Writer | Gladys Unger |
-| playwright | Gladys Unger |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -151,6 +151,14 @@ people:
       role: "Incidental Music"
       name: "Robert Sour"
       person_id: "pbp-robertsour"
+    - department: "writing"
+      role: "playwright"
+      name: "Sylvia Regan"
+      person_id: "102710"
+    - department: "writing"
+      role: "Writer"
+      name: "Sylvia Regan"
+      person_id: "102710"
     - department: "direction"
       role: "director (staging)"
       name: "Charles K Freeman"
@@ -338,10 +346,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sylvia Regan |
-| playwright | Sylvia Regan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -359,6 +359,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
     - department: "direction"
       role: "director"
       name: "Morton Da Costa"
@@ -658,9 +666,7 @@ No orchestra credits recorded.
 | Costume Supervisor | Ray Diffen |
 | Produced by arrangement with | Lester Osterman Productions |
 | Produced in association with | John W. Merriam, Milton Moss |
-| Writer | Clare Boothe Luce |
 | costume supervisor | Ray Diffen |
-| playwright | Clare Boothe Luce |
 
 ## Box Office
 

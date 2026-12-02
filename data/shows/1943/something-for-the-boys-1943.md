@@ -602,6 +602,10 @@ people:
       role: "Choral Arrangements"
       name: "William Parson"
       person_id: "111296"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -1095,7 +1099,6 @@ No orchestra credits recorded.
 | assistant to mr. cole | Lauretta Jefferson |
 | assistant to mr. livingston | Grace Houston |
 | assistant to mr. todd | Harry Bloomfield |
-| bookwriter | Herbert Fields |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

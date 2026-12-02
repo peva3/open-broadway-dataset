@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Keith Winter"
+      person_id: "63037"
+    - department: "writing"
+      role: "Writer"
+      name: "Keith Winter"
+      person_id: "63037"
     - department: "direction"
       role: "director"
       name: "James S Elliott"
@@ -260,8 +268,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Carl Schreuer |
-| Writer | Keith Winter |
-| playwright | Keith Winter |
 
 ## Box Office
 

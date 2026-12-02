@@ -859,6 +859,10 @@ people:
       role: "Arranger"
       name: "John L McManus"
       person_id: "57928"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ballard MacDonald"
+      person_id: "8091"
     - department: "direction"
       role: "director (stage director)"
       name: "Bud Murray"
@@ -1224,7 +1228,6 @@ No orchestra credits recorded.
 | Music | Martin Broones |
 | Pianist | Frank Ross |
 | Pianist at Intermission | Pauline Alpert |
-| bookwriter | Ballard MacDonald |
 | pianist | Frank Ross |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

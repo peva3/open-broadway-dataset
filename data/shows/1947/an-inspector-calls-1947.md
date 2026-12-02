@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "JB Priestley"
+      person_id: "49863"
     - department: "direction"
       role: "director (staging)"
       name: "Cedric Hardwicke"
@@ -306,8 +314,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Effects | Masque Sound Engineering Company |
-| Writer | JB Priestley |
-| playwright | JB Priestley |
 | production assistant | Al Checco |
 
 ## Box Office

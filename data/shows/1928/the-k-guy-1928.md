@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alethea Luce"
+      person_id: "2445"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter De Leon"
+      person_id: "109008"
+    - department: "writing"
+      role: "Writer"
+      name: "Alethea Luce"
+      person_id: "2445"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -313,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alethea Luce, Walter De Leon |
-| playwright | Alethea Luce |
+No other credits credits recorded.
 
 ## Box Office
 

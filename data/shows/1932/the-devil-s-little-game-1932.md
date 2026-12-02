@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Jay Ingerlid"
+      person_id: "59697"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Jay Ingerlid"
+      person_id: "59697"
     - department: "direction"
       role: "director (staging)"
       name: "Stuart Beebe"
@@ -311,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Jay Ingerlid |
-| playwright | Joseph Jay Ingerlid |
+No other credits credits recorded.
 
 ## Box Office
 

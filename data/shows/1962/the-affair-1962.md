@@ -184,6 +184,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Millar"
+      person_id: "95785"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Millar"
+      person_id: "95785"
     - department: "direction"
       role: "director"
       name: "John Fernald"
@@ -419,8 +427,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | C. P. Snow |
-| Writer | Ronald Millar |
-| playwright | Ronald Millar |
 
 ## Box Office
 

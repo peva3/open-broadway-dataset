@@ -306,6 +306,14 @@ people:
       role: "Additional Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "writing"
+      role: "source material (based on novella)"
+      name: "Elizabeth Spencer"
+      person_id: "29755"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -1561,10 +1569,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1789,7 +1797,6 @@ No guest appearances recorded.
 | Set Design | Michael Yeargan |
 | World Premiere Produced by | Intiman Theatre, The Goodman Theatre |
 | assistant to mr. lucas | Troy Miller |
-| bookwriter | Alfred Uhry |
 | concert master | Christian Hebel |
 | dance captain | Laura Griffith |
 | dialect coach | Ralph Zito |
@@ -1798,7 +1805,6 @@ No guest appearances recorded.
 | production assistant | Melanie T Morgan |
 | production photographer | Joan Marcus |
 | rehearsal pianist | Adam Ben David |
-| source material (based on novella) | Elizabeth Spencer |
 
 ## Box Office
 

@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Eric Hatch"
+      person_id: "31163"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Hatch"
+      person_id: "31162"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eric Hatch |
-| playwright | "ii" Eric Hatch |
+No other credits credits recorded.
 
 ## Box Office
 

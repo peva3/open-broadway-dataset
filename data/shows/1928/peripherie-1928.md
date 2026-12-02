@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Max Reinhardt"
+      person_id: "77388"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Reinhardt"
+      person_id: "77388"
     - department: "direction"
       role: "director (staging)"
       name: "Max Reinhardt"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Max Reinhardt |
-| playwright | Max Reinhardt |
+No other credits credits recorded.
 
 ## Box Office
 

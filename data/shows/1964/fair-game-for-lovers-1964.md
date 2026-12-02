@@ -134,6 +134,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Dougherty"
+      person_id: "92672"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Dougherty"
+      person_id: "92672"
     - department: "direction"
       role: "director"
       name: "Paul Shyre"
@@ -376,8 +384,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Stan Seiden, Zev Buffman |
-| Writer | Richard Dougherty |
-| playwright | Richard Dougherty |
 
 ## Box Office
 

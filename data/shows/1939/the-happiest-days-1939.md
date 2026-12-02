@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charlotte Armstrong"
+      person_id: "17261"
+    - department: "writing"
+      role: "Writer"
+      name: "Charlotte Armstrong"
+      person_id: "17261"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Connelly"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charlotte Armstrong |
-| playwright | Charlotte Armstrong |
+No other credits credits recorded.
 
 ## Box Office
 

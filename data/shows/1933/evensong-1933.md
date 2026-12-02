@@ -398,6 +398,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Beverley Nichols"
+      person_id: "10916"
+    - department: "writing"
+      role: "Writer"
+      name: "Beverley Nichols"
+      person_id: "10916"
+    - department: "writing"
+      role: "Adaptation from a Novel"
+      name: "Beverley Nichols"
+      person_id: "10916"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblock"
+      person_id: "28045"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Smythe"
@@ -611,11 +627,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation from a Novel | Beverley Nichols |
-| Writer | Beverley Nichols, Edward Knoblock |
-| playwright | Beverley Nichols |
+No other credits credits recorded.
 
 ## Box Office
 

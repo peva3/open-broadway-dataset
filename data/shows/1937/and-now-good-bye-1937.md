@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Howard"
+      person_id: "89748"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Howard"
+      person_id: "89748"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Bach"
@@ -292,8 +300,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel | James Hilton |
-| Writer | Philip Howard |
-| playwright | Philip Howard |
 
 ## Box Office
 

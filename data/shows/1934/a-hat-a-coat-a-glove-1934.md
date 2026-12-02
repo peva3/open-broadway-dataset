@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William A Drake"
+      person_id: "110150"
+    - department: "writing"
+      role: "Writer"
+      name: "William A Drake"
+      person_id: "110150"
     - department: "direction"
       role: "Staging"
       name: "Crosby Gaige"
@@ -314,8 +322,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the German of | Wilhelm Speyer |
-| Writer | William A Drake |
-| playwright | William A Drake |
 
 ## Box Office
 

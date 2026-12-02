@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Hawthorne"
+      person_id: "97213"
+    - department: "writing"
+      role: "Writer"
+      name: "Louise Fox Connell"
+      person_id: "pbp-louisefoxconnell"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Hawthorne"
+      person_id: "97213"
     - department: "direction"
       role: "director (staging)"
       name: "Allan Dinehart"
@@ -233,10 +245,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louise Fox Connell, Ruth Hawthorne |
-| playwright | Ruth Hawthorne |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marianne Brown Waters"
+      person_id: "73273"
+    - department: "writing"
+      role: "Writer"
+      name: "Marianne Brown Waters"
+      person_id: "73273"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Winston"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Marianne Brown Waters |
-| playwright | Marianne Brown Waters |
+No other credits credits recorded.
 
 ## Box Office
 

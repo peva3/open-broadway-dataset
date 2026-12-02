@@ -45,6 +45,10 @@ people:
       role: "composer (original music)"
       name: "Scott Elmegreen"
       person_id: "98961"
+    - department: "writing"
+      role: "playwright"
+      name: "Colin Quinn"
+      person_id: "19335"
     - department: "direction"
       role: "director"
       name: "Jerry Seinfeld"
@@ -397,7 +401,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Website & Social Media | Bay+Bridge+Productions |
 | creative consultant | Hal Brooks |
-| playwright | Colin Quinn |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 

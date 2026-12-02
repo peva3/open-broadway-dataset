@@ -331,6 +331,10 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dominique Morisseau"
+      person_id: "23891"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -1214,10 +1218,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1444,7 +1448,6 @@ No guest appearances recorded.
 | Music by Arrangement with | SonyATV+Music+Publishing |
 | Social Media | Marathon Digital |
 | Vocal Supervisor | Liz Caplan |
-| bookwriter | Dominique Morisseau |
 | music coordinator | John Miller |
 
 ## Box Office

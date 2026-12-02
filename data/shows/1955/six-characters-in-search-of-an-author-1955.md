@@ -195,6 +195,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "New Adaptation"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "writing"
+      role: "New Adaptation"
+      name: "Michael Wager"
+      person_id: "79270"
     - department: "direction"
       role: "director (staging)"
       name: "Tyrone Guthrie"
@@ -465,10 +481,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Translation By | Frank Tauritz |
-| New Adaptation | Michael Wager, Tyrone Guthrie |
 | Produced In Association with | Clinton Wilder |
-| Writer | Luigi Pirandello |
-| playwright | Luigi Pirandello |
 
 ## Box Office
 

@@ -154,6 +154,14 @@ people:
       role: "Musical Director"
       name: "Diane Walsh"
       person_id: "23414"
+    - department: "writing"
+      role: "playwright"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "writing"
+      role: "Playwright"
+      name: "Moisés Kaufman"
+      person_id: "81481"
     - department: "direction"
       role: "choreographer"
       name: "Daniel Pelzig"
@@ -790,10 +798,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -966,12 +974,10 @@ No orchestra credits recorded.
 | Dramaturg | Mark Bly |
 | Music | Ludwig van+Beethoven |
 | Music Consultant | Michael Friedman |
-| Playwright | Moisés Kaufman |
 | Produced in 2008 by | LaJolla Playhouse |
 | Production Photographer | Joan Marcus |
 | dramaturg | Mark Bly |
 | music consultant | Michael Friedman |
-| playwright | Moisés Kaufman |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

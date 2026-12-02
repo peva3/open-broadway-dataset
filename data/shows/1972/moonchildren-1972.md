@@ -196,6 +196,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Weller"
+      person_id: "79285"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Weller"
+      person_id: "79285"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -406,10 +414,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -539,8 +547,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | Martin Rosen |
 | Produced in association with | Byron Goldman, Max J. Brown |
-| Writer | Michael Weller |
-| playwright | Michael Weller |
 
 ## Box Office
 

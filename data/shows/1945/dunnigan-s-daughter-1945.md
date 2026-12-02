@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -262,8 +270,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | SN Behrman |
-| playwright | SN Behrman |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

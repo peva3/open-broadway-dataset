@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Caulfield"
+      person_id: "27756"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Caulfield"
+      person_id: "27756"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -340,10 +348,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Caulfield |
-| playwright | Edward Caulfield |
+No other credits credits recorded.
 
 ## Box Office
 

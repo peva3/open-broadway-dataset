@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Edward Albee"
@@ -343,10 +351,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -469,10 +477,8 @@ No orchestra credits recorded.
 | Manager | Terry Grossman |
 | Produced by Arrangement with | Clinton Wilder, Richard Barr |
 | Produced in Association with | MPL Communications, Inc. |
-| Writer | Edward Albee |
 | assistant to mr. ritman | Jeffrey Schissler |
 | assistant to ms. greenwood | David Charles |
-| playwright | Edward Albee |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - department: "writing"
+      role: "Writer"
+      name: "Anne Morrison"
+      person_id: "5885"
+    - department: "writing"
+      role: "Writer"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - department: "direction"
       role: "director"
       name: "Earle Boothe"
@@ -290,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anne Morrison, John Peter Toohey |
-| playwright | John Peter Toohey |
+No other credits credits recorded.
 
 ## Box Office
 

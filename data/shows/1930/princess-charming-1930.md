@@ -841,6 +841,22 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurie Wylie"
+      person_id: "65209"
+    - department: "writing"
+      role: "Source Material"
+      name: "Franz Martos"
+      person_id: "pbp-franzmartos"
+    - department: "writing"
+      role: "Source Material"
+      name: "Arthur Wimperis"
+      person_id: "7399"
+    - department: "writing"
+      role: "Source Material"
+      name: "Lauri Wylie"
+      person_id: "65169"
     - department: "direction"
       role: "director"
       name: "Edward Clarke Lilley"
@@ -1156,8 +1172,6 @@ No orchestra credits recorded.
 | Lyrics | Arthur Swanstrom |
 | Military Direction | Harry Holbrook, U.S.M.C. |
 | Music | Albert Sirmay, Arthur Swartz |
-| Source Material | Arthur Wimperis, Franz Martos, Lauri Wylie |
-| bookwriter | Laurie Wylie |
 
 ## Box Office
 

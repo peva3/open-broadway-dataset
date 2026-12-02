@@ -102,6 +102,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis S Bardoly"
+      person_id: "69247"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis S Bardoly"
+      person_id: "69247"
     - department: "direction"
       role: "director"
       name: "Alexander Doré"
@@ -302,8 +310,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the Hungarian play <i>A Nadrag</i> by | Ferenc Dunai |
-| Writer | Louis S Bardoly |
-| playwright | Louis S Bardoly |
 
 ## Box Office
 

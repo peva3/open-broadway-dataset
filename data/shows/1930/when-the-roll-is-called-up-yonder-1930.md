@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W Allen Royall"
+      person_id: "108323"
+    - department: "writing"
+      role: "Writer"
+      name: "W Allen Royall"
+      person_id: "108323"
     - department: "direction"
       role: "director"
       name: "Margaret Kornegay"
@@ -250,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | W Allen Royall |
-| playwright | W Allen Royall |
+No other credits credits recorded.
 
 ## Box Office
 

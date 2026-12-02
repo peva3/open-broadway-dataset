@@ -179,6 +179,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Levin"
+      person_id: "48363"
     - department: "direction"
       role: "director"
       name: "Robert Moore"
@@ -412,7 +420,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "58856"
+    person_id: "82765"
     productions:
       - "Deathtrap"
     production_ids:
@@ -445,10 +453,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -582,11 +590,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Logo Art | Frank Verlizzo |
 | Photographer | Sy Friedman |
-| Writer | Ira Levin |
 | assistant to mr. de liagre | Dorothy Spellman |
 | assistant to mr. stevens | Jean Bankier |
 | assistant to robert moore | George Rondo |
-| playwright | Ira Levin |
 | production photographer | Sy Friedman |
 | theatre owner / operator | Select Theatres Corporation |
 

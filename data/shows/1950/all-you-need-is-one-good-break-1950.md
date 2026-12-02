@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Manoff"
+      person_id: "6721"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Manoff"
+      person_id: "6721"
     - department: "direction"
       role: "director (staging)"
       name: "J Edward Bromberg"
@@ -488,8 +496,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Jack Small |
-| Writer | Arnold Manoff |
-| playwright | Arnold Manoff |
 
 ## Box Office
 

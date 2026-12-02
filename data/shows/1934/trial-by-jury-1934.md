@@ -87,6 +87,14 @@ people:
       role: "musical director"
       name: "J Albert Hurley"
       person_id: "49240"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
     - department: "direction"
       role: "director"
       name: "Lee Daly"
@@ -235,10 +243,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
+No other credits credits recorded.
 
 ## Box Office
 

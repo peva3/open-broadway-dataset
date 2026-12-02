@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bertram Bloch"
+      person_id: "10076"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertram Bloch"
+      person_id: "10076"
+    - department: "writing"
+      role: "Source Material (from the Hungarian)"
+      name: "Ladislaus Fodor"
+      person_id: "pbp-ladislausfodor"
     - department: "direction"
       role: "director"
       name: "Paul Streger"
@@ -281,11 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the Hungarian) | Ladislaus Fodor |
-| Writer | Bertram Bloch |
-| playwright | Bertram Bloch |
+No other credits credits recorded.
 
 ## Box Office
 

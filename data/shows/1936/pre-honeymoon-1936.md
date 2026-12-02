@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alford Von Ronkel"
+      person_id: "2851"
+    - department: "writing"
+      role: "Writer"
+      name: "Anne Nichols"
+      person_id: "5889"
+    - department: "writing"
+      role: "Writer"
+      name: "Alford Von Ronkel"
+      person_id: "2851"
     - department: "direction"
       role: "director (staging)"
       name: "Alford Von Ronkel"
@@ -305,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alford Von Ronkel, Anne Nichols |
-| playwright | Alford Von Ronkel |
+No other credits credits recorded.
 
 ## Box Office
 

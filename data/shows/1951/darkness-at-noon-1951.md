@@ -199,6 +199,14 @@ people:
       role: "\"Moscow\" composer"
       name: "Dan and Dm. Pokras"
       person_id: "pbp-dananddmpokras"
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Kingsley"
@@ -428,10 +436,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -558,9 +566,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Arthur Koestler |
-| Writer | Sidney Kingsley |
 | assistant to mr. fox | Margery Quitzau |
-| playwright | Sidney Kingsley |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

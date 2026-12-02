@@ -109,6 +109,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Ephron"
+      person_id: "46109"
+    - department: "writing"
+      role: "Writer"
+      name: "Phoebe Ephron"
+      person_id: "89967"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Ephron"
+      person_id: "46109"
     - department: "direction"
       role: "assistant to the director"
       name: "Jane Becker"
@@ -352,8 +364,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Henry Ephron, Phoebe Ephron |
-| playwright | Henry Ephron |
 | production assistant | Jonathan Galente |
 | theatre owner / operator | The Shubert Organization |
 

@@ -210,6 +210,14 @@ people:
       role: "Incidental Music"
       name: "Marc Blitzstein"
       person_id: "71981"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant director"
       name: "Hiram Sherman"
@@ -441,10 +449,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
+No other credits credits recorded.
 
 ## Box Office
 

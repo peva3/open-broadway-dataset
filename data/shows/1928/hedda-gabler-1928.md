@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -307,9 +315,7 @@ No orchestra credits recorded.
 | Assistant to Aline Bernstein | Irene Sharaff |
 | Manager | Caroline King Drum |
 | Revised Translation | Eva LeGallienne, Paul Leyssac |
-| Writer | Henrik Ibsen |
 | assistant to aline bernstein | Irene Sharaff |
-| playwright | Henrik Ibsen |
 
 ## Box Office
 

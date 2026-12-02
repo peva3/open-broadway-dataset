@@ -185,6 +185,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leslie Weiner"
+      person_id: "66791"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Weiner"
+      person_id: "66791"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Penn"
@@ -415,10 +423,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leslie Weiner |
-| playwright | Leslie Weiner |
+No other credits credits recorded.
 
 ## Box Office
 

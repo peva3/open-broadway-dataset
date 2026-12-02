@@ -277,6 +277,10 @@ people:
       role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Marshall W Mason"
@@ -629,7 +633,6 @@ No orchestra credits recorded.
 | Production Supervisor | Bonnie Panson |
 | Technical Advisor | Christopher C Smith |
 | Translator | David French |
-| Writer | Anton Chekhov |
 | production supervisor | Bonnie Panson |
 | speech consultant | Robert Williams |
 | technical advisor | Christopher C Smith |

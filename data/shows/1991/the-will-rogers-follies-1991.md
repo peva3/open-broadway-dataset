@@ -704,6 +704,14 @@ people:
       role: "Music Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "source material (inspired by words)"
+      name: "Will Rogers"
+      person_id: "110040"
     - department: "direction"
       role: "associate choreographer"
       name: "Jeff Calhoun"
@@ -2276,10 +2284,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2597,10 +2605,8 @@ No guest appearances recorded.
 | Produced in Association with | Japan Satellite Broadcasting, Inc. |
 | Smoke and fog effects | Zeller International, Ltd. |
 | assistant to wendall k. harrington | Craig McMeekin |
-| bookwriter | Peter Stone |
 | concertmistress | Amy Hiraga Wyrick |
 | music contractor | John Miller |
-| source material (inspired by words) | Will Rogers |
 
 ## Box Office
 

@@ -143,6 +143,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jordan Crittenden"
+      person_id: "59249"
+    - department: "writing"
+      role: "Writer"
+      name: "Jordan Crittenden"
+      person_id: "59249"
     - department: "direction"
       role: "director"
       name: "Charles Grodin"
@@ -383,8 +391,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Thomas Victor |
 | Production Supervisor | Richard Scanga |
-| Writer | Jordan Crittenden |
-| playwright | Jordan Crittenden |
 | production photographer | Thomas Victor |
 | production supervisor | Richard Scanga |
 

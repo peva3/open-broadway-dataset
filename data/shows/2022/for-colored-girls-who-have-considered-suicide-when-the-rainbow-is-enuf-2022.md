@@ -143,6 +143,10 @@ people:
       role: "Orchestrations"
       name: "Redbone and Whitby"
       person_id: "pbp-redboneandwhitby"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ntozake Shange"
+      person_id: "85569"
     - department: "direction"
       role: "Director"
       name: "Camille A Brown"
@@ -766,10 +770,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -924,7 +928,6 @@ No guest appearances recorded.
 | Music Coordinator | Tia Allen |
 | Music Copyist | Andrew Griffin |
 | Original Music | Redbone and Whitby |
-| Playwright | Ntozake Shange |
 | Production Photographer | Marc J. Franklin |
 | Production Supervision | Hudson Theatrical Associates |
 | Synthesizer Programmer | Randy Cohen Keyboards |

@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Dickey"
+      person_id: "87557"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Dickey"
+      person_id: "87557"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel R Golding"
+      person_id: "98404"
     - department: "direction"
       role: "director"
       name: "Paul Martin"
@@ -274,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Dickey, Samuel R Golding |
-| playwright | Paul Dickey |
+No other credits credits recorded.
 
 ## Box Office
 

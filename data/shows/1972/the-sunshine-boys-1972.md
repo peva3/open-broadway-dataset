@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Alan Arkin"
@@ -399,10 +407,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -542,9 +550,7 @@ No orchestra credits recorded.
 | Assistant to Ms. Musser | Spencer Mosse |
 | Photographer | Martha Swope |
 | Production Supervisor | Tom Porter |
-| Writer | Neil Simon |
 | assistant to ms. musser | Spencer Mosse |
-| playwright | Neil Simon |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

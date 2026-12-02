@@ -75,6 +75,22 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "writing"
+      role: "bookwriter"
+      name: "FC Burnand"
+      person_id: "33316"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "J Madison Morton"
+      person_id: "49621"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto"
+      name: "FC Burnand"
+      person_id: "33316"
     - department: "direction"
       role: "director"
       name: "James McRobbie Gordon"
@@ -246,12 +262,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the farce "Box and Cox" | John Maddison Morton |
-| Libretto | FC Burnand |
 | Music | Sir Arthur Sullivan |
-| bookwriter | FC Burnand |
-| librettist | W S Gilbert |
 | settings/costumes | William Nicholson |
-| source material (based on play) | J Madison Morton |
 
 ## Box Office
 

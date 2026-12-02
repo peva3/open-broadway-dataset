@@ -156,6 +156,14 @@ people:
       role: "Incidental Music"
       name: "Jason Carr"
       person_id: "53111"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Cocteau"
+      person_id: "53484"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Cocteau"
+      person_id: "53484"
     - department: "direction"
       role: "director"
       name: "Sean Mathias"
@@ -730,10 +738,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -867,8 +875,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Jeremy Sams |
-| Writer | Jean Cocteau |
-| playwright | Jean Cocteau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

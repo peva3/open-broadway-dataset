@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Vosper"
+      person_id: "36054"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Vosper"
+      person_id: "36054"
     - department: "direction"
       role: "director"
       name: "Auriol Lee"
@@ -282,8 +290,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Philomel Cottage" | Agatha Christie |
-| Writer | Frank Vosper |
-| playwright | Frank Vosper |
 
 ## Box Office
 

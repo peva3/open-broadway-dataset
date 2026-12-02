@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Link Hannah"
+      person_id: "67877"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Bennett"
+      person_id: "24869"
+    - department: "writing"
+      role: "Writer"
+      name: "Link Hannah"
+      person_id: "67877"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -265,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Bennett, Link Hannah |
-| playwright | Link Hannah |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August L Stern"
+      person_id: "7671"
+    - department: "writing"
+      role: "Writer"
+      name: "August L Stern"
+      person_id: "7671"
     - department: "direction"
       role: "director"
       name: "Alfred White"
@@ -230,10 +238,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | August L Stern |
-| playwright | August L Stern |
+No other credits credits recorded.
 
 ## Box Office
 

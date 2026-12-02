@@ -479,6 +479,10 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Matt Brooks"
+      person_id: "76556"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -765,7 +769,6 @@ No orchestra credits recorded.
 | Dance Captain | Onna White |
 | Lyrics | Samuel M Lerner |
 | Music | Gerald Marks |
-| bookwriter | Matt Brooks |
 | dance captain | Onna White |
 
 ## Box Office

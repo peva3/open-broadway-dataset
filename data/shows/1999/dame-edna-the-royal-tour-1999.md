@@ -98,6 +98,14 @@ people:
       role: "Musical Director"
       name: "Andrew Ross"
       person_id: "4788"
+    - department: "writing"
+      role: "playwright"
+      name: "Barry Humphries"
+      person_id: "8542"
+    - department: "writing"
+      role: "Writer"
+      name: "Barry Humphries"
+      person_id: "8542"
     - department: "design"
       role: "lighting designer"
       name: "Jason Kantrowitz"
@@ -645,8 +653,6 @@ No orchestra credits recorded.
 | Musical Arrangements | Andrew Ross |
 | Photographer | Joan Marcus |
 | Songs, Music & Lyrics | Barry Humphries |
-| Writer | Barry Humphries |
-| playwright | Barry Humphries |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -559,6 +559,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Gold"
+      person_id: "78706"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Blankfort"
+      person_id: "78473"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Gold"
+      person_id: "78706"
     - department: "direction"
       role: "choreographer"
       name: "Georgie Graham"
@@ -803,10 +815,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Blankfort, Michael Gold |
-| playwright | Michael Gold |
+No other credits credits recorded.
 
 ## Box Office
 

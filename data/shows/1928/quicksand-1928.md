@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Warren F Lawrence"
+      person_id: "109499"
+    - department: "writing"
+      role: "Writer"
+      name: "Warren F Lawrence"
+      person_id: "109499"
     - department: "direction"
       role: "director"
       name: "Warren F Lawrence"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Warren F Lawrence |
-| playwright | Warren F Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

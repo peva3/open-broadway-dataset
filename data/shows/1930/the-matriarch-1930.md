@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "G B Stern"
+      person_id: "37267"
+    - department: "writing"
+      role: "Writer"
+      name: "G B Stern"
+      person_id: "37267"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Vernon"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | G B Stern |
-| playwright | G B Stern |
+No other credits credits recorded.
 
 ## Box Office
 

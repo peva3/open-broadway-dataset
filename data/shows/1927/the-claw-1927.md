@@ -75,7 +75,23 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Sartene"
+      person_id: "53741"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Sartene"
+      person_id: "53741"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Dermot Darby"
+      person_id: "23146"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Lewis Waller"
+      person_id: "67069"
   producers:
     - role: "producer"
       name: "American Grand Guignol"
@@ -219,11 +235,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Dermot Darby, Lewis Waller |
-| Writer | Jean Sartene |
-| playwright | Jean Sartene |
+No other credits credits recorded.
 
 ## Box Office
 

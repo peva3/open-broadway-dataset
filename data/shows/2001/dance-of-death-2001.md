@@ -146,6 +146,18 @@ people:
       role: "composer (incidental music)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "John Carrafa"
@@ -528,10 +540,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -672,7 +684,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Richard Greenberg |
 | Animal Handler | Daniel Kopulos, James Kinney |
 | Kundalini Yoga Instructor | Sat Jivan Kaur Khalsa |
 | Original Music | Dan Moses Schreier |
@@ -680,8 +691,6 @@ No guest appearances recorded.
 | Promotions | The Nancy Richards Group |
 | Special Effects | Chic Silber |
 | Technical Supervisor | O'Donovan &amp; Bradford |
-| Writer | August Strindberg |
-| playwright | August Strindberg |
 | production photographer | Joan Marcus |
 | technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

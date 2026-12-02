@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Cauley"
+      person_id: "43831"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Cauley"
+      person_id: "43831"
     - department: "direction"
       role: "director"
       name: "James Hammerstein"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Cauley |
-| playwright | Harry Cauley |
+No other credits credits recorded.
 
 ## Box Office
 

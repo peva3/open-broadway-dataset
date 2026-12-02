@@ -203,6 +203,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Al Morgan"
+      person_id: "1643"
+    - department: "writing"
+      role: "Writer"
+      name: "Al Morgan"
+      person_id: "1643"
     - department: "direction"
       role: "director"
       name: "Howard Erskine"
@@ -449,8 +457,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Al Morgan |
-| playwright | Al Morgan |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

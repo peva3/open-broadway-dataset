@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vernon Sylvaine"
+      person_id: "107021"
+    - department: "writing"
+      role: "Writer"
+      name: "Vernon Sylvaine"
+      person_id: "107021"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vernon Sylvaine |
-| playwright | Vernon Sylvaine |
+No other credits credits recorded.
 
 ## Box Office
 

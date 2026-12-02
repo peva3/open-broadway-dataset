@@ -443,6 +443,14 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Stein"
+      person_id: "66143"
+    - department: "writing"
+      role: "Source Material"
+      name: "Henri Meilhac"
+      person_id: "45914"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -675,8 +683,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Leo Stein, Victor Leon |
 | Music | Franz Lehár |
-| Source Material | Henri Meilhac |
-| bookwriter | Leo Stein |
 | lyrics (english) | Adrian Ross |
 
 ## Box Office

@@ -63,6 +63,10 @@ people:
       role: "Collaborating Lyricist"
       name: "Eric Peterson"
       person_id: "31224"
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Peterson"
+      person_id: "31224"
     - department: "direction"
       role: "Director"
       name: "John Gray"
@@ -284,7 +288,6 @@ No orchestra credits recorded.
 | Produced In Association With | Ventures West Capital, Inc. |
 | Produced In Association with | Stephen Graham |
 | Written in collaboration | Eric Peterson |
-| playwright | Eric Peterson |
 
 ## Box Office
 

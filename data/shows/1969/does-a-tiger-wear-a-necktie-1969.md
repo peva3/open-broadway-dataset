@@ -229,6 +229,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Petersen"
+      person_id: "24067"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Petersen"
+      person_id: "24067"
     - department: "direction"
       role: "director"
       name: "Michael Schultz"
@@ -460,10 +468,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -593,8 +601,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Jay Weston |
-| Writer | Don Petersen |
-| playwright | Don Petersen |
 
 ## Box Office
 

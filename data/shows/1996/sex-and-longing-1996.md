@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Durang"
+      person_id: "18060"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Durang"
+      person_id: "18060"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -547,9 +555,7 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Special Effects | Gregory Meeh |
 | Vocal / Dialect Coach | Elizabeth Smith |
-| Writer | Christopher Durang |
 | lct dramaturg | Anne Cattaneo |
-| playwright | Christopher Durang |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

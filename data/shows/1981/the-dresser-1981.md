@@ -182,6 +182,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Harwood"
+      person_id: "95766"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Harwood"
+      person_id: "95766"
     - department: "direction"
       role: "director"
       name: "Michael Elliott"
@@ -433,10 +441,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -578,9 +586,7 @@ No orchestra credits recorded.
 | Sets Supervision | Karen Schulz |
 | Sound Supervision | T Richard Fitzgerald |
 | Special Effects | Chic Silber |
-| Writer | Ronald Harwood |
 | costumes supervisor | Jeanne Button |
-| playwright | Ronald Harwood |
 | production coordinator | Brent Peek |
 | theatre owner / operator | The Nederlander Organization |
 

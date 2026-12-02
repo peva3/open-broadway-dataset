@@ -272,6 +272,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "sketches"
+      name: "\"ii\" Arthur Sullivan"
+      person_id: "7334"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Loeb"
@@ -454,9 +458,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | "ii" Arthur Sullivan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -150,6 +150,14 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "Director"
       name: "George Keathley"
@@ -438,8 +446,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Werner Kuhn |
 | Scenery Supervisor | James A Taylor |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | production photographer | Werner Kuhn |
 | scenery supervisor | James A Taylor |
 | theatre owner / operator | Michael Myerberg |

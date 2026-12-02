@@ -185,6 +185,14 @@ people:
       role: "Incidental Music"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Shapiro"
+      person_id: "100950"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Shapiro"
+      person_id: "100950"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -398,8 +406,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Nan Pearlman |
 | Sound Created | Gigi Cascio |
-| Writer | Stanley Shapiro |
-| playwright | Stanley Shapiro |
 | production associate | Joseph Beruh |
 
 ## Box Office

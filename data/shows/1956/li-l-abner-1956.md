@@ -669,6 +669,14 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (based on characters)"
+      name: "Al Capp"
+      person_id: "1547"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Norman Panama"
+      person_id: "85468"
     - department: "direction"
       role: "director"
       name: "Michael Kidd"
@@ -942,10 +950,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1170,13 +1178,11 @@ No orchestra credits recorded.
 | assistant to mr. engel | John Passaretti |
 | assistant to mr. kidd | Deedee Wood |
 | assistant to the eckarts | Tharon Musser |
-| bookwriter | Norman Panama |
 | dance arrangements (ballet) | Genevieve Pitot |
 | music arrangements | Lehman Engel |
 | music contractor | Morris Stonzek |
 | music copyist | Thomas Brown |
 | settings/lighting | Jean Eckart |
-| source material (based on characters) | Al Capp |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

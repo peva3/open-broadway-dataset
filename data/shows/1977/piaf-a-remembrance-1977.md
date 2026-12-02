@@ -140,6 +140,14 @@ people:
       role: "Conductor"
       name: "John Marino"
       person_id: "pbp-johnmarino"
+    - department: "writing"
+      role: "playwright"
+      name: "David Cohen"
+      person_id: "21625"
+    - department: "writing"
+      role: "Writer"
+      name: "David Cohen"
+      person_id: "21625"
     - department: "direction"
       role: "director"
       name: "Lee Rachman"
@@ -351,8 +359,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Milli Janz |
 | Music Arrangements | John Marino |
-| Writer | David Cohen |
-| playwright | David Cohen |
 
 ## Box Office
 

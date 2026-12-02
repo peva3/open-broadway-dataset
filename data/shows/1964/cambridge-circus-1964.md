@@ -89,6 +89,34 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Tim Brooke Taylor"
+      person_id: "104923"
+    - department: "writing"
+      role: "Writer"
+      name: "Jo Kendall"
+      person_id: "55764"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hatch"
+      person_id: "21824"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Oddie"
+      person_id: "11235"
+    - department: "writing"
+      role: "Writer"
+      name: "Jonathan Lynn"
+      person_id: "59163"
+    - department: "writing"
+      role: "Writer"
+      name: "John Cleese"
+      person_id: "57133"
+    - department: "writing"
+      role: "Writer"
+      name: "Graham Chapman"
+      person_id: "41769"
     - department: "direction"
       role: "director"
       name: "Humphrey Barclay"
@@ -318,7 +346,6 @@ No orchestra credits recorded.
 | Music | Bill Oddie, David Palmer, Hugh MacDonald |
 | Music Arrangements | David Palmer |
 | Produced in association with | André Gouldston, Jay Julien |
-| Writer | Bill Oddie, David Hatch, Graham Chapman, Jo Kendall, John Cleese, Jonathan Lynn, Tim Brooke Taylor |
 
 ## Box Office
 

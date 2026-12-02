@@ -561,6 +561,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Alex Lacamoire"
       person_id: "2509"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Patricia Resnick"
+      person_id: "87097"
+    - department: "writing"
+      role: "Co-Writer and Director of the Motion Picture"
+      name: "Colin Higgins"
+      person_id: "19320"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -569,10 +577,6 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
-    - department: "direction"
-      role: "Co-Writer and Director of the Motion Picture"
-      name: "Colin Higgins"
-      person_id: "19320"
     - department: "direction"
       role: "Director"
       name: "Joe Mantello"
@@ -1373,10 +1377,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1529,7 +1533,6 @@ No guest appearances recorded.
 | Associate Choreographer | Rachel Bress |
 | Associate Director | Dave Solomon |
 | Choreographer | Andy Blankenbuehler |
-| Co-Writer and Director of the Motion Picture | Colin Higgins |
 | Director | Joe Mantello |
 | choreographer | Andy Blankenbuehler |
 | director | Joe Mantello |
@@ -1624,7 +1627,6 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Production Supervisor | William Joseph Barnes |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
-| bookwriter | Patricia Resnick |
 
 ## Box Office
 

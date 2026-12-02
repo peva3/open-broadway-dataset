@@ -102,6 +102,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Lortz"
+      person_id: "92931"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Lortz"
+      person_id: "92931"
     - department: "direction"
       role: "director"
       name: "Gilbert Cates"
@@ -382,8 +390,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original music by | Peggy Stuart Coolidge |
 | Production Associate | Seymour Gendal |
-| Writer | Richard Lortz |
-| playwright | Richard Lortz |
 | production associate | Seymour Gendal |
 | theatre owner / operator | The Shubert Organization |
 

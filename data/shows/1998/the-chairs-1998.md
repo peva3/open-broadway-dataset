@@ -68,6 +68,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
     - department: "direction"
       role: "director"
       name: "Simon McBurney"
@@ -479,10 +487,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -597,11 +605,9 @@ No orchestra credits recorded.
 | Costume Supervisor | Heather MacCrimmon |
 | Design | Quay Brothers |
 | Photographer | Joan Marcus |
-| Playwright | Eugene Ionesco |
 | Production Supervisor | Gene O'Donovan |
 | Technical Supervisor | Aurora Productions |
 | Translator | Martin Crimp |
-| playwright | Eugene Ionesco |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -322,6 +322,14 @@ people:
       role: "Composer"
       name: "Michael von Zadora"
       person_id: "79313"
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "direction"
       role: "director (staging)"
       name: "Andrius Lilinsky"
@@ -527,8 +535,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costumes and Marionettes | Mary Towner, New York Players Workshop, Nikita Balieff, Stasy Uskinsky |
-| Writer | August Strindberg |
-| playwright | August Strindberg |
 
 ## Box Office
 

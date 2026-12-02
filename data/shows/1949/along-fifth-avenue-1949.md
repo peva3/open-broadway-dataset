@@ -598,6 +598,18 @@ people:
       role: "Lyricist"
       name: "Tom Adair"
       person_id: "pbp-tomadair"
+    - department: "writing"
+      role: "sketches"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches"
+      name: "Nat Hiken"
+      person_id: "pbp-nathiken"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Sidney"
@@ -962,12 +974,10 @@ No orchestra credits recorded.
 | Assistant to Robert Sidney | Rod Alexander, Ted Cappy |
 | Music | Gordon Jenkins |
 | Orchestra Personnel Manager | Milton Yaner |
-| Sketches | Charles Sherman, Nat Hiken |
 | Vocal Coach | Robert Lenn |
 | assistant to mr. ffolkes | Frank Thompson |
 | assistant to robert sidney | Ted Cappy |
 | orchestra personnel manager | Milton Yaner |
-| sketches | Charles Sherman |
 | theatre owner / operator | Select Operating Corporation |
 | vocal coach | Robert Lenn |
 

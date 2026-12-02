@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Raymond Knight"
+      person_id: "91746"
+    - department: "writing"
+      role: "Writer"
+      name: "Raymond Knight"
+      person_id: "91746"
     - department: "direction"
       role: "director (staging)"
       name: "Donald Blackwell"
@@ -388,10 +396,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Raymond Knight |
-| playwright | Raymond Knight |
+No other credits credits recorded.
 
 ## Box Office
 

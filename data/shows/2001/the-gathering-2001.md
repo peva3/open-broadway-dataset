@@ -129,6 +129,14 @@ people:
       role: "Composer"
       name: "Andy Stein"
       person_id: "4908"
+    - department: "writing"
+      role: "playwright"
+      name: "Arje Shaw"
+      person_id: "6551"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arje Shaw"
+      person_id: "6551"
     - department: "direction"
       role: "director"
       name: "Rebecca Taylor"
@@ -482,11 +490,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Presenter | The Jewish Repertory Theatre |
 | Photographer | Carol Rosegg |
-| Playwright | Arje Shaw |
 | Produced in Association with | Diaspora Productions |
 | Promotions | The Walton Group |
 | Sound Effects Design | Jeremy Posner |
-| playwright | Arje Shaw |
 | promotions | The Walton Group |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

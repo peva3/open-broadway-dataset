@@ -115,6 +115,14 @@ people:
       role: "music arranger"
       name: "Leslie Bridgewater"
       person_id: "66658"
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
+    - department: "writing"
+      role: "Writer"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -340,8 +348,6 @@ No orchestra credits recorded.
 | Decor | Motley |
 | Musical Arrangements | Leslie Bridgewater |
 | Produced in Association with | H.M. Tennent, Ltd. |
-| Writer | Oscar Wilde |
-| playwright | Oscar Wilde |
 | theatre operator | Magoro Operating Corporation |
 
 ## Box Office

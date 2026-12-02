@@ -62,6 +62,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rudolf Lothar"
+      person_id: "96778"
+    - department: "writing"
+      role: "Writer"
+      name: "Hans Bachwitz"
+      person_id: "43090"
+    - department: "writing"
+      role: "Writer"
+      name: "Rudolf Lothar"
+      person_id: "96778"
     - department: "direction"
       role: "director"
       name: "Harry Butler"
@@ -224,10 +236,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hans Bachwitz, Rudolf Lothar |
-| playwright | Rudolf Lothar |
+No other credits credits recorded.
 
 ## Box Office
 

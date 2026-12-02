@@ -122,6 +122,14 @@ people:
       role: "composer/lyricist"
       name: "Raymond Jessel"
       person_id: "91736"
+    - department: "writing"
+      role: "sketches"
+      name: "Mark Richards[uncredited]"
+      person_id: "74774"
+    - department: "writing"
+      role: "source material (based on format)"
+      name: "Ole Olsen"
+      person_id: "85708"
     - department: "direction"
       role: "choreographer"
       name: "Buddy Schwab"
@@ -287,10 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| sketches | Mark Richards[uncredited] |
-| source material (based on format) | Ole Olsen |
+No other credits credits recorded.
 
 ## Box Office
 

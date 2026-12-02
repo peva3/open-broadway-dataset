@@ -179,6 +179,10 @@ people:
       role: "Musical Director"
       name: "Herbert Zipper"
       person_id: "46763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Langston Hughes"
+      person_id: "64592"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -391,7 +395,6 @@ No orchestra credits recorded.
 | Book | Langston Hughes |
 | Lyrics | Langston Hughes |
 | Music | Jan Meyerowitz |
-| bookwriter | Langston Hughes |
 
 ## Box Office
 

@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank McGuinness"
+      person_id: "35757"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank McGuinness"
+      person_id: "35757"
     - department: "direction"
       role: "director"
       name: "Robin Lefèvre"
@@ -504,10 +512,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -631,8 +639,6 @@ No orchestra credits recorded.
 | Produced in association with | Joseph Harris |
 | Production Supervisor | Jeremiah J Harris |
 | Technical | Harris Production Services |
-| Writer | Frank McGuinness |
-| playwright | Frank McGuinness |
 | production supervisor | Jeremiah J Harris |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

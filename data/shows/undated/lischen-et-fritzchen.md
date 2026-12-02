@@ -33,6 +33,10 @@ people:
       role: "composer"
       name: "Jaques Offenbach"
       person_id: "53056"
+    - department: "writing"
+      role: "librettist"
+      name: "Paul Boisselot"
+      person_id: "87469"
   producers: []
   crew: []
   orchestra: []
@@ -168,9 +172,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| librettist | Paul Boisselot |
+No other credits credits recorded.
 
 ## Box Office
 

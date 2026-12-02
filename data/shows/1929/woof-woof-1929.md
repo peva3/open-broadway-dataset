@@ -558,6 +558,10 @@ people:
       role: "Musical Director"
       name: "Ernest Cutting"
       person_id: "31476"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Cyrus Wood"
+      person_id: "20291"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Dan Healy"
@@ -835,7 +839,6 @@ No orchestra credits recorded.
 | Lyrics | Eddie Brandt |
 | Music | Edward Pola |
 | Music Arrangements | Ken Macomber |
-| bookwriter | Cyrus Wood |
 
 ## Box Office
 

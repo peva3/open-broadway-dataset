@@ -203,6 +203,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Wallach"
+      person_id: "48376"
+    - department: "writing"
+      role: "Playwright"
+      name: "Abram S Ginnes"
+      person_id: "631"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ira Wallach"
+      person_id: "48376"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -430,9 +442,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Abram S Ginnes, Ira Wallach |
 | Produced In Association With | John Robert Lloyd |
-| playwright | Ira Wallach |
 
 ## Box Office
 

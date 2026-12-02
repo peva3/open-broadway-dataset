@@ -112,6 +112,10 @@ people:
       role: "Composer"
       name: "Rick Sims"
       person_id: "pbp-ricksims"
+    - department: "writing"
+      role: "Playwright"
+      name: "Larissa FastHorse"
+      person_id: "pbp-larissafasthorse"
     - department: "direction"
       role: "Director"
       name: "Rachel Chavkin"
@@ -556,7 +560,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Consultant | Marcus Watson |
 | Interim Chief Financial Officer, Second Stage Theater | Lynne Pratt |
-| Playwright | Larissa FastHorse |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Kate Wilson |
 | World Premiere | Playwrights Horizons |

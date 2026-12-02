@@ -319,6 +319,10 @@ people:
       role: "Musical Director"
       name: "Joseph Tushinsky"
       person_id: "60072"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "director (staging)"
       name: "John Pierce"
@@ -519,7 +523,6 @@ No orchestra credits recorded.
 | Book | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
 | Lyrics | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
 | Music | Sigmund Romberg |
-| bookwriter | Laurence Schwab |
 
 ## Box Office
 

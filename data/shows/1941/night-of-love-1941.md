@@ -145,6 +145,10 @@ people:
       role: "Music Orchestrations"
       name: "George Lessner"
       person_id: "39033"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "direction"
       role: "director"
       name: "Barrie O'Daniels"
@@ -339,7 +343,6 @@ No orchestra credits recorded.
 | Book | Rowland Leigh |
 | Lyrics | Rowland Leigh |
 | Music | Robert Stolz |
-| bookwriter | Rowland Leigh |
 
 ## Box Office
 

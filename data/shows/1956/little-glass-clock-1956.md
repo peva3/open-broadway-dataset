@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Mills"
+      person_id: "47712"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Mills"
+      person_id: "47712"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -359,8 +367,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Julius Fleischmann |
-| Writer | Hugh Mills |
-| playwright | Hugh Mills |
 
 ## Box Office
 

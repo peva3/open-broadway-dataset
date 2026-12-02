@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Isabel Leighton"
+      person_id: "48915"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertram Bloch"
+      person_id: "10076"
+    - department: "writing"
+      role: "Writer"
+      name: "Isabel Leighton"
+      person_id: "48915"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -324,10 +336,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertram Bloch, Isabel Leighton |
-| playwright | Isabel Leighton |
+No other credits credits recorded.
 
 ## Box Office
 

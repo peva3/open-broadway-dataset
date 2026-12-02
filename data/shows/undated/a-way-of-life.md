@@ -69,6 +69,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Murray Schisgal"
+      person_id: "83061"
     - department: "direction"
       role: "director"
       name: "Harold Stone"
@@ -240,9 +244,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Murray Schisgal |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laura Walker"
+      person_id: "65030"
+    - department: "writing"
+      role: "Writer"
+      name: "Laura Walker"
+      person_id: "65030"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Milton"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Laura Walker |
-| playwright | Laura Walker |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -804,6 +804,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "writing"
+      role: "bookwriter (new book)"
+      name: "Chad Beguelin"
+      person_id: "15762"
     - department: "direction"
       role: "director and choreographer"
       name: "Casey Nicholaw"
@@ -5044,10 +5048,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -5457,7 +5461,6 @@ No guest appearances recorded.
 | UK Scenic Assistant | Adam Wiltshire, Charles Quiggin, Jaimie Todd, Justin Nardella |
 | Vocal Consultant | Liz Caplan |
 | book and lyrics | Chad Beguelin |
-| bookwriter (new book) | Chad Beguelin |
 | dance captain | Michael Mindlin |
 | fight direction | J Allen Suddeth |
 | lyrics | Tim Rice |

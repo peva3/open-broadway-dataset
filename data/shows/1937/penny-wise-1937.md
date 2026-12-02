@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Ferguson Black"
+      person_id: "53549"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Ferguson Black"
+      person_id: "53549"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jean Ferguson Black |
-| playwright | Jean Ferguson Black |
+No other credits credits recorded.
 
 ## Box Office
 

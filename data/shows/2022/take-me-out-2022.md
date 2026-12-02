@@ -176,6 +176,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "Scott Ellis"
@@ -612,7 +616,7 @@ awards:
     result: "nominated"
     recipient: "Jesse Williams"
     recipient_type: "person"
-    person_id: "55140"
+    person_id: "55139"
     productions:
       - "Take Me Out"
     production_ids:
@@ -753,10 +757,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -901,7 +905,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Captain | Barclay Stiff |
 | Intimacy Consultant | Sordelet, Inc. |
-| Playwright | Richard Greenberg |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Kate Wilson |
 

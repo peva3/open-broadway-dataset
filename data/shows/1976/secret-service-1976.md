@@ -240,6 +240,14 @@ people:
       role: "Musical Director"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "playwright"
+      name: "William Gillette"
+      person_id: "110682"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gillette"
+      person_id: "110682"
     - department: "direction"
       role: "director"
       name: "Daniel Freudenberger"
@@ -557,10 +565,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Gillette |
-| playwright | William Gillette |
+No other credits credits recorded.
 
 ## Box Office
 

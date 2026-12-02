@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Writer"
+      name: "W Somerset Maugham"
+      person_id: "108604"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -451,9 +459,7 @@ No orchestra credits recorded.
 | American Scenic Production Supervised | H R Poindexter |
 | Costume Supervisor | Jane Greenwood |
 | Produced by arrangement with | H.M. Tennent, Ltd. |
-| Writer | W Somerset Maugham |
 | costume supervisor | Jane Greenwood |
-| playwright | W Somerset Maugham |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

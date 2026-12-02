@@ -310,6 +310,14 @@ people:
       role: "Googie's Musical Number Orchestrations"
       name: "Jesse C Vargas"
       person_id: "55097"
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -908,13 +916,11 @@ No orchestra credits recorded.
 | Dance Captain | Seth Rudetsky |
 | Events Photography | Anita Shevett, Steve Shevett |
 | Googie's Musical Number Arrangements | Seth Rudetsky |
-| Playwright | Terrence McNally |
 | Production Photographer | Joan Marcus |
 | Rehearsal Pianist | Steve Marzullo |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Scott Pask |
 | moving light programmer | Richard Tyndall |
-| playwright | Terrence McNally |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 

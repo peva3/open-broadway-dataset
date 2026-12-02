@@ -170,6 +170,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anthony Shaffer"
+      person_id: "6264"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Shaffer"
+      person_id: "6264"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
@@ -528,10 +536,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Elizabeth Smith |
 | Photographer | Martha Swope |
-| Writer | Anthony Shaffer |
 | assistant to mr. jackness | "iv" Robert Shaw |
 | dialect coach | Elizabeth Smith |
-| playwright | Anthony Shaffer |
 | production photographer | Martha Swope |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

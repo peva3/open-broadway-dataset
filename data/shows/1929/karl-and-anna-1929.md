@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonhard Frank"
+      person_id: "66492"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonhard Frank"
+      person_id: "66492"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -289,8 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Ruth Langner |
-| Writer | Leonhard Frank |
-| playwright | Leonhard Frank |
 
 ## Box Office
 

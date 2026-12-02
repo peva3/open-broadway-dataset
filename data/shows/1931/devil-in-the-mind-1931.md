@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William L Laurence"
+      person_id: "111024"
+    - department: "writing"
+      role: "Writer"
+      name: "William L Laurence"
+      person_id: "111024"
+    - department: "writing"
+      role: "Source Material (from the Russian)"
+      name: "Leonid Andreyev"
+      person_id: "66496"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -294,11 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the Russian) | Leonid Andreyev |
-| Writer | William L Laurence |
-| playwright | William L Laurence |
+No other credits credits recorded.
 
 ## Box Office
 

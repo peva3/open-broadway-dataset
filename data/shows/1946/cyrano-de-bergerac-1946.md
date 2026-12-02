@@ -490,6 +490,18 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Brian Hooker"
+      person_id: "12874"
     - department: "direction"
       role: "director"
       name: "Melchor G Ferrer"
@@ -827,10 +839,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Brian Hooker |
-| Playwright | Edmond Rostand |
 | Production Supervisor | Arthur S Friend |
-| playwright | Edmond Rostand |
 | production supervisor | Arthur S Friend |
 
 ## Box Office

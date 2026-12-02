@@ -622,6 +622,18 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Alice Duer Miller"
+      person_id: "3234"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Source Material (from the novel \"Gowns by Roberta\")"
+      name: "Alice Duer Miller"
+      person_id: "3234"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -950,10 +962,7 @@ No orchestra credits recorded.
 | Gown Design | Madame Tafel |
 | Lyrics | Otto Harbach |
 | Music | Jerome Kern |
-| Source Material (from the novel "Gowns by Roberta") | Alice Duer Miller |
-| bookwriter | Otto Harbach |
 | costumes (additional) | Tafel |
-| source material (based on novel) | Alice Duer Miller |
 
 ## Box Office
 

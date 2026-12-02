@@ -157,6 +157,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "assistant to the director"
       name: "Merrily Mossman"
@@ -398,8 +406,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play by | Giles Cooper |
-| Writer | Edward Albee |
-| playwright | Edward Albee |
 | production assistant | James Prideaux |
 
 ## Box Office

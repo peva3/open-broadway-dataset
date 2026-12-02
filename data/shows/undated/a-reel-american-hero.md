@@ -82,6 +82,10 @@ people:
       role: "lyricist"
       name: "Stephanie Peters"
       person_id: "101162"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Burt Vinocur"
+      person_id: "13564"
     - department: "direction"
       role: "choreographer"
       name: "George Bunt"
@@ -254,9 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Burt Vinocur |
+No other credits credits recorded.
 
 ## Box Office
 

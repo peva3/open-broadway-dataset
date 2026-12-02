@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michel Dulud"
+      person_id: "79338"
+    - department: "writing"
+      role: "Writer"
+      name: "Michel Dulud"
+      person_id: "79338"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -170,10 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michel Dulud |
-| playwright | Michel Dulud |
+No other credits credits recorded.
 
 ## Box Office
 

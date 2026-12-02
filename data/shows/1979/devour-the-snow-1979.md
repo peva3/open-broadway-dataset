@@ -175,6 +175,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Abe Polsky"
+      person_id: "569"
+    - department: "writing"
+      role: "Writer"
+      name: "Abe Polsky"
+      person_id: "569"
     - department: "direction"
       role: "director"
       name: "Terry Schreiber"
@@ -482,9 +490,7 @@ No orchestra credits recorded.
 | Originally produced at | American Theatre Arts |
 | Photographer | Martha Swope |
 | Technical Coordinator | Arthur P Siccardi |
-| Writer | Abe Polsky |
 | dialect consultant | Nora Dunfee |
-| playwright | Abe Polsky |
 | production photographer | Martha Swope |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

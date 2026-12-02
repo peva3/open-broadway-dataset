@@ -61,6 +61,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -493,11 +501,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | David Mamet |
 | Production Photographer | Jeremy Daniel |
 | Technical Supervision | Hudson Theatrical Associates |
 | author | David Mamet |
-| playwright | David Mamet |
 
 ## Box Office
 

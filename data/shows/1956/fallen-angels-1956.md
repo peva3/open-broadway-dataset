@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Charles Bowden"
@@ -352,8 +360,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced In Association With | A. Ridgeley Bullock, Jr. |
 | The song "Je t'aime" by | Noel Coward |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | production assistant | Robert P Tyler |
 
 ## Box Office

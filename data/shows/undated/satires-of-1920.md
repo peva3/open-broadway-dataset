@@ -33,6 +33,10 @@ people:
       role: "composer/lyricist"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jean C Havez"
+      person_id: "53457"
   producers: []
   crew: []
   orchestra: []
@@ -168,9 +172,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Jean C Havez |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -344,6 +344,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wole Soyinka"
+      person_id: "112072"
+    - department: "writing"
+      role: "Writer"
+      name: "Wole Soyinka"
+      person_id: "112072"
     - department: "direction"
       role: "lct director of development"
       name: "Barbara M Groves"
@@ -746,8 +754,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Joseph Busheme |
-| Writer | Wole Soyinka |
-| playwright | Wole Soyinka |
 | production supervisor | Joseph Busheme |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

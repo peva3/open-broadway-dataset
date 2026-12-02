@@ -506,6 +506,14 @@ people:
       role: "Vocal Arrangements"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Suppon"
+      person_id: "17026"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Warner Brothers"
+      person_id: "109459"
     - department: "direction"
       role: "director"
       name: "Robert Allan Ackerman"
@@ -1021,10 +1029,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1267,11 +1275,9 @@ No guest appearances recorded.
 | Stunts | Kevin Weldon |
 | Synthesizer | Ron Melrose, Tim Stella |
 | Vocal Coach | Ron Melrose |
-| bookwriter | Charles Suppon |
 | dance captain | Jennifer Rymer |
 | musical coordinator | John Monaco |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on film) | Warner Brothers |
 | synthesizer | Tim Stella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Ronald Melrose |

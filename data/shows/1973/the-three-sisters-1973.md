@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director"
       name: "Boris Tumarin"
@@ -364,7 +368,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Leonid Kipnis, Tyrone Guthrie |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

@@ -310,6 +310,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
+    - department: "writing"
+      role: "Writer"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
     - department: "direction"
       role: "assistant to the director"
       name: "Jack Merigold"
@@ -551,10 +559,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -708,8 +716,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Folk Melodies and Dance Movement | Meir Ovadia |
 | Produced in Association with | Carnegie Productions, Inc. |
-| Writer | Paddy Chayefsky |
-| playwright | Paddy Chayefsky |
 
 ## Box Office
 

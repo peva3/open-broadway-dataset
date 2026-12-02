@@ -524,6 +524,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mae West"
+      person_id: "71596"
+    - department: "writing"
+      role: "Writer"
+      name: "Mae West"
+      person_id: "71596"
     - department: "direction"
       role: "choreographer"
       name: "Margaret Sande"
@@ -788,10 +796,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mae West |
-| playwright | Mae West |
+No other credits credits recorded.
 
 ## Box Office
 

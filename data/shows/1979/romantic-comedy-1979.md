@@ -130,6 +130,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernard Slade"
+      person_id: "9687"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Slade"
+      person_id: "9687"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -399,8 +407,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in association with | Thornhill Productions Inc |
-| Writer | Bernard Slade |
-| playwright | Bernard Slade |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -223,6 +223,14 @@ people:
       role: "Incidental Music"
       name: "Harold Glick"
       person_id: "43286"
+    - department: "writing"
+      role: "playwright"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "writing"
+      role: "Writer"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "direction"
       role: "director"
       name: "Douglas Campbell"
@@ -452,8 +460,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from <i>Moby Dick</i> by | Herman Melville |
-| Writer | Orson Welles |
-| playwright | Orson Welles |
 
 ## Box Office
 

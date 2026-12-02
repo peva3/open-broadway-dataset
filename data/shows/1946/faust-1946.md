@@ -94,6 +94,10 @@ people:
       role: "composer"
       name: "Charles Gounod"
       person_id: "16367"
+    - department: "writing"
+      role: "Libretto"
+      name: "Michel Carré"
+      person_id: "79334"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -252,7 +256,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On | Johann Wolfgang von Goethe |
-| Libretto | Michel Carré |
 | Music | Charles Gounod |
 
 ## Box Office

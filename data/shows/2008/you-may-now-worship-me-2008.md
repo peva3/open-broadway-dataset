@@ -81,6 +81,10 @@ people:
       role: "Orchestrations"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sherie Rene Scott"
+      person_id: "99772"
     - department: "direction"
       role: "choreographer"
       name: "Dan Knechtges"
@@ -363,7 +367,6 @@ No guest appearances recorded.
 | Book | Dick Scanlan, Sherie Rene Scott |
 | Conception | Dick Scanlan, Sherie Rene Scott |
 | Reed | Dan Willis |
-| bookwriter | Sherie Rene Scott |
 | reed | Dan Willis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

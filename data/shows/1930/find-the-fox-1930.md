@@ -131,7 +131,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Martins"
+      person_id: "35732"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Martins"
+      person_id: "35732"
   producers:
     - role: "producer"
       name: "Odin Enterprises"
@@ -283,10 +291,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Martins |
-| playwright | Frank Martins |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -281,6 +281,14 @@ people:
       role: "composer (incidental music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Gore Vidal"
+      person_id: "41374"
+    - department: "writing"
+      role: "Writer"
+      name: "Gore Vidal"
+      person_id: "41374"
     - department: "direction"
       role: "director"
       name: "Ethan McSweeny"
@@ -691,10 +699,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -859,9 +867,7 @@ No orchestra credits recorded.
 | Original Music | David Van+Tieghem |
 | Photographer | Peter Cunningham |
 | Technical Supervisor | Neil A Mazzella |
-| Writer | Gore Vidal |
 | dialect coach | Kate Wilson |
-| playwright | Gore Vidal |
 | production photographer | Peter Cunningham |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

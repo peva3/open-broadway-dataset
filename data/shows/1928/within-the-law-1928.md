@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bayard Veiller"
+      person_id: "8700"
+    - department: "writing"
+      role: "Writer"
+      name: "Bayard Veiller"
+      person_id: "8700"
     - department: "direction"
       role: "director (staging)"
       name: "Mabel Brownell"
@@ -362,10 +370,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bayard Veiller |
-| playwright | Bayard Veiller |
+No other credits credits recorded.
 
 ## Box Office
 

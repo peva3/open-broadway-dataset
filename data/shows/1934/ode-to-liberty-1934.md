@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Howard"
@@ -268,8 +276,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the French of "Liberte Provisoire" | Michel Duran |
-| Writer | Sidney Howard |
-| playwright | Sidney Howard |
 
 ## Box Office
 

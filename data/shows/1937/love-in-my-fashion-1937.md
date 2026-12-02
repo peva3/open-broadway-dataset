@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles George"
+      person_id: "16341"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles George"
+      person_id: "16341"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles George |
-| playwright | Charles George |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar Valentine Smith"
+      person_id: "26958"
+    - department: "writing"
+      role: "Writer"
+      name: "Edgar Valentine Smith"
+      person_id: "26958"
     - department: "direction"
       role: "director"
       name: "Bernard Szold"
@@ -225,10 +233,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edgar Valentine Smith |
-| playwright | Edgar Valentine Smith |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gilbert Lennox"
+      person_id: "40486"
+    - department: "writing"
+      role: "Writer"
+      name: "Gilbert Lennox"
+      person_id: "40486"
     - department: "direction"
       role: "director (staging)"
       name: "Leo Bulgakov"
@@ -215,8 +223,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the Play "Attentat" by | W. O. Somin |
-| Writer | Gilbert Lennox |
-| playwright | Gilbert Lennox |
 
 ## Box Office
 

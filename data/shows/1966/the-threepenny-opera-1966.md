@@ -154,6 +154,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on translation)"
+      name: "Elisabeth Hauptmann"
+      person_id: "29396"
+    - department: "writing"
+      role: "source material (based on operetta)"
+      name: "John Gay"
+      person_id: "57539"
     - department: "direction"
       role: "choreographer"
       name: "Holger Rosenquist"
@@ -342,8 +350,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| source material (based on operetta) | John Gay |
-| source material (based on translation) | Elisabeth Hauptmann |
 | translation | Marc Blitzstein |
 
 ## Box Office

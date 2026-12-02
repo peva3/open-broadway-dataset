@@ -176,6 +176,10 @@ people:
       role: "Conductor"
       name: "Paul Shaffer"
       person_id: "87979"
+    - department: "writing"
+      role: "source material (original author)"
+      name: "St Matthew"
+      person_id: "100734"
     - department: "direction"
       role: "director"
       name: "John Michael Tebelak"
@@ -570,7 +574,6 @@ No guest appearances recorded.
 | production coordinator | Bob Skerry |
 | production photographer | Sy Friedman |
 | production supervisor | Nina Faso |
-| source material (original author) | St Matthew |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

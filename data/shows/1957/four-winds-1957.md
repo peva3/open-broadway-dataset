@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas W Phipps"
+      person_id: "104800"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas W Phipps"
+      person_id: "104800"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -316,8 +324,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Donald Oenslager |
-| Writer | Thomas W Phipps |
-| playwright | Thomas W Phipps |
 
 ## Box Office
 

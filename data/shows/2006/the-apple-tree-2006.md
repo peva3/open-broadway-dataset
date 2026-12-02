@@ -283,6 +283,10 @@ people:
       role: "Vocal Arrangements"
       name: "Rob Fisher"
       person_id: "93597"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -850,10 +854,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1086,7 +1090,6 @@ No guest appearances recorded.
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on story) | Mark Twain |
 | synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | trumbone | Clint Sharman |

@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - department: "writing"
+      role: "Writer"
+      name: "Nat N Dorfman"
+      person_id: "83740"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -295,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nat N Dorfman |
-| playwright | Nat N Dorfman |
+No other credits credits recorded.
 
 ## Box Office
 

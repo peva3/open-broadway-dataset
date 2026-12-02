@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Langley"
+      person_id: "85100"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Langley"
+      person_id: "85100"
     - department: "direction"
       role: "Staging"
       name: "Arthur Hopkins"
@@ -299,8 +307,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Arthur Hopkins |
-| Writer | Noel Langley |
-| playwright | Noel Langley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

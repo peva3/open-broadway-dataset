@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nora Lawlor"
+      person_id: "85202"
+    - department: "writing"
+      role: "Writer"
+      name: "Nora Lawlor"
+      person_id: "85202"
     - department: "direction"
       role: "director (staging)"
       name: "Gregory Deane"
@@ -315,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nora Lawlor |
-| playwright | Nora Lawlor |
+No other credits credits recorded.
 
 ## Box Office
 

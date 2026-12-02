@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Richardson"
+      person_id: "50602"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jack Richardson"
+      person_id: "50602"
     - department: "direction"
       role: "director"
       name: "Fred Coe"
@@ -361,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Playwright | Jack Richardson |
-| playwright | Jack Richardson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Clayton Hutton"
+      person_id: "78541"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Clayton Hutton"
+      person_id: "78541"
     - department: "direction"
       role: "director"
       name: "Chloe Gibson"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Clayton Hutton |
-| playwright | Michael Clayton Hutton |
+No other credits credits recorded.
 
 ## Box Office
 

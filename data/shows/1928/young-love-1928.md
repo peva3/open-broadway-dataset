@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samson Raphaelson"
+      person_id: "98291"
+    - department: "writing"
+      role: "Writer"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "direction"
       role: "director"
       name: "George Cukor"
@@ -244,8 +252,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Manager | PD Kramer |
-| Writer | Samson Raphaelson |
-| playwright | Samson Raphaelson |
 | theatre owner / operator | Royma Corporation |
 
 ## Box Office

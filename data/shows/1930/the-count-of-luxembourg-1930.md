@@ -168,6 +168,18 @@ people:
       role: "composer"
       name: "Franz Lehár"
       person_id: "36252"
+    - department: "writing"
+      role: "librettist"
+      name: "Glen MacDonough"
+      person_id: "40928"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Willner Buchbinder"
+      person_id: "111818"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Glen MacDonough"
+      person_id: "40928"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -340,10 +352,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Dr. A. M. Willner, Robert Bodansky |
-| Book Adaptation | Glen MacDonough |
 | Music | Franz Lehár |
-| bookwriter | Willner Buchbinder |
-| librettist | Glen MacDonough |
 
 ## Box Office
 

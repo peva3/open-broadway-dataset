@@ -150,6 +150,14 @@ people:
       role: "musical director"
       name: "Phil Romano"
       person_id: "89617"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Locke"
+      person_id: "98148"
+    - department: "writing"
+      role: "Sketches"
+      name: "Sam Locke"
+      person_id: "98148"
     - department: "direction"
       role: "director"
       name: "Sam Locke"
@@ -343,8 +351,6 @@ No orchestra credits recorded.
 | Presenter | The Youth Theatre |
 | Produced in Association with | Harry Schumer |
 | Production Supervisor | Arthur Klein |
-| Sketches | Sam Locke |
-| bookwriter | Sam Locke |
 
 ## Box Office
 

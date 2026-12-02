@@ -165,6 +165,10 @@ people:
       role: "Conductor"
       name: "Silvio Masciarelli"
       person_id: "100255"
+    - department: "writing"
+      role: "librettist"
+      name: "Xavier Lavalle"
+      person_id: "112182"
     - department: "direction"
       role: "choreographer"
       name: "Ana Mercedes"
@@ -457,7 +461,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Pianist | Marina Alonso |
-| librettist | Xavier Lavalle |
 | pianist | Marina Alonso |
 
 ## Box Office

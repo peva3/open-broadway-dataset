@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Cannon"
+      person_id: "85371"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Cannon"
+      person_id: "85371"
     - department: "direction"
       role: "Director"
       name: "John Drinkwater"
@@ -226,10 +234,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Norman Cannon |
-| playwright | Norman Cannon |
+No other credits credits recorded.
 
 ## Box Office
 

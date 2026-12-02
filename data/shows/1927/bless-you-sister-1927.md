@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Riskin"
+      person_id: "94738"
+    - department: "writing"
+      role: "Writer"
+      name: "John Meehan"
+      person_id: "58140"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Riskin"
+      person_id: "94738"
     - department: "direction"
       role: "director"
       name: "John Meehan"
@@ -358,10 +370,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Meehan, Robert Riskin |
-| playwright | Robert Riskin |
+No other credits credits recorded.
 
 ## Box Office
 

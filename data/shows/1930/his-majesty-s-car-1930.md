@@ -174,6 +174,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fanny Hatton"
+      person_id: "33445"
+    - department: "writing"
+      role: "Writer"
+      name: "Fanny Hatton"
+      person_id: "33445"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederic Hatton"
+      person_id: "36805"
+    - department: "writing"
+      role: "Source Material"
+      name: "Attila Von Orbok"
+      person_id: "pbp-attilavonorbok"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -345,11 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Attila Von Orbok |
-| Writer | Fanny Hatton, Frederic Hatton |
-| playwright | Fanny Hatton |
+No other credits credits recorded.
 
 ## Box Office
 

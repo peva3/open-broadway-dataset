@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jarahal"
+      person_id: "53058"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislaus Fodor"
+      person_id: "pbp-ladislausfodor"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ladislaus Fodor |
-| playwright | Jarahal |
+No other credits credits recorded.
 
 ## Box Office
 

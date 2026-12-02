@@ -174,6 +174,14 @@ people:
       role: "Incidental Music"
       name: "George Becker"
       person_id: "38364"
+    - department: "writing"
+      role: "playwright"
+      name: "Will Greene"
+      person_id: "109962"
+    - department: "writing"
+      role: "Writer"
+      name: "Will Greene"
+      person_id: "109962"
     - department: "direction"
       role: "director"
       name: "Jack Landau"
@@ -444,9 +452,7 @@ No orchestra credits recorded.
 | Music Arrangements | George Becker |
 | Produced in Association with | W Clement Stone |
 | The George Becker Quartet | Corinna Manetto, Dean Parker, James Tushar, Joyce De Young |
-| Writer | Will Greene |
 | assistant to mr. taylor | George Sullivan |
-| playwright | Will Greene |
 
 ## Box Office
 

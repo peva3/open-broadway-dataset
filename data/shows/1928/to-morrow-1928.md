@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Saxon Kling"
+      person_id: "98895"
+    - department: "writing"
+      role: "Writer"
+      name: "Hull Gould"
+      person_id: "pbp-hullgould"
+    - department: "writing"
+      role: "Writer"
+      name: "Saxon Kling"
+      person_id: "98895"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Bartholomae"
@@ -279,10 +291,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hull Gould, Saxon Kling |
-| playwright | Saxon Kling |
+No other credits credits recorded.
 
 ## Box Office
 

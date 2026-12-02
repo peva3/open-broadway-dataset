@@ -200,6 +200,14 @@ people:
       role: "Incidental Music"
       name: "Mitch Leigh"
       person_id: "81171"
+    - department: "writing"
+      role: "playwright"
+      name: "Jerry Devine"
+      person_id: "54915"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerry Devine"
+      person_id: "54915"
     - department: "direction"
       role: "Director"
       name: "Albert Marre"
@@ -461,10 +469,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jerry Devine |
-| playwright | Jerry Devine |
+No other credits credits recorded.
 
 ## Box Office
 

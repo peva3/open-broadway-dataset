@@ -919,6 +919,18 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "Sketches"
+      name: "Howard A. Shiebler"
+      person_id: "pbp-howardashiebler"
+    - department: "writing"
+      role: "Sketches"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Sketches"
+      name: "George White"
+      person_id: "39604"
     - department: "direction"
       role: "choreographer"
       name: "Russell Markert"
@@ -1244,7 +1256,6 @@ No orchestra credits recorded.
 | Music, "Anything Can Happen" | Ballard MacDonald |
 | Music, "Journey's End" | A. Dorian Otvos |
 | Music, "The (Daring Young) Man on the Flying Trapeze" | Walter O'Keefe |
-| Sketches | George White, Howard A. Shiebler, William K Wells |
 
 ## Box Office
 

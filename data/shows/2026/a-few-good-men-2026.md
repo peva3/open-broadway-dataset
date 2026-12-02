@@ -282,6 +282,10 @@ people:
       role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "Writer"
+      name: "Aaron Sorkin"
+      person_id: "503"
     - department: "direction"
       role: "Director"
       name: "Don Scardino"
@@ -581,7 +585,6 @@ No orchestra credits recorded.
 | In Association with | The John F. Kennedy Center for the Performing Arts |
 | Originally Presented | Heritage Repertory Theatre of The University of Virginia, Dept. of Drama |
 | Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
-| Writer | Aaron Sorkin |
 
 ## Box Office
 

@@ -228,6 +228,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Rabe"
+      person_id: "22174"
+    - department: "writing"
+      role: "Writer"
+      name: "David Rabe"
+      person_id: "22174"
     - department: "direction"
       role: "director"
       name: "Joseph Papp"
@@ -473,10 +481,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -615,11 +623,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Supervisor | Martin Aronstein |
-| Writer | David Rabe |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. loquasto | Edward Pisoni |
 | lighting supervisor | Martin Aronstein |
-| playwright | David Rabe |
 
 ## Box Office
 

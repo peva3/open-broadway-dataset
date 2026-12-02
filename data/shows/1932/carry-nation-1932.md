@@ -328,6 +328,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank McGrath"
+      person_id: "35756"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank McGrath"
+      person_id: "35756"
     - department: "direction"
       role: "director (staging)"
       name: "Blanche Yurka"
@@ -537,10 +545,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank McGrath |
-| playwright | Frank McGrath |
+No other credits credits recorded.
 
 ## Box Office
 

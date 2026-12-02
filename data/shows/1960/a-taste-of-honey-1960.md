@@ -149,6 +149,14 @@ people:
       role: "Incidental Music"
       name: "Bobby Scott"
       person_id: "12333"
+    - department: "writing"
+      role: "playwright"
+      name: "Shelagh Delaney"
+      person_id: "99667"
+    - department: "writing"
+      role: "Writer"
+      name: "Shelagh Delaney"
+      person_id: "99667"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
@@ -339,10 +347,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -477,8 +485,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
 | Production Design | Oliver Smith |
 | Production Supervisor | Neil C Hartley |
-| Writer | Shelagh Delaney |
-| playwright | Shelagh Delaney |
 | production supervisor | Neil C Hartley |
 | theatre owner / operator | The Shubert Organization |
 

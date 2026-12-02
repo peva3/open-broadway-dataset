@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hale Francisco"
+      person_id: "42957"
+    - department: "writing"
+      role: "Writer"
+      name: "Hale Francisco"
+      person_id: "42957"
     - department: "direction"
       role: "director (staging)"
       name: "J J White"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hale Francisco |
-| playwright | Hale Francisco |
+No other credits credits recorded.
 
 ## Box Office
 

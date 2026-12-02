@@ -301,6 +301,30 @@ people:
       role: "Orchestrations"
       name: "Elliot Goldenthal"
       person_id: "30055"
+    - department: "writing"
+      role: "playwright"
+      name: "Carlo Gozzi"
+      person_id: "14479"
+    - department: "writing"
+      role: "bookwriter (additional text)"
+      name: "Eric Overmyer"
+      person_id: "31222"
+    - department: "writing"
+      role: "bookwriter (translation)"
+      name: "Ted Emery"
+      person_id: "103200"
+    - department: "writing"
+      role: "Playwright"
+      name: "Carlo Gozzi"
+      person_id: "14479"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Albert Bermel"
+      person_id: "pbp-albertbermel"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ted Emery"
+      person_id: "103200"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Daniel Ezralow"
@@ -764,10 +788,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -959,7 +983,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Albert Bermel, Ted Emery |
 | Additional Lyrics | David Suehsdorf |
 | Additional Text | Eric Overmyer |
 | Assistant Vocal Coach | Ken Barnett |
@@ -969,16 +992,12 @@ No guest appearances recorded.
 | Music | Elliot Goldenthal |
 | Originally Produced in March, 1996 at The New Victory Theatre in New York City | Theatre for a New Audience |
 | Photographer | Joan Marcus |
-| Playwright | Carlo Gozzi |
 | Puppet Design | Julie Taymor |
 | Puppet Master | Stephen Kaplin |
 | Subsequent Presentor | LaJolla Playhouse |
 | Translation | Albert Bermel, Ted Emery |
-| bookwriter (additional text) | Eric Overmyer |
-| bookwriter (translation) | Ted Emery |
 | dance captain | Tricia Paoluccio |
 | music | Elliot Goldenthal |
-| playwright | Carlo Gozzi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

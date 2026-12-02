@@ -234,6 +234,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Weiss"
+      person_id: "89470"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Weiss"
+      person_id: "89470"
     - department: "direction"
       role: "director"
       name: "Ulu Grosbard"
@@ -495,8 +503,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Jon Swan, Ulu Grosbard |
-| Writer | Peter Weiss |
-| playwright | Peter Weiss |
 
 ## Box Office
 

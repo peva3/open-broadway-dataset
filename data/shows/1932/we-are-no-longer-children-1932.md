@@ -132,6 +132,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leopold Marchand"
+      person_id: "66567"
+    - department: "writing"
+      role: "Writer"
+      name: "Leopold Marchand"
+      person_id: "66567"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ilka Chase"
+      person_id: "48140"
+    - department: "writing"
+      role: "Adaptation"
+      name: "William Murray"
+      person_id: "111218"
     - department: "direction"
       role: "director"
       name: "Leslie Howard"
@@ -294,11 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Ilka Chase, William Murray |
-| Writer | Leopold Marchand |
-| playwright | Leopold Marchand |
+No other credits credits recorded.
 
 ## Box Office
 

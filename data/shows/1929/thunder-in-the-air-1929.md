@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robins Millar"
+      person_id: "95201"
+    - department: "writing"
+      role: "Writer"
+      name: "Robins Millar"
+      person_id: "95201"
     - department: "direction"
       role: "Director"
       name: "Laura D Wilck"
@@ -284,8 +292,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Laura D Wilck |
-| Writer | Robins Millar |
-| playwright | Robins Millar |
 
 ## Box Office
 

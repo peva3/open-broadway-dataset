@@ -132,6 +132,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph Schulman"
+      person_id: "60004"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Schulman"
+      person_id: "60004"
+    - department: "writing"
+      role: "Writer"
+      name: "William H. Lieberson"
+      person_id: "pbp-williamhlieberson"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin R. Lieberson"
+      person_id: "pbp-martinrlieberson"
     - department: "direction"
       role: "director"
       name: "Leon Michel"
@@ -314,8 +330,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Leonard Altabell |
-| Writer | Joseph Schulman, Martin R. Lieberson, William H. Lieberson |
-| playwright | Joseph Schulman |
 | production supervisor | Leonard Altabell |
 
 ## Box Office

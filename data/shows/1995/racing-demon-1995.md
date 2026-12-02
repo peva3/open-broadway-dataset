@@ -217,6 +217,14 @@ people:
       role: "Incidental Music"
       name: "George Fenton"
       person_id: "38714"
+    - department: "writing"
+      role: "playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "assistant director"
       name: "Christopher Wigle"
@@ -559,10 +567,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -733,10 +741,8 @@ No orchestra credits recorded.
 | LCT Dramaturg | Anne Cattaneo |
 | Produced by Arrangement with | National Theatre |
 | Vocal / Dialect Coach | Elizabeth Smith |
-| Writer | David Hare |
 | dialect coach | Elizabeth A Smith |
 | lct dramaturg | Anne Cattaneo |
-| playwright | David Hare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -261,6 +261,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Writer"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "choreographer"
       name: "Chad Block"
@@ -577,8 +585,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | David M Pardoll |
 | Title Song | James Van+Heusen, Sammy Cahn |
-| Writer | Garson Kanin |
-| playwright | Garson Kanin |
 | production supervisor | David M Pardoll |
 
 ## Box Office

@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Cocteau"
+      person_id: "53484"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Cocteau"
+      person_id: "53484"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ronald Duncan"
+      person_id: "95748"
     - department: "direction"
       role: "director (staging)"
       name: "John C Wilson"
@@ -297,11 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Ronald Duncan |
 | Assistant to Mr. Oenslager | Charles Elson |
-| Writer | Jean Cocteau |
 | assistant to mr. oenslager | Charles Elson |
-| playwright | Jean Cocteau |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

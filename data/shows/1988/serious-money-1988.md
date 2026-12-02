@@ -242,6 +242,14 @@ people:
       role: "Choral Director"
       name: "Allan Corduner"
       person_id: "3657"
+    - department: "writing"
+      role: "playwright"
+      name: "Caryl Churchill"
+      person_id: "15214"
+    - department: "writing"
+      role: "Writer"
+      name: "Caryl Churchill"
+      person_id: "15214"
     - department: "direction"
       role: "assistant to the director (new york)"
       name: "Bonnie Mark"
@@ -611,9 +619,7 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | The Shubert Organization |
 | Scene from "The Volunteers or The Stock Jobbers" by | Thomas Shadwell |
-| Writer | Caryl Churchill |
 | dialect coach | Elizabeth Himelstein |
-| playwright | Caryl Churchill |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

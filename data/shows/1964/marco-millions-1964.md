@@ -133,6 +133,14 @@ people:
       role: "Incidental Music"
       name: "Doris Schwerin"
       person_id: "24749"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -413,8 +421,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Doris Schwerin, La Noue Davenport |
-| Writer | Eugene O'Neill |
-| playwright | Eugene O'Neill |
 
 ## Box Office
 

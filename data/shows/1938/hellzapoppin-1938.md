@@ -336,6 +336,10 @@ people:
       role: "Vocal Arrangements"
       name: "Phil Ellis"
       person_id: "89566"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Olsen  Johnson"
+      person_id: "86048"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -884,7 +888,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Oscar Hammerstein II |
 | Lyrics | Charles Tobias, Sammy Fain |
 | Music | Charles Tobias, Sammy Fain |
-| bookwriter | Olsen  Johnson |
 | conceiver | Ole Olsen |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |

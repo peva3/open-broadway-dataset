@@ -899,6 +899,10 @@ people:
       role: "Vocal Arrangements"
       name: "Joe Moon"
       person_id: "56433"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -1832,7 +1836,6 @@ No guest appearances recorded.
 | Vocal Coach | Margot Hopkins |
 | assistant to miss ballard | Ellen Freeman |
 | assistant to mr. mielziner | Walter Jagemann |
-| bookwriter | Herbert Fields |
 | orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | The Shubert Organization |
 | vocal coach | Margot Hopkins |

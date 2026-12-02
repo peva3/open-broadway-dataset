@@ -90,6 +90,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Benjamin M. Kaye"
+      person_id: "pbp-benjaminmkaye"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Truex"
@@ -260,9 +264,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Benjamin M. Kaye |
+No other credits credits recorded.
 
 ## Box Office
 

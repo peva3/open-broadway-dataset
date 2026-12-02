@@ -101,6 +101,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "Marc Camoletti"
+      person_id: "71989"
+    - department: "writing"
+      role: "Playwright"
+      name: "Marc Camoletti"
+      person_id: "71989"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Robin Hawdon"
+      person_id: "95134"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -451,10 +463,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -589,13 +601,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Robin Hawdon |
-| Playwright | Marc Camoletti |
 | Produced in Association with | Damian Arnold |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | adaptor | Robin Hawdon |
-| writer | Marc Camoletti |
 
 ## Box Office
 

@@ -210,6 +210,14 @@ people:
       role: "composer"
       name: "Jerome Kern"
       person_id: "54814"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Heyward"
+      person_id: "25141"
+    - department: "writing"
+      role: "Writer"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -404,7 +412,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Jerome Kern |
 | From the Novel | DuBose Heyward |
-| Writer | Dorothy Heyward, DuBose Heyward |
 
 ## Box Office
 

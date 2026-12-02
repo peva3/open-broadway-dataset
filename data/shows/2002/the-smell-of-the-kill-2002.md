@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michele Lowe"
+      person_id: "79384"
+    - department: "writing"
+      role: "Writer"
+      name: "Michele Lowe"
+      person_id: "79384"
     - department: "direction"
       role: "assistant director"
       name: "Carolyn Cantor"
@@ -541,9 +549,7 @@ No orchestra credits recorded.
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus |
 | Technical Supervision | United Staging |
-| Writer | Michele Lowe |
 | dialect coach | Stephen Gabis |
-| playwright | Michele Lowe |
 | production photographer | Joan Marcus |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Donald Tick |

@@ -95,6 +95,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -445,7 +449,6 @@ No orchestra credits recorded.
 | Dialect Coach | Tim Monich |
 | Roundabout Artistic Associate | Gloria Muzio |
 | Technical Supervisor | Sam Gossard |
-| Writer | George Bernard Shaw |
 | dialect coach | Tim Monich |
 | technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

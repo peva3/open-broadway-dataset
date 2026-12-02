@@ -300,6 +300,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -597,7 +601,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Bianca Stroock |
-| Writer | Joseph A Fields |
 | costume supervisor | Bianca Stroock |
 | theatre operator | Moss Hart |
 

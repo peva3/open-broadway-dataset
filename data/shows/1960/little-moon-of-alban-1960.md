@@ -261,6 +261,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Costigan"
+      person_id: "51364"
+    - department: "writing"
+      role: "Writer"
+      name: "James Costigan"
+      person_id: "51364"
     - department: "direction"
       role: "director"
       name: "Herman Shumlin"
@@ -570,8 +578,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | James Costigan |
-| playwright | James Costigan |
 | production assistant | Bruce W Stark |
 | theatre owner / operator | The Shubert Organization |
 

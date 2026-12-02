@@ -111,6 +111,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "writing"
+      role: "Writer"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "writing"
+      role: "Writer"
+      name: "Laura Adair"
+      person_id: "pbp-lauraadair"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Hargrave"
+      person_id: "pbp-thomashargrave"
     - department: "direction"
       role: "director (staging)"
       name: "Roy Hargrave"
@@ -294,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Laura Adair, Roy Hargrave, Thomas Hargrave |
-| playwright | Roy Hargrave |
+No other credits credits recorded.
 
 ## Box Office
 

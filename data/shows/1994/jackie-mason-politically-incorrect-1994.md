@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
+      role: "Writer and Creator"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "design"
       role: "sound designer"
       name: "Bruce Cameron"
@@ -540,8 +548,6 @@ No orchestra credits recorded.
 | Cover Art | Al Hirschfeld |
 | Production Design | Neil Peter Jampolis |
 | Technical Supervisor | Harris Production Services |
-| Writer and Creator | Jackie Mason |
-| bookwriter | Jackie Mason |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

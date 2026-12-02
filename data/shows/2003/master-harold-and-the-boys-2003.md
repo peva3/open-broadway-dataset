@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "writing"
+      role: "Playwright"
+      name: "Athol Fugard"
+      person_id: "7539"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -495,12 +503,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Consultant | Melinda Roy |
 | Dialect Coach | Stephen Gabis |
-| Playwright | Athol Fugard |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | John Lee Beatty |
 | dance assistant | Chad Schiro |
 | dialect coach | Stephen Gabis |
-| playwright | Athol Fugard |
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

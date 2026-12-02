@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ray Cooney"
+      person_id: "91493"
+    - department: "writing"
+      role: "Writer"
+      name: "Ray Cooney"
+      person_id: "91493"
     - department: "direction"
       role: "director"
       name: "Ray Cooney"
@@ -438,8 +446,6 @@ No orchestra credits recorded.
 | Pre-Broadway Production Presented at | The Coconut Grove Playhouse |
 | Production Supervisor | Theatrical Services, Inc. |
 | Set Supervision | Michael Anania |
-| Writer | Ray Cooney |
-| playwright | Ray Cooney |
 | production supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

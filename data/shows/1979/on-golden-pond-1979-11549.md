@@ -82,6 +82,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Thompson"
+      person_id: "31595"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Thompson"
+      person_id: "31595"
     - department: "direction"
       role: "Director"
       name: "Craig Anderson"
@@ -318,8 +326,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | Budd Block |
-| Writer | Ernest Thompson |
-| playwright | Ernest Thompson |
 | production coordinator | Louis D Pietig |
 | theatre operator | Midtown Theatre Corporation |
 | theatre owner | The Brandt Organization |

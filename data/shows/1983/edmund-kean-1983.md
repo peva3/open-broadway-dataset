@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Raymund Fitzsimons"
+      person_id: "91830"
+    - department: "writing"
+      role: "Writer"
+      name: "Raymund Fitzsimons"
+      person_id: "91830"
     - department: "direction"
       role: "director"
       name: "Alison Sutcliffe"
@@ -305,8 +313,6 @@ No orchestra credits recorded.
 | Public Relations | Merle Debuskey Associates |
 | Technical Coordinator | Arthur P Siccardi |
 | Technical Supervisor | Joseph Monaco |
-| Writer | Raymund Fitzsimons |
-| playwright | Raymund Fitzsimons |
 | production associate | Seymour Herscher |
 | public relations | Merle Debuskey Associates |
 | technical coordinator | Arthur Siccardi |

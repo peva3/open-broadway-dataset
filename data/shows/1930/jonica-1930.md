@@ -407,6 +407,10 @@ people:
       role: "Musical Director"
       name: "Carl C Gray"
       person_id: "14235"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dorothy Heyward"
+      person_id: "25141"
     - department: "direction"
       role: "choreographer"
       name: "Pal'mere Brandeaux"
@@ -651,7 +655,6 @@ No orchestra credits recorded.
 | Book | Dorothy Heyward, Moss Hart |
 | Lyrics | William Moll |
 | Music | Joseph Meyer |
-| bookwriter | Dorothy Heyward |
 
 ## Box Office
 

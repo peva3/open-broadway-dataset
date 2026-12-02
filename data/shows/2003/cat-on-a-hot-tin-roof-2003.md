@@ -225,6 +225,14 @@ people:
       role: "Composer"
       name: "Neil McArthur"
       person_id: "84145"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Anthony Page"
@@ -628,10 +636,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -791,8 +799,6 @@ No orchestra credits recorded.
 | Set Design | Maria Björnson |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | Vocal Coach | Charlotte Fleck |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | poster photo | Jean Marie Guyaux |
 | production photographer | Joan Marcus |
 | technical supervisor | Aurora Productions |

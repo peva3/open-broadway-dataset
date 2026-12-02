@@ -601,6 +601,10 @@ people:
       role: "Musical Supervisor"
       name: "Jeffrey Saver"
       person_id: "54344"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Frank Capra"
+      person_id: "35280"
     - department: "direction"
       role: "director"
       name: "Carl Andress"
@@ -1072,7 +1076,6 @@ No guest appearances recorded.
 | Production Supervisor | Mahlon Kruse |
 | costume coordinator | Meganne George |
 | production supervisor | Mahlon Kruse |
-| source material (based on film) | Frank Capra |
 
 ## Box Office
 

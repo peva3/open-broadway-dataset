@@ -342,6 +342,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Source Material"
+      name: "Ruth McKenney"
+      person_id: "97316"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -641,11 +657,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Ruth McKenney |
-| Writer | Jerome Chodorov, Joseph A Fields |
-| playwright | Joseph A Fields |
+No other credits credits recorded.
 
 ## Box Office
 

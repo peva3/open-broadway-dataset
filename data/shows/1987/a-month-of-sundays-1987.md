@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bob Larbey"
+      person_id: "12063"
+    - department: "writing"
+      role: "Writer"
+      name: "Bob Larbey"
+      person_id: "12063"
     - department: "direction"
       role: "assistant director"
       name: "Bill Molloy"
@@ -430,8 +438,6 @@ No orchestra credits recorded.
 | Literary Manager | Ginger Montel |
 | Photographer | Martha Swope and Associates |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Bob Larbey |
-| playwright | Bob Larbey |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

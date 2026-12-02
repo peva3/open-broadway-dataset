@@ -255,6 +255,14 @@ people:
       role: "Composer"
       name: "Dai-Keong Lee"
       person_id: "pbp-daikeonglee"
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "writing"
+      role: "Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "assistant to the director"
       name: "Judd Mathison"
@@ -542,10 +550,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -702,11 +710,9 @@ No orchestra credits recorded.
 | Miss Niki\'s dance | Yuki Shimoda |
 | Music Contractor | Max Marlin |
 | Produced in association with | George Schaefer |
-| Writer | John Patrick |
 | assistant to mr. evans | Emmett Rogers |
 | assistant to mr. taylor | George Sullivan |
 | music contractor | Max Marlin |
-| playwright | John Patrick |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

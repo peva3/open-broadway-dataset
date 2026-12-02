@@ -160,6 +160,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Nelson"
+      person_id: "91139"
     - department: "direction"
       role: "Director"
       name: "Albert De Courville"
@@ -398,7 +402,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Albert De Courville |
-| Writer | Ralph Nelson |
 
 ## Box Office
 

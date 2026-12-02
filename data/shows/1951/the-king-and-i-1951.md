@@ -932,6 +932,10 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Margaret Landon"
+      person_id: "72510"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -1724,10 +1728,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2038,7 +2042,6 @@ No orchestra credits recorded.
 | dance arrangements (ballet) | Trude Rittman |
 | orchestra personnel manager | Sol Gusikoff |
 | settings/lighting | Jo Mielziner |
-| source material (based on novel) | Margaret Landon |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

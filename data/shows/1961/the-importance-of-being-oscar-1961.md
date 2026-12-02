@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
+    - department: "writing"
+      role: "Writer"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
     - department: "direction"
       role: "director"
       name: "Hilton Edwards"
@@ -240,8 +248,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dramatization of the works of | Oscar Wilde |
 | Produced in Association with | Fred Sadoff, Michael Redgrave |
-| Writer | Michéal MacLiammóir |
-| playwright | Michéal MacLiammóir |
 
 ## Box Office
 

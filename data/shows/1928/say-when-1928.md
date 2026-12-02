@@ -331,6 +331,14 @@ people:
       role: "Lyricist"
       name: "Mayor James J. Walker"
       person_id: "pbp-mayorjamesjwalker"
+    - department: "writing"
+      role: "Source Material (from the play)"
+      name: "Gilbert Emery"
+      person_id: "40470"
+    - department: "writing"
+      role: "Source Material (from the play)"
+      name: "Amelie Rives"
+      person_id: "4283"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -573,7 +581,6 @@ No orchestra credits recorded.
 | Featured Songs | Arthur Sheekman |
 | Lyrics | Frank Harling, Irma Hopper, Paul James, Raymond Klages |
 | Music | Daisy deSegonzak, Frank Harling, Irma Hopper, Jesse Greer, Kay Swift, Ray Perkins |
-| Source Material (from the play) | Amelie Rives, Gilbert Emery |
 
 ## Box Office
 

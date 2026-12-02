@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"iii\" Charles Foster"
+      person_id: "16297"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Foster"
+      person_id: "16295"
+    - department: "writing"
+      role: "Adaptation"
+      name: "George Damroth"
+      person_id: "38570"
     - department: "direction"
       role: "director (staging)"
       name: "George Damroth"
@@ -337,11 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | George Damroth |
-| Writer | Charles Foster |
-| playwright | "iii" Charles Foster |
+No other credits credits recorded.
 
 ## Box Office
 

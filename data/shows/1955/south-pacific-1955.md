@@ -324,6 +324,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on book \"tales of the south pacific\")"
+      name: "James A Michener"
+      person_id: "51135"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Atkin"
@@ -568,9 +576,7 @@ No orchestra credits recorded.
 | Costume Supervisor | Frank Spencer |
 | Lyrics | Joshua Logan, Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| bookwriter | Joshua Logan |
 | costume supervisor | Frank Spencer |
-| source material (based on book "tales of the south pacific") | James A Michener |
 
 ## Box Office
 

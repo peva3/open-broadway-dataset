@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allan R Kenward"
+      person_id: "3704"
+    - department: "writing"
+      role: "Writer"
+      name: "Allan R Kenward"
+      person_id: "3704"
     - department: "direction"
       role: "director"
       name: "Allan R Kenward"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allan R Kenward |
-| playwright | Allan R Kenward |
+No other credits credits recorded.
 
 ## Box Office
 

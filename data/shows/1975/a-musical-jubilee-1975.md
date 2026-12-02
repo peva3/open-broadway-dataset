@@ -389,6 +389,14 @@ people:
       role: "Music Orchestrations"
       name: "Elman Anderson"
       person_id: "30138"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Max Wilk"
+      person_id: "77439"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Wilk"
+      person_id: "77439"
     - department: "direction"
       role: "assistant to the director"
       name: "Janet O'Morrison"
@@ -732,9 +740,7 @@ No orchestra credits recorded.
 | Dance Captain | Steven Boockvor |
 | Devised by | Charles Burr, Marilyn Clark |
 | Hats | Frank Olive |
-| Writer | Max Wilk |
 | assistant to donald brooks | Patricia Adshead |
-| bookwriter | Max Wilk |
 | conceiver | Marilyn Clark |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

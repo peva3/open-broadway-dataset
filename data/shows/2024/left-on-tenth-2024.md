@@ -74,6 +74,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Delia Ephron"
+      person_id: "pbp-deliaephron"
     - department: "direction"
       role: "Director"
       name: "Susan Stroman"
@@ -492,7 +496,6 @@ No orchestra credits recorded.
 | Animal Trainer | Bill Berloni |
 | Digital Content & Community | Super Awesome Friends |
 | General Management | Adam Hess, DR Theatrical Management, Grant A Rice, Megan Dettmer |
-| Playwright | Delia Ephron |
 | Production Photography | Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates |
 | Vocal Consultant | Liz Caplan |

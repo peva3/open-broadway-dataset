@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "writing"
+      role: "Writer"
+      name: "George M Cohan"
+      person_id: "39064"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -337,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George M Cohan |
-| playwright | George M Cohan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Joseph Raposo"
       person_id: "59946"
+    - department: "writing"
+      role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "adaptation"
+      name: "Eric Bentley"
+      person_id: "31108"
   producers: []
   crew: []
   orchestra: []
@@ -168,10 +176,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| adaptation | Eric Bentley |
-| playwright | Bertolt Brecht |
+No other credits credits recorded.
 
 ## Box Office
 

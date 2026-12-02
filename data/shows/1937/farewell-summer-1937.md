@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Holbrook"
+      person_id: "109115"
+    - department: "writing"
+      role: "Writer"
+      name: "North Bigbee"
+      person_id: "pbp-northbigbee"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Holbrook"
+      person_id: "109115"
     - department: "direction"
       role: "director (staging)"
       name: "B F Kamsler"
@@ -305,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | North Bigbee, Walter Holbrook |
-| playwright | Walter Holbrook |
+No other credits credits recorded.
 
 ## Box Office
 

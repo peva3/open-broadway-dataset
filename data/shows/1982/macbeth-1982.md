@@ -327,6 +327,14 @@ people:
       role: "Incidental Music"
       name: "Guy Woolfenden"
       person_id: "42390"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant to the director"
       name: "Kathryn Placzek"
@@ -624,8 +632,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

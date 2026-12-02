@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick MacGill"
+      person_id: "87220"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick MacGill"
+      person_id: "87220"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -361,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Patrick MacGill |
-| playwright | Patrick MacGill |
+No other credits credits recorded.
 
 ## Box Office
 

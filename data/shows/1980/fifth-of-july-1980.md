@@ -191,6 +191,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lanford Wilson"
+      person_id: "64579"
+    - department: "writing"
+      role: "Writer"
+      name: "Lanford Wilson"
+      person_id: "64579"
     - department: "direction"
       role: "director"
       name: "Marshall W Mason"
@@ -553,10 +561,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -701,13 +709,11 @@ No orchestra credits recorded.
 | Photographer | Albert N. Bray, Martha Swope |
 | Song "Your Loving Eyes" by | Jonathan Hogan |
 | Technical Consultant | Michael Sulsona |
-| Writer | Lanford Wilson |
 | assistant to mr. beatty | Ron Placzek |
 | assistant to mr. london | Rick Santiago |
 | assistant to mr. mason | Bruce McCarty |
 | assistant to mr. parichy | Stephen Ross |
 | assistant to ms. crow | JuliAnne De Chaine |
-| playwright | Lanford Wilson |
 | production assistant | Liz Rothberg |
 | production photographer | Martha Swope |
 | technical consultant | Michael Sulsona |

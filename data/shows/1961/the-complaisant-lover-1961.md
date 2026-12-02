@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Graham Greene"
+      person_id: "41775"
+    - department: "writing"
+      role: "Writer"
+      name: "Graham Greene"
+      person_id: "41775"
     - department: "direction"
       role: "director (staging)"
       name: "Glen Byam Shaw"
@@ -318,8 +326,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Donald Albery, F. E. S. Plays, Ltd., H.M. Tennent, Ltd. |
-| Writer | Graham Greene |
-| playwright | Graham Greene |
 
 ## Box Office
 

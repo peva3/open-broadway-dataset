@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "P J Barry"
+      person_id: "86459"
+    - department: "writing"
+      role: "Writer"
+      name: "P J Barry"
+      person_id: "86459"
     - department: "direction"
       role: "director"
       name: "Tom Moore"
@@ -492,9 +500,7 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein |
 | Produced in association with | MTM Enterprises, Inc. |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | P J Barry |
 | dialect coach | Tim Monich |
-| playwright | P J Barry |
 | production photographer | Gerry Goodstein |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Shubert Organization |

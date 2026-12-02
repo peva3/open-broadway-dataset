@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Horgan"
+      person_id: "87701"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Horgan"
+      person_id: "87701"
+    - department: "writing"
+      role: "Source Material"
+      name: "Otto Eisenschiml"
+      person_id: "pbp-ottoeisenschiml"
     - department: "direction"
       role: "director"
       name: "Robert Ross"
@@ -358,11 +370,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Otto Eisenschiml |
-| Writer | Paul Horgan |
-| playwright | Paul Horgan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -107,6 +107,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "Writer"
+      name: "Willie Gilbert"
+      person_id: "pbp-williegilbert"
     - department: "direction"
       role: "director"
       name: "Vincent J Donehue"
@@ -332,8 +344,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a French Play By | Robert Thomas |
-| Writer | Jack Weinstock, Willie Gilbert |
-| playwright | Jack Weinstock |
 
 ## Box Office
 

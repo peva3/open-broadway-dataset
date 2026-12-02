@@ -266,6 +266,14 @@ people:
       role: "Incidental Music"
       name: "Claude Lochy"
       person_id: "18793"
+    - department: "writing"
+      role: "playwright"
+      name: "Roger Planchon"
+      person_id: "95445"
+    - department: "writing"
+      role: "Writer"
+      name: "Roger Planchon"
+      person_id: "95445"
     - department: "direction"
       role: "director"
       name: "Roger Planchon"
@@ -479,8 +487,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Alexandre Dumas |
-| Writer | Roger Planchon |
-| playwright | Roger Planchon |
 
 ## Box Office
 

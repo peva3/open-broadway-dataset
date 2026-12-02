@@ -398,6 +398,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Howard Lawson"
+      person_id: "57756"
+    - department: "writing"
+      role: "Writer"
+      name: "John Howard Lawson"
+      person_id: "57756"
     - department: "direction"
       role: "director (staging)"
       name: "Lem Ward"
@@ -620,8 +628,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Earl Robinson |
-| Writer | John Howard Lawson |
-| playwright | John Howard Lawson |
 
 ## Box Office
 

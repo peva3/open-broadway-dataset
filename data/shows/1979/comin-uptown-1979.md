@@ -512,6 +512,10 @@ people:
       role: "Additional Choral Arrangements"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "associate choreographer"
       name: "Frances Lee Morgan"
@@ -932,7 +936,6 @@ No orchestra credits recorded.
 | Music | Garry Sherman |
 | Produced in association with | Columbia Pictures |
 | assistant to mr. wagner | John Kasarda |
-| source material (based on book) | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

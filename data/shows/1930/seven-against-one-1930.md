@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxine Finsterwald"
+      person_id: "77480"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxine Finsterwald"
+      person_id: "77480"
     - department: "direction"
       role: "director"
       name: "Myron E Sattler"
@@ -392,8 +400,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Maxine Finsterwald |
-| playwright | Maxine Finsterwald |
 
 ## Box Office
 

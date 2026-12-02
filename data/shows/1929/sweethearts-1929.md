@@ -620,6 +620,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -869,7 +873,6 @@ No orchestra credits recorded.
 | Lyrics | Robert B Smith |
 | Music | Victor Herbert |
 | book revisions | John Cecil Holm |
-| bookwriter | Harry B Smith |
 
 ## Box Office
 

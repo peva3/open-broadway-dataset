@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "Director"
       name: "Jed Harris"
@@ -342,8 +350,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "The Wings of the Dove" | Henry James |
-| Writer | Guy Bolton |
-| playwright | Guy Bolton |
 
 ## Box Office
 

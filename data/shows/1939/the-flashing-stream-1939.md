@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Morgan"
+      person_id: "16761"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Morgan"
+      person_id: "16761"
     - department: "direction"
       role: "director"
       name: "Peter Cresswell"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Morgan |
-| playwright | Charles Morgan |
+No other credits credits recorded.
 
 ## Box Office
 

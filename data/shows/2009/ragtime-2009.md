@@ -652,6 +652,14 @@ people:
       role: "Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "E L Doctorow"
+      person_id: "26148"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "director"
       name: "Marcia Milgrom Dodge"
@@ -1379,10 +1387,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1637,8 +1645,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Sue Anschutz |
 | Technical Supervisor | Brian Lynch |
 | Vice President of the Kennedy Center | Max A. Woodward |
-| bookwriter | Terrence McNally |
-| source material (based on novel) | E L Doctorow |
 
 ## Box Office
 

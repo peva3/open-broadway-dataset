@@ -202,6 +202,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "direction"
       role: "director (staging)"
       name: "Charles MacArthur"
@@ -405,10 +417,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben Hecht, Charles MacArthur |
-| playwright | Charles MacArthur |
+No other credits credits recorded.
 
 ## Box Office
 

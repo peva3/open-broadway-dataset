@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Dickens"
+      person_id: "16173"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "design"
       role: "lighting designer"
       name: "Fred Allen"
@@ -265,8 +273,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted | Patrick Stewart |
-| Writer | Charles Dickens |
-| playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

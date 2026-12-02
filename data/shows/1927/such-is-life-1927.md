@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marie Armstrong Hecht"
+      person_id: "73315"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Glenny"
+      person_id: "89173"
+    - department: "writing"
+      role: "Writer"
+      name: "Marie Armstrong Hecht"
+      person_id: "73315"
     - department: "direction"
       role: "director"
       name: "Clarke Silvernail"
@@ -274,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Marie Armstrong Hecht, Peter Glenny |
-| playwright | Marie Armstrong Hecht |
+No other credits credits recorded.
 
 ## Box Office
 

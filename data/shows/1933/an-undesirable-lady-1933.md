@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leon Gordon"
+      person_id: "66214"
+    - department: "writing"
+      role: "Writer"
+      name: "Leon Gordon"
+      person_id: "66214"
     - department: "direction"
       role: "director (staging)"
       name: "Leon Gordon"
@@ -276,8 +284,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | W Herbert Adams |
-| Writer | Leon Gordon |
-| playwright | Leon Gordon |
 
 ## Box Office
 

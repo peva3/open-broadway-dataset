@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Gaston"
+      person_id: "110666"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gaston"
+      person_id: "110666"
     - department: "direction"
       role: "director (staging)"
       name: "Sigourney Thayer"
@@ -363,10 +371,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Gaston |
-| playwright | William Gaston |
+No other credits credits recorded.
 
 ## Box Office
 

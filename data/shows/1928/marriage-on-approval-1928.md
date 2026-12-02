@@ -75,7 +75,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Kallesser"
+      person_id: "78829"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Kallesser"
+      person_id: "78829"
   producers:
     - role: "producer"
       name: "Michael Kallesser"
@@ -220,10 +228,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Michael Kallesser |
-| playwright | Michael Kallesser |
+No other credits credits recorded.
 
 ## Box Office
 

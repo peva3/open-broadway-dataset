@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "Luigi Pirandello"
+      person_id: "70114"
     - department: "direction"
       role: "director (staging)"
       name: "William W Schorr"
@@ -353,8 +361,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Edward Storer |
-| Writer | Luigi Pirandello |
-| playwright | Luigi Pirandello |
 
 ## Box Office
 

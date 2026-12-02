@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Georges Feydeau"
+      person_id: "pbp-georgesfeydeau"
+    - department: "writing"
+      role: "Writer"
+      name: "Barnett Shaw"
+      person_id: "pbp-barnettshaw"
     - department: "direction"
       role: "director"
       name: "Gower Champion"
@@ -401,9 +409,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Barnett Shaw, Georges Feydeau |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -122,6 +122,14 @@ people:
       role: "Incidental Music"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "writing"
+      role: "playwright"
+      name: "Ivan Menchell"
+      person_id: "49120"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivan Menchell"
+      person_id: "49120"
     - department: "direction"
       role: "director"
       name: "Pamela Berlin"
@@ -423,8 +431,6 @@ No orchestra credits recorded.
 | Production Supervisor | Mortimer V Halpern |
 | Subsequently Produced | Cleveland Play House |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | Ivan Menchell |
-| playwright | Ivan Menchell |
 | production photographer | Joan Marcus |
 | production supervisor | Mortimer Halpern |
 | technical supervisor | Jeremiah Harris Associates |

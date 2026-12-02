@@ -220,6 +220,14 @@ people:
       role: "composer"
       name: "Terrence Sherman"
       person_id: "103498"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Nichols"
+      person_id: "89357"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Nichols"
+      person_id: "89357"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -438,10 +446,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -584,9 +592,7 @@ No orchestra credits recorded.
 | Dialect Coach | Elizabeth Smith |
 | Original Music | Terrence Sherman |
 | Photographer | Martha Swope |
-| Writer | Peter Nichols |
 | dialect coach | Elizabeth Smith |
-| playwright | Peter Nichols |
 | production photographer | Martha Swope |
 
 ## Box Office

@@ -105,6 +105,14 @@ people:
       role: "composer (original music)"
       name: "James O'Hagan Murphy"
       person_id: "51988"
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "assistant director"
       name: "Colleen O'Donnell"
@@ -643,11 +651,9 @@ No orchestra credits recorded.
 | Assistant to Mr. MacDevitt | Jacob Chasman-Beck, Jane Chan |
 | General Management | Joey Parnes |
 | Original Music | James Murphy |
-| Playwright | Harold Pinter |
 | Production Management | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
 | Rafe Spall appears with the support of | Actors' Equity Association |
-| playwright | Harold Pinter |
 | production photographer | Brigitte Lacombe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

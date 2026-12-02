@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A E Snitt"
+      person_id: "174"
+    - department: "writing"
+      role: "Writer"
+      name: "A E Snitt"
+      person_id: "174"
+    - department: "writing"
+      role: "Writer"
+      name: "L. Sand"
+      person_id: "pbp-lsand"
     - department: "direction"
       role: "director"
       name: "Monroe Bennett Hack"
@@ -265,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A E Snitt, L. Sand |
-| playwright | A E Snitt |
+No other credits credits recorded.
 
 ## Box Office
 

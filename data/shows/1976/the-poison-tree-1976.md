@@ -189,6 +189,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Ribman"
+      person_id: "95803"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Ribman"
+      person_id: "95803"
     - department: "direction"
       role: "director"
       name: "Charles Blackwell"
@@ -474,9 +482,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Ronald Ribman |
 | associate to mr. aronstein | Lawrence Metzler |
-| playwright | Ronald Ribman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

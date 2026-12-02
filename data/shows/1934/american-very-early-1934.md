@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wilton Lackaye Jr."
+      person_id: "111910"
+    - department: "writing"
+      role: "Writer"
+      name: "Wilton Lackaye Jr."
+      person_id: "111910"
     - department: "direction"
       role: "director (staging)"
       name: "Wilton Lackaye Jr."
@@ -365,10 +373,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Wilton Lackaye Jr. |
-| playwright | Wilton Lackaye Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -653,6 +653,10 @@ people:
       role: "Vocal Arrangements"
       name: "Bob Martin"
       person_id: "12082"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Stephen Longstreet"
+      person_id: "101327"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -873,10 +877,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1099,7 +1103,6 @@ No orchestra credits recorded.
 | Orchestra Personnel Manager | Philip Palmer |
 | Technical Supervisor | Peggy Clark |
 | assistant to mr. white | Frank Thompson |
-| bookwriter | Stephen Longstreet |
 | orchestra personnel manager | Philip Palmer |
 | technical supervisor | Peggy Clark |
 

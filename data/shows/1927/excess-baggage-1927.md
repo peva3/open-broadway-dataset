@@ -232,6 +232,10 @@ people:
       role: "Conductor"
       name: "Bruce Healy"
       person_id: "13182"
+    - department: "writing"
+      role: "Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
     - department: "direction"
       role: "technical director"
       name: "Edward Clarke Lilley"
@@ -479,7 +483,6 @@ No orchestra credits recorded.
 | Featured Songs | Ray Henderson |
 | Featured Songs with Lyrics | Buddy DeSylva, Lew Brown |
 | Production Supervisor | Paul Dickey |
-| Writer | John McGowan |
 | production supervisor | Paul Dickey |
 
 ## Box Office

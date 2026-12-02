@@ -1205,6 +1205,30 @@ people:
       role: "Choral Director"
       name: "Robert Shaw"
       person_id: "94803"
+    - department: "writing"
+      role: "source material (based on opera)"
+      name: "Henri Meilhac"
+      person_id: "45914"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Prosper Merimee"
+      person_id: "90455"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Ludovic Halévy"
+      person_id: "70083"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Henri Meilhac"
+      person_id: "45914"
+    - department: "writing"
+      role: "Source Material"
+      name: "Prosper Merimee"
+      person_id: "90455"
+    - department: "writing"
+      role: "Libretto"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bettye Jenkins"
@@ -1618,20 +1642,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Henri Meilhac, Ludovic Halévy |
 | Book | Oscar Hammerstein II |
 | Costume Supervisor | Mary Grant |
 | Drummer | Cosy Cole |
-| Libretto | Charles Friedman |
 | Lyrics | Oscar Hammerstein II |
 | Music | Georges Bizet |
 | New Orchestral Arrangements | Robert Russell Bennett |
 | Principals' Vocal Coach | Elizabeth Westmoreland |
-| Source Material | Prosper Merimee |
 | assistant to howard bay | Carl Kent |
 | costume supervisor | Mary Grant |
-| source material (based on novel) | Prosper Merimee |
-| source material (based on opera) | Henri Meilhac |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

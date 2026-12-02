@@ -322,6 +322,10 @@ people:
       role: "Music Orchestrations"
       name: "Dunn Pearson"
       person_id: "pbp-dunnpearson"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "James Baldwin"
+      person_id: "51193"
     - department: "direction"
       role: "choreographer"
       name: "Al Perryman"
@@ -709,7 +713,6 @@ No orchestra credits recorded.
 | Production Supervisor | Jeremiah J Harris |
 | music contractor | Inc. Sharp Music |
 | production supervisor | Jeremiah J Harris |
-| source material (based on play) | James Baldwin |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

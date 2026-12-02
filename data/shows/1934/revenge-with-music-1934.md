@@ -470,6 +470,14 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Pedro de Alarcon"
+      person_id: "88442"
     - department: "direction"
       role: "choreographer"
       name: "Michael Mordkin"
@@ -819,8 +827,6 @@ No guest appearances recorded.
 | Salvador | Walter Armin |
 | The Dancer at Manuelo's Tavern | Rosita Ortega |
 | Vocal Ensemble | Beatrice Berens, Charles Scanlon, Cliff Whitcombe, Earle MacVeigh, Eleanor Waldon, Frank Davenport, Geraldine Bork, Gertrude Berggren, Madeline de Souter, Margaret Daum, Rowan Tudor, Sidney Stark |
-| bookwriter | Howard Dietz |
-| source material (based on novel) | Pedro de Alarcon |
 
 ## Box Office
 

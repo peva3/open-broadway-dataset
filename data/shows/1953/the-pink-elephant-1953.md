@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John G Fuller"
+      person_id: "57504"
+    - department: "writing"
+      role: "Writer"
+      name: "John G Fuller"
+      person_id: "57504"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Ellerbe"
@@ -358,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John G Fuller |
-| playwright | John G Fuller |
+No other credits credits recorded.
 
 ## Box Office
 

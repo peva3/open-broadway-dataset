@@ -182,6 +182,18 @@ people:
       role: "Musical Supervisor"
       name: "Ravi Shankar"
       person_id: "pbp-ravishankar"
+    - department: "writing"
+      role: "playwright"
+      name: "Patricia Rinehart"
+      person_id: "87100"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Breit"
+      person_id: "pbp-harveybreit"
+    - department: "writing"
+      role: "Writer"
+      name: "Patricia Rinehart"
+      person_id: "87100"
     - department: "direction"
       role: "director"
       name: "George L Sherman"
@@ -389,8 +401,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | R. K. Narayan |
 | Temple Dance staged | Matteo |
-| Writer | Harvey Breit, Patricia Rinehart |
-| playwright | Patricia Rinehart |
 
 ## Box Office
 

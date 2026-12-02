@@ -141,6 +141,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Sherry"
+      person_id: "58550"
+    - department: "writing"
+      role: "Writer"
+      name: "John Sherry"
+      person_id: "58550"
     - department: "direction"
       role: "director"
       name: "Harold Stone"
@@ -364,10 +372,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Sherry |
-| playwright | John Sherry |
+No other credits credits recorded.
 
 ## Box Office
 

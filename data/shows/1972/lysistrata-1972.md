@@ -274,6 +274,18 @@ people:
       role: "Musical Director"
       name: "Henry \"Bootsie\" Normand"
       person_id: "pbp-henrybootsienormand"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "writing"
+      role: "Writer"
+      name: "Aristophanes"
+      person_id: "pbp-aristophanes"
     - department: "direction"
       role: "director"
       name: "Michael Cacoyannis"
@@ -606,10 +618,7 @@ No guest appearances recorded.
 | Book Adaptor | Michael Cacoyannis |
 | Drummer | Errol Edwards Conga |
 | Featured Songs | Peter Link |
-| Writer | Aristophanes |
-| bookwriter | Michael Cacoyannis |
 | drummer | Errol Edwards Conga |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

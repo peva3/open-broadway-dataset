@@ -202,6 +202,14 @@ people:
       role: "Incidental Music"
       name: "David Sheridan Spangler"
       person_id: "22278"
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Foster"
+      person_id: "87610"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Foster"
+      person_id: "87610"
     - department: "direction"
       role: "director"
       name: "John Michael Tebelak"
@@ -471,8 +479,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Charles Macety, David Sheridan Spangler, Michael Myers, Tom Everett |
-| Writer | Paul Foster |
-| playwright | Paul Foster |
 
 ## Box Office
 

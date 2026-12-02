@@ -234,6 +234,18 @@ people:
       role: "Incidental Music"
       name: "Walter Hendl"
       person_id: "pbp-walterhendl"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Richardson"
+      person_id: "47519"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Richardson"
+      person_id: "47519"
+    - department: "writing"
+      role: "Writer"
+      name: "William Berney"
+      person_id: "pbp-williamberney"
     - department: "direction"
       role: "director (staging)"
       name: "Robert E Perry"
@@ -452,8 +464,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | John Huntington |
-| Writer | Howard Richardson, William Berney |
-| playwright | Howard Richardson |
 | production supervisor | John Huntington |
 
 ## Box Office

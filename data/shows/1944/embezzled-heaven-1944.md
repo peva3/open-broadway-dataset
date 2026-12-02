@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Helen Fay"
+      person_id: "75859"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislaus Bush Fekete"
+      person_id: "64495"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Helen Fay"
+      person_id: "75859"
     - department: "direction"
       role: "director (staging)"
       name: "B Iden Payne"
@@ -453,9 +465,7 @@ No music credits recorded.
 | --- | --- |
 | Based on the Novel | Franz Werfel |
 | Production Design | Stewart Chaney |
-| Writer | Ladislaus Bush Fekete, Mary Helen Fay |
 | assistant to mr. chaney | O L Raineri |
-| playwright | Mary Helen Fay |
 
 ## Box Office
 

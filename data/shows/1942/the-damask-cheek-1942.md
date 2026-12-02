@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "Lloyd Morris"
+      person_id: "pbp-lloydmorris"
     - department: "direction"
       role: "director"
       name: "John Van+Druten"
@@ -280,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Van+Druten, Lloyd Morris |
-| playwright | John Van+Druten |
+No other credits credits recorded.
 
 ## Box Office
 

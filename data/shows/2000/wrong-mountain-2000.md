@@ -249,6 +249,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Hirson"
+      person_id: "21850"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Hirson"
+      person_id: "21850"
     - department: "direction"
       role: "director"
       name: "Richard Jones"
@@ -633,9 +641,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Playwright | David Hirson |
 | Technical Supervisor | Unitech II, Corp |
-| playwright | David Hirson |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

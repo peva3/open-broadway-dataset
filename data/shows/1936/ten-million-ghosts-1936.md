@@ -314,6 +314,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney S Kingsley"
@@ -513,9 +517,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sidney Kingsley |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -333,6 +333,14 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "casting director"
       name: "Michael Shurtleff"
@@ -717,8 +725,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | Neil C Hartley |
 | Translator | Lucienne Hill |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
 | production supervisor | Neil Hartley |
 
 ## Box Office

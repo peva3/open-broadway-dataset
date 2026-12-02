@@ -257,6 +257,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Oscar Wilde"
+      person_id: "86278"
+    - department: "writing"
+      role: "Writer"
+      name: "Oscar Wilde"
+      person_id: "86278"
     - department: "direction"
       role: "assistant director"
       name: "Gillian Diamond"
@@ -731,10 +739,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -885,8 +893,6 @@ No orchestra credits recorded.
 | Photographer/ London | Mark Douet |
 | Photographer/ New york | Joan Marcus |
 | Technical Supervisor | Aurora Productions, Gene O'Donovan |
-| Writer | Oscar Wilde |
-| playwright | Oscar Wilde |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -112,6 +112,14 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -554,10 +562,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -710,9 +718,7 @@ No orchestra credits recorded.
 | Dialect Coach | Deborah Hecht |
 | Originally Commissioned by | South Coast Repertory |
 | Photographer | Joan Marcus |
-| Playwright | David Lindsay Abaire |
 | dialect coach | Deborah Hecht |
-| playwright | David Lindsay Abaire |
 | production photographer | Joan Marcus |
 
 ## Box Office

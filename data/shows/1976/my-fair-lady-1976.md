@@ -640,6 +640,10 @@ people:
       role: "Musical Director"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -948,10 +952,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1184,7 +1188,6 @@ No orchestra credits recorded.
 | Special Costume Assistant | W Robert LaVine |
 | dance captain | Bonnie Walker |
 | production photographer | Sy Friedman |
-| source material (based on play) | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

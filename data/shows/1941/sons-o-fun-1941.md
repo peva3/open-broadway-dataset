@@ -890,6 +890,10 @@ people:
       role: "Vocal Arrangements"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ole Olsen"
+      person_id: "85708"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -1289,7 +1293,6 @@ No orchestra credits recorded.
 | assistant to mr. alton | Roy Dodge |
 | assistant to mr. du bois | Joseph Fretwell III |
 | assistant to mr. kaufman | Archie Thomson |
-| bookwriter | Ole Olsen |
 | production supervisor | Harry Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

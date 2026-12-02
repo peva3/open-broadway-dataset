@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Luigi Pirandello"
+      person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "Luigi Pirandello"
+      person_id: "70114"
     - department: "direction"
       role: "director"
       name: "Lamberto Puggelli"
@@ -192,10 +200,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Luigi Pirandello |
-| playwright | Luigi Pirandello |
+No other credits credits recorded.
 
 ## Box Office
 

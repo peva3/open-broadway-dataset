@@ -178,6 +178,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Crane"
+      person_id: "21643"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Coen"
+      person_id: "pbp-larrycoen"
+    - department: "writing"
+      role: "Writer"
+      name: "David Crane"
+      person_id: "21643"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -657,8 +669,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Carol Rosegg |
 | Promotions | Gary Shaffer Promotions |
-| Writer | David Crane, Larry Coen |
-| playwright | David Crane |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

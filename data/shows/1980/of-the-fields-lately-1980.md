@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David French"
+      person_id: "21744"
+    - department: "writing"
+      role: "Writer"
+      name: "David French"
+      person_id: "21744"
     - department: "direction"
       role: "director"
       name: "Jamie Brown"
@@ -275,8 +283,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Design Supervision | James Tilton |
-| Writer | David French |
-| playwright | David French |
 
 ## Box Office
 

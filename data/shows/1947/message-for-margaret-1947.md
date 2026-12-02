@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Parish"
+      person_id: "52015"
+    - department: "writing"
+      role: "Writer"
+      name: "James Parish"
+      person_id: "52015"
     - department: "direction"
       role: "director (staging)"
       name: "Elliott Nugent"
@@ -260,8 +268,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Henry Sherek |
-| Writer | James Parish |
-| playwright | James Parish |
 
 ## Box Office
 

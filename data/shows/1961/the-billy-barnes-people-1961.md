@@ -147,6 +147,10 @@ people:
       role: "Musical Supervisor"
       name: "Ray Henderson"
       person_id: "91535"
+    - department: "writing"
+      role: "sketches"
+      name: "Bob Rodgers"
+      person_id: "12134"
     - department: "direction"
       role: "director"
       name: "Bob Rodgers"
@@ -355,7 +359,6 @@ No orchestra credits recorded.
 | Musical Arrangements | Ray Henderson |
 | film sequences (cartoons) | William Box |
 | music arrangements | Ray Henderson |
-| sketches | Bob Rodgers |
 
 ## Box Office
 

@@ -210,6 +210,10 @@ people:
       role: "Lyricist"
       name: "Jo Trent"
       person_id: "55785"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Kaj Gynt"
+      person_id: "61705"
     - department: "direction"
       role: "director"
       name: "Miller and Lyles"
@@ -402,7 +406,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Kaj Gynt |
-| bookwriter | Kaj Gynt |
 
 ## Box Office
 

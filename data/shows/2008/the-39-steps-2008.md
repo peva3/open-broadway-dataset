@@ -164,6 +164,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Alfred Hitchcock"
+      person_id: "2971"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "John Buchan"
+      person_id: "56986"
+    - department: "writing"
+      role: "source material (concept)"
+      name: "Nobby Dimon"
+      person_id: "85067"
+    - department: "writing"
+      role: "playwright (adaptation)"
+      name: "Patrick Barlow"
+      person_id: "87143"
     - department: "direction"
       role: "movement director (additional movement)"
       name: "Christopher Bayes"
@@ -1236,10 +1252,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1422,11 +1438,7 @@ No orchestra credits recorded.
 | Production Staff | Actors' Equity Association |
 | This production premiered at the Tricycle Theatre, London in August 2006 | The Tricycle Theatre |
 | dialect coach | Stephen Gabis |
-| playwright (adaptation) | Patrick Barlow |
 | production photographer | Joan Marcus |
-| source material (based on film) | Alfred Hitchcock |
-| source material (based on novel) | John Buchan |
-| source material (concept) | Nobby Dimon |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

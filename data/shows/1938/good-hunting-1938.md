@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nathanael West"
+      person_id: "83958"
+    - department: "writing"
+      role: "Writer"
+      name: "Nathanael West"
+      person_id: "83958"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Schrank"
+      person_id: "60001"
     - department: "direction"
       role: "director (staging)"
       name: "Jerome Mayer"
@@ -387,10 +399,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Joseph Schrank, Nathanael West |
-| playwright | Nathanael West |
+No other credits credits recorded.
 
 ## Box Office
 

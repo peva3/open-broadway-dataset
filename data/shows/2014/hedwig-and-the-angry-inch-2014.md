@@ -183,6 +183,10 @@ people:
       role: "Music Supervisor & Coordinator"
       name: "Ethan Popp"
       person_id: "31920"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Cameron Mitchell"
+      person_id: "57065"
     - department: "direction"
       role: "associate director"
       name: "Johanna McKeon"
@@ -1143,10 +1147,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1322,7 +1326,6 @@ No guest appearances recorded.
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Vocal Supervisor | Liz Caplan |
-| bookwriter | John Cameron Mitchell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal supervisor | Liz Caplan |
 

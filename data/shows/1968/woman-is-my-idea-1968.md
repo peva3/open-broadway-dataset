@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don C Liljenquist"
+      person_id: "23922"
+    - department: "writing"
+      role: "Writer"
+      name: "Don C Liljenquist"
+      person_id: "23922"
     - department: "direction"
       role: "director"
       name: "Don C Liljenquist"
@@ -350,10 +358,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Don C Liljenquist |
-| playwright | Don C Liljenquist |
+No other credits credits recorded.
 
 ## Box Office
 

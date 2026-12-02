@@ -440,6 +440,14 @@ people:
       role: "Musical Supervisor"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Nikos Kazantzakis"
+      person_id: "84879"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -702,10 +710,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -908,11 +916,9 @@ No orchestra credits recorded.
 | Music Contractor | John Monaco |
 | Music Preparation Supervisor | Mathilde Pincus, Victor Jaroway |
 | assistant to miss daniele | Tina Paul |
-| bookwriter | Joseph Stein |
 | dance captain | Jim Litten |
 | music contractor | John Monaco |
 | music preparation supervisor | Mathilde Pincus |
-| source material (based on novel) | Nikos Kazantzakis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

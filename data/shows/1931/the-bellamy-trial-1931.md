@@ -153,6 +153,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frances Noyes Hart"
+      person_id: "34777"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank E. Carstarphen"
+      person_id: "pbp-frankecarstarphen"
+    - department: "writing"
+      role: "Writer"
+      name: "Frances Noyes Hart"
+      person_id: "34777"
+    - department: "writing"
+      role: "Source Material"
+      name: "Frances Noyes Hart"
+      person_id: "34777"
     - department: "direction"
       role: "director (staging)"
       name: "EE Clive"
@@ -321,11 +337,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Frances Noyes Hart |
-| Writer | Frances Noyes Hart, Frank E. Carstarphen |
-| playwright | Frances Noyes Hart |
+No other credits credits recorded.
 
 ## Box Office
 

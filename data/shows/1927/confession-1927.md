@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenyon Nicholson"
+      person_id: "63539"
     - department: "direction"
       role: "director"
       name: "Myron E Sattler"
@@ -217,10 +225,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Kenyon Nicholson |
-| playwright | Kenyon Nicholson |
+No other credits credits recorded.
 
 ## Box Office
 

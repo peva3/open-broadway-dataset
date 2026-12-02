@@ -109,6 +109,10 @@ people:
       role: "Pianist and composer for Mlle. Boyer"
       name: "Jean Delettre"
       person_id: "pbp-jeandelettre"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Irving Caesar"
+      person_id: "48728"
     - department: "design"
       role: "costume designer"
       name: "Angel Carretero"
@@ -297,7 +301,6 @@ No orchestra credits recorded.
 | Music for "Si petite" | Gaston Claret |
 | Music for "Viens danser...," "D'amour en amour," "Je ne savais pas" & "Parlez-moi..." | Jean Delettre |
 | Pianist for Raphael, Lydia Chailiapine and Vincente Escudero | Boris Kogan |
-| bookwriter | Irving Caesar |
 
 ## Box Office
 

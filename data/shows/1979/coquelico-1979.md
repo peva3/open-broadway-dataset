@@ -46,6 +46,10 @@ people:
       role: "Musical Director"
       name: "OF Korte"
       person_id: "85628"
+    - department: "writing"
+      role: "playwright"
+      name: "Josef Svoboda"
+      person_id: "59352"
     - department: "direction"
       role: "choreographer"
       name: "Karel Vrtiska"
@@ -239,7 +243,6 @@ No orchestra credits recorded.
 | Music | OF Korte |
 | Produced in Association with | Alan Jay Lerner, Gene Kelly, Michael Butler |
 | Production Design | Josef Svoboda |
-| playwright | Josef Svoboda |
 
 ## Box Office
 

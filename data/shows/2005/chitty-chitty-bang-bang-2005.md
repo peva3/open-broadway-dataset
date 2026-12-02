@@ -634,6 +634,14 @@ people:
       role: "Production Musical Supervisor"
       name: "Robert Scott"
       person_id: "94790"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "lan Fleming"
+      person_id: "112668"
     - department: "direction"
       role: "director"
       name: "Adrian Noble"
@@ -1594,10 +1602,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1888,7 +1896,6 @@ No guest appearances recorded.
 | additional material | Ivan Menchell |
 | animal trainer | William Berloni |
 | assistant dance and fight captain | Jeff Siebert |
-| bookwriter | Jeremy Sams |
 | dance captain | Joanne Manning |
 | dialect coach | Deborah Hecht |
 | drum set | Edward Fast |
@@ -1896,7 +1903,6 @@ No guest appearances recorded.
 | music copying | Emily Grishman Music Preparation |
 | musical coordinator | Sam Lutfiyya |
 | production photographer | Joan Marcus |
-| source material (based on film) | lan Fleming |
 | technical supervisor | David Benken |
 | theatre owner / operator | Clear Channel Entertainment |
 

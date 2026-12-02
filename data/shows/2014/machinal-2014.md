@@ -322,6 +322,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sophie Treadwell"
+      person_id: "100630"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sophie Treadwell"
+      person_id: "100630"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -796,10 +804,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -976,11 +984,9 @@ No orchestra credits recorded.
 | Dance Captain | Jason Loughlin |
 | Dialect Coach | Kate Wilson |
 | Original Music | Matthew Herbert |
-| Playwright | Sophie Treadwell |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Es Devlin |
-| playwright | Sophie Treadwell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

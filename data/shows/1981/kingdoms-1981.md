@@ -222,6 +222,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Sheehan"
+      person_id: "28290"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Sheehan"
+      person_id: "28290"
     - department: "direction"
       role: "director"
       name: "Paul Giovanni"
@@ -518,9 +526,7 @@ No orchestra credits recorded.
 | Creative Consultant | Father Tex Violet |
 | Photographer | Peter Cunningham |
 | Poster Design | Gilbert Lesser |
-| Writer | Edward Sheehan |
 | creative consultant | Tex Violet |
-| playwright | Edward Sheehan |
 | production photographer | Peter Cunningham |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

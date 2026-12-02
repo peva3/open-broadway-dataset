@@ -397,6 +397,14 @@ people:
       role: "Incidental Music"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ken Ludwig"
+      person_id: "63187"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "assistant director"
       name: "Darren Katz"
@@ -1012,10 +1020,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1268,14 +1276,12 @@ No guest appearances recorded.
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | Theatrical Services, Inc. |
 | automated lighting programmer | Paul J Sonnleitner |
-| bookwriter | Ken Ludwig |
 | dance captain | Elise Santora |
 | dance/incidental arrangements | David Krane |
 | dialect coach | Kate Wilson |
 | fiddle | Blake Hackler |
 | musical coordinator | Ronald Sell |
 | production supervisor | Beverley Randolph |
-| source material (based on novel) | Mark Twain |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

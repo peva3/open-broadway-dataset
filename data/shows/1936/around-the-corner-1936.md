@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Flavin"
+      person_id: "75251"
+    - department: "writing"
+      role: "Writers"
+      name: "Martin Flavin"
+      person_id: "75251"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writers | Martin Flavin |
-| playwright | Martin Flavin |
+No other credits credits recorded.
 
 ## Box Office
 

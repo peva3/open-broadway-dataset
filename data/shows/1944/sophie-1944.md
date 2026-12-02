@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Ross"
+      person_id: "39330"
+    - department: "writing"
+      role: "Writer"
+      name: "George Ross"
+      person_id: "39330"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose C. Feld"
+      person_id: "pbp-rosecfeld"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Gordon"
@@ -329,8 +341,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Sophie Halenczik, American" | Rose C. Feld |
-| Writer | George Ross, Rose C. Feld |
-| playwright | George Ross |
 
 ## Box Office
 

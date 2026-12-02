@@ -184,6 +184,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elaine May"
+      person_id: "28908"
+    - department: "writing"
+      role: "Writer"
+      name: "Elaine May"
+      person_id: "28908"
     - department: "direction"
       role: "director"
       name: "Alan Arkin"
@@ -609,8 +617,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Larry Morley |
-| Writer | Elaine May |
-| playwright | Elaine May |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

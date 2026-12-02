@@ -296,6 +296,14 @@ people:
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "Sketches"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "writing"
+      role: "Sketches Staged"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Alton"
@@ -551,8 +559,6 @@ No orchestra credits recorded.
 | Music | Morgan Lewis |
 | Music Arrangements | Hans Spialek |
 | Produced by Arrangement with | Robert F Cutler |
-| Sketches | Nancy Hamilton |
-| Sketches Staged | Edward Clarke Lilley |
 | Technical Staff | William H Roberts |
 | theatre owner / operator | The Shubert Organization |
 

@@ -152,6 +152,10 @@ people:
       role: "composer"
       name: "Steven Lutvak"
       person_id: "101677"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Roy Horniman"
+      person_id: "96550"
     - department: "direction"
       role: "assistant choreographer"
       name: "Adam Cates"
@@ -658,7 +662,6 @@ No guest appearances recorded.
 | music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Joan Marcus |
-| source material (based on novel) | Roy Horniman |
 | theatre owner / operator | Jujamcyn Theaters (jordan Roth President; Rocco L Emeri |
 
 ## Box Office

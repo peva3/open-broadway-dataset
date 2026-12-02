@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Hubert Griffith"
+      person_id: "pbp-hubertgriffith"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Source Material"
+      name: "Bruno Frank"
+      person_id: "13274"
     - department: "direction"
       role: "director (staging)"
       name: "Benn W Levy"
@@ -433,10 +445,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Benn W Levy, Hubert Griffith |
-| Source Material | Bruno Frank |
+No other credits credits recorded.
 
 ## Box Office
 

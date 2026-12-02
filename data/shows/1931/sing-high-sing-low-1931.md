@@ -293,6 +293,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Murdock Pemberton"
+      person_id: "82884"
+    - department: "writing"
+      role: "Writer"
+      name: "David Boehm"
+      person_id: "pbp-davidboehm"
+    - department: "writing"
+      role: "Writer"
+      name: "Murdock Pemberton"
+      person_id: "82884"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
@@ -479,10 +491,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | David Boehm, Murdock Pemberton |
-| playwright | Murdock Pemberton |
+No other credits credits recorded.
 
 ## Box Office
 

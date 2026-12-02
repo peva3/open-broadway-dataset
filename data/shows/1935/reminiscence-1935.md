@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Brant"
+      person_id: "46024"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Brant"
+      person_id: "46024"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -206,8 +214,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Godard |
-| Writer | Henry Brant |
-| playwright | Henry Brant |
 
 ## Box Office
 

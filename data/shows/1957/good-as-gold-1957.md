@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "writing"
+      role: "Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -436,8 +444,6 @@ No orchestra credits recorded.
 | Based on the Book by | Alfred Toombs |
 | Produced by Arrangement with | Angus Equities, Ltd. |
 | Produced in Association With | William Myers |
-| Writer | John Patrick |
-| playwright | John Patrick |
 | production assistant | Sylvia Drulie |
 
 ## Box Office

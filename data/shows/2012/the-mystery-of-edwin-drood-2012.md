@@ -408,6 +408,10 @@ people:
       role: "Orchestration Associate"
       name: "Ben Krauss"
       person_id: "pbp-benkrauss"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "producer (founding director, roundabout theatre company)"
       name: "Gene Feist"
@@ -1112,10 +1116,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1336,7 +1340,6 @@ No guest appearances recorded.
 | Set Design | Anna Louizos |
 | Suggested by the unfinished novel by | Charles Dickens |
 | Synthesizer Programmer | Randy Cohen |
-| source material (based on novel) | Charles Dickens |
 
 ## Box Office
 

@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George F Hummel"
+      person_id: "38693"
+    - department: "writing"
+      role: "Writer"
+      name: "George F Hummel"
+      person_id: "38693"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -349,10 +357,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George F Hummel |
-| playwright | George F Hummel |
+No other credits credits recorded.
 
 ## Box Office
 

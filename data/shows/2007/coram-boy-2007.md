@@ -431,6 +431,14 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Derek Barnes"
       person_id: "23110"
+    - department: "writing"
+      role: "playwright (adaptation)"
+      name: "Helen Edmundson"
+      person_id: "45159"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Jamila Gavin"
+      person_id: "52372"
     - department: "direction"
       role: "fight director (original)"
       name: "Alision De Burgh"
@@ -1066,10 +1074,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1295,9 +1303,7 @@ No guest appearances recorded.
 | dramaturg (uk) | Tom Morris |
 | fight captain | Eric William Morris |
 | musical coordinator | John Miller |
-| playwright (adaptation) | Helen Edmundson |
 | production photographer | Joan Marcus |
-| source material (based on novel) | Jamila Gavin |
 | synthesizer programmer | Karl Mansfield |
 | technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

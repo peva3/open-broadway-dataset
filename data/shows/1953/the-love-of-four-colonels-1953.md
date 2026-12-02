@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Ustinov"
+      person_id: "89452"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Ustinov"
+      person_id: "89452"
     - department: "direction"
       role: "assistant to the director"
       name: "Peter Capell"
@@ -365,9 +373,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | Prudence Truesdell |
-| Writer | Peter Ustinov |
 | assistant to mr. gerard | Paul C McGuire |
-| playwright | Peter Ustinov |
 | production assistant | Prudence Truesdell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

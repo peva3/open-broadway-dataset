@@ -518,6 +518,10 @@ people:
       role: "Assistant Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Max Shulman"
+      person_id: "77411"
     - department: "direction"
       role: "choreographer"
       name: "Richard Barstow"
@@ -847,7 +851,6 @@ No orchestra credits recorded.
 | assistant to jo mielziner | John Harvey |
 | orchestra manager | Philip Palmer |
 | settings/lighting | Jo Mielziner |
-| source material (based on novel) | Max Shulman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

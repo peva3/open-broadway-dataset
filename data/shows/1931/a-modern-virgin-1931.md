@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elmer Harris"
+      person_id: "30157"
+    - department: "writing"
+      role: "Writer"
+      name: "Elmer Harris"
+      person_id: "30157"
     - department: "direction"
       role: "director (staging)"
       name: "Stanley Logan"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elmer Harris |
-| playwright | Elmer Harris |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -189,6 +189,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ossie Davis"
+      person_id: "86291"
+    - department: "writing"
+      role: "Writer"
+      name: "Ossie Davis"
+      person_id: "86291"
     - department: "direction"
       role: "director"
       name: "Howard Da Silva"
@@ -452,8 +460,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Ossie Davis |
-| playwright | Ossie Davis |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

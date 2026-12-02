@@ -1002,6 +1002,18 @@ people:
       role: "Choral Arrangements"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Source Material (suggested by the Southern sketches \"Ol' Man Adam an' His Chillun\")"
+      name: "Roark Bradford"
+      person_id: "93576"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Connelly"
@@ -1345,9 +1357,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Robert Edmond Jones |
-| Source Material (suggested by the Southern sketches "Ol' Man Adam an' His Chillun") | Roark Bradford |
-| Writer | Marc Connelly |
-| bookwriter | Marc Connelly |
 
 ## Box Office
 

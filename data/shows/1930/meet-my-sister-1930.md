@@ -140,6 +140,22 @@ people:
       role: "composer"
       name: "Ralph Benatsky"
       person_id: "91003"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "writing"
+      role: "Source Material"
+      name: "Georges Berr"
+      person_id: "pbp-georgesberr"
+    - department: "writing"
+      role: "Source Material"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "writing"
+      role: "Source Material"
+      name: "Robert Blum"
+      person_id: "pbp-robertblum"
     - department: "direction"
       role: "choreographer"
       name: "John Pierce"
@@ -334,8 +350,6 @@ No orchestra credits recorded.
 | Book | Harry Wagstaff Gribble |
 | Lyrics | Irving Schloss, Ralph Benatsky |
 | Music | Ralph Benatsky |
-| Source Material | Georges Berr, Louis Verneuil, Robert Blum |
-| bookwriter | Harry Wagstaff Gribble |
 
 ## Box Office
 

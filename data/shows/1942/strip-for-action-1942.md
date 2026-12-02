@@ -405,6 +405,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -672,9 +684,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | Anna Crouse |
-| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. sovey | Anna Hill Johnstone |
-| playwright | Howard Lindsay |
 | production assistant | Anna Erskine |
 
 ## Box Office

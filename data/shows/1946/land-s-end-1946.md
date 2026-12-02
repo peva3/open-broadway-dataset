@@ -199,6 +199,14 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Job"
+      person_id: "104574"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Job"
+      person_id: "104574"
     - department: "direction"
       role: "director"
       name: "Robert Lewis"
@@ -408,8 +416,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Novel by | Mary Ellen Chase |
 | Music | Paul Bowles |
-| Writer | Thomas Job |
-| playwright | Thomas Job |
 
 ## Box Office
 

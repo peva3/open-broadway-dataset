@@ -453,6 +453,14 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lipton"
+      person_id: "51816"
     - department: "direction"
       role: "choreographer"
       name: "Joe Layton"
@@ -754,9 +762,7 @@ No orchestra credits recorded.
 | Dance Arrangements | John Morris |
 | Lyrics | James Lipton |
 | Music | Laurence Rosenthal |
-| bookwriter | James Lipton |
 | settings/lighting | Robert Randolph |
-| source material (based on play) | George S Kaufman |
 
 ## Box Office
 

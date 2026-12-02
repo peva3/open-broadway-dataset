@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Writer"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "direction"
       role: "director (staging)"
       name: "Carl Hunt"
@@ -229,10 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Benn W Levy |
-| playwright | Benn W Levy |
+No other credits credits recorded.
 
 ## Box Office
 

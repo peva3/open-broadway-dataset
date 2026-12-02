@@ -177,6 +177,10 @@ people:
       role: "Musical Director"
       name: "Victor Ziskin"
       person_id: "107270"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard N Bernstein"
+      person_id: "92999"
     - department: "direction"
       role: "choreographer"
       name: "Rhoda Levine"
@@ -404,7 +408,6 @@ No orchestra credits recorded.
 | Lyrics | Joan Javits |
 | Music | Victor Ziskin |
 | Special Dialogue and Lyrics | Arnold Sundgaard |
-| bookwriter | Richard N Bernstein |
 
 ## Box Office
 

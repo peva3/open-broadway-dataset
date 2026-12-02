@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fannie Hurst"
+      person_id: "33418"
+    - department: "writing"
+      role: "Writer"
+      name: "Fannie Hurst"
+      person_id: "33418"
     - department: "direction"
       role: "director (staging)"
       name: "Rollo Lloyd"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fannie Hurst |
-| playwright | Fannie Hurst |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -42,6 +42,14 @@ people:
       role: "Incidental Music"
       name: "Clair Leonard"
       person_id: "18314"
+    - department: "writing"
+      role: "playwright"
+      name: "W H Auden"
+      person_id: "108434"
+    - department: "writing"
+      role: "Writer"
+      name: "W H Auden"
+      person_id: "108434"
     - department: "direction"
       role: "director"
       name: "Alfred Kreymborg"
@@ -192,10 +200,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | W H Auden |
-| playwright | W H Auden |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -386,6 +386,14 @@ people:
       role: "Musical Director"
       name: "William Daly"
       person_id: "110464"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Freedman"
+      person_id: "21742"
+    - department: "writing"
+      role: "Sketches"
+      name: "David Freedman"
+      person_id: "21742"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -667,8 +675,6 @@ No orchestra credits recorded.
 | Additional Dances | Busby Berkeley |
 | Featured Song Lyrics | Ballard MacDonald, Billy Rose, Edward Eliscu, Ira Gershwin, Malcolm McComb |
 | Featured Songs | Charlotte Kent, Dana Suesse, George M Cohan, Harry Archer, Harry Warren, Joseph Meyer, Louis Alter, Oscar Levant, Philip Charig, Vivian Ellis, William C. K. Irwin |
-| Sketches | David Freedman |
-| bookwriter | David Freedman |
 
 ## Box Office
 

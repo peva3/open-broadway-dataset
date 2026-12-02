@@ -125,6 +125,14 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -634,14 +642,12 @@ No orchestra credits recorded.
 | Events Photography | Anita Shevett, Steve Shevett |
 | Fight Coordinator | Mark Olsen |
 | Original Music | John Gromada |
-| Playwright | John Van+Druten |
 | Production Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Alexander Dodge |
 | assistant technical supervisor | Elisa Kuhar |
 | dialect coach | Deborah Hecht |
 | fight coordinator | Mark Olsen |
-| playwright | John Van+Druten |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 

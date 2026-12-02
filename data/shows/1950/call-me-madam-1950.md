@@ -749,6 +749,10 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Donald Saddler"
@@ -1302,10 +1306,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1546,7 +1550,6 @@ No guest appearances recorded.
 | Music | Irving Berlin |
 | Music Contractor | Sol Gusikoff |
 | assistant to mr. du bois | Willa Kim |
-| bookwriter | Howard Lindsay |
 | music contractor | Sol Gusikoff |
 | theatre owner / operator | The Shubert Organization |
 

@@ -203,6 +203,18 @@ people:
       role: "Musical Director"
       name: "William Brooks"
       person_id: "110304"
+    - department: "writing"
+      role: "playwright"
+      name: "Oliver Goldsmith"
+      person_id: "85964"
+    - department: "writing"
+      role: "Writer"
+      name: "Oliver Goldsmith"
+      person_id: "85965"
+    - department: "writing"
+      role: "New Prologue Writer"
+      name: "W. W. Watts"
+      person_id: "pbp-wwwatts"
     - department: "direction"
       role: "director (staging)"
       name: "Morton Da Costa"
@@ -411,10 +423,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| New Prologue Writer | W. W. Watts |
 | Production Executive | George Schaefer |
-| Writer | Oliver Goldsmith |
-| playwright | Oliver Goldsmith |
 
 ## Box Office
 

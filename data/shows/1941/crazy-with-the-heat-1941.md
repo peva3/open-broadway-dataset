@@ -660,10 +660,30 @@ people:
       role: "Vocal Arrangements"
       name: "Pete King"
       person_id: "88976"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
       name: "Arthur Sheekman"
       person_id: "7296"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam E Werris"
+      person_id: "98073"
+    - department: "writing"
+      role: "Direction of Sketches"
+      name: "Arthur Sheekman"
+      person_id: "7296"
+    - department: "writing"
+      role: "Direction of Sketches"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "writing"
+      role: "Supervision of Willie Howard's Sketches"
+      name: "Eugene Howard"
+      person_id: "32365"
+    - department: "writing"
+      role: "New Sketches"
+      name: "Lew Brown"
+      person_id: "66922"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -976,7 +996,6 @@ No guest appearances recorded.
 | Director | Lew Brown |
 | Staging | Arthur Sheekman, Kurt Kasznar |
 | choreographer | Catherine Littlefield |
-| director (sketches director) | Arthur Sheekman |
 | director (staging) | Kurt Kasznar |
 
 ## Design
@@ -1011,17 +1030,13 @@ No orchestra credits recorded.
 | Additional Lyrics | Dana Suesse |
 | Additional Music | Dana Suesse, Rudi Revil |
 | Book | Arthur Sheekman, Don Herold, Mack Davis, Max Liebman, Sam E Werris |
-| Direction of Sketches | Arthur Sheekman, Edward Clarke Lilley |
 | Featured Lyrics | Carl Kent |
 | Featured Songs | Elsie Thompson, Jack Lawrence, Walter Nones, William Provost |
 | Featuring Lyrics | Jack Lawrence, Kurt Kasznar, Maurice Vandair, Pete Kite Smith, Richard Kollmar, Walter Nones |
 | Lyrics | Irvin Graham |
 | Music | Irvin Graham |
 | Music Arrangement | Jacques Dallin |
-| New Sketches | Lew Brown |
 | Some Production Ideas | John Cleveland, Kay Kenney, Luther Davis |
-| Supervision of Willie Howard's Sketches | Eugene Howard |
-| bookwriter | Sam E Werris |
 
 ## Box Office
 

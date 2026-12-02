@@ -236,6 +236,10 @@ people:
       role: "Vocal Arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dick Vosburgh"
+      person_id: "23538"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Thommie Walsh"
@@ -654,10 +658,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -839,7 +843,6 @@ No orchestra credits recorded.
 | assistant to mr. cohen | Suzanne Golden |
 | assistant to mr. walton | Pim Koenig |
 | assistant to ms. parks | Mary Louise Robbins |
-| bookwriter | Dick Vosburgh |
 | dance captain | Albert Stephenson |
 | music contractor | John Monaco |
 | pianist | Rod Derefinko |

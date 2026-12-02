@@ -184,6 +184,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "direction"
       role: "director"
       name: "Gower Champion"
@@ -418,8 +426,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play | Claude Magnier |
-| Writer | Jerome Chodorov |
-| playwright | Jerome Chodorov |
 
 ## Box Office
 

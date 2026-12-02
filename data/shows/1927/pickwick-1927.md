@@ -384,6 +384,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank C Reilly"
+      person_id: "35271"
+    - department: "writing"
+      role: "Writer"
+      name: "Cosmo Hamilton"
+      person_id: "19867"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank C Reilly"
+      person_id: "35271"
     - department: "direction"
       role: "director"
       name: "Campbell Gullan"
@@ -584,9 +596,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Cosmo Hamilton, Frank C Reilly |
 | from "The Pickwick Papers", | Charles Dickens |
-| playwright | Frank C Reilly |
 
 ## Box Office
 

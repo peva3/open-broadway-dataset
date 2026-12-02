@@ -130,6 +130,10 @@ people:
       role: "Music Supervisor"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sherie Rene Scott"
+      person_id: "99772"
     - department: "direction"
       role: "assistant director"
       name: "Austin Regan"
@@ -704,10 +708,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -895,7 +899,6 @@ No guest appearances recorded.
 | Production Management | Aurora Productions |
 | Set Design | Christine Jones |
 | Synthesizer Programmer | Randy Cohen |
-| bookwriter | Sherie Rene Scott |
 | dance captain | Lindsay Mendez |
 | magic consultant | Steve Cuiffo |
 | music copyist | Colleen Darnall |

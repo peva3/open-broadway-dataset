@@ -353,6 +353,10 @@ people:
       role: "Vocal Arrangements"
       name: "Bryan Perri"
       person_id: "pbp-bryanperri"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "assistant director"
       name: "Andy Madson"
@@ -1003,7 +1007,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18051"
+    person_id: "18052"
     productions:
       - "Chaplin"
     production_ids:
@@ -1018,7 +1022,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18051"
+    person_id: "18052"
     productions:
       - "Chaplin"
     production_ids:
@@ -1122,10 +1126,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1339,7 +1343,6 @@ No guest appearances recorded.
 | Tightrope Trainer | Bobby Hedglin Taylor |
 | Vocal & Dialect Coach | Beth McGuire |
 | World Premiere produced by | LaJolla Playhouse |
-| bookwriter | Thomas Meehan |
 | dialect coach | Beth McGuire |
 | music coordinator | Howard Joines |
 | technical supervisor | Inc. Chris Smith/theatersmith |

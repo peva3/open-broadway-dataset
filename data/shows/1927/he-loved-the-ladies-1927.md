@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herbert Hall Winslow"
+      person_id: "46621"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Hall Winslow"
+      person_id: "46621"
     - department: "direction"
       role: "director"
       name: "Jack Roseleigh"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert Hall Winslow |
-| playwright | Herbert Hall Winslow |
+No other credits credits recorded.
 
 ## Box Office
 

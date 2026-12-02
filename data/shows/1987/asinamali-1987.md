@@ -95,6 +95,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
     - department: "direction"
       role: "director"
       name: "Mbongeni Ngema"
@@ -369,7 +373,6 @@ No orchestra credits recorded.
 | Photographer | Pamela Frank |
 | Produced in association with | Duma Ndlovu, Hamilton Fish III, Harry Belafonte, Miriam Makeba, Paul Simon |
 | Production Supervisor | Makalo Mofokeng |
-| Writer | Mbongeni Ngema |
 | production photographer | Pamela Frank |
 | production supervisor | Makalo Mofokeng |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

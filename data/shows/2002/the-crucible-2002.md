@@ -310,6 +310,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Richard Eyre"
@@ -881,10 +885,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1065,7 +1069,6 @@ No orchestra credits recorded.
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Clear Channel Entertainment, Dede Harris, Dori Berinstein, Gene R. Korf, Jeffrey Ash, Jujamcyn Theaters, Michael Skipper, Morton Swinsky, Old Ivy Productions, Peg McFeeley Golden, Robert Cole, Roni Selig |
 | Technical Supervisor | O'Donovan &amp; Bradford |
-| Writer | Arthur Miller |
 | moving light programmer | Paul J Sonnleitner |
 | production photographer | Inge Morath |
 | technical supervisor | O'Donovan  Bradford |

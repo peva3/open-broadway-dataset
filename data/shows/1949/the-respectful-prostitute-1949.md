@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
     - department: "direction"
       role: "director"
       name: "Loy Nilson"
@@ -255,10 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jean Paul Sartre |
-| playwright | Jean Paul Sartre |
+No other credits credits recorded.
 
 ## Box Office
 

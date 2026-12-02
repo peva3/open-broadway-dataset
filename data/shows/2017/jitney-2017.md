@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "producer (artistic director, manhattan theatre club)"
       name: "Lynne Meadow"
@@ -903,11 +911,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | Thomas Schall |
 | Original Music | Bill Sims, Jr. |
-| Playwright | August Wilson |
 | Producing Fund Partner | Andrew Martin Weber |
 | Production Photographer | Joan Marcus |
 | Production in association with | Eric Falkenstein, John Legend, Kenneth Wirth, Mike Jackson, Ron Simons |
-| playwright | August Wilson |
 
 ## Box Office
 

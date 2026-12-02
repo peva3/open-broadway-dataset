@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -306,8 +314,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | David Black |
-| Writer | Hugh Wheeler |
-| playwright | Hugh Wheeler |
 
 ## Box Office
 

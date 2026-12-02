@@ -543,6 +543,10 @@ people:
       role: "Musical Director"
       name: "Oscar Radin"
       person_id: "86260"
+    - department: "writing"
+      role: "bookwriter"
+      name: "RP Weston"
+      person_id: "90802"
     - department: "direction"
       role: "director"
       name: "Sam Rose"
@@ -854,7 +858,6 @@ No orchestra credits recorded.
 | Book | Buddy DeSylva, John McGowan |
 | Lyrics | Buddy DeSylva, Lew Brown |
 | Music | Ray Henderson |
-| bookwriter | RP Weston |
 
 ## Box Office
 

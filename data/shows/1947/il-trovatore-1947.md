@@ -106,6 +106,14 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "writing"
+      role: "librettist"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
+    - department: "writing"
+      role: "Libretto"
+      name: "Salvatore Cammarano"
+      person_id: "98014"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -300,9 +308,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "El Trovador" by | Antonio García Gutiérrez |
-| Libretto | Salvatore Cammarano |
 | Music | Giuseppe Verdi |
-| librettist | Salvatore Cammarano |
 
 ## Box Office
 

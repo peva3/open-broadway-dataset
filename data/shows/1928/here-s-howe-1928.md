@@ -413,6 +413,10 @@ people:
       role: "Musical Director"
       name: "Paul Lannin"
       person_id: "87772"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
     - department: "direction"
       role: "choreographer"
       name: "Sammy Lee"
@@ -654,7 +658,6 @@ No orchestra credits recorded.
 | Book | Fred Thompson, Paul Gerard Smith |
 | Lyrics | Irving Caesar |
 | Music | Joseph Meyer, Roger Wolfe Kahn |
-| bookwriter | Paul Gerard Smith |
 
 ## Box Office
 

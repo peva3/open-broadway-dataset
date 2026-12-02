@@ -213,6 +213,10 @@ people:
       role: "Orchestrations"
       name: "Clyde Lawrence"
       person_id: "pbp-clydelawrence"
+    - department: "writing"
+      role: "Playwright"
+      name: "Simon Rich"
+      person_id: "pbp-simonrich"
     - department: "direction"
       role: "Director"
       name: "Alex Timbers"
@@ -761,7 +765,6 @@ No guest appearances recorded.
 | Movement Consultant | Nancy Renee Braun |
 | Music Coordinator | Anja Wood, Michael Aarons, M² Music |
 | Music Preparation | Anixter Rice Music Services, Danielle Gimbal, Jonathan Bauerfeld, Richard Rockage, Russ Anixter |
-| Playwright | Simon Rich |
 | Production Photography | Matthew Murphy |
 | Production Prop Supervisor | JR Goodman, Ray Wetmore |
 | Social Media | Marathon Digital |

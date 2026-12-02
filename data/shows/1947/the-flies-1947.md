@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Paul Sartre"
+      person_id: "53840"
     - department: "direction"
       role: "director"
       name: "Paul Ransom"
@@ -233,8 +241,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Stuart Gilbert |
-| Writer | Jean Paul Sartre |
-| playwright | Jean Paul Sartre |
 
 ## Box Office
 

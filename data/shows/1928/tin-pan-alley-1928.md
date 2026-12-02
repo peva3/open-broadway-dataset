@@ -363,6 +363,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hugh Stanislaus Stange"
+      person_id: "47739"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Stanislaus Stange"
+      person_id: "47739"
     - department: "direction"
       role: "director (staging)"
       name: "Lester Lonergan"
@@ -570,10 +578,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hugh Stanislaus Stange |
-| playwright | Hugh Stanislaus Stange |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
+    - department: "writing"
+      role: "Playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -562,10 +570,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -714,13 +722,11 @@ No orchestra credits recorded.
 | Comedy Stunt Coordinator | Lorenzo Pisoni |
 | Dialect Consultant | Elizabeth Smith |
 | Original Music | Todd Almond |
-| Playwright | Michael Frayn |
 | Production Management | Aurora Productions |
 | Set Design | Derek McLane |
 | comedy stunt coordinator | Lorenzo Pisoni |
 | dialect consultant | Elizabeth Smith |
 | original music | Todd Almond |
-| playwright | Michael Frayn |
 
 ## Box Office
 

@@ -148,6 +148,10 @@ people:
       role: "Composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "writing"
+      role: "librettist"
+      name: "Luigi Illica"
+      person_id: "70113"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
@@ -321,7 +325,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Book | John Long |
 | Based on the Drama | David Belasco |
-| librettist | Luigi Illica |
 
 ## Box Office
 

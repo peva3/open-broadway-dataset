@@ -87,6 +87,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Anthony McCarten"
+      person_id: "pbp-anthonymccarten"
     - department: "direction"
       role: "Director"
       name: "Kwame Kwei Armah"
@@ -475,7 +479,6 @@ No orchestra credits recorded.
 | DJ | theoretic |
 | Dialect & Vocal Coach | Deborah Hecht |
 | Original Music | Ayanna Witter-Johnson |
-| Playwright | Anthony McCarten |
 | Production Photography | Jeremy Daniel, Matthew Murphy |
 
 ## Box Office

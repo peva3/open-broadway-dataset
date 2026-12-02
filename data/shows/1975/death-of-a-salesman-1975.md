@@ -226,6 +226,14 @@ people:
       role: "Incidental Music"
       name: "Craig Wasson"
       person_id: "20006"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "assistant to the managing director"
       name: "Alan Wasser"
@@ -537,8 +545,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Inge Morath |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 | production photographer | Inge Morath |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

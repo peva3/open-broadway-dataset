@@ -528,6 +528,14 @@ people:
       role: "Musical Director"
       name: "Donald Johnston"
       person_id: "24285"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Dickens"
+      person_id: "16173"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "assistant director"
       name: "Cordelia Monsey"
@@ -807,10 +815,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1010,8 +1018,6 @@ No orchestra credits recorded.
 | Photographer | Chris Davies |
 | Produced by arrangement with | The Royal Shakespeare Company |
 | RSC Technical Supervisor | Geoff Locker |
-| Writer | Charles Dickens |
-| playwright | Charles Dickens |
 | production photographer | Chris Davies |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

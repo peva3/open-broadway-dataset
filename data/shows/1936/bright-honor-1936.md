@@ -328,6 +328,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry R Misrock"
+      person_id: "46334"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry R Misrock"
+      person_id: "46334"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Brown"
@@ -532,10 +540,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry R Misrock |
-| playwright | Henry R Misrock |
+No other credits credits recorded.
 
 ## Box Office
 

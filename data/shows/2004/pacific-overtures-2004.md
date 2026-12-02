@@ -387,6 +387,10 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Weidman"
+      person_id: "58806"
     - department: "direction"
       role: "director"
       name: "Amon Miyamoto"
@@ -882,10 +886,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1114,7 +1118,6 @@ No guest appearances recorded.
 | Roundabout Technical Supervisor | Steve Beers |
 | additional material | Hugh Wheeler |
 | assistant dance captain | Mayumi Omagari |
-| bookwriter | John Weidman |
 | costume associate | Maiko Matsushima |
 | dramaturg | Mariko Kojima |
 | moving light programmer | David Arch |

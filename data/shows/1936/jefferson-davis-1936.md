@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John McGee"
+      person_id: "58114"
+    - department: "writing"
+      role: "Writer"
+      name: "John McGee"
+      person_id: "58114"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Stillman"
@@ -476,10 +484,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John McGee |
-| playwright | John McGee |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ayn Rand"
+      person_id: "7877"
+    - department: "writing"
+      role: "Writer"
+      name: "Ayn Rand"
+      person_id: "7877"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -353,10 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ayn Rand |
-| playwright | Ayn Rand |
+No other credits credits recorded.
 
 ## Box Office
 

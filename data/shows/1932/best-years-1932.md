@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Raymond Van Sickle"
+      person_id: "91814"
+    - department: "writing"
+      role: "Writer"
+      name: "Raymond Van Sickle"
+      person_id: "91814"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Raymond Van Sickle |
-| playwright | Raymond Van Sickle |
+No other credits credits recorded.
 
 ## Box Office
 

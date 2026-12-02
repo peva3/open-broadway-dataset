@@ -55,6 +55,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "director"
       name: "Mel Shapiro"
@@ -320,7 +324,6 @@ No orchestra credits recorded.
 | First Produced | The Goodman Theatre |
 | Production Crew | Lynn Pecktal |
 | Technical Coordinator | Arthur P Siccardi |
-| Writer | John Guare |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

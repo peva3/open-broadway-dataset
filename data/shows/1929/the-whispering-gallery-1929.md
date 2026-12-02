@@ -110,7 +110,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Percy Robinson"
+      person_id: "88886"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence De Marney"
+      person_id: "pbp-terencedemarney"
+    - department: "writing"
+      role: "Writer"
+      name: "Percy Robinson"
+      person_id: "88886"
   producers:
     - role: "producer"
       name: "EE Clive"
@@ -259,10 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Percy Robinson, Terence De Marney |
-| playwright | Percy Robinson |
+No other credits credits recorded.
 
 ## Box Office
 

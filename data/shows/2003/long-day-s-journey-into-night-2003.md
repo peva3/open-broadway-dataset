@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "assistant director"
       name: "Catherine Baker Steindler"
@@ -669,10 +677,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -814,10 +822,8 @@ No orchestra credits recorded.
 | --- | --- |
 | A prior production of this play was presented in March 2002 by | The Goodman Theatre |
 | Dialect Coach | Deborah Hecht |
-| Playwright | Eugene O'Neill |
 | Technical Supervisor | Neil A Mazzella |
 | dialect coach | Deborah Hecht |
-| playwright | Eugene O'Neill |
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

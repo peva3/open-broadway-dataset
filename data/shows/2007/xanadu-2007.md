@@ -316,6 +316,22 @@ people:
       role: "Associate Conductor"
       name: "Karl Mansfield"
       person_id: "61917"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Marc Rubel"
+      person_id: "72050"
+    - department: "writing"
+      role: "<i>Xanadu</i> Screenwriter"
+      name: "Richard Danus"
+      person_id: "pbp-richarddanus"
+    - department: "writing"
+      role: "<i>Xanadu</i> Screenwriter"
+      name: "Marc Rubel"
+      person_id: "72050"
     - department: "direction"
       role: "associate casting director"
       name: "Adam Caldwell"
@@ -1200,10 +1216,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1403,7 +1419,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| <i>Xanadu</i> Screenwriter | Marc Rubel, Richard Danus |
 | Arrangements | Eric Stern |
 | Book | Douglas Carter Beane |
 | Dance Assistant | David Tankersley |
@@ -1418,12 +1433,10 @@ No guest appearances recorded.
 | Technical Supervisor | Juniper Street Productions |
 | associate to mr. ahrens | Eric Sanders |
 | automated lights programmer | Hillary Knox |
-| bookwriter | Douglas Carter Beane |
 | dance assistant | David Tankersley |
 | dance captain | Marty Thomas |
 | music copyist | Kaye Houston Music |
 | musical coordinator | John Miller |
-| source material (based on screenplay) | Marc Rubel |
 | technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Donald Tick |
 

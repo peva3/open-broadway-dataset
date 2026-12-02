@@ -180,7 +180,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Olga Petrova"
+      person_id: "85789"
+    - department: "writing"
+      role: "Writer"
+      name: "Olga Petrova"
+      person_id: "85789"
   producers:
     - role: "producer"
       name: "W Herbert Adams"
@@ -340,10 +348,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Olga Petrova |
-| playwright | Olga Petrova |
+No other credits credits recorded.
 
 ## Box Office
 

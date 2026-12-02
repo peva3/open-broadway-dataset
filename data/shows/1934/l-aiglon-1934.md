@@ -374,6 +374,10 @@ people:
       role: "composer (incidental music)"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "writing"
+      role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -605,7 +609,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Edmond Rostand |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -122,6 +122,14 @@ people:
       role: "composer"
       name: "Ring Lardner"
       person_id: "93423"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Ring Lardner"
+      person_id: "93423"
     - department: "direction"
       role: "director (staging)"
       name: "Milano Tilden"
@@ -299,7 +307,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Ring Lardner |
 | Music | Ring Lardner |
-| Writer | George S Kaufman, Ring Lardner |
 
 ## Box Office
 

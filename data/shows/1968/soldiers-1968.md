@@ -177,6 +177,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rolf Hochhuth"
+      person_id: "95538"
+    - department: "writing"
+      role: "Writer"
+      name: "Rolf Hochhuth"
+      person_id: "95538"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Kenneth Tynan |
-| Writer | Rolf Hochhuth |
-| playwright | Rolf Hochhuth |
 
 ## Box Office
 

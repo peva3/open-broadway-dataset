@@ -286,6 +286,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Writer"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "direction"
       role: "director (staging)"
       name: "William Saroyan"
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Eddie Dowling |
-| Writer | William Saroyan |
-| playwright | William Saroyan |
 
 ## Box Office
 

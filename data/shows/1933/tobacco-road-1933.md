@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Kirkland"
+      person_id: "50385"
     - department: "direction"
       role: "Director"
       name: "Anthony Brown"
@@ -374,8 +382,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Novel by | Erskine Caldwell |
-| Writer | Jack Kirkland |
-| playwright | Jack Kirkland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

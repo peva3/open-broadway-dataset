@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
+    - department: "writing"
+      role: "Writer"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
     - department: "direction"
       role: "director (staging)"
       name: "Hilton Edwards"
@@ -283,8 +291,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Brian Doherty |
-| Writer | Michéal MacLiammóir |
-| playwright | Michéal MacLiammóir |
 
 ## Box Office
 

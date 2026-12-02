@@ -118,6 +118,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Berry"
+      person_id: "21545"
     - department: "direction"
       role: "director"
       name: "William Devane"
@@ -313,7 +317,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | costume coordinator | Laura J Castro |
-| playwright | David Berry |
 | sound consultant | Jude Quintiere |
 | technical supervisor | Joe Golden |
 | theatre owner / operator | Paramount Pictures Corporation |

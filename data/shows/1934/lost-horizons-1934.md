@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Segall"
+      person_id: "44381"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Segall"
+      person_id: "44381"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -564,8 +572,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Revisions | John Hayden |
-| Writer | Harry Segall |
-| playwright | Harry Segall |
 
 ## Box Office
 

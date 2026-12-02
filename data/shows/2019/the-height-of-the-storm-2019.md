@@ -146,6 +146,14 @@ people:
       role: "composer"
       name: "Gary Yershon"
       person_id: "37789"
+    - department: "writing"
+      role: "playwright"
+      name: "Florian Zeller"
+      person_id: "34341"
+    - department: "writing"
+      role: "Playwright"
+      name: "Florian Zeller"
+      person_id: "34341"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
@@ -558,10 +566,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Gary Yershon |
-| Playwright | Florian Zeller |
 | Production Photographer | Joan Marcus |
 | Translator | Christopher Hampton |
-| playwright | Florian Zeller |
 
 ## Box Office
 

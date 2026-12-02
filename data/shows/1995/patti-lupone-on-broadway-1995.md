@@ -89,6 +89,14 @@ people:
       role: "Associate Conductor"
       name: "Andrew Lippa"
       person_id: "4749"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeffrey Richman"
+      person_id: "54340"
+    - department: "writing"
+      role: "Writer"
+      name: "Jeffrey Richman"
+      person_id: "54340"
     - department: "direction"
       role: "director"
       name: "Scott Wittman"
@@ -416,8 +424,6 @@ No guest appearances recorded.
 | Musical Coordinator | John Monaco |
 | Photographer | Joan Marcus |
 | Synthesizer | Andrew Lippa |
-| Writer | Jeffrey Richman |
-| bookwriter | Jeffrey Richman |
 | music arrangements (additional) | Marc Shaiman |
 | musical coordinator | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

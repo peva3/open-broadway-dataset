@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Madden"
+      person_id: "44210"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Madden"
+      person_id: "44210"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -377,10 +389,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Madden, Philip Dunning |
-| playwright | Harry Madden |
+No other credits credits recorded.
 
 ## Box Office
 

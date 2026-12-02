@@ -502,6 +502,10 @@ people:
       role: "Choral Arrangements"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Flournoy Miller"
+      person_id: "34377"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Brooks"
@@ -760,7 +764,6 @@ No orchestra credits recorded.
 | Book | FE Miller |
 | Lyrics | Noble Sissle |
 | Music | Eubie Blake |
-| bookwriter | Flournoy Miller |
 
 ## Box Office
 

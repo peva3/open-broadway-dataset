@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
+      role: "Writer"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "direction"
       role: "Opening Sequence Director"
       name: "David Niles"
@@ -448,8 +456,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Design | Neil Peter Jampolis |
 | Technical Supervisor | Harris Production Services |
-| Writer | Jackie Mason |
-| playwright | Jackie Mason |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

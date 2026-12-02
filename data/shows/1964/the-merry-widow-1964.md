@@ -404,6 +404,14 @@ people:
       role: "composer"
       name: "Franz Lehár"
       person_id: "36252"
+    - department: "writing"
+      role: "source material (based on version)"
+      name: "Edwin Lester"
+      person_id: "28526"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "direction"
       role: "director"
       name: "Edward Greenberg"
@@ -625,9 +633,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | book (revisions) | Milton Lazarus |
-| bookwriter | Leo Stein |
 | lyrics (new) | Forman Brown |
-| source material (based on version) | Edwin Lester |
 
 ## Box Office
 

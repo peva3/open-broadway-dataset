@@ -159,6 +159,10 @@ people:
       role: "Assistant Conductor"
       name: "Jack Easton"
       person_id: "50216"
+    - department: "writing"
+      role: "sketches"
+      name: "Kenny Solms"
+      person_id: "63512"
     - department: "direction"
       role: "director"
       name: "Frank Wagner"
@@ -405,7 +409,6 @@ No orchestra credits recorded.
 | Music | Gene Bissell, June Carroll |
 | Music Contractor | Morris Stonzek |
 | conceiver | Leonard Sillman |
-| sketches | Kenny Solms |
 
 ## Box Office
 

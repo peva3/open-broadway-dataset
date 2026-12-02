@@ -220,6 +220,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Georges Feydeau"
+      person_id: "pbp-georgesfeydeau"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Paxton Whitehead"
+      person_id: "88339"
     - department: "direction"
       role: "director"
       name: "Jean Gascon"
@@ -446,10 +454,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Paxton Whitehead |
 | Book Adaptor | Suzanne Grossman |
 | Produced in association with | Byron Goldman |
-| Writer | Georges Feydeau |
 
 ## Box Office
 

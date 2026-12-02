@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marcel Pagnol"
+      person_id: "72089"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcel Pagnol"
+      person_id: "72089"
     - department: "direction"
       role: "Director"
       name: "Laurence Marston"
@@ -314,10 +322,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Marcel Pagnol |
-| playwright | Marcel Pagnol |
+No other credits credits recorded.
 
 ## Box Office
 

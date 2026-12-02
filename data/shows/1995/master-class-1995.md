@@ -151,6 +151,18 @@ people:
       role: "Musical Supervisor"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Assistant to the Director and Playwright"
+      name: "Thomas Caruso"
+      person_id: "104391"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
@@ -159,10 +171,6 @@ people:
       role: "Director"
       name: "Leonard Foglia"
       person_id: "66372"
-    - department: "direction"
-      role: "Assistant to the Director and Playwright"
-      name: "Thomas Caruso"
-      person_id: "104391"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -933,10 +941,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1016,7 +1024,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director and Playwright | Thomas Caruso |
 | Director | Leonard Foglia |
 | director | Leonard Foglia |
 
@@ -1081,8 +1088,6 @@ No orchestra credits recorded.
 | Production Photographer | Joan Marcus |
 | Subsequently produced by | Center Theatre Group |
 | Technical Supervisor | Aurora Productions |
-| Writer | Terrence McNally |
-| playwright | Terrence McNally |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

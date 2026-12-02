@@ -160,6 +160,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hans Weigel"
+      person_id: "43130"
+    - department: "writing"
+      role: "Adaptation of Book"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "writing"
+      role: "Adaptation of Book"
+      name: "Eva Franklin"
+      person_id: "32601"
+    - department: "writing"
+      role: "Adaptation of Book"
+      name: "Hugo Hauff"
+      person_id: "pbp-hugohauff"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert Berghof"
@@ -359,11 +375,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation of Book | Eva Franklin, Hugo Hauff, John Latouche |
 | Book | David Gregory, Hans Weigel, Jura Soyfer, Lothar Metzl, Peter Hammerschlag, Werner Michel |
 | Featured Songs | Jimmy Berg, Otto Andreas, Walter Drix, Werner Michel |
 | Production Supervisor | Charles Friedman |
-| bookwriter | Hans Weigel |
 | production supervisor | Charles Friedman |
 
 ## Box Office

@@ -584,6 +584,14 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Sholom Aleichem"
+      person_id: "99985"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -1032,10 +1040,8 @@ No orchestra credits recorded.
 | Photographer | Roger Greenawalt |
 | Sholom Aleichem's stories used by special permission of | Arnold Perl |
 | assistant to mr. robbins & ms. mitchell | Stephen Helper |
-| bookwriter | Joseph Stein |
 | musical coordinator | Marty Grupp |
 | production photographer | Roger Greenawalt |
-| source material (based on stories) | Sholom Aleichem |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

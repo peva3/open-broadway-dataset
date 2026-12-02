@@ -115,6 +115,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Blankfort"
+      person_id: "78473"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Blankfort"
+      person_id: "pbp-dorothyblankfort"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Blankfort"
+      person_id: "78473"
     - department: "direction"
       role: "Director"
       name: "Shepard Traube"
@@ -347,8 +359,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on a novel by | Pierre Boileau, Thomas Narcejac |
 | Produced In Association With | Stephen W Sharmat |
-| Writer | Dorothy Blankfort, Michael Blankfort |
-| playwright | Michael Blankfort |
 
 ## Box Office
 

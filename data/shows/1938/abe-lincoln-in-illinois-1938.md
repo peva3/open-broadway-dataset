@@ -419,6 +419,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director (staging)"
       name: "Elmer Rice"
@@ -836,7 +840,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Robert E Sherwood |
 | assistant to mr. rice | Paul C Krebs |
 | music | George Fischoff |
 | theatre owner / operator | Plymouth Theatre Corporation |

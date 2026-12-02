@@ -374,6 +374,10 @@ people:
       role: "Orchestrations"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "writing"
+      role: "bookwriter (new book)"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -926,10 +930,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1143,7 +1147,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Paul Ford |
 | Roundabout Technical Supervisor | Steve Beers |
 | Synthesizer Programmer | Randy Cohen |
-| bookwriter (new book) | Richard Greenberg |
 
 ## Box Office
 

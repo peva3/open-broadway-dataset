@@ -335,6 +335,10 @@ people:
       role: "Vocal Arrangements"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jay Norman"
@@ -825,7 +829,6 @@ No orchestra credits recorded.
 | Music | Jerry Bock |
 | additional material (additional book material) | Jerome Coopersmith |
 | production assistant to miss rosenthal | Maxine Glorsky |
-| source material (based on story) | Mark Twain |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

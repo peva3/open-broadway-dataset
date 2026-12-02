@@ -513,6 +513,10 @@ people:
       role: "Musical Supervisor"
       name: "Michael Reed"
       person_id: "79104"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
     - department: "direction"
       role: "assistant to the director and choreographer"
       name: "Nichola Treherne"
@@ -1209,7 +1213,6 @@ No guest appearances recorded.
 | Production Administrator | Alexander Fraser |
 | Set Design Assistant | Richard Jaris |
 | automated lighting programmer | Art Rich |
-| bookwriter | Tim Rice |
 | concert master | Sanford Allen |
 | dance captain | Sarah Miles |
 | presenter | James M Nederlander |

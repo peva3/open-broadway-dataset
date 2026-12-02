@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Cass Canfield"
+      person_id: "75656"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Cass Canfield"
+      person_id: "75656"
+    - department: "writing"
+      role: "Writer"
+      name: "Ethel Borden"
+      person_id: "31948"
     - department: "direction"
       role: "director"
       name: "Gilbert Miller"
@@ -348,8 +360,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Play | Norman Ginsbury |
 | Production Design | Mstislav Dobujinsky |
-| Writer | Ethel Borden, Mary Cass Canfield |
-| playwright | Mary Cass Canfield |
 
 ## Box Office
 

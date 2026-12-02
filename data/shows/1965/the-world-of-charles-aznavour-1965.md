@@ -53,6 +53,10 @@ people:
       role: "Musical Director"
       name: "Henri Byrs"
       person_id: "45895"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Aznavour"
+      person_id: "15919"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
@@ -268,7 +272,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Charles Aznavour |
 | Produced in association with | Henri Goldgran |
-| Writer | Charles Aznavour |
 
 ## Box Office
 

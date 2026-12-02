@@ -357,6 +357,10 @@ people:
       role: "Music Orchestrations"
       name: "Tony Cox"
       person_id: "pbp-tonycox"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Edmond Rostand"
+      person_id: "27264"
     - department: "direction"
       role: "director"
       name: "Eddy Habbema"
@@ -1111,7 +1115,6 @@ No guest appearances recorded.
 | dance captain | Tom Polum |
 | fight captain | Bjorn Johnson |
 | musical coordinator | John Miller |
-| source material (based on play) | Edmond Rostand |
 | technical supervisor | Roy Sears |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

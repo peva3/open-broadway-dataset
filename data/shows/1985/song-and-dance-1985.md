@@ -323,6 +323,10 @@ people:
       role: "Musical Supervisor"
       name: "John Mauceri"
       person_id: "58079"
+    - department: "writing"
+      role: "American adaptation"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
     - department: "direction"
       role: "choreographer"
       name: "Peter Martins"
@@ -1045,7 +1049,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional lyrics | Richard Maltby Jr. |
-| American adaptation | Richard Maltby Jr. |
 | Dance Captain | Cynthia Onrubia |
 | Lyrics | Don Black |
 | Music | Andrew Lloyd+Webber |

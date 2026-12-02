@@ -99,6 +99,18 @@ people:
       role: "musical director"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Horton Foote"
+      person_id: "47331"
+    - department: "writing"
+      role: "source material (based on libretto)"
+      name: "Kazuo Kikuto"
+      person_id: "62927"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Margaret Mitchell"
+      person_id: "72576"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
@@ -264,11 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Horton Foote |
-| source material (based on libretto) | Kazuo Kikuto |
-| source material (based on novel) | Margaret Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -483,6 +483,10 @@ people:
       role: "Vocal Arrangements"
       name: "Joyce Brown"
       person_id: "60489"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joel Siegel"
+      person_id: "56615"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -859,10 +863,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1078,7 +1082,6 @@ No guest appearances recorded.
 | Music Contractor | Martin Grupp, Ted Sommer |
 | Photographer | Martha Swope |
 | Written in collaboration with | Martin Charnin |
-| bookwriter | Joel Siegel |
 | consultant | Rachel Robinson |
 | dance captain | Steven Boockvor |
 | music contractor | Ted Sommer |

@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W Somerset Maugham"
+      person_id: "108604"
+    - department: "writing"
+      role: "Writer"
+      name: "W Somerset Maugham"
+      person_id: "108604"
     - department: "direction"
       role: "director"
       name: "Brian Murray"
@@ -416,8 +424,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Peter Cunningham |
 | Production Staff | Angela Thornton |
-| Writer | W Somerset Maugham |
-| playwright | W Somerset Maugham |
 | production photographer | Peter Cunningham |
 
 ## Box Office

@@ -566,6 +566,10 @@ people:
       role: "Music Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -910,10 +914,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1115,7 +1119,6 @@ No orchestra credits recorded.
 | Musical Assistant to Miss de Mille | Trude Rittman |
 | Orchestra Manager | Sol Gusikoff |
 | assistant to mr. ffolkes | Frank Thompson |
-| bookwriter | Alan Jay Lerner |
 | orchestra manager | Sol Gusikoff |
 | production assistant | Bea Lawrence |
 

@@ -282,6 +282,10 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Frederick Herendeen"
+      person_id: "36941"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -525,7 +529,6 @@ No orchestra credits recorded.
 | Lyrics | Frederick Herendeen |
 | Music | Edward A Horan |
 | Produced by Arrangement with | E Steuart Tavant |
-| bookwriter | Frederick Herendeen |
 
 ## Box Office
 

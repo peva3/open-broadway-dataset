@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Craig Wright"
+      person_id: "20010"
+    - department: "writing"
+      role: "Playwright"
+      name: "Craig Wright"
+      person_id: "20010"
     - department: "direction"
       role: "director"
       name: "Dexter Bullard"
@@ -561,11 +569,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | 101 Productions, Ltd. |
-| Playwright | Craig Wright |
 | Produced in Association with | Alex DiClaudio, Amanda Dubois, Bruce Bendell, Dr. Ron Noy, Miles Marek, Scott Prisand, Stella La Rue, William Berlind |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
-| playwright | Craig Wright |
 
 ## Box Office
 

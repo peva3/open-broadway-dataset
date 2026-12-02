@@ -344,6 +344,14 @@ people:
       role: "Music Orchestrations"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Carl Reiner"
+      person_id: "14364"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -606,11 +614,9 @@ No orchestra credits recorded.
 | Music | Stan Daniels |
 | Produced in Association with | Harkness Organization |
 | Production Supervisor | Stone Widney |
-| bookwriter | Joseph Stein |
 | from the book | Carl Reiner |
 | production supervisor | Stone Widney |
 | settings | James Riley |
-| source material (based on book) | Carl Reiner |
 
 ## Box Office
 

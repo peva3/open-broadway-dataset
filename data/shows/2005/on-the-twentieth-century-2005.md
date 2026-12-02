@@ -510,6 +510,18 @@ people:
       role: "Additional Orchestrations"
       name: "Jesse C Vargas"
       person_id: "55097"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Bruce Milholland"
+      person_id: "13221"
+    - department: "writing"
+      role: "adaptation"
+      name: "Tim Pinckney"
+      person_id: "104985"
+    - department: "writing"
+      role: "Concert Adaptation"
+      name: "Tim Pinckney"
+      person_id: "104985"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -1108,7 +1120,6 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the plays of | Ben Hecht, Charles Bruce Millholland, Charles MacArthur |
 | Book | Adolph Green, Betty Comden |
-| Concert Adaptation | Tim Pinckney |
 | Concert Master | Ella Rutkovsky |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Cy Coleman |
@@ -1121,14 +1132,12 @@ No guest appearances recorded.
 | Reed III | Rick Heckman |
 | Reed IV | Mark Thrasher |
 | Reed V | Frank Santagata |
-| adaptation | Tim Pinckney |
 | music preparation | DJ Thacker |
 | reed i | Steven Kenyon |
 | reed ii | Steven J Greenfield |
 | reed iii | Rick Heckman |
 | reed iv | Mark Thrasher |
 | reed v | Frank Santagata |
-| source material (based on play) | Bruce Milholland |
 
 ## Box Office
 

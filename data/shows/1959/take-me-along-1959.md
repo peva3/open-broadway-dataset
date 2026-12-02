@@ -620,6 +620,14 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -1227,10 +1235,8 @@ No orchestra credits recorded.
 | Production Supervisor | Neil C Hartley |
 | assistant to miles white | Ann Roth |
 | assistant to oliver smith | William Pitkin |
-| bookwriter | Joseph Stein |
 | orchestra contractor | Morris Stonzek |
 | production supervisor | Neil Hartley |
-| source material (based on play) | Eugene O'Neill |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -94,6 +94,10 @@ people:
       role: "composer"
       name: "Jonathan Larson"
       person_id: "59159"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Billy Aronson"
+      person_id: "11450"
   producers: []
   crew: []
   orchestra: []
@@ -232,9 +236,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on concept) | Billy Aronson |
+No other credits credits recorded.
 
 ## Box Office
 

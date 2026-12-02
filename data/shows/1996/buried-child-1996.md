@@ -155,6 +155,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Shepard"
+      person_id: "98196"
     - department: "direction"
       role: "Director"
       name: "Gary Sinise"
@@ -516,10 +520,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -655,7 +659,6 @@ No orchestra credits recorded.
 | Photographer | T Charles Erickson |
 | Promotions | Aperture Public Relations |
 | Technical Supervisor | Unitech II, Corp |
-| Writer | Sam Shepard |
 | promotions | Meredith Westgate Moore |
 | technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

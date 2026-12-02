@@ -171,6 +171,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter DeVries"
+      person_id: "89107"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter DeVries"
+      person_id: "89107"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
     - department: "direction"
       role: "director"
       name: "Joseph Fields"
@@ -454,8 +466,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Peter DeVries |
 | Gowns Designed | Marie McCarthy |
-| Writer | Joseph A Fields, Peter DeVries |
-| playwright | Peter DeVries |
 | production associate | Philip Langner |
 
 ## Box Office

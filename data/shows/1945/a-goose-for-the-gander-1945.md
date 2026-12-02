@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold J Kennedy"
+      person_id: "43324"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold J Kennedy"
+      person_id: "43324"
     - department: "direction"
       role: "director"
       name: "Tommy Ward"
@@ -276,10 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold J Kennedy |
-| playwright | Harold J Kennedy |
+No other credits credits recorded.
 
 ## Box Office
 

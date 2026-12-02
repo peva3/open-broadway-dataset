@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Source Material"
+      name: "Richard Lockridge"
+      person_id: "pbp-richardlockridge"
+    - department: "writing"
+      role: "Source Material"
+      name: "Frances Lockridge"
+      person_id: "pbp-franceslockridge"
     - department: "direction"
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -360,7 +368,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramatization | Owen Davis |
-| Source Material | Frances Lockridge, Richard Lockridge |
 
 ## Box Office
 

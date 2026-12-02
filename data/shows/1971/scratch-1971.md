@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Archibald MacLeish"
+      person_id: "6452"
+    - department: "writing"
+      role: "Writer"
+      name: "Archibald MacLeish"
+      person_id: "6452"
     - department: "direction"
       role: "director"
       name: "Peter H Hunt"
@@ -491,8 +499,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Audio Design | Gary Harris |
 | Suggested by the short story "The Devil and Daniel Webster" | Stephen Vincent Benet |
-| Writer | Archibald MacLeish |
-| playwright | Archibald MacLeish |
 
 ## Box Office
 

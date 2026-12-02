@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elsie Schauffler"
+      person_id: "30427"
+    - department: "writing"
+      role: "Writer"
+      name: "Elsie Schauffler"
+      person_id: "30427"
     - department: "direction"
       role: "director (staging)"
       name: "Robinson Smith"
@@ -354,8 +362,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Direction | Guthrie McClintic |
-| Writer | Elsie Schauffler |
-| playwright | Elsie Schauffler |
 
 ## Box Office
 

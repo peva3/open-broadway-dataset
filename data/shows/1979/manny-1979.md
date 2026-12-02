@@ -117,6 +117,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Raymond Serra"
+      person_id: "91795"
+    - department: "writing"
+      role: "Writer"
+      name: "Raymond Serra"
+      person_id: "91795"
     - department: "direction"
       role: "director"
       name: "Harold J Kennedy"
@@ -384,8 +392,6 @@ No orchestra credits recorded.
 | Art Direction | Sam Harte |
 | Multi-Media | John Annunziato, Nunzi Productions, Inc |
 | Production Associate | Joseph Peck |
-| Writer | Raymond Serra |
-| playwright | Raymond Serra |
 | production associate | Joseph Peck |
 
 ## Box Office

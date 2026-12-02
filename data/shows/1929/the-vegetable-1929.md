@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "F Scott Fitzgerald"
+      person_id: "33276"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -285,9 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | F Scott Fitzgerald |
+No other credits credits recorded.
 
 ## Box Office
 

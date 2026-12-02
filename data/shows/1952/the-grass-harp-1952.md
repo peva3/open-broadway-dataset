@@ -176,6 +176,14 @@ people:
       role: "Incidental Music"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "writing"
+      role: "playwright"
+      name: "Truman Capote"
+      person_id: "106272"
+    - department: "writing"
+      role: "Writer"
+      name: "Truman Capote"
+      person_id: "106272"
     - department: "direction"
       role: "assistant to the director"
       name: "Andrew Lyndon"
@@ -433,9 +441,7 @@ No orchestra credits recorded.
 | From the Novel | Truman Capote |
 | Produced in Association with | Rita Allen |
 | Production Crew | Ellen Newald |
-| Writer | Truman Capote |
 | assistant to cecil beaton | Stephen Tichacek |
-| playwright | Truman Capote |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

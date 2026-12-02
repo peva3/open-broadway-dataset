@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
     - department: "direction"
       role: "director"
       name: "Halstead Welles"
@@ -337,10 +345,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arnold Sundgaard |
-| playwright | Arnold Sundgaard |
+No other credits credits recorded.
 
 ## Box Office
 

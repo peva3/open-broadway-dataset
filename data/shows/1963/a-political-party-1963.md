@@ -28,7 +28,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "songs & sketches"
+      name: "Bob Vigoda"
+      person_id: "12173"
   producers: []
   crew: []
   orchestra: []
@@ -159,9 +163,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| songs & sketches | Bob Vigoda |
+No other credits credits recorded.
 
 ## Box Office
 

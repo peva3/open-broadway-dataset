@@ -106,6 +106,10 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "writing"
+      role: "librettist"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -299,7 +303,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Giuseppe Verdi |
-| librettist | Francesco Maria Piave |
 
 ## Box Office
 

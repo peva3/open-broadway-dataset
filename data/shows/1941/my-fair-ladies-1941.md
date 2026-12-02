@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marcel Klauber"
+      person_id: "72084"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur L. Jarrett"
+      person_id: "pbp-arthurljarrett"
+    - department: "writing"
+      role: "Writer"
+      name: "Marcel Klauber"
+      person_id: "72084"
     - department: "direction"
       role: "director"
       name: "Albert Lewis"
@@ -324,10 +336,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur L. Jarrett, Marcel Klauber |
-| playwright | Marcel Klauber |
+No other credits credits recorded.
 
 ## Box Office
 

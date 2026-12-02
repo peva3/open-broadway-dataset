@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ring Lardner"
+      person_id: "93423"
+    - department: "writing"
+      role: "Writer"
+      name: "Ring Lardner"
+      person_id: "93423"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -446,10 +454,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ring Lardner |
-| playwright | Ring Lardner |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -78,6 +78,10 @@ people:
       role: "musical supervisor"
       name: "Tom Helm"
       person_id: "105437"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Stephen Temperley"
+      person_id: "101414"
     - department: "direction"
       role: "director"
       name: "Vivian Matalon"
@@ -373,10 +377,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -517,7 +521,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | The York Theatre Company |
 | Subsequently Presented by | Berkshire Theatre Festival |
 | assistant to ms. christensen | Jonathan Solari |
-| bookwriter | Stephen Temperley |
 | photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

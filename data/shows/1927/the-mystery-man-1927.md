@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vincent Duffey"
+      person_id: "107416"
+    - department: "writing"
+      role: "Writer"
+      name: "Morris Ankrum"
+      person_id: "81839"
+    - department: "writing"
+      role: "Writer"
+      name: "Vincent Duffey"
+      person_id: "107416"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
@@ -290,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Morris Ankrum, Vincent Duffey |
-| playwright | Vincent Duffey |
+No other credits credits recorded.
 
 ## Box Office
 

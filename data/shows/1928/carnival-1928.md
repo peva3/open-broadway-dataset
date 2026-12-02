@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Fribourg"
+      person_id: "7005"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Fribourg"
+      person_id: "7005"
     - department: "direction"
       role: "director"
       name: "Marjory D Zinn"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Fribourg |
-| playwright | Arthur Fribourg |
+No other credits credits recorded.
 
 ## Box Office
 

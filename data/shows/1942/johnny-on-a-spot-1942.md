@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "direction"
       role: "director"
       name: "Charles MacArthur"
@@ -418,8 +426,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On | Alan Lipscott |
 | Based on a Story | Parke Levy |
-| Writer | Charles MacArthur |
-| playwright | Charles MacArthur |
 
 ## Box Office
 

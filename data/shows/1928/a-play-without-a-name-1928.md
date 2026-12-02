@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Austin Strong"
+      person_id: "7801"
+    - department: "writing"
+      role: "Writer"
+      name: "Austin Strong"
+      person_id: "7801"
     - department: "direction"
       role: "director (staging)"
       name: "Austin Strong"
@@ -343,10 +351,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Austin Strong |
-| playwright | Austin Strong |
+No other credits credits recorded.
 
 ## Box Office
 

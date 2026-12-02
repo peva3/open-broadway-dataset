@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Talbot Jennings"
+      person_id: "102952"
+    - department: "writing"
+      role: "Writer"
+      name: "Talbot Jennings"
+      person_id: "102952"
     - department: "direction"
       role: "director (staging)"
       name: "Shepard Traube"
@@ -413,10 +421,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Talbot Jennings |
-| playwright | Talbot Jennings |
+No other credits credits recorded.
 
 ## Box Office
 

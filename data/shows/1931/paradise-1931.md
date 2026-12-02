@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Malloy"
+      person_id: "104628"
+    - department: "writing"
+      role: "Writer"
+      name: "Pascal Biancardo"
+      person_id: "86750"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Malloy"
+      person_id: "104628"
     - department: "direction"
       role: "director"
       name: "Pascal Biancardo"
@@ -398,10 +410,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Pascal Biancardo, Thomas Malloy |
-| playwright | Thomas Malloy |
+No other credits credits recorded.
 
 ## Box Office
 

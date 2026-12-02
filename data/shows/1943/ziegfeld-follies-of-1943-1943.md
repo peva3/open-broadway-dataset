@@ -1015,6 +1015,62 @@ people:
       role: "Orchestration"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "sketches"
+      name: "Harry Young"
+      person_id: "44530"
+    - department: "writing"
+      role: "Sketches"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "writing"
+      role: "Sketches"
+      name: "Jerry Seelen"
+      person_id: "55019"
+    - department: "writing"
+      role: "Sketches"
+      name: "Bud Pearson"
+      person_id: "13383"
+    - department: "writing"
+      role: "Sketches"
+      name: "Les White"
+      person_id: "66616"
+    - department: "writing"
+      role: "Sketches"
+      name: "Joseph Erens"
+      person_id: "59575"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches"
+      name: "Harry Young"
+      person_id: "44530"
+    - department: "writing"
+      role: "Sketches"
+      name: "Lester Lawrence"
+      person_id: "pbp-lesterlawrence"
+    - department: "writing"
+      role: "Sketches"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "writing"
+      role: "Sketches"
+      name: "Sid Kuller"
+      person_id: "100031"
+    - department: "writing"
+      role: "Sketches"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Sketches"
+      name: "Harold J Rome"
+      person_id: "43326"
     - department: "direction"
       role: "director (dialogue)"
       name: "Arthur Pierson"
@@ -1533,7 +1589,6 @@ No orchestra credits recorded.
 | Produced In Association with | Lou Walters |
 | Produced in Association with | Alfred Bloomingdale |
 | Production Supervisor | Harry A Kaufman |
-| Sketches | Baldwin Bergersen, Bud Pearson, Charles Sherman, Harold J Rome, Harry Young, Jerry Seelen, Joseph Erens, Les White, Lester Lawrence, Lester Lee, Ray Golden, Sid Kuller, William K Wells |
 | assistant to miles white | Mary Grant |
 | assistant to mr. anderson | Subber |
 | assistant to watson barratt | Albert A Ostrander |
@@ -1541,7 +1596,6 @@ No orchestra credits recorded.
 | lyrics (additional) | Buddy Burston[uncredited] |
 | music | Ray Henderson |
 | music (additional) | [uncredited] |
-| sketches | Harry Young |
 
 ## Box Office
 

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carl Leo"
+      person_id: "14325"
+    - department: "writing"
+      role: "Writer"
+      name: "Carl Leo"
+      person_id: "14325"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -272,8 +280,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Carl Leo |
-| playwright | Carl Leo |
 | production associate | Gilda Dahlberg |
 
 ## Box Office

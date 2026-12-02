@@ -151,6 +151,14 @@ people:
       role: "Music Supervisor"
       name: "Ken Lundie"
       person_id: "63188"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Bicknell"
+      person_id: "6862"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Bicknell"
+      person_id: "6862"
     - department: "direction"
       role: "director"
       name: "John Roach"
@@ -461,13 +469,11 @@ No orchestra credits recorded.
 | Assistant to Miss Kellogg | Matthew Bliss |
 | Dance Coordinator | Mary Jane Houdina |
 | Logo Art | Joseph Bahl |
-| Playwright | Arthur Bicknell |
 | Production Photographer | Gerry Goodstein |
 | Production Property Person | Laura Koch |
 | Set Decoration | David Smith |
 | Stage Violence | Kent Shelton |
 | Technical Supervisor | Jeremiah J Harris |
-| playwright | Arthur Bicknell |
 | production photographer | Gerry Goodstein |
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

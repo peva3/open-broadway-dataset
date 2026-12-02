@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William H Wright"
+      person_id: "110782"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Beich"
+      person_id: "pbp-albertbeich"
+    - department: "writing"
+      role: "Writer"
+      name: "William H Wright"
+      person_id: "110782"
     - department: "direction"
       role: "director (staging)"
       name: "Ralph Nelson"
@@ -337,8 +349,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Edwin Corle |
-| Writer | Albert Beich, William H Wright |
-| playwright | William H Wright |
 
 ## Box Office
 

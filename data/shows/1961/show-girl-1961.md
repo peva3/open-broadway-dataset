@@ -104,6 +104,18 @@ people:
       role: "Additional Orchestrations"
       name: "Clare Grundman"
       person_id: "18568"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "writing"
+      role: "Sketches Staged"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Ernest Chambers"
+      person_id: "pbp-ernestchambers"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Forrest Bonshire"
@@ -369,15 +381,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Sketches | Ernest Chambers |
 | Lyrics | Charles Gaynor |
 | Miss Channing's Gowns Design | Orry Kelly |
 | Music | Charles Gaynor |
 | Music Consultant | Milton Rosenstock |
 | Musical Numbers Staged | Richard D'Arcy |
 | Production Supervisor | Oliver Smith |
-| Sketches | Charles Gaynor |
-| Sketches Staged | Charles Gaynor |
 | assistant to oliver smith | Jack Brown |
 | production supervisor | Oliver Smith |
 

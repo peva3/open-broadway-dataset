@@ -258,6 +258,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jonathan Finn"
+      person_id: "59130"
+    - department: "writing"
+      role: "Writer"
+      name: "Jonathan Finn"
+      person_id: "59130"
+    - department: "writing"
+      role: "Writer"
+      name: "Warden Lewis E. Lawes"
+      person_id: "pbp-wardenlewiselawes"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -445,10 +457,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jonathan Finn, Warden Lewis E. Lawes |
-| playwright | Jonathan Finn |
+No other credits credits recorded.
 
 ## Box Office
 

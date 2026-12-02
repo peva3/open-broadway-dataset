@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Sherwood"
+      person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director"
       name: "Bretaigne Windust"
@@ -535,9 +543,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Musician | Gerald Kunz, Joseph Knopf, Max Rich |
 | Production Supervisor | Alfred Lunt, Lynn Fontanne |
-| Writer | Robert E Sherwood |
 | musician | Max Rich |
-| playwright | Robert E Sherwood |
 | production supervisor | Alfred Lunt |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

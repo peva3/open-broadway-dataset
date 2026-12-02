@@ -590,6 +590,10 @@ people:
       role: "Orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Norman H Anthony"
+      person_id: "85415"
     - department: "direction"
       role: "director (book direction)"
       name: "Gus Shy"
@@ -857,7 +861,6 @@ No orchestra credits recorded.
 | Direction of Book | Gus Shy |
 | Lyrics | EY Harburg |
 | Music | Lewis E Gensler |
-| bookwriter | Norman H Anthony |
 
 ## Box Office
 

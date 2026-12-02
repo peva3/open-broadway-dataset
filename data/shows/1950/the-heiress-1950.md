@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustus Goetz"
+      person_id: "7731"
     - department: "direction"
       role: "director (staging)"
       name: "George Schaefer"
@@ -294,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Augustus Goetz, Ruth Goetz |
-| playwright | Ruth Goetz |
+No other credits credits recorded.
 
 ## Box Office
 

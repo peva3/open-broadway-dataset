@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Adaptation"
+      name: "Robinson Jeffers"
+      person_id: "95203"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -329,10 +337,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Robinson Jeffers |
-| Writer | Euripides |
+No other credits credits recorded.
 
 ## Box Office
 

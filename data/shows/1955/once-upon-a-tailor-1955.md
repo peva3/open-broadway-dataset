@@ -98,6 +98,18 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "writing"
+      role: "playwright"
+      name: "Baruch Lumet"
+      person_id: "8648"
+    - department: "writing"
+      role: "Writer"
+      name: "Baruch Lumet"
+      person_id: "8648"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Henry Sherman"
+      person_id: "pbp-henrysherman"
     - department: "direction"
       role: "director (staging)"
       name: "Joseph Anthony"
@@ -321,11 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Henry Sherman |
-| Writer | Baruch Lumet |
-| playwright | Baruch Lumet |
+No other credits credits recorded.
 
 ## Box Office
 

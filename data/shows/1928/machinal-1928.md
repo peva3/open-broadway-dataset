@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sophie Treadwell"
+      person_id: "100630"
+    - department: "writing"
+      role: "Playwright"
+      name: "Sophie Treadwell"
+      person_id: "100630"
     - department: "direction"
       role: "director"
       name: "Arthur Hopkins"
@@ -456,8 +464,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Occasional Music | Frank Harling |
-| Playwright | Sophie Treadwell |
-| playwright | Sophie Treadwell |
 
 ## Box Office
 

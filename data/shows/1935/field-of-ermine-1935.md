@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacinto Benavente"
+      person_id: "50037"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacinto Benavente"
+      person_id: "50037"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "John Garrett Underhill"
+      person_id: "pbp-johngarrettunderhill"
     - department: "direction"
       role: "director"
       name: "Ben Ali Haggin"
@@ -350,11 +362,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | John Garrett Underhill |
-| Writer | Jacinto Benavente |
-| playwright | Jacinto Benavente |
+No other credits credits recorded.
 
 ## Box Office
 

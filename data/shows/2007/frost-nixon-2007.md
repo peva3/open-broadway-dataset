@@ -184,6 +184,14 @@ people:
       role: "Composer"
       name: "Adam Cork"
       person_id: "766"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Morgan"
+      person_id: "89345"
+    - department: "writing"
+      role: "Playwright"
+      name: "Peter Morgan"
+      person_id: "89345"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -746,10 +754,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -904,7 +912,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Peter Morgan |
 | Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Set Design | Christopher Oram |
@@ -913,7 +920,6 @@ No orchestra credits recorded.
 | UK Production Photographer | Johan Perrson |
 | Video Design | Jon Driscoll |
 | moving lights programmer | Victoria Smerdon |
-| playwright | Peter Morgan |
 | production photographer | Joan Marcus |
 | production photographer (uk) | Johan Perrson |
 | technical supervisor (uk) | Patrick Molony |

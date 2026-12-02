@@ -119,6 +119,10 @@ people:
       role: "Composer"
       name: "Evan Jolly"
       person_id: "pbp-evanjolly"
+    - department: "writing"
+      role: "Writer, Historical and Magic Consultant"
+      name: "Mike Caveney"
+      person_id: "pbp-mikecaveney"
     - department: "direction"
       role: "assistant director"
       name: "Desiree LaBella"
@@ -492,7 +496,6 @@ No guest appearances recorded.
 | Keys 1 | Brent McGee |
 | Keys 2 | Matthew Croft |
 | New York Technical Coordination | Juniper Street Productions |
-| Writer, Historical and Magic Consultant | Mike Caveney |
 | engagement management | Alchemy Production Group |
 | illusion specialist | John Olszewski |
 

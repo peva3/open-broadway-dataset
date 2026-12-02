@@ -459,6 +459,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "James Lee Barrett"
+      person_id: "51798"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Tucker"
@@ -969,10 +973,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1192,7 +1196,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Russell Warner |
 | Lyrics | Peter Udell |
 | Original Presenter | The Goodspeed Opera House |
-| source material (based on screenplay) | James Lee Barrett |
 
 ## Box Office
 

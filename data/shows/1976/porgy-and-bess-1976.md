@@ -647,6 +647,14 @@ people:
       role: "Conductor"
       name: "Ross Reimueller"
       person_id: "96415"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -1045,10 +1053,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1264,13 +1272,11 @@ No orchestra credits recorded.
 | Additional scenic elements for Kittiwah Island designed | John Rothgeb |
 | Animal Trainer | Dawn Animal Agency, Inc. |
 | Founded on the play "Porgy" | Dorothy Heyward, DuBose Heyward |
-| Libretto | DuBose Heyward |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
 | Music Contractor | Mel Rodnon |
 | Music Preparation | George Darden |
 | Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
-| librettist | DuBose Heyward |
 | music contractor | Mel Rodnon |
 | music preparation | George Darden |
 | theatre owner / operator | Gerard Oestreicher |

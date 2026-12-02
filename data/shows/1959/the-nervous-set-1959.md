@@ -176,6 +176,14 @@ people:
       role: "Musical Director"
       name: "Tommy Wolf"
       person_id: "105777"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jay Landesman"
+      person_id: "53304"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Jay Landesman"
+      person_id: "53304"
     - department: "direction"
       role: "director"
       name: "Theodore J Flicker"
@@ -422,8 +430,6 @@ No orchestra credits recorded.
 | Lyrics | Fran Landesman |
 | Music | Tommy Wolf |
 | Music Arrangements | Tommy Wolf |
-| bookwriter | Jay Landesman |
-| source material (based on novel) | Jay Landesman |
 
 ## Box Office
 

@@ -146,6 +146,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "TS Eliot"
+      person_id: "102902"
     - department: "direction"
       role: "director"
       name: "E Martin Browne"
@@ -516,10 +520,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -642,7 +646,6 @@ No orchestra credits recorded.
 | Musical Arrangements | Alexander Haas |
 | Orchestra Supervisor | Alexander Haas |
 | Produced By Arrangement With | Sherek Players, Ltd. |
-| playwright | TS Eliot |
 
 ## Box Office
 

@@ -297,6 +297,10 @@ people:
       role: "Musical Supervisor"
       name: "Stan Sheldone"
       person_id: "100811"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeff Tambornino"
+      person_id: "54234"
     - department: "direction"
       role: "assistant to the director"
       name: "Mary Dierson"
@@ -662,7 +666,6 @@ No orchestra credits recorded.
 | Music | Lee Holdridge |
 | Special Laser Effects | Laser Media, Inc. |
 | Technical Supervisor | Arthur P Siccardi |
-| bookwriter | Jeff Tambornino |
 | music contractor | "Red" Seymour Press |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |

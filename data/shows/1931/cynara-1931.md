@@ -251,6 +251,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H M Harwood"
+      person_id: "42658"
+    - department: "writing"
+      role: "Writer"
+      name: "R.F. Gore-Brown"
+      person_id: "pbp-rfgorebrown"
+    - department: "writing"
+      role: "Adaptation (from the novel \"An Imperfect Lover\")"
+      name: "R.F. Gore-Brown"
+      person_id: "pbp-rfgorebrown"
+    - department: "writing"
+      role: "Writer"
+      name: "H M Harwood"
+      person_id: "42658"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -430,11 +446,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation (from the novel "An Imperfect Lover") | R.F. Gore-Brown |
-| Writer | H M Harwood, R.F. Gore-Brown |
-| playwright | H M Harwood |
+No other credits credits recorded.
 
 ## Box Office
 

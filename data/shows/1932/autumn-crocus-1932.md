@@ -160,6 +160,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Dodie Smith"
+      person_id: "23699"
     - department: "direction"
       role: "director (stage director)"
       name: "Ronald T Hammond"
@@ -374,7 +378,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Special Music Arrangements | Eugene Goosens |
-| Writer | Dodie Smith |
 
 ## Box Office
 

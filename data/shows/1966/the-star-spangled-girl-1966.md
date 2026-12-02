@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "George Axelrod"
@@ -392,9 +400,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Neil Simon |
 | assistant to oliver smith | Jack Lindsay |
-| playwright | Neil Simon |
 | production assistant to miss rosenthal | Candace Kling |
 | production assistant to mr. smith | David Guthrie |
 | theatre owner / operator | The Shubert Organization |

@@ -620,6 +620,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Thompson"
+      person_id: "22341"
     - department: "direction"
       role: "associate choreographer"
       name: "Chris Peterson"
@@ -1581,10 +1585,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1855,7 +1859,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Andrew Barrett |
 | assistant (to mr. kaczorowski) | Philip S Rosenberg |
 | assistant dance captain | Scott Taylor |
-| bookwriter | David Thompson |
 | concert master | Alexander Vselensky |
 | dialect coach | KC Ligon |
 | magic consultant | Mike Makman |

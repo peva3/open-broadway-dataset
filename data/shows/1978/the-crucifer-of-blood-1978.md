@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Giovanni"
+      person_id: "87642"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Giovanni"
+      person_id: "87642"
     - department: "direction"
       role: "director"
       name: "Paul Giovanni"
@@ -508,10 +516,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -663,9 +671,7 @@ No orchestra credits recorded.
 | Special Effects | Bran Ferren |
 | Stunt Work Coached | Martin LaPlatney |
 | Technical Advisor | Mitch Miller |
-| Writer | Paul Giovanni |
 | dialect coach | Elizabeth Smith |
-| playwright | Paul Giovanni |
 | production photographer | Martha Swope |
 | technical advisor | Mitch Miller |
 

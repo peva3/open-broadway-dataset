@@ -505,6 +505,14 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Gerry Dolin"
       person_id: "40107"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Brandon Thomas"
+      person_id: "12672"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Fred Danielli"
@@ -704,10 +712,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -898,10 +906,8 @@ No orchestra credits recorded.
 | Music Contractor | Henry Topper |
 | Produced in Association with | Gwen Rickard |
 | assistant to david ffolkes | Frank Thompson |
-| bookwriter | George Abbott |
 | music contractor | Henry Topper |
 | settings/costumes | David Ffolkes |
-| source material (based on play) | Brandon Thomas |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

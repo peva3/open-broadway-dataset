@@ -258,6 +258,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Willard Mack"
+      person_id: "110109"
+    - department: "writing"
+      role: "Writer"
+      name: "Willard Mack"
+      person_id: "110109"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Adela Rogers St. John"
+      person_id: "pbp-adelarogersstjohn"
     - department: "direction"
       role: "director (staging)"
       name: "George Cukor"
@@ -438,11 +450,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel) | Adela Rogers St. John |
-| Writer | Willard Mack |
-| playwright | Willard Mack |
+No other credits credits recorded.
 
 ## Box Office
 

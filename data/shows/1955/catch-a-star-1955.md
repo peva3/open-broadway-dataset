@@ -352,18 +352,34 @@ people:
       role: "Orchestrations"
       name: "Milton Greene"
       person_id: "80080"
-    - department: "direction"
+    - department: "writing"
       role: "director (sketches director)"
       name: "Danny Simon"
       person_id: "21206"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mike Stewart"
+      person_id: "79645"
+    - department: "writing"
+      role: "sketches"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Sketches Writer"
+      name: "Danny Simon"
+      person_id: "21206"
+    - department: "writing"
+      role: "Sketches Director"
+      name: "Danny Simon"
+      person_id: "21206"
+    - department: "writing"
+      role: "Sketches Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "choreographer"
       name: "Lee Sherman"
       person_id: "65729"
-    - department: "direction"
-      role: "Sketches Director"
-      name: "Danny Simon"
-      person_id: "21206"
     - department: "direction"
       role: "Dances and Musical Numbers Staging"
       name: "Lee Sherman"
@@ -593,9 +609,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dances and Musical Numbers Staging | Lee Sherman |
-| Sketches Director | Danny Simon |
 | choreographer | Lee Sherman |
-| director (sketches director) | Danny Simon |
 
 ## Design
 
@@ -638,10 +652,7 @@ No orchestra credits recorded.
 | Entire Production Conception and Supervision | Ray Golden |
 | Lyrics | Paul Francis Webster, Ray Golden |
 | Music | Philip Charig, Sammy Fain |
-| Sketches Writer | Danny Simon, Neil Simon |
-| bookwriter | Mike Stewart |
 | production supervisor | Ray Golden |
-| sketches | Neil Simon |
 
 ## Box Office
 

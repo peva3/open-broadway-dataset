@@ -578,6 +578,10 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "\"i\" John Mcgowan"
+      person_id: "58119"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -863,7 +867,6 @@ No orchestra credits recorded.
 | Book | Guy Bolton, John McGowan |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | "i" John Mcgowan |
 
 ## Box Office
 

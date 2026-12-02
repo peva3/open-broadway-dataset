@@ -136,6 +136,14 @@ people:
       role: "Incidental Music"
       name: "Susan Ain"
       person_id: "pbp-susanain"
+    - department: "writing"
+      role: "playwright"
+      name: "Honor Moore"
+      person_id: "47210"
+    - department: "writing"
+      role: "Writer"
+      name: "Honor Moore"
+      person_id: "47210"
     - department: "direction"
       role: "director"
       name: "Kay Carney"
@@ -373,8 +381,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Acoustic and Fender Base | John Carbonne |
-| Writer | Honor Moore |
-| playwright | Honor Moore |
 
 ## Box Office
 

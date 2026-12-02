@@ -516,6 +516,18 @@ people:
       role: "Vocal Arrangements"
       name: "Saul Schechtman"
       person_id: "98875"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Helen Deutsch"
+      person_id: "45129"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Paul Gallico"
+      person_id: "87616"
     - department: "direction"
       role: "associate choreographer"
       name: "Gene Bayliss"
@@ -848,10 +860,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1057,14 +1069,11 @@ No orchestra credits recorded.
 | Puppets Created and Supervised | Tom Tichenor |
 | assistant to mr. armstrong | Lloyd Burlingame |
 | assistant to mr. wittop | Mary McKinley |
-| bookwriter | Michael Stewart |
 | dance captain | Buff Shurr |
 | music contractor | Morris Stonzek |
 | production associate | Robert Schear |
 | production supervisor | Neil Hartley |
 | settings/lighting | Will Steven Armstrong |
-| source material (based on material) | Helen Deutsch |
-| source material (based on story) | Paul Gallico |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

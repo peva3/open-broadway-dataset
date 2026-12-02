@@ -481,6 +481,10 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sidney Sheldon"
+      person_id: "100169"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -1017,7 +1021,6 @@ No orchestra credits recorded.
 | Production Design | Rouben Ter Arutunian |
 | assistant to mr. ter-arutunian (costumes) | Patton Campbell |
 | assistant to mr. ter-arutunian (scenery) | Klaus Holm |
-| bookwriter | Sidney Sheldon |
 | orchestra personnel manager | Sol Gusikoff |
 | production | Rouben Ter Arutunian |
 | production assistant to jean rosenthal | Marian Kinsella |

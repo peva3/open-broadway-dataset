@@ -450,6 +450,10 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Isaac Green Jr."
+      person_id: "48855"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -707,7 +711,6 @@ No orchestra credits recorded.
 | Book | Eugene Berton, Isaac Green Jr. |
 | Lyrics | Alma M Sanders, Monte Carlo |
 | Music | Alma M Sanders, Hilding Anderson, Monte Carlo |
-| bookwriter | Isaac Green Jr. |
 
 ## Box Office
 

@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mark Medoff"
+      person_id: "74728"
+    - department: "writing"
+      role: "Playwright"
+      name: "Mark Medoff"
+      person_id: "74728"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -577,10 +585,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -722,11 +730,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music Composed by | Branford Marsalis |
-| Playwright | Mark Medoff |
 | Production Management | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | Voice Coach | Kate Wilson |
-| playwright | Mark Medoff |
 
 ## Box Office
 

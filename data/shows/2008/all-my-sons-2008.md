@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "casting director"
       name: "Cindy Tolan"
@@ -695,11 +703,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Associate Set Design | Frank McCullough, Lauren Alvarez |
 | Fight Captain | Clark Jackson |
-| Playwright | Arthur Miller |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Nick Schwartz Hall |
 | UK Associate Set Design | James Humphrey |
-| playwright | Arthur Miller |
 | production photographer | Joan Marcus |
 | technical supervisor | Nick Schwartz Hall |
 

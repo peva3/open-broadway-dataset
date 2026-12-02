@@ -238,6 +238,14 @@ people:
       role: "Incidental Music"
       name: "Macklin Marrow"
       person_id: "71208"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Andrew Leigh"
@@ -484,10 +492,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
+No other credits credits recorded.
 
 ## Box Office
 

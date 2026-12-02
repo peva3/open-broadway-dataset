@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jules Romain"
+      person_id: "60887"
+    - department: "writing"
+      role: "Writer"
+      name: "Jules Romains"
+      person_id: "pbp-julesromains"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Boleslavsky"
@@ -289,8 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Harley Granville Barker |
-| Writer | Jules Romains |
-| playwright | Jules Romain |
 
 ## Box Office
 

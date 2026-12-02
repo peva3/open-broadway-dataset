@@ -140,6 +140,14 @@ people:
       role: "music arranger"
       name: "Marvin Hamlisch"
       person_id: "75467"
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Brian Murray"
@@ -448,8 +456,6 @@ No orchestra credits recorded.
 | Music Arrangements | Marvin Hamlisch |
 | Photographer | Martha Swope |
 | Produced in association with | Duncan C Weldon, Jerome Minskoff |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

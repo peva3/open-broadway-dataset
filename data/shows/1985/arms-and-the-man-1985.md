@@ -129,6 +129,10 @@ people:
       role: "Incidental Music"
       name: "Louis Rosen"
       person_id: "69241"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "circle in the square director of development"
       name: "Dorothy C Haase"
@@ -481,7 +485,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Voice and Speech Coach | Cindia Huppeler |
-| Writer | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

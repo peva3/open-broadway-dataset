@@ -84,6 +84,14 @@ people:
       role: "Incidental Music"
       name: "Hal Lanier"
       person_id: "42908"
+    - department: "writing"
+      role: "playwright"
+      name: "Sandra Deer"
+      person_id: "98475"
+    - department: "writing"
+      role: "Writer"
+      name: "Sandra Deer"
+      person_id: "98475"
     - department: "direction"
       role: "technical director"
       name: "Jack Magnifico"
@@ -404,8 +412,6 @@ No orchestra credits recorded.
 | Produced in Arrangement with | Alliance Theatre |
 | Produced in association with | J Arnold Nickerson, Maxine Makover, Stanford Makover |
 | Production Supervisor | Roger Shea |
-| Writer | Sandra Deer |
-| playwright | Sandra Deer |
 | production photographer | Michael Romanos |
 | production supervisor | Roger Shea |
 | technical advisor | Stephen Reardon |

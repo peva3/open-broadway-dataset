@@ -202,6 +202,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Wolf"
+      person_id: "37184"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Wolf"
+      person_id: "37184"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Michael Blankfort"
+      person_id: "78473"
     - department: "direction"
       role: "director (staging)"
       name: "Irving Gordon"
@@ -387,10 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Michael Blankfort |
 | Translated from the German | Keen Wallis |
-| Writer | Friedrich Wolf |
-| playwright | Friedrich Wolf |
 
 ## Box Office
 

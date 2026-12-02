@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wilfred H Pettitt"
+      person_id: "109872"
+    - department: "writing"
+      role: "Writer"
+      name: "Wilfred H Pettitt"
+      person_id: "109872"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -307,9 +315,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Bianca Stroock |
-| Writer | Wilfred H Pettitt |
 | costume supervisor | Bianca Stroock |
-| playwright | Wilfred H Pettitt |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

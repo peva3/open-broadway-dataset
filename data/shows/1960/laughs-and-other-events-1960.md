@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Stanley Holloway"
+      person_id: "100894"
     - department: "direction"
       role: "director"
       name: "Tony Charmoli"
@@ -195,9 +199,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Stanley Holloway |
+No other credits credits recorded.
 
 ## Box Office
 

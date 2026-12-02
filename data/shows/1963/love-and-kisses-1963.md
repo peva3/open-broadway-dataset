@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anita Rowe Block"
+      person_id: "5154"
+    - department: "writing"
+      role: "Writer"
+      name: "Anita Rowe Block"
+      person_id: "5154"
     - department: "direction"
       role: "Director"
       name: "Dore Schary"
@@ -344,8 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Walter Reilly |
-| Writer | Anita Rowe Block |
-| playwright | Anita Rowe Block |
 
 ## Box Office
 

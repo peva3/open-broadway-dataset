@@ -317,6 +317,22 @@ people:
       role: "Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "source material (based on novella)"
+      name: "Ernest Lehman"
+      person_id: "31532"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Inc. Mgm/ua Home Entertainment Group"
+      person_id: "70892"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Wheeldon"
@@ -1231,10 +1247,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1470,7 +1486,6 @@ No guest appearances recorded.
 | Photographer | Paul Kolnik |
 | Production Supervisor | Peter von+Mayrhauser |
 | Special Effects | Chic Silber, Sunshine Scenic Studios |
-| bookwriter | John Guare |
 | dance captain | Jamie Chandler Torns |
 | fight captain | Mark Arvin |
 | furs | Dennis Basso |
@@ -1478,9 +1493,6 @@ No guest appearances recorded.
 | musical coordinator | Michael Keller |
 | production photographer | Paul Kolnik |
 | production supervisor | Peter Von Mayrhauser |
-| source material (based on film) | Inc. Mgm/ua Home Entertainment Group |
-| source material (based on novella) | Ernest Lehman |
-| source material (based on screenplay) | Clifford Odets |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

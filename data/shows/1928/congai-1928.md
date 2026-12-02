@@ -258,6 +258,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carleton Hildreth"
+      person_id: "14454"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Hervey"
+      person_id: "pbp-harryhervey"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Harry Hervey"
+      person_id: "pbp-harryhervey"
+    - department: "writing"
+      role: "Writer"
+      name: "Carleton Hildreth"
+      person_id: "14454"
     - department: "direction"
       role: "director (staging)"
       name: "Rouben Mamoulian"
@@ -438,11 +454,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel) | Harry Hervey |
-| Writer | Carleton Hildreth, Harry Hervey |
-| playwright | Carleton Hildreth |
+No other credits credits recorded.
 
 ## Box Office
 

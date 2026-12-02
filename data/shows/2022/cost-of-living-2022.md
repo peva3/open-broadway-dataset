@@ -86,6 +86,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Martyna Majok"
+      person_id: "pbp-martynamajok"
     - department: "direction"
       role: "Director"
       name: "Jo Bonney"
@@ -475,10 +479,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -601,7 +605,6 @@ No orchestra credits recorded.
 | Artistic Advisor, Manhattan Theatre Club | Ruben Santiago Hudson |
 | Movement Consultant | Thomas Schall |
 | Original Music | Mikaal Sulaiman |
-| Playwright | Martyna Majok |
 | Produced In Association With | The Williamstown Theatre Festival |
 | Production Photographer | Jeremy Daniel |
 | Production Photography | Julia Cervantes |

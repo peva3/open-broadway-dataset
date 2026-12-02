@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Gibson"
+      person_id: "110676"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -289,10 +297,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -405,8 +413,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | William Gibson |
-| playwright | William Gibson |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

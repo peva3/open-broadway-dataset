@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edna Warren"
+      person_id: "27575"
+    - department: "writing"
+      role: "Writer"
+      name: "Edna Warren"
+      person_id: "27575"
     - department: "design"
       role: "scenic designer"
       name: "F Ray Leimkuehler"
@@ -261,8 +269,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Edna Warren |
-| playwright | Edna Warren |
 
 ## Box Office
 

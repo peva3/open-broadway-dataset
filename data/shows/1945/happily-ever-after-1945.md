@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Kirkley"
+      person_id: "24295"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Kirkley"
+      person_id: "24295"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Burman"
+      person_id: "pbp-howardburman"
     - department: "direction"
       role: "director"
       name: "Crane Wilbur"
@@ -324,10 +336,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Donald Kirkley, Howard Burman |
-| playwright | Donald Kirkley |
+No other credits credits recorded.
 
 ## Box Office
 

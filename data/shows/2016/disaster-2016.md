@@ -254,6 +254,10 @@ people:
       role: "Vocal Arrangements"
       name: "Michael McElroy"
       person_id: "78963"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Plotnik"
+      person_id: "50565"
     - department: "direction"
       role: "director"
       name: "Jack Plotnick"
@@ -668,10 +672,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -871,7 +875,6 @@ No guest appearances recorded.
 | Production Video | David Kane Productions |
 | Social Media Manager | Marathon Digital |
 | Song Arrangements | Seth Rudetsky |
-| bookwriter | Jack Plotnik |
 | conceiver | Seth Rudetsky |
 | consultant | Manny Kladitis |
 | general management | Chris Aniello |

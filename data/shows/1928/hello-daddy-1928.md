@@ -455,6 +455,14 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
+    - department: "writing"
+      role: "Source Material (from the German farce)"
+      name: "Frank Mandel"
+      person_id: "35716"
     - department: "direction"
       role: "director (book staging)"
       name: "Alexander Leftwich"
@@ -724,8 +732,6 @@ No orchestra credits recorded.
 | Music | Jimmy McHugh |
 | Principal Dance Routine Arrangements | Buddy Bradley |
 | Production Supervisor | John Murray Anderson |
-| Source Material (from the German farce) | Frank Mandel |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

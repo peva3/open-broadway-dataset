@@ -336,6 +336,10 @@ people:
       role: "dance music arranger"
       name: "John Morris"
       person_id: "58197"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Vladimir Nabokov"
+      person_id: "108271"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -557,9 +561,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on novel) | Vladimir Nabokov |
+No other credits credits recorded.
 
 ## Box Office
 

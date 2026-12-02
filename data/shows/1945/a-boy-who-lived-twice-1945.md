@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gertrude Ogden Tubby"
+      person_id: "40338"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Floyd Egbert"
+      person_id: "pbp-lesliefloydegbert"
+    - department: "writing"
+      role: "Writer"
+      name: "Gertrude Ogden Tubby"
+      person_id: "40338"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Foley"
@@ -281,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gertrude Ogden Tubby, Leslie Floyd Egbert |
-| playwright | Gertrude Ogden Tubby |
+No other credits credits recorded.
 
 ## Box Office
 

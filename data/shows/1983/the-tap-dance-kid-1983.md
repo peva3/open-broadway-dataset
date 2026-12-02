@@ -461,6 +461,10 @@ people:
       role: "Vocal Arrangements"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Louise Fitzhugh"
+      person_id: "69444"
     - department: "direction"
       role: "associate choreographer"
       name: "D J Giagni"
@@ -843,10 +847,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1051,7 +1055,6 @@ No orchestra credits recorded.
 | music contractor | "Red" Seymour Press |
 | production associate | Roberta Haze |
 | production photographer | Marc Raboy |
-| source material (based on novel) | Louise Fitzhugh |
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

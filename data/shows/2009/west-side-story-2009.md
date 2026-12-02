@@ -703,6 +703,18 @@ people:
       role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "writing"
+      role: "adaptation (translation)"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -2079,10 +2091,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2427,9 +2439,7 @@ No guest appearances recorded.
 | Reed 5 | Gilbert DeJean |
 | Technical Supervisor | Brian Lynch |
 | Translations | Lin Manuel Miranda |
-| adaptation (translation) | Lin Manuel Miranda |
 | assistant dance captain | Michaeljon Slinger |
-| bookwriter | Arthur Laurents |
 | dance captain | Marina Lazzaretto |
 | fight captain | Joshua Buscher |
 | moving light programmer | David Arch |
@@ -2440,7 +2450,6 @@ No guest appearances recorded.
 | reed 3 | Dan Willis |
 | reed 4 | Adam Kolker |
 | reed 5 | Gilbert DeJean |
-| source material (based on concept) | Jerome Robbins |
 | technical supervisor | Brian Lynch |
 | theatre owner / operator | James M Nederlander |
 

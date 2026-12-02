@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margaret Kennedy"
+      person_id: "72496"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Kennedy"
+      person_id: "72496"
     - department: "direction"
       role: "Staging"
       name: "Theodore Komisarjevsky"
@@ -405,8 +413,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Charles B Cochran |
-| Writer | Margaret Kennedy |
-| playwright | Margaret Kennedy |
 
 ## Box Office
 

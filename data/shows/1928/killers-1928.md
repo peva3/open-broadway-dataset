@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Merling"
+      person_id: "47486"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis E Bisch"
+      person_id: "69050"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Merling"
+      person_id: "47486"
     - department: "direction"
       role: "director"
       name: "Howard Merling"
@@ -470,10 +482,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard Merling, Louis E Bisch |
-| playwright | Howard Merling |
+No other credits credits recorded.
 
 ## Box Office
 

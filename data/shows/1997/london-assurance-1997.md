@@ -168,6 +168,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dion Boucicault"
+      person_id: "23623"
+    - department: "writing"
+      role: "Playwright"
+      name: "Dion Boucicault"
+      person_id: "23623"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -484,10 +492,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,10 +642,8 @@ No orchestra credits recorded.
 | Assistant to Mr. Burba | Eric Chenault |
 | Assistant to Mr. Dowling | Douglas Mercer |
 | Photographer | Joan Marcus |
-| Playwright | Dion Boucicault |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Set Design | Derek McLane |
-| playwright | Dion Boucicault |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Houne"
+      person_id: "16491"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Horine"
+      person_id: "pbp-charleshorine"
     - department: "direction"
       role: "director"
       name: "Perry Bruskin"
@@ -310,8 +318,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music and Theme Song "Me and Thee" | Charles Horine, George Fischoff, Hank Miles |
-| Writer | Charles Horine |
-| playwright | Charles Houne |
 
 ## Box Office
 

@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herbert Rudley"
+      person_id: "46709"
+    - department: "writing"
+      role: "Writer"
+      name: "Sarett Rudley"
+      person_id: "pbp-sarettrudley"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Rudley"
+      person_id: "46709"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert Rudley"
@@ -323,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert Rudley, Sarett Rudley |
-| playwright | Herbert Rudley |
+No other credits credits recorded.
 
 ## Box Office
 

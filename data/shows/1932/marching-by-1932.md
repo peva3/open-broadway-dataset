@@ -579,6 +579,14 @@ people:
       role: "Musical Director"
       name: "George Hirst"
       person_id: "38894"
+    - department: "writing"
+      role: "Source Material (from the Novel)"
+      name: "Lajos Biro"
+      person_id: "pbp-lajosbiro"
+    - department: "writing"
+      role: "Source Material (German Operetta)"
+      name: "Ernst Neubach"
+      person_id: "pbp-ernstneubach"
     - department: "direction"
       role: "choreographer"
       name: "Allan K Foster"
@@ -849,8 +857,6 @@ No orchestra credits recorded.
 | Book | Harry B Smith, Harry Clarke |
 | Lyrics | Harry B Smith |
 | Music | Jean Gilbert |
-| Source Material (German Operetta) | Ernst Neubach |
-| Source Material (from the Novel) | Lajos Biro |
 
 ## Box Office
 

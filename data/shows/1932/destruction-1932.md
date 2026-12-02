@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bertha Wiernik"
+      person_id: "10049"
+    - department: "writing"
+      role: "Writer"
+      name: "Bertha Wiernik"
+      person_id: "10049"
     - department: "direction"
       role: "director (staging)"
       name: "Howard Sinclair"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bertha Wiernik |
-| playwright | Bertha Wiernik |
+No other credits credits recorded.
 
 ## Box Office
 

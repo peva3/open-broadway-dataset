@@ -222,6 +222,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leslie Lee"
+      person_id: "66718"
+    - department: "writing"
+      role: "Writer"
+      name: "Leslie Lee"
+      person_id: "66718"
     - department: "direction"
       role: "director"
       name: "Douglas Turner Ward"
@@ -374,10 +382,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -508,8 +516,6 @@ No orchestra credits recorded.
 | Produced in Association with | Woodie King |
 | Production Coordinator | Steve Carter |
 | Technical Advisor | Mitch Miller |
-| Writer | Leslie Lee |
-| playwright | Leslie Lee |
 | production coordinator | Steve Carter |
 | technical advisor | Mitch Miller |
 | theatre owner / operator | The Messrs Nederlander |

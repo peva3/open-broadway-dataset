@@ -192,6 +192,10 @@ people:
       role: "composer"
       name: "Homer Violinsky"
       person_id: "47194"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Will Morrissey"
+      person_id: "110018"
     - department: "direction"
       role: "director"
       name: "William Morrissey"
@@ -382,7 +386,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Jimmy Duffy, Will Morrissey |
 | Music | Benny Ryan, Charles Tobias, Clarence Gaskill, Harry Archer, Harry Converse, Homer Violinsky, James Hanley, Jimmy Duffy, Lester Lee |
-| bookwriter | Will Morrissey |
 
 ## Box Office
 

@@ -218,6 +218,14 @@ people:
       role: "associate conductor"
       name: "Richard Vitzhum"
       person_id: "93225"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Antoine De+Saint Exupery"
+      person_id: "6291"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "director"
       name: "Jerry Adler"
@@ -440,12 +448,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Hugh Wheeler |
 | coordinator for little prince productions, ltd. | Jule Foster |
 | dance captain | Lynn Gendron |
 | musical coordinator | Marty Grupp |
 | production photographer | Martha Swope |
-| source material (based on novel) | Antoine De+Saint Exupery |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

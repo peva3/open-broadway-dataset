@@ -28,7 +28,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William S Gilbert"
+      person_id: "111432"
   producers: []
   crew: []
   orchestra: []
@@ -162,10 +170,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | William S Gilbert |
-| librettist | W S Gilbert |
+No other credits credits recorded.
 
 ## Box Office
 

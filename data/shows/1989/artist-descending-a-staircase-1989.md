@@ -116,6 +116,10 @@ people:
       role: "Incidental Music"
       name: "Kevin Malpass"
       person_id: "63668"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "director"
       name: "Tim Luscombe"
@@ -502,7 +506,6 @@ No orchestra credits recorded.
 | Sound Effects | Kevin Malpass |
 | Technical Supervisor | Theatrical Services, Inc. |
 | Visual Consultant | Wendall K Harrington |
-| playwright | Tom Stoppard |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Donald Tick |
 

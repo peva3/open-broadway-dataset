@@ -127,6 +127,18 @@ people:
       role: "Musical Director"
       name: "J Albert Hurley"
       person_id: "49240"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "libretto"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "Director"
       name: "Lee Daly"
@@ -287,10 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| librettist | W S Gilbert |
-| libretto | William S Gilbert |
 
 ## Box Office
 

@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Louis Kronenberger"
+      person_id: "pbp-louiskronenberger"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -377,11 +389,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Louis Kronenberger |
 | Production Design | Boris Aronson |
-| Writer | Jean Anouilh |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | Jean Anouilh |
 | production associate | Shirley Bernstein |
 | theatre owner / operator | The Shubert Organization |
 

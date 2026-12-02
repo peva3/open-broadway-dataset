@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Beverley Cross"
+      person_id: "10913"
+    - department: "writing"
+      role: "Writer"
+      name: "Beverley Cross"
+      person_id: "10913"
     - department: "direction"
       role: "director"
       name: "Windsor Lewis"
@@ -362,8 +370,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Laurence Olivier |
-| Writer | Beverley Cross |
-| playwright | Beverley Cross |
 
 ## Box Office
 

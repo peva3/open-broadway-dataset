@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Lewis Galantiere"
+      person_id: "pbp-lewisgalantiere"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "John Houseman"
+      person_id: "57753"
     - department: "direction"
       role: "director (staging)"
       name: "William Harris"
@@ -289,7 +297,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | John Houseman, Lewis Galantiere |
 | From the French of | Denys Amiel |
 | theatre owner / operator | Acre Realty Co |
 

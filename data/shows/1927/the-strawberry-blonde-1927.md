@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Brown"
+      person_id: "75227"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Brown"
+      person_id: "75227"
     - department: "direction"
       role: "director"
       name: "\"i\" George Anderson"
@@ -282,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martin Brown |
-| playwright | Martin Brown |
+No other credits credits recorded.
 
 ## Box Office
 

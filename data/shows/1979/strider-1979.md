@@ -221,6 +221,10 @@ people:
       role: "Composer of New Additional Music"
       name: "Norman L Berman"
       person_id: "85429"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Rozovsky"
+      person_id: "pbp-markrozovsky"
     - department: "direction"
       role: "director"
       name: "Robert Kalfin"
@@ -549,10 +553,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -712,7 +716,6 @@ No orchestra credits recorded.
 | Produced in Association with | Lita Starr |
 | Technical Staff | Sander Gossard |
 | Vocal and Instrumental Arrangements | Norman L Berman |
-| Writer | Mark Rozovsky |
 | dance captain | Benjamin Hendrickson |
 | orchestra manager | John Monaco |
 | production photographer | Peter Cunningham |

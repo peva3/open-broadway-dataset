@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ron Milner"
+      person_id: "95655"
+    - department: "writing"
+      role: "Playwright"
+      name: "Ron Milner"
+      person_id: "95655"
     - department: "direction"
       role: "director"
       name: "Woodie King Jr."
@@ -519,11 +527,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope and Associates |
-| Playwright | Ron Milner |
 | Produced by Special Arrangement with | The New Federal Theatre of New York |
 | Sound Consultant | Otts Munderloh |
 | Technical Supervisor | Arthur P Siccardi |
-| playwright | Ron Milner |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound consultant | Otts Munderloh |
 | technical supervisor | Arthur Siccardi |

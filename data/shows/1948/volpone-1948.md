@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Jonson"
+      person_id: "9225"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Barr"
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | José Ferrer, Richard Barr, Richard Whorf |
 | Co-operation | Theatre Incorporated |
-| Writer | Ben Jonson |
-| playwright | Ben Jonson |
 
 ## Box Office
 

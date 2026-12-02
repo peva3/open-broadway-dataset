@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose Albert Porter"
+      person_id: "96042"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose Albert Porter"
+      person_id: "96042"
     - department: "direction"
       role: "Staging"
       name: "Theresa Helburn"
@@ -479,10 +487,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rose Albert Porter |
-| playwright | Rose Albert Porter |
+No other credits credits recorded.
 
 ## Box Office
 

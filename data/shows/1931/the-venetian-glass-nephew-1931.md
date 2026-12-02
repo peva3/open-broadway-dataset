@@ -151,6 +151,14 @@ people:
       role: "Conductor"
       name: "Leon Barzin"
       person_id: "66174"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ruth Hale"
+      person_id: "97198"
+    - department: "writing"
+      role: "Source Material"
+      name: "Elinor Wylie"
+      person_id: "pbp-elinorwylie"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Greenough"
@@ -341,8 +349,6 @@ No orchestra credits recorded.
 | Book | Ruth Hale |
 | Lyrics | Eugene Bonner |
 | Music | Eugene Bonner |
-| Source Material | Elinor Wylie |
-| bookwriter | Ruth Hale |
 
 ## Box Office
 

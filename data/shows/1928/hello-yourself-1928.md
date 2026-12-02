@@ -575,6 +575,10 @@ people:
       role: "Musical Director"
       name: "Paul Martin"
       person_id: "87816"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Walter De Leon"
+      person_id: "109008"
     - department: "direction"
       role: "director (staging)"
       name: "Clarke Silvernail"
@@ -846,7 +850,6 @@ No orchestra credits recorded.
 | Music Arrangement | Maurice DePackh |
 | Music Arrangements | Frank W Hower, Fred C. Buck, Jr., Paul Mertz |
 | Production Supervisor | George Choos |
-| bookwriter | Walter De Leon |
 
 ## Box Office
 

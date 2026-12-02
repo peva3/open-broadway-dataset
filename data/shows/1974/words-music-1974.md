@@ -103,6 +103,10 @@ people:
       role: "Musical Director"
       name: "Richard Leonard"
       person_id: "92915"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sammy Cahn"
+      person_id: "98270"
     - department: "direction"
       role: "director"
       name: "Jerry Adler"
@@ -305,7 +309,6 @@ No orchestra credits recorded.
 | Book | Sammy Cahn |
 | Lyrics | Sammy Cahn |
 | Produced in association with | Harvey Granat |
-| bookwriter | Sammy Cahn |
 
 ## Box Office
 

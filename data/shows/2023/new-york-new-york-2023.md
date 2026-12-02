@@ -365,6 +365,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "writing"
+      role: "Co-Book Writer"
+      name: "Sharon Washington"
+      person_id: "99557"
     - department: "direction"
       role: "Choreography"
       name: "Susan Stroman"
@@ -1569,10 +1573,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1766,7 +1770,6 @@ No guest appearances recorded.
 | Additional Text | Michael León |
 | Arrangements | Sam Davis |
 | Book | David Thompson |
-| Co-Book Writer | Sharon Washington |
 | Dance Captain | Akina Kitazawa, Richard Gatta |
 | Dialect Coach | Kate Wilson |
 | Digital Content & Community | Super Awesome Friends |

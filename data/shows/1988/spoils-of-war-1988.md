@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Weller"
+      person_id: "79285"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Weller"
+      person_id: "79285"
     - department: "direction"
       role: "director"
       name: "Austin Pendleton"
@@ -379,10 +387,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -514,8 +522,6 @@ No orchestra credits recorded.
 | Photographer | Susan Cook |
 | Produced in Association with | Second Stage Theater |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Michael Weller |
-| playwright | Michael Weller |
 | production photographer | Susan Cook |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Irving Berlin |

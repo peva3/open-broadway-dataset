@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Natalie Hays Hammond"
+      person_id: "83817"
+    - department: "writing"
+      role: "Writer"
+      name: "Natalie Hays Hammond"
+      person_id: "83817"
     - department: "design"
       role: "scenic designer"
       name: "Alice Laughlin"
@@ -181,10 +189,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Natalie Hays Hammond |
-| playwright | Natalie Hays Hammond |
+No other credits credits recorded.
 
 ## Box Office
 

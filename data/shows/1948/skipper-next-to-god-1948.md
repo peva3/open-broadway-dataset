@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jan De+Hartog"
+      person_id: "52385"
+    - department: "writing"
+      role: "Writer"
+      name: "Jan De+Hartog"
+      person_id: "52385"
     - department: "direction"
       role: "director"
       name: "Lee Strasberg"
@@ -509,9 +517,7 @@ No orchestra credits recorded.
 | Chants And Cantoral Selections | Abe Newborn |
 | Costume Supervisor | Paul Du+Pont |
 | Production Supervisor | Cheryl Crawford |
-| Writer | Jan De+Hartog |
 | costume supervisor | Paul Du+Pont |
-| playwright | Jan De+Hartog |
 | production supervisor | Cheryl Crawford |
 
 ## Box Office

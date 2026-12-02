@@ -126,6 +126,14 @@ people:
       role: "Conductor"
       name: "Mildred Howard"
       person_id: "79780"
+    - department: "writing"
+      role: "playwright"
+      name: "George R Sims"
+      person_id: "39280"
+    - department: "writing"
+      role: "Writer"
+      name: "George R Sims"
+      person_id: "39280"
     - department: "direction"
       role: "director (staging)"
       name: "Louis M Simon"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George R Sims |
-| playwright | George R Sims |
+No other credits credits recorded.
 
 ## Box Office
 

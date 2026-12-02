@@ -275,6 +275,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Reginald Rose"
+      person_id: "92059"
+    - department: "writing"
+      role: "Playwright"
+      name: "Reginald Rose"
+      person_id: "92059"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -828,10 +836,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -998,10 +1006,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| Playwright | Reginald Rose |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Allen Moyer |
-| playwright | Reginald Rose |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -191,6 +191,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Pogue"
       person_id: "22147"
+    - department: "writing"
+      role: "bookwriter"
+      name: "A E Hotchner"
+      person_id: "168"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Patricia Birch"
@@ -495,10 +499,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -662,7 +666,6 @@ No guest appearances recorded.
 | Lyrics | AE Hotchner, Cy Coleman |
 | Music | Cy Coleman |
 | Music Contractor | John Miller |
-| bookwriter | A E Hotchner |
 | dance captain | Terri White |
 | music contractor | John Miller |
 | theatre owner / operator | Irving Berlin |

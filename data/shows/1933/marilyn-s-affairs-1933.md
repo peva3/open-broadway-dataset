@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Ebenhack"
+      person_id: "6969"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Ebenhack"
+      person_id: "6969"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Ebenhack"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Ebenhack |
-| playwright | Arthur Ebenhack |
+No other credits credits recorded.
 
 ## Box Office
 

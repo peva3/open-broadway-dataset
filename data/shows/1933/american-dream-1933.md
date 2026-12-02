@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George O'Neil"
+      person_id: "39192"
+    - department: "writing"
+      role: "Writer"
+      name: "George O'Neil"
+      person_id: "39192"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -425,10 +433,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George O'Neil |
-| playwright | George O'Neil |
+No other credits credits recorded.
 
 ## Box Office
 

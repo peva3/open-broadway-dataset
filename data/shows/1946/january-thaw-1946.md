@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Roos"
+      person_id: "111413"
+    - department: "writing"
+      role: "Writer"
+      name: "William Roos"
+      person_id: "111413"
     - department: "direction"
       role: "director"
       name: "Ezra Stone"
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Bellamy Partridge |
-| Writer | William Roos |
-| playwright | William Roos |
 
 ## Box Office
 

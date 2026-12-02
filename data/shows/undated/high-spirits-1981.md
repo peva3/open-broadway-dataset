@@ -40,6 +40,10 @@ people:
       role: "bookwriter/composer/lyricist"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Noel Coward"
+      person_id: "85087"
   producers: []
   crew: []
   orchestra: []
@@ -183,9 +187,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| source material (based on play) | Noel Coward |
+No other credits credits recorded.
 
 ## Box Office
 

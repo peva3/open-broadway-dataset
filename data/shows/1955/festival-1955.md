@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bella Spewack"
+      person_id: "9052"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -319,8 +331,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Felix Brentano |
-| Writer | Bella Spewack, Sam Spewack |
-| playwright | Bella Spewack |
 
 ## Box Office
 

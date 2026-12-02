@@ -268,6 +268,18 @@ people:
       role: "Conductor"
       name: "Marco Paguia"
       person_id: "72206"
+    - department: "writing"
+      role: "playwright"
+      name: "Rick Elice"
+      person_id: "93317"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Ridley Pearson"
+      person_id: "93398"
+    - department: "writing"
+      role: "Playwright"
+      name: "Rick Elice"
+      person_id: "93317"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -951,10 +963,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1129,13 +1141,10 @@ No guest appearances recorded.
 | Music Direction | Marco Paguia |
 | Original Novel | Dave Barry, Ridley Pearson |
 | Originally Presented as a "Page to Stage" Workshop Production by | LaJolla Playhouse |
-| Playwright | Rick Elice |
 | Production Management | David Benken, Rose Palombo |
 | Production Supervisor | Clifford Schwartz |
 | Special Promotions | Jeffrey Solis |
 | Technical Supervisor | David Benken |
-| playwright | Rick Elice |
-| source material (based on novel) | Ridley Pearson |
 
 ## Box Office
 

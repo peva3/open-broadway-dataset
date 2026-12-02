@@ -216,6 +216,26 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Max Wilk"
+      person_id: "77439"
+    - department: "writing"
+      role: "Sketches"
+      name: "Charles Spalding"
+      person_id: "pbp-charlesspalding"
+    - department: "writing"
+      role: "Sketches"
+      name: "Max Wilk"
+      person_id: "77439"
+    - department: "writing"
+      role: "Sketches"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "writing"
+      role: "Sketches"
+      name: "Louis Laun"
+      person_id: "pbp-louislaun"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -525,8 +545,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Billings Brown, Phyllis McGinley |
 | Music | Albert Selden, Baldwin Bergersen |
-| Sketches | Charles Spalding, George Axelrod, Louis Laun, Max Wilk |
-| bookwriter | Max Wilk |
 
 ## Box Office
 

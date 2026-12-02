@@ -528,6 +528,22 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Henry James"
+      person_id: "46203"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Harold Upton"
+      person_id: "94212"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Ettlinger"
+      person_id: "pbp-donettlinger"
+    - department: "writing"
+      role: "Writer"
+      name: "Anna Marie Barlow"
+      person_id: "pbp-annamariebarlow"
     - department: "direction"
       role: "choreographer"
       name: "Joyce Trisler"
@@ -841,11 +857,8 @@ No orchestra credits recorded.
 | Costumes Supervisor | Sara Brook |
 | Dance Arrangements | Trude Rittman |
 | Lyrics | Hal Hackady |
-| Writer | Anna Marie Barlow, Don Ettlinger |
-| bookwriter | Robert Harold Upton |
 | costumes supervisor | Sara Brook |
 | settings/costumes | Peter Rice |
-| source material (based on novel) | Henry James |
 
 ## Box Office
 

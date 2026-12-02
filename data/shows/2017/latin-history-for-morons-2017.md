@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "John Leguizamo"
+      person_id: "57967"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Leguizamo"
+      person_id: "57967"
     - department: "direction"
       role: "producer (director of public theater productions, the public theater)"
       name: "Mandy Hackett"
@@ -475,11 +483,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | John Leguizamo |
 | Produced in association with | Jose Mendez / Katie Graziano, Melissa and Dan Berger, Morwin Schmookler, Stefany Bergson, Willette Murphy Klausner |
 | Production Photographer | Matthew Murphy |
 | Technical Supervisor | Hudson Theatrical Associates |
-| writer | John Leguizamo |
 
 ## Box Office
 

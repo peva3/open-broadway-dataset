@@ -240,6 +240,14 @@ people:
       role: "Music Director"
       name: "Thomas Pierson"
       person_id: "104705"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Brandon Thomas"
+      person_id: "12672"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "choreographer"
       name: "Margo Sappington"
@@ -568,10 +576,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -729,11 +737,9 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Production Crew | EJ Oshins |
 | assistant to mr. skelton | Shirley Prendergast |
-| bookwriter | George Abbott |
 | music contractor | Earl Shindell |
 | production associate | EJ Oshins |
 | production photographer | Martha Swope |
-| source material (based on play) | Brandon Thomas |
 
 ## Box Office
 

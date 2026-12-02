@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ivan Sergeyevitch Turgenev"
+      person_id: "49130"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivan Sergeyevitch Turgenev"
+      person_id: "49130"
     - department: "direction"
       role: "director (staging)"
       name: "Rouben Mamoulian"
@@ -373,10 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ivan Sergeyevitch Turgenev |
-| playwright | Ivan Sergeyevitch Turgenev |
+No other credits credits recorded.
 
 ## Box Office
 

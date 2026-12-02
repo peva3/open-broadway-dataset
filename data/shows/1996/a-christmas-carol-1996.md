@@ -40,6 +40,14 @@ people:
       role: "composer"
       name: "Alan Menken"
       person_id: "1880"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Charles Dickens"
+      person_id: "16173"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mike Ockrent"
+      person_id: "79629"
   producers: []
   crew: []
   orchestra: []
@@ -180,10 +188,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Mike Ockrent |
-| source material (based on book) | Charles Dickens |
+No other credits credits recorded.
 
 ## Box Office
 

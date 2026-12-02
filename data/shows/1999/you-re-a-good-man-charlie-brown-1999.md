@@ -156,6 +156,14 @@ people:
       role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "writing"
+      role: "source material (based on characters)"
+      name: "Charles M Schulz"
+      person_id: "16665"
+    - department: "writing"
+      role: "bookwriter (1999 broadway revival)"
+      name: "Clark Gesner"
+      person_id: "18710"
     - department: "direction"
       role: "assistant director"
       name: "Hayley Finn"
@@ -751,10 +759,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -930,10 +938,8 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg |
 | Promotions | The Nancy Richards Group |
 | assistant to mr. ronan | Joan Curcio |
-| bookwriter (1999 broadway revival) | Clark Gesner |
 | moving lights programmer | Doug Gentile |
 | music preparation | Emily Grishman |
-| source material (based on characters) | Charles M Schulz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

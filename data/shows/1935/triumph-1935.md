@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Austin"
+      person_id: "38310"
+    - department: "writing"
+      role: "Writer"
+      name: "George Austin"
+      person_id: "38310"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -321,10 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Austin |
-| playwright | George Austin |
+No other credits credits recorded.
 
 ## Box Office
 

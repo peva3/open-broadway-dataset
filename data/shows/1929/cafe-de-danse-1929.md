@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Adaptation"
+      name: "Leontrovitch Mitchell"
+      person_id: "pbp-leontrovitchmitchell"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Clarke Silvernail"
+      person_id: "18740"
     - department: "direction"
       role: "director (staging)"
       name: "Gregory Ratoff"
@@ -321,9 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Clarke Silvernail, Leontrovitch Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

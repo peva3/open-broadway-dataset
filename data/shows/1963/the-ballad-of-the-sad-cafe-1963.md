@@ -254,6 +254,14 @@ people:
       role: "Incidental Music"
       name: "William Flanagan"
       person_id: "110614"
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -706,10 +714,8 @@ No guest appearances recorded.
 | Based on the story | Carson McCullers |
 | Conducted | Samuel Baron |
 | Production Associate | Harry Rigby |
-| Writer | Edward Albee |
 | assistant to mr. allen | Elinor Wright |
 | assistant to mr. edwards | Richard Burns |
-| playwright | Edward Albee |
 | production associate | Harry Rigby |
 
 ## Box Office

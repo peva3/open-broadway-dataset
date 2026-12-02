@@ -561,6 +561,10 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "choreographer"
       name: "Carl Hemmer"
@@ -827,7 +831,6 @@ No orchestra credits recorded.
 | Lyrics | Clifford Grey, P G Wodehouse |
 | Music | Armand Vecsey |
 | Production Supervisor | JJ Shubert |
-| bookwriter | Guy Bolton |
 | production supervisor | J J Shubert |
 
 ## Box Office

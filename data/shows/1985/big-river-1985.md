@@ -512,6 +512,14 @@ people:
       role: "Vocal Arrangements"
       name: "Linda Twine"
       person_id: "67833"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Mark Twain"
+      person_id: "74829"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Hauptman"
+      person_id: "110824"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -1847,10 +1855,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2094,12 +2102,10 @@ No orchestra credits recorded.
 | asl head | Freda Norman |
 | assistant to mr. riddell | Susan A White |
 | assistant to mrs watson | Andrew Asnes |
-| bookwriter | William Hauptman |
 | dialect coach | Tim Monich |
 | musical coordinator | John Miller |
 | production photographer | Martha Swope |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on novel) | Mark Twain |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Marge Rivingston |
 

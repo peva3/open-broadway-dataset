@@ -577,6 +577,18 @@ people:
       role: "Music Orchestrations"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Luther Davis"
+      person_id: "70247"
+    - department: "writing"
+      role: "source material (by arrangement with)"
+      name: "Turner Entertainment Co"
+      person_id: "106319"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Vicki Baum"
+      person_id: "107087"
     - department: "direction"
       role: "associate choreographer"
       name: "Ken Tosti"
@@ -1518,10 +1530,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1781,14 +1793,11 @@ No guest appearances recorded.
 | Musical and Vocal Direction | Jack Lee |
 | Photographer | Martha Swope |
 | Production Pianist | Michael Kosarin |
-| bookwriter | Luther Davis |
 | concert master | Elliot Rosoff |
 | dialect coach | Lilene Mansell |
 | musical coordinator | John Monaco |
 | production associate | Kathleen Raitt |
 | production photographer | Martha Swope |
-| source material (based on play) | Vicki Baum |
-| source material (by arrangement with) | Turner Entertainment Co |
 
 ## Box Office
 

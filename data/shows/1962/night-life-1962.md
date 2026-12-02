@@ -304,6 +304,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Kingsley"
@@ -563,7 +567,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | May Kirshner |
-| Writer | Sidney Kingsley |
 
 ## Box Office
 

@@ -238,6 +238,10 @@ people:
       role: "Musical Director"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "Source Material"
+      name: "Jane Austen"
+      person_id: "52468"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -480,7 +484,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dramatization | Helen Jerome |
 | Music Arrangements | Alexander Haas |
-| Source Material | Jane Austen |
 
 ## Box Office
 

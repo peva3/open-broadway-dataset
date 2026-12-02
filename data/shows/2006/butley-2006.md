@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Simon Gray"
+      person_id: "100283"
+    - department: "writing"
+      role: "Playwright"
+      name: "Simon Gray"
+      person_id: "100283"
     - department: "direction"
       role: "assistant director"
       name: "Michael Matthews"
@@ -676,11 +684,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Stephen Gabis |
-| Playwright | Simon Gray |
 | Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | dialect coach | Stephen Gabis |
-| playwright | Simon Gray |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

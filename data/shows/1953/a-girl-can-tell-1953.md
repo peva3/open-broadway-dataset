@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "F Hugh Herbert"
+      person_id: "33206"
+    - department: "writing"
+      role: "Writer"
+      name: "F Hugh Herbert"
+      person_id: "33206"
     - department: "direction"
       role: "director (staging)"
       name: "F Hugh Herbert"
@@ -369,9 +377,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant | Betty Dickman |
 | Produced in association with | Julius Fleischmann |
-| Writer | F Hugh Herbert |
 | assistant to mr. herbert | Betty Dickman |
-| playwright | F Hugh Herbert |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

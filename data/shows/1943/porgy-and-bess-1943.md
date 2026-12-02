@@ -407,6 +407,10 @@ people:
       role: "Musical Director"
       name: "Eva Jessye"
       person_id: "32612"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -654,7 +658,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | George Gershwin |
-| librettist | DuBose Heyward |
 
 ## Box Office
 

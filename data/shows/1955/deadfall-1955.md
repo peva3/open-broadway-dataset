@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonard Lee"
+      person_id: "66407"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonard Lee"
+      person_id: "66407"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
@@ -347,8 +355,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced In Association With | Julius M Gordon |
 | Production Design | Ralph Alswang |
-| Writer | Leonard Lee |
-| playwright | Leonard Lee |
 
 ## Box Office
 

@@ -506,6 +506,22 @@ people:
       role: "Orchestration"
       name: "William Challis"
       person_id: "110376"
+    - department: "writing"
+      role: "Writer"
+      name: "Franz Lehár"
+      person_id: "36252"
+    - department: "writing"
+      role: "Original German Libretto"
+      name: "Ludwig Herzer"
+      person_id: "pbp-ludwigherzer"
+    - department: "writing"
+      role: "Original German Libretto"
+      name: "Fritz Löhner Beda"
+      person_id: "37204"
+    - department: "writing"
+      role: "American Adaptation"
+      name: "Edward Eliscu"
+      person_id: "27841"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -766,13 +782,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| American Adaptation | Edward Eliscu |
 | Arrangement, Trio Dance, Acts 1 and 2 | George Dobbs |
 | Lyrics | Edward Eliscu |
 | Music | Franz Lehár |
-| Original German Libretto | Fritz Löhner Beda, Ludwig Herzer |
 | Production Supervisor | Hassard Short |
-| Writer | Franz Lehár |
 
 ## Box Office
 

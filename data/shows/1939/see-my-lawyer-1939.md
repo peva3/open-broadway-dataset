@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Maibaum"
+      person_id: "92943"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Maibaum"
+      person_id: "92943"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Clork"
+      person_id: "pbp-harryclork"
     - department: "direction"
       role: "director"
       name: "Ezra Hunt"
@@ -385,8 +397,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical Arrangements | Alexander Haas |
-| Writer | Harry Clork, Richard Maibaum |
-| playwright | Richard Maibaum |
 
 ## Box Office
 

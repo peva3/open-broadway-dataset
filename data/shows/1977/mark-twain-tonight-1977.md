@@ -40,7 +40,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "source material (based on writings)"
+      name: "Mark Twain"
+      person_id: "74829"
   producers:
     - role: "producer"
       name: "Dasha Epstein"
@@ -247,7 +251,6 @@ No orchestra credits recorded.
 | production assistant | Karen Wood |
 | production associate | Cathy Blaser |
 | production supervisor | Bennett Thomson |
-| source material (based on writings) | Mark Twain |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

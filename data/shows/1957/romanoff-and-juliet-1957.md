@@ -133,6 +133,14 @@ people:
       role: "Incidental Music"
       name: "Harold J Rome"
       person_id: "43326"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Ustinov"
+      person_id: "89452"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Ustinov"
+      person_id: "89452"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -472,8 +480,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Ballads by | Anthony Hopkins, Peter Ustinov |
 | Settings and Lighting Supervisor | Howard Bay |
-| Writer | Peter Ustinov |
-| playwright | Peter Ustinov |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bruce Reynolds"
+      person_id: "13236"
+    - department: "writing"
+      role: "Writer"
+      name: "Bruce Reynolds"
+      person_id: "13236"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hurley"
@@ -317,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bruce Reynolds |
-| playwright | Bruce Reynolds |
+No other credits credits recorded.
 
 ## Box Office
 

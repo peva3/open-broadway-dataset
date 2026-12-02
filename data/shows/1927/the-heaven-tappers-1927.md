@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Annette Westbay"
+      person_id: "6011"
+    - department: "writing"
+      role: "Writer"
+      name: "George Scarborough"
+      person_id: "39373"
+    - department: "writing"
+      role: "Writer"
+      name: "Annette Westbay"
+      person_id: "6011"
     - department: "direction"
       role: "Director"
       name: "Edwin Carewe"
@@ -329,10 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Annette Westbay, George Scarborough |
-| playwright | Annette Westbay |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roland Oliver"
+      person_id: "95510"
+    - department: "writing"
+      role: "Writer"
+      name: "Roland Oliver"
+      person_id: "95510"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCoy"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roland Oliver |
-| playwright | Roland Oliver |
+No other credits credits recorded.
 
 ## Box Office
 

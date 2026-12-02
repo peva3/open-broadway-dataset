@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Enid Bagnold"
+      person_id: "31022"
+    - department: "writing"
+      role: "Writer"
+      name: "Enid Bagnold"
+      person_id: "31022"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Enid Bagnold |
-| playwright | Enid Bagnold |
+No other credits credits recorded.
 
 ## Box Office
 

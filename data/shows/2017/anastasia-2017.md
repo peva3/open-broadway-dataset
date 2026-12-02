@@ -502,6 +502,10 @@ people:
       role: "Associate Music Director"
       name: "Steven Malone"
       person_id: "101684"
+    - department: "writing"
+      role: "book writer"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "associate choreographer"
       name: "Adam Cates"
@@ -2016,10 +2020,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2294,7 +2298,6 @@ No guest appearances recorded.
 | Reed 2 | Edward Joffe |
 | Reed 3 | Dan Sullivan |
 | Vocal & Text Coach | Claudia Hill Sparks |
-| book writer | Terrence McNally |
 | commissioned by | Dmitry Bogachev |
 | dance arrangements | David Chase |
 | in association with | Carolyn & Marc Seriff |

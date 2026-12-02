@@ -131,6 +131,10 @@ people:
       role: "Music Supervisor"
       name: "Mikhail Fiksel"
       person_id: "pbp-mikhailfiksel"
+    - department: "writing"
+      role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "Director"
       name: "Lila Neugebauer"
@@ -424,10 +428,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -555,7 +559,6 @@ No orchestra credits recorded.
 | Dramaturg | Jenna Clark Embrey |
 | Fight Captain | Charles M. Turner III |
 | Lighting | Elizabeth Harper, Lap Chi Chu |
-| Playwright | Anton Chekhov |
 | Production Photographer | Marc J. Franklin |
 | Sets | Mimi Lien |
 | Sound | Beth Lake, Mikhail Fiksel |

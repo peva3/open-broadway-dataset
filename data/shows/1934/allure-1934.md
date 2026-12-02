@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leigh Burton Wells"
+      person_id: "65802"
+    - department: "writing"
+      role: "Writer"
+      name: "Leigh Burton Wells"
+      person_id: "65802"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brooke"
@@ -292,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leigh Burton Wells |
-| playwright | Leigh Burton Wells |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -175,6 +175,14 @@ people:
       role: "Incidental Music"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
     - department: "direction"
       role: "director"
       name: "Luther Adler"
@@ -397,10 +405,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben Hecht |
-| playwright | Ben Hecht |
+No other credits credits recorded.
 
 ## Box Office
 

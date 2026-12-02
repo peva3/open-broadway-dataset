@@ -244,6 +244,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "John Houseman"
@@ -496,8 +504,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Marc Blitzstein |
 | Featured Songs with Lyrics | Marc Blitzstein |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
 
 ## Box Office
 

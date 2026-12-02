@@ -83,6 +83,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Claude Andre Puget"
+      person_id: "18814"
+    - department: "writing"
+      role: "Writer"
+      name: "Claude Andre Puget"
+      person_id: "18814"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Zoe Akins"
+      person_id: "112611"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Ripley"
@@ -254,10 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Zoe Akins |
 | Production Supervisor | Raphael Hakim |
-| Writer | Claude Andre Puget |
-| playwright | Claude Andre Puget |
 | production supervisor | Raphael Hakim |
 
 ## Box Office

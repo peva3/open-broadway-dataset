@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herbert P McCormack"
+      person_id: "46683"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert P McCormack"
+      person_id: "46683"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCoy"
@@ -224,10 +232,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert P McCormack |
-| playwright | Herbert P McCormack |
+No other credits credits recorded.
 
 ## Box Office
 

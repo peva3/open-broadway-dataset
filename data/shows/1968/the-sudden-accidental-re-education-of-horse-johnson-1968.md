@@ -102,6 +102,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Douglas Taylor"
+      person_id: "25754"
+    - department: "writing"
+      role: "Writer"
+      name: "Douglas Taylor"
+      person_id: "25754"
     - department: "direction"
       role: "director"
       name: "George Morrison"
@@ -324,10 +332,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Douglas Taylor |
-| playwright | Douglas Taylor |
+No other credits credits recorded.
 
 ## Box Office
 

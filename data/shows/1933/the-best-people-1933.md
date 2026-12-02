@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Avery Hopwood"
+      person_id: "7831"
+    - department: "writing"
+      role: "Writer"
+      name: "David Gray"
+      person_id: "21790"
+    - department: "writing"
+      role: "Writer"
+      name: "Avery Hopwood"
+      person_id: "7831"
     - department: "direction"
       role: "director (staging)"
       name: "Lionel Bevans"
@@ -313,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Avery Hopwood, David Gray |
-| playwright | Avery Hopwood |
+No other credits credits recorded.
 
 ## Box Office
 

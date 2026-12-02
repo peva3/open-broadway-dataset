@@ -283,6 +283,10 @@ people:
       role: "Music Orchestrations"
       name: "Henry Redfield"
       person_id: "46339"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Estelle Morando"
+      person_id: "31792"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore Hammerstein"
@@ -512,7 +516,6 @@ No orchestra credits recorded.
 | Lyrics | Bud Green, Stanley Adams |
 | Music | Jesse Greer, Sam H Stept |
 | Uncredited Revisions | Irving Caesar |
-| bookwriter | Estelle Morando |
 
 ## Box Office
 

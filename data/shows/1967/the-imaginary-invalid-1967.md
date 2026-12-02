@@ -133,6 +133,14 @@ people:
       role: "Incidental Music"
       name: "Dean Fuller"
       person_id: "22570"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Jack Sydow"
@@ -375,8 +383,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Miles Malleson |
-| Writer | Molière |
-| playwright | Molière |
 
 ## Box Office
 

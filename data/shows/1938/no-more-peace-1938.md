@@ -164,6 +164,14 @@ people:
       role: "lyricist"
       name: "W H Auden"
       person_id: "108434"
+    - department: "writing"
+      role: "playwright"
+      name: "Ernst Toller"
+      person_id: "31669"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernst Toller"
+      person_id: "31669"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Hopkins"
@@ -361,8 +369,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | W H Auden |
 | Translation | Edward Crankshaw |
-| Writer | Ernst Toller |
-| playwright | Ernst Toller |
 
 ## Box Office
 

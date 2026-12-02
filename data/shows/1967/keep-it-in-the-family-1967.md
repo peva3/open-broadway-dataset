@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Naughton"
+      person_id: "11222"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Naughton"
+      person_id: "11222"
     - department: "direction"
       role: "director"
       name: "Allan Davis"
@@ -385,8 +393,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by arrangement with | Allan Davis Ltd., Michael Medwin |
-| Writer | Bill Naughton |
-| playwright | Bill Naughton |
 
 ## Box Office
 

@@ -515,6 +515,22 @@ people:
       role: "Incidental Music"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "writing"
+      role: "playwright"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lewis Carroll"
+      person_id: "67003"
+    - department: "writing"
+      role: "Adaptation for the stage"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -762,10 +778,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -960,12 +976,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation for the stage | Eva LeGallienne |
 | Adapted for the stage | Florida Friebus |
 | Animals | William Berloni Theatrical Animals, Inc. |
 | Conception | Eva LeGallienne |
 | From the novel <i>Alice in Wonderland</i> | Lewis Carroll |
-| Music Adaptation | Jonathan Tunick |
 | Music Contractor | Seymour Red Press |
 | Original <i>Alice in Wonderland</i> Illustrations | John Tenniel |
 | Photographer | Martha Swope and Associates |
@@ -973,9 +987,7 @@ No orchestra credits recorded.
 | Production Coordinator | Mary T Nealon |
 | Puppet Design | The Puppet People |
 | Special Effects | Chic Silber |
-| bookwriter | Lewis Carroll |
 | music contractor | "Red" Seymour Press |
-| playwright | Eva Le Gallienne |
 | production coordinator | Mary T Nealon |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

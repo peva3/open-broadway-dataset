@@ -172,6 +172,10 @@ people:
       role: "Musical Director"
       name: "Wilbur Pauley"
       person_id: "109844"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Susan Feldman"
+      person_id: "102084"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jonathan Stuart Cerullo"
@@ -599,7 +603,6 @@ No guest appearances recorded.
 | Puppet Design | Stephen Kaplin |
 | Set Design | Douglas W Schmidt |
 | Video Design | Anthony Chase |
-| bookwriter | Susan Feldman |
 | conceiver | Wilbur Pauley |
 | film sequences | Eric Rodine |
 | multimedia | Richard Law |

@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William McCleery"
+      person_id: "111143"
+    - department: "writing"
+      role: "Playwright"
+      name: "William McCleery"
+      person_id: "111143"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Playwright | William McCleery |
-| playwright | William McCleery |
+No other credits credits recorded.
 
 ## Box Office
 

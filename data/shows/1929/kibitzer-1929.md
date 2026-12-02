@@ -272,6 +272,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward G Robinson"
+      person_id: "27900"
+    - department: "writing"
+      role: "Writer"
+      name: "Jo Swerling"
+      person_id: "55783"
     - department: "direction"
       role: "director"
       name: "Patterson McNutt"
@@ -460,10 +472,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward G Robinson, Jo Swerling |
-| playwright | Jo Swerling |
+No other credits credits recorded.
 
 ## Box Office
 

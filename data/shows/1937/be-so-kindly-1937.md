@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sara Sandberg"
+      person_id: "98660"
+    - department: "writing"
+      role: "Writer"
+      name: "Sara Sandberg"
+      person_id: "98660"
     - department: "direction"
       role: "director (staging)"
       name: "Kenneth MacKenna"
@@ -284,10 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sara Sandberg |
-| playwright | Sara Sandberg |
+No other credits credits recorded.
 
 ## Box Office
 

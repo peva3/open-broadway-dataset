@@ -262,6 +262,10 @@ people:
       role: "composer"
       name: "Maceo Pinkard"
       person_id: "71180"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Alex Belledna"
+      person_id: "2455"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Rye"
@@ -465,7 +469,6 @@ No orchestra credits recorded.
 | Lyrics | Maceo Pinkard |
 | Music | Maceo Pinkard |
 | Orchestra | George Francis and His Society Entertainers |
-| bookwriter | Alex Belledna |
 
 ## Box Office
 

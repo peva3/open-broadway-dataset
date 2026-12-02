@@ -227,6 +227,14 @@ people:
       role: "music arranger"
       name: "Marc Wilkinson"
       person_id: "72069"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "John Dexter"
@@ -435,10 +443,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -580,9 +588,7 @@ No orchestra credits recorded.
 | Music Arrangements | Marc Wilkinson |
 | Photographer | Carl Samrock |
 | Production Supervisor | Lucia Victor |
-| Writer | Molière |
 | lighting supervisor | Jennifer Tipton |
-| playwright | Molière |
 | production assistant | Sandra Mandel |
 | production photographer | Carl Samrock |
 | production supervisor | Lucia Victor |

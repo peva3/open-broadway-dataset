@@ -254,6 +254,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "New Adaptation"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -641,10 +649,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -805,11 +813,9 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Dramaturg | Anne Cattaneo |
 | Literal Translation | Alex Wilbraham |
-| New Adaptation | David Hare |
 | Original Music | Robert Waldman |
 | Original Music Arrangements | Robert Waldman |
 | Photographer | T Charles Erickson |
-| Playwright | Anton Chekhov |
 | Special Effects | Gregory Meeh |
 | This Version Commissioned and Originally Presented by | The Almeida Theatre |
 | Vocal Consultant | Elizabeth Smith |

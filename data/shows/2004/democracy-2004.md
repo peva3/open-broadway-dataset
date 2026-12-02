@@ -177,6 +177,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
+    - department: "writing"
+      role: "Playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "associate director"
       name: "Jenny Eastop"
@@ -567,10 +575,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -718,9 +726,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Technical Supervisor | Rose Palombo |
 | Photographer | Don Purdue |
-| Playwright | Michael Frayn |
 | Technical Supervisor | David Benken |
-| playwright | Michael Frayn |
 | production photographer | Don Purdue |
 | technical supervisor | David Benken |
 

@@ -76,6 +76,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brendan Gill"
+      person_id: "12739"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Brendan Gill"
+      person_id: "12739"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -317,8 +329,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Brendan Gill |
-| Writer | Brendan Gill, Maxwell Anderson |
-| playwright | Brendan Gill |
 
 ## Box Office
 

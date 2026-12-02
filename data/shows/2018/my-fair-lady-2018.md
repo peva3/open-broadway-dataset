@@ -654,6 +654,10 @@ people:
       role: "Assistant Conductor"
       name: "Keisuke Ikuma"
       person_id: "pbp-keisukeikuma"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -1879,10 +1883,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2158,7 +2162,6 @@ No guest appearances recorded.
 | dance arrangements | Trude Rittmann |
 | musical arrangements | Phil Lang |
 | set design | Michael Yeargan |
-| source material (based on play) | George Bernard Shaw |
 
 ## Box Office
 

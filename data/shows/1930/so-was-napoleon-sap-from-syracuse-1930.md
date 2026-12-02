@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Wray"
+      person_id: "58864"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack O'Donnell"
+      person_id: "50543"
+    - department: "writing"
+      role: "Writer"
+      name: "John Wray"
+      person_id: "58864"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -361,10 +373,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jack O'Donnell, John Wray |
-| playwright | John Wray |
+No other credits credits recorded.
 
 ## Box Office
 

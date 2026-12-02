@@ -910,6 +910,10 @@ people:
       role: "Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William Roos"
+      person_id: "111413"
     - department: "direction"
       role: "choreographer"
       name: "Hermes Pan"
@@ -1429,7 +1433,6 @@ No orchestra credits recorded.
 | Music Arrangements | Hugh Martin |
 | Music Contractor | Jack Saunders |
 | Production Design | Howard Bay |
-| bookwriter | William Roos |
 | music contractor | Jack Saunders |
 | theatre owner / operator | The Shubert Organization |
 

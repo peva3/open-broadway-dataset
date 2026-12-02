@@ -174,6 +174,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Klein"
+      person_id: "16575"
+    - department: "writing"
+      role: "Writer"
+      name: "Montague Glass"
+      person_id: "81727"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Klein"
+      person_id: "16575"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Leonard"
@@ -365,10 +377,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Klein, Montague Glass |
-| playwright | Charles Klein |
+No other credits credits recorded.
 
 ## Box Office
 

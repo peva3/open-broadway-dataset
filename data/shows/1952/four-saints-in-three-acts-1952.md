@@ -411,6 +411,14 @@ people:
       role: "Associate Conductor"
       name: "William Jonson"
       person_id: "110964"
+    - department: "writing"
+      role: "libretto"
+      name: "Gertrude Stein"
+      person_id: "40371"
+    - department: "writing"
+      role: "Libretto"
+      name: "Gertrude Stein"
+      person_id: "40371"
     - department: "direction"
       role: "director (book direction)"
       name: "Maurice Grosser"
@@ -661,11 +669,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Artistic and Musical Direction | Virgil Thomson |
 | From designs | Florine Stettheimer |
-| Libretto | Gertrude Stein |
 | Music | Virgil Thomson |
 | Produced in Association with | Ethel Reiner |
 | costumes (original designs) | Florine Stettheimer |
-| libretto | Gertrude Stein |
 
 ## Box Office
 

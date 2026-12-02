@@ -389,6 +389,14 @@ people:
       role: "Musical Supervisor"
       name: "Edward Strauss"
       person_id: "28320"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "source material (based on plays)"
+      name: "Plautus"
+      person_id: "90243"
     - department: "direction"
       role: "assistant director"
       name: "BT McNicholl"
@@ -1481,10 +1489,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1730,9 +1738,7 @@ No guest appearances recorded.
 | Rehearsal Pianist | David Chase, Lawrence Yurman |
 | Synthesizer Programming | Bruce Samuels |
 | assistant to mr. walton | Ann Keehbaugh |
-| bookwriter | Burt Shevelove |
 | dance captain | Michael Arnold |
-| source material (based on plays) | Plautus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

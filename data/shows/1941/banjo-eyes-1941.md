@@ -604,6 +604,10 @@ people:
       role: "Vocal Arrangements"
       name: "Buck Warnick"
       person_id: "13361"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Quillan"
+      person_id: "56474"
     - department: "direction"
       role: "director (book direction)"
       name: "Albert Lewis"
@@ -977,7 +981,6 @@ No guest appearances recorded.
 | Music Contractor | Alexander Haas |
 | Musical Arrangements | Charles L Cooke, Domenico Savino |
 | The De Marcos' Arrangements | Alan Moran |
-| bookwriter | Joe Quillan |
 | music contractor | Alexander Haas |
 
 ## Box Office

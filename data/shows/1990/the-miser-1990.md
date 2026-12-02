@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
@@ -604,8 +612,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Translator | John Wood |
 | Voice and Speech Consultant | KC Ligon |
-| Writer | Molière |
-| playwright | Molière |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

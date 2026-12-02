@@ -94,6 +94,14 @@ people:
       role: "composer"
       name: "Sergio DeKarlo"
       person_id: "99316"
+    - department: "writing"
+      role: "playwright"
+      name: "Jerry Sylvon"
+      person_id: "55036"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerry Sylvon"
+      person_id: "55036"
     - department: "direction"
       role: "director"
       name: "Jerry Sylvon"
@@ -284,8 +292,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sergio DeKarlo |
-| Writer | Jerry Sylvon |
-| playwright | Jerry Sylvon |
 
 ## Box Office
 

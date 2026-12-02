@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Corwin"
+      person_id: "85386"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Corwin"
+      person_id: "85386"
     - department: "direction"
       role: "director (staging)"
       name: "Norman Corwin"
@@ -248,8 +256,6 @@ No orchestra credits recorded.
 | Based on works by | Carl Sandburg |
 | Miss Davis' Gowns | Orry Kelly |
 | Scenic Consultant | Virginia Johnston |
-| Writer | Norman Corwin |
-| playwright | Norman Corwin |
 | scenic consultant | Virginia Johnston |
 
 ## Box Office

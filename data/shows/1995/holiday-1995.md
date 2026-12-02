@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "director"
       name: "David Warren"
@@ -414,10 +422,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -560,8 +568,6 @@ No orchestra credits recorded.
 | Production Supervisor | Frank Marino |
 | Score | John Gromada |
 | Style/Movement | Loyd Williamson |
-| Writer | Philip Barry |
-| playwright | Philip Barry |
 | production supervisor | Frank Marino |
 
 ## Box Office

@@ -105,6 +105,14 @@ people:
       role: "Musical Director"
       name: "Walter Guterson"
       person_id: "109089"
+    - department: "writing"
+      role: "playwright"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+    - department: "writing"
+      role: "Writer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
   producers:
     - role: "producer"
       name: "Fred F Finklehoffe"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fred F Finklehoffe |
-| playwright | Fred F Finklehoffe |
+No other credits credits recorded.
 
 ## Box Office
 

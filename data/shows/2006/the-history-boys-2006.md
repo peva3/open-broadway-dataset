@@ -272,6 +272,14 @@ people:
       role: "U.K. Musical Director"
       name: "Tom Attwood"
       person_id: "105281"
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Bennett"
+      person_id: "1761"
+    - department: "writing"
+      role: "Playwright"
+      name: "Alan Bennett"
+      person_id: "1761"
     - department: "direction"
       role: "video director"
       name: "Ben Taylor"
@@ -992,10 +1000,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1168,9 +1176,7 @@ No orchestra credits recorded.
 | General Management | 101 Productions, Ltd. |
 | Music | Richard Sisson |
 | Photographer | Joan Marcus |
-| Playwright | Alan Bennett |
 | Technical Supervisor | David Benken |
-| playwright | Alan Bennett |
 | production photographer | Joan Marcus |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

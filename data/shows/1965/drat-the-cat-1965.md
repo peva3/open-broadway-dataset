@@ -337,6 +337,10 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ira Levin"
+      person_id: "48363"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
@@ -510,10 +514,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -666,7 +670,6 @@ No orchestra credits recorded.
 | Book | Ira Levin |
 | Lyrics | Ira Levin |
 | Music | Milton Schafer |
-| bookwriter | Ira Levin |
 
 ## Box Office
 

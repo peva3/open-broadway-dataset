@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emmet Lavery"
+      person_id: "30945"
+    - department: "writing"
+      role: "Writer"
+      name: "Emmet Lavery"
+      person_id: "30945"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Brown"
@@ -484,10 +492,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Emmet Lavery |
-| playwright | Emmet Lavery |
+No other credits credits recorded.
 
 ## Box Office
 

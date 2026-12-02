@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "Director"
       name: "Elia Kazan"
@@ -425,10 +433,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -565,11 +573,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical Advisor | Lehman Engel |
-| Playwright | Tennessee Williams |
 | assistant to mr. mielziner | Arthur H Ross |
 | assistant to mrs. ballard | Ellen Freeman |
 | musical advisor | Lehman Engel |
-| playwright | Tennessee Williams |
 | production assistant | Ethel Winant |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner / operator | The Shubert Organization |

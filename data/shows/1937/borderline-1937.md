@@ -47,7 +47,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Ganzert"
+      person_id: "2087"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Ganzert"
+      person_id: "2087"
   producers:
     - role: "producer"
       name: "Yiddish Art Theatre"
@@ -188,10 +196,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert Ganzert |
-| playwright | Albert Ganzert |
+No other credits credits recorded.
 
 ## Box Office
 

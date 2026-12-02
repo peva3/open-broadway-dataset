@@ -242,6 +242,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Shaffer"
+      person_id: "89429"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Shaffer"
+      person_id: "89429"
     - department: "direction"
       role: "associate director"
       name: "Rachel Russell"
@@ -693,10 +701,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -853,11 +861,9 @@ No orchestra credits recorded.
 | Dialect & Vocal Coach | Deborah Hecht |
 | Movement | Fin Walker |
 | Production Photographer | Carol Rosegg |
-| Writer | Peter Shaffer |
 | dance captain | Spencer Liff |
 | dialect coach | Deborah Hecht |
 | movement | Fin Walker |
-| playwright | Peter Shaffer |
 
 ## Box Office
 

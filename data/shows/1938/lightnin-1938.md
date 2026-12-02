@@ -230,6 +230,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Winchell Smith"
+      person_id: "111918"
+    - department: "writing"
+      role: "Writer"
+      name: "Winchell Smith"
+      person_id: "111918"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Bacon"
+      person_id: "35197"
     - department: "direction"
       role: "director (staging)"
       name: "John Golden"
@@ -462,10 +474,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Bacon, Winchell Smith |
-| playwright | Winchell Smith |
+No other credits credits recorded.
 
 ## Box Office
 

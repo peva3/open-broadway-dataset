@@ -193,6 +193,14 @@ people:
       role: "Musical Director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "writing"
+      role: "librettist"
+      name: "Luigia Mica"
+      person_id: "70116"
+    - department: "writing"
+      role: "Libretto"
+      name: "Luigia Mica"
+      person_id: "70116"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore Komisarjevsky"
@@ -389,9 +397,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Luigia Mica |
 | Music | Umberto Giordano |
-| librettist | Luigia Mica |
 
 ## Box Office
 

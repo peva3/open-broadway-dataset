@@ -208,6 +208,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Chase"
+      person_id: "75666"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "director"
       name: "Joseph Buloff"
@@ -506,8 +514,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Background Music (played on the Theremin) | Mischa Tulin |
-| Writer | Mary Chase |
-| playwright | Mary Chase |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

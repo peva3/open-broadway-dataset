@@ -157,6 +157,18 @@ people:
       role: "musical supervisor"
       name: "Al Pearl"
       person_id: "1653"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -472,12 +484,10 @@ No orchestra credits recorded.
 | Based on Stories by | Clarence Day |
 | Country home setting | Donald Oenslager |
 | Town house setting | Stewart Chaney |
-| Writer | Howard Lindsay, Russel Crouse |
 | assistant to mr. mcclintic | James Neilson |
 | assistant to mr. oenslager (costumes) | Joseph Fretwell III |
 | assistant to mr. oenslager (setting) | Frederick Stover |
 | assistant to mr. serlin | Barna Ostertag |
-| playwright | Howard Lindsay |
 
 ## Box Office
 

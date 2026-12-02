@@ -443,6 +443,10 @@ people:
       role: "Dance and incidental music"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Derek Goldby"
@@ -733,7 +737,6 @@ No orchestra credits recorded.
 | Lyrics | Ervin Drake |
 | Music | Ervin Drake |
 | Produced in association with | Seven Arts Corp, Warner Brothers Theatre Ventures |
-| source material (based on play) | George Bernard Shaw |
 
 ## Box Office
 

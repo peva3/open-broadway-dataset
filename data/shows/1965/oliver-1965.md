@@ -521,6 +521,10 @@ people:
       role: "Music Orchestrations"
       name: "Eric Rogers"
       person_id: "31238"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "assistant to the director"
       name: "Larry Oaks"
@@ -863,7 +867,6 @@ No orchestra credits recorded.
 | music contractor | Morris Stonzek |
 | production supervisor | Samuel Liff |
 | settings/costumes | Sean Kenny |
-| source material (based on novel) | Charles Dickens |
 | technical supervisor | Ian Albery |
 
 ## Box Office

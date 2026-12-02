@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Gow"
+      person_id: "95759"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Gow"
+      person_id: "95759"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -381,10 +389,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ronald Gow |
-| playwright | Ronald Gow |
+No other credits credits recorded.
 
 ## Box Office
 

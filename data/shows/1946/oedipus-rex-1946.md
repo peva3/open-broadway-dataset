@@ -357,6 +357,14 @@ people:
       role: "Incidental Music"
       name: "Anthony Hopkins"
       person_id: "6182"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "director"
       name: "Michel Saint Denis"
@@ -599,8 +607,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | William Butler Yeats |
-| Writer | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

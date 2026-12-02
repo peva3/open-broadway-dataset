@@ -558,6 +558,22 @@ people:
       role: "Original Music Composition, Orchestration, Arrangements and Supervision"
       name: "D.J. Walde"
       person_id: "pbp-djwalde"
+    - department: "writing"
+      role: "Writer"
+      name: "Kate Trefry"
+      person_id: "pbp-katetrefry"
+    - department: "writing"
+      role: "Original Story"
+      name: "Kate Trefry"
+      person_id: "pbp-katetrefry"
+    - department: "writing"
+      role: "Original Story"
+      name: "The Duffer Brothers"
+      person_id: "pbp-thedufferbrothers"
+    - department: "writing"
+      role: "Original Story"
+      name: "Jack Thorne"
+      person_id: "50705"
     - department: "direction"
       role: "Director"
       name: "Stephen Daldry"
@@ -1754,10 +1770,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1985,7 +2001,6 @@ No orchestra credits recorded.
 | Fight Captain | Logan Gould |
 | General Management | Bespoke Theatricals |
 | Movement Captain | Kelsey Anne Brown |
-| Original Story | Jack Thorne, Kate Trefry, The Duffer Brothers |
 | Production Management | Sightline Productions |
 | Production Photography | Evan Zimmerman, Matthew Murphy |
 | Production Supervisor | Rolt Smith |
@@ -1995,7 +2010,6 @@ No orchestra credits recorded.
 | Video Content Assistant | Rhia Mitsuhashi |
 | Video Content Associate | Matt Taylor |
 | Vocal Coach | Liz Hayes |
-| Writer | Kate Trefry |
 
 ## Box Office
 

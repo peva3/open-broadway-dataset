@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "George Oppenheimer"
+      person_id: "39206"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Stiefel"
@@ -255,10 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | George Oppenheimer |
 | Translation | George Oppenheimer |
-| Writer | Jacques Deval |
-| playwright | Jacques Deval |
 
 ## Box Office
 

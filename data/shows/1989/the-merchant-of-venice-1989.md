@@ -366,6 +366,14 @@ people:
       role: "Incidental Music"
       name: "Robert Lockhart"
       person_id: "94436"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "associate director"
       name: "Giles Block"
@@ -706,10 +714,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -882,10 +890,8 @@ No guest appearances recorded.
 | Photographer | John Haynes |
 | Produced in Association with | Punch Productions |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | William Shakespeare |
 | costume supervisor | Barbara Forbes |
 | music contractor | John Miller |
-| playwright | William Shakespeare |
 | production photographer | John Haynes |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

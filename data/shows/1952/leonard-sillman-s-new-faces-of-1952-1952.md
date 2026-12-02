@@ -354,22 +354,34 @@ people:
       role: "Special orchestrator"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "writing"
+      role: "director (sketches)"
+      name: "John Beal"
+      person_id: "56869"
+    - department: "writing"
+      role: "sketches"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "writing"
+      role: "Sketches"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - department: "writing"
+      role: "Sketches director"
+      name: "John Beal"
+      person_id: "56869"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Edith Barstow"
       person_id: "27005"
     - department: "direction"
-      role: "director (sketches)"
-      name: "John Beal"
-      person_id: "56869"
-    - department: "direction"
       role: "choreographer (musical staging)"
       name: "Richard Barstow"
       person_id: "92501"
-    - department: "direction"
-      role: "Sketches director"
-      name: "John Beal"
-      person_id: "56869"
     - department: "direction"
       role: "Staging"
       name: "John Murray Anderson"
@@ -624,11 +636,9 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Richard Barstow |
 | Musical Staging | Richard Barstow |
-| Sketches director | John Beal |
 | Staging | John Murray Anderson |
 | assistant to the choreographer | Edith Barstow |
 | choreographer (musical staging) | Richard Barstow |
-| director (sketches) | John Beal |
 
 ## Design
 
@@ -676,7 +686,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Alan Melville, Arthur Siegel, Elisse Boyd, Francis Lemarque, Herbert Farjeon, June Carroll, Michael Brown, Peter DeVries, Ronny Graham, Sheldon Harnick |
 | Orchestra Manager | Meyer Davis |
 | Production Supervisor | Leonard Sillman |
-| Sketches | Mel Brooks, Ronny Graham |
 | additional material | Roger Price |
 | assistant to mr. becher | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. du bois | Mason Arvold |
@@ -684,7 +693,6 @@ No orchestra credits recorded.
 | music | Arthur Siegel |
 | orchestra manager | Meyer Davis |
 | production supervisor | Leonard Sillman |
-| sketches | Ronny Graham |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 

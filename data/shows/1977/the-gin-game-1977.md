@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "DL Coburn"
+      person_id: "20397"
+    - department: "writing"
+      role: "Writer"
+      name: "DL Coburn"
+      person_id: "20397"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -366,10 +374,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -481,8 +489,6 @@ No orchestra credits recorded.
 | Playbill cover art | Paul Davis |
 | Production Supervisor | Nina Seely |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
-| Writer | DL Coburn |
-| playwright | DL Coburn |
 | production photographer | Zoë Dominic |
 | production supervisor | Nina Seely |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

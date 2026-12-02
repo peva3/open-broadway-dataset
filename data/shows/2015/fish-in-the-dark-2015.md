@@ -278,6 +278,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "Larry David"
+      person_id: "64673"
+    - department: "writing"
+      role: "Playwright"
+      name: "Larry David"
+      person_id: "64673"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -870,13 +878,11 @@ No music credits recorded.
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
 | Original Music | David Yazbek |
-| Playwright | Larry David |
 | Production Management | Aurora Productions |
 | Production Videographer | David Kane |
 | Video Design | Brad Peterson |
 | Voice Coach | Kate Wilson |
 | original music | David Yazbek |
-| writer | Larry David |
 
 ## Box Office
 

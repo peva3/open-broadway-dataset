@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacinto Benavente"
+      person_id: "50037"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacinto Benavente"
+      person_id: "50037"
   producers:
     - role: "producer"
       name: "Paulina Singerman"
@@ -173,10 +181,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jacinto Benavente |
-| playwright | Jacinto Benavente |
+No other credits credits recorded.
 
 ## Box Office
 

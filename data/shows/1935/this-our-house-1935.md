@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allan Fleming"
+      person_id: "3665"
+    - department: "writing"
+      role: "Writer"
+      name: "Allan Fleming"
+      person_id: "3665"
+    - department: "writing"
+      role: "Writer"
+      name: "Joel Schenker"
+      person_id: "56611"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -362,10 +374,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allan Fleming, Joel Schenker |
-| playwright | Allan Fleming |
+No other credits credits recorded.
 
 ## Box Office
 

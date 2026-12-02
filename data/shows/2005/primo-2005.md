@@ -45,6 +45,18 @@ people:
       role: "composer"
       name: "Jonathan Goldstein"
       person_id: "59140"
+    - department: "writing"
+      role: "playwright"
+      name: "Antony Sher"
+      person_id: "6394"
+    - department: "writing"
+      role: "source material (based on \"if this is a man\")"
+      name: "Primo Levi"
+      person_id: "90402"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Antony Sher"
+      person_id: "6394"
     - department: "direction"
       role: "director"
       name: "Richard Wilson"
@@ -485,7 +497,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Antony Sher |
 | Based on <i>If This Is a Man</i> by | Primo Levi |
 | English Translation | Stuart Woolf |
 | Lighting Recreated by | David Howe |
@@ -496,10 +507,8 @@ No guest appearances recorded.
 | Technical Supervisor | Larry Morley |
 | english translation | Stuart Woolf |
 | logo & design | Frank Verlizzo |
-| playwright | Antony Sher |
 | production photographer | Ivan Kyncl |
 | production supervisor | Ernest Hall |
-| source material (based on "if this is a man") | Primo Levi |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Irving Berlin |
 

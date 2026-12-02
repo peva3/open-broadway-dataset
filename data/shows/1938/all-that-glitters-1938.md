@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth Simpson"
+      person_id: "63450"
+    - department: "writing"
+      role: "Writer"
+      name: "John Baragwanath"
+      person_id: "pbp-johnbaragwanath"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Simpson"
+      person_id: "63450"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -341,10 +353,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Baragwanath, Kenneth Simpson |
-| playwright | Kenneth Simpson |
+No other credits credits recorded.
 
 ## Box Office
 

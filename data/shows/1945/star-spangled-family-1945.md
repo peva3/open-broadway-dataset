@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "B Harrison Orkow"
+      person_id: "7922"
+    - department: "writing"
+      role: "Writer"
+      name: "B Harrison Orkow"
+      person_id: "7922"
     - department: "direction"
       role: "director (staging)"
       name: "William Castle"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | B Harrison Orkow |
-| playwright | B Harrison Orkow |
+No other credits credits recorded.
 
 ## Box Office
 

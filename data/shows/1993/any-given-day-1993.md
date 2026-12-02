@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank D Gilroy"
+      person_id: "35347"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank D Gilroy"
+      person_id: "35347"
     - department: "direction"
       role: "director"
       name: "Paul Benedict"
@@ -457,8 +465,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Frank D Gilroy |
-| playwright | Frank D Gilroy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

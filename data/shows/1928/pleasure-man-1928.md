@@ -313,7 +313,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mae West"
+      person_id: "71596"
+    - department: "writing"
+      role: "Writer"
+      name: "Mae West"
+      person_id: "71596"
   producers:
     - role: "producer"
       name: "Carl Reed"
@@ -498,10 +506,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mae West |
-| playwright | Mae West |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Cushing"
+      person_id: "105344"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Cushing"
+      person_id: "105344"
     - department: "direction"
       role: "director (staging)"
       name: "Hamilton MacFadden"
@@ -274,10 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Tom Cushing |
-| playwright | Tom Cushing |
+No other credits credits recorded.
 
 ## Box Office
 

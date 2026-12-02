@@ -148,6 +148,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Pamela Hansford Johnson"
+      person_id: "pbp-pamelahansfordjohnson"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Kitty Black"
+      person_id: "pbp-kittyblack"
     - department: "direction"
       role: "director"
       name: "Peter Coe"
@@ -390,11 +406,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Kitty Black, Pamela Hansford Johnson |
 | Produced By Arrangement With | H.M. Tennent, Ltd. |
 | Production Supervisor | Will Steven Armstrong |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
 
 ## Box Office
 

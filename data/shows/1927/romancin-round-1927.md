@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conrad Westervelt"
+      person_id: "19515"
+    - department: "writing"
+      role: "Writer"
+      name: "Conrad Westervelt"
+      person_id: "19515"
     - department: "direction"
       role: "director"
       name: "CT Davis"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Conrad Westervelt |
-| playwright | Conrad Westervelt |
+No other credits credits recorded.
 
 ## Box Office
 

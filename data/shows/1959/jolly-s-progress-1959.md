@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lonnie Coleman"
+      person_id: "68486"
+    - department: "writing"
+      role: "Writer"
+      name: "Lonnie Coleman"
+      person_id: "68486"
     - department: "direction"
       role: "director"
       name: "Alex Segal"
@@ -468,10 +476,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Adam\'s Way" | Lonnie Coleman |
-| Writer | Lonnie Coleman |
 | assistant to mr. coffin | Joe Codari |
 | assistant to mr. jenkins | William Wallace Bellin |
-| playwright | Lonnie Coleman |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

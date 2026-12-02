@@ -86,6 +86,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -662,10 +670,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -790,11 +798,9 @@ No orchestra credits recorded.
 | Fight Captain | Carrie Coon |
 | General Management | RichardsCliman Inc |
 | Original Production | Steppenwolf Theatre Company |
-| Playwright | Edward Albee |
 | Production Photographer | Michael Brosilow |
 | Subsequent Production | Arena Stage |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
-| playwright | Edward Albee |
 
 ## Box Office
 

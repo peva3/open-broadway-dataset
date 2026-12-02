@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Baldwin"
+      person_id: "51193"
+    - department: "writing"
+      role: "Writer"
+      name: "James Baldwin"
+      person_id: "51193"
     - department: "direction"
       role: "director"
       name: "Frank Silvera"
@@ -316,10 +324,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -437,10 +445,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Baldwin |
-| playwright | James Baldwin |
+No other credits credits recorded.
 
 ## Box Office
 

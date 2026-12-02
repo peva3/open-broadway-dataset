@@ -507,6 +507,10 @@ people:
       role: "Vocal Arrangements"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -941,7 +945,6 @@ No orchestra credits recorded.
 | music contractor | John Monaco |
 | production coordinator | Arthur Anagnostou |
 | production photographer | Martha Swope |
-| source material (based on novel) | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

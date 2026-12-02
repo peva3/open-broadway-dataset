@@ -671,6 +671,14 @@ people:
       role: "Vocal Arrangements"
       name: "John Lesko"
       person_id: "57977"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Bradford Ropes"
+      person_id: "12603"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
@@ -2018,10 +2026,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2258,9 +2266,7 @@ No guest appearances recorded.
 | Lead Ins and Crossovers | Bradford Ropes, Mark Bramble, Michael Stewart |
 | Lyrics | Al Dubin |
 | Music | Harry Warren |
-| bookwriter | Michael Stewart |
 | dance captain | Debra Pigliavento |
-| source material (based on novel) | Bradford Ropes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

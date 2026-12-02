@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Galsworthy"
+      person_id: "57520"
+    - department: "writing"
+      role: "Writer"
+      name: "John Galsworthy"
+      person_id: "57520"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Hopkins"
@@ -330,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Galsworthy |
-| playwright | John Galsworthy |
+No other credits credits recorded.
 
 ## Box Office
 

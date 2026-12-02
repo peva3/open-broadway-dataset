@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Crane Wilbur"
+      person_id: "20016"
+    - department: "writing"
+      role: "Writer"
+      name: "Crane Wilbur"
+      person_id: "20016"
     - department: "direction"
       role: "director (staging)"
       name: "Dmitri Ostrov"
@@ -253,8 +261,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | George L Miller |
-| Writer | Crane Wilbur |
-| playwright | Crane Wilbur |
 
 ## Box Office
 

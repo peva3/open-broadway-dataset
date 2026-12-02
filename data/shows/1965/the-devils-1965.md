@@ -523,6 +523,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Whiting"
+      person_id: "58829"
+    - department: "writing"
+      role: "Writer"
+      name: "John Whiting"
+      person_id: "58829"
     - department: "direction"
       role: "director"
       name: "Michael Cacoyannis"
@@ -865,10 +873,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Based upon "The Devils of Loudun" | Aldous Huxley |
 | Sound Consultant | Robert Liftin |
-| Writer | John Whiting |
 | assistant to motley | Don Foote |
 | assistant to mr. ter-artunian | Klaus Holm |
-| playwright | John Whiting |
 | production assistant | Davina Crawford |
 | production associate | Hildy Parks |
 | sound consultant | Robert Liftin |

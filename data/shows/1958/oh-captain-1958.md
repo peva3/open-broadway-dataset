@@ -686,6 +686,14 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Alec Coppel"
+      person_id: "2383"
+    - department: "writing"
+      role: "Writer"
+      name: "Al Morgan"
+      person_id: "1643"
     - department: "direction"
       role: "choreographer"
       name: "James Starbuck"
@@ -969,10 +977,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1184,7 +1192,6 @@ No orchestra credits recorded.
 | Lyrics | Jay Livingston, Ray Evans |
 | Music | Jay Livingston, Ray Evans |
 | Musical Contractor | Constantine Merjos |
-| Writer | Al Morgan |
 | assistant to mr. blackton | Peter Howard |
 | assistant to mr. ferrer | Vincent Donahue |
 | assistant to mr. starbuck | Victor Griffin |
@@ -1193,7 +1200,6 @@ No orchestra credits recorded.
 | music arrangements | Jay Blackton |
 | music contractor | Constantine Merjos |
 | production associate | Sylvia Drulie |
-| source material (based on screenplay) | Alec Coppel |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Milton Silver"
+      person_id: "80144"
+    - department: "writing"
+      role: "Writer"
+      name: "Edgar M Schoenberg"
+      person_id: "26925"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Silver"
+      person_id: "80144"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
@@ -266,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edgar M Schoenberg, Milton Silver |
-| playwright | Milton Silver |
+No other credits credits recorded.
 
 ## Box Office
 

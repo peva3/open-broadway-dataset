@@ -584,6 +584,14 @@ people:
       role: "Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (suggested by memoirs)"
+      name: "Gypsy Rose Lee"
+      person_id: "42489"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -1618,10 +1626,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1907,11 +1915,9 @@ No guest appearances recorded.
 | Suggested by the memoirs of | Gypsy Rose Lee |
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervisor | Juniper Street Productions |
-| bookwriter | Arthur Laurents |
 | dance captain | Bill Bateman |
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Paul Kolnik |
-| source material (suggested by memoirs) | Gypsy Rose Lee |
 | technical supervisor | Juniper Street Productions |
 
 ## Box Office

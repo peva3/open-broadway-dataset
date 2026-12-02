@@ -433,6 +433,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dan Totheroh"
+      person_id: "20758"
+    - department: "writing"
+      role: "Writer"
+      name: "Dan Totheroh"
+      person_id: "20758"
+    - department: "writing"
+      role: "Writer"
+      name: "George O'Neil"
+      person_id: "39192"
     - department: "direction"
       role: "director (staging)"
       name: "Melvyn Douglas"
@@ -652,10 +664,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dan Totheroh, George O'Neil |
-| playwright | Dan Totheroh |
+No other credits credits recorded.
 
 ## Box Office
 

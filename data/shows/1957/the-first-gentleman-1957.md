@@ -251,6 +251,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Norman Ginsbury"
+      person_id: "85408"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Ginsbury"
+      person_id: "85408"
     - department: "direction"
       role: "director"
       name: "Tyrone Guthrie"
@@ -491,10 +499,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,8 +642,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Arthur C. Twitchell, Jr. |
-| Writer | Norman Ginsbury |
-| playwright | Norman Ginsbury |
 
 ## Box Office
 

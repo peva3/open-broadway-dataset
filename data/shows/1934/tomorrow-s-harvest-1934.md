@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hans Rastede"
+      person_id: "43118"
+    - department: "writing"
+      role: "Writer"
+      name: "Hans Rastede"
+      person_id: "43118"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hans Rastede |
-| playwright | Hans Rastede |
+No other credits credits recorded.
 
 ## Box Office
 

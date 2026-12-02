@@ -82,7 +82,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
   producers: []
   crew: []
   orchestra: []
@@ -218,9 +222,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Eugene O'Neill |
+No other credits credits recorded.
 
 ## Box Office
 

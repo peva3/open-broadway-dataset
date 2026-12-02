@@ -151,6 +151,14 @@ people:
       role: "Composer"
       name: "Adrian Johnston"
       person_id: "1161"
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Whelan"
+      person_id: "89475"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Whelan"
+      person_id: "89475"
     - department: "direction"
       role: "director"
       name: "Michael Attenborough"
@@ -518,8 +526,6 @@ No orchestra credits recorded.
 | Photographer | Henry Grossman |
 | Promotions | Leanne Schanzer Promotions |
 | Set Design | David Jenkins |
-| Writer | Peter Whelan |
-| playwright | Peter Whelan |
 | production associate | Jennifer Wollerman |
 | promotions | Leanne Schanzer Promotions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

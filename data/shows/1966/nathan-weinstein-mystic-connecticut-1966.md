@@ -204,6 +204,14 @@ people:
       role: "Incidental Music"
       name: "Joseph Garvey"
       person_id: "59611"
+    - department: "writing"
+      role: "playwright"
+      name: "David Rayfiel"
+      person_id: "22186"
+    - department: "writing"
+      role: "Writer"
+      name: "David Rayfiel"
+      person_id: "22186"
     - department: "direction"
       role: "director"
       name: "Peter Kass"
@@ -437,8 +445,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Joseph Garvey |
-| Writer | David Rayfiel |
-| playwright | David Rayfiel |
 
 ## Box Office
 

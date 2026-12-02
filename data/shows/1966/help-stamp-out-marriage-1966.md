@@ -81,6 +81,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Keith Waterhouse"
+      person_id: "63034"
+    - department: "writing"
+      role: "Writer"
+      name: "Keith Waterhouse"
+      person_id: "63034"
+    - department: "writing"
+      role: "Writer"
+      name: "Willis Hall"
+      person_id: "pbp-willishall"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -285,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Keith Waterhouse, Willis Hall |
-| playwright | Keith Waterhouse |
+No other credits credits recorded.
 
 ## Box Office
 

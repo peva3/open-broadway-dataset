@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Jacques Bernard"
+      person_id: "53827"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Jacques Bernard"
+      person_id: "53827"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -170,10 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jean Jacques Bernard |
-| playwright | Jean Jacques Bernard |
+No other credits credits recorded.
 
 ## Box Office
 

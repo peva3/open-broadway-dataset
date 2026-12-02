@@ -125,6 +125,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Hackett"
+      person_id: "2097"
+    - department: "writing"
+      role: "Writer"
+      name: "Frances Goodrich"
+      person_id: "34643"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Hackett"
+      person_id: "2097"
+    - department: "writing"
+      role: "Source Material"
+      name: "E.P. O'Donnell"
+      person_id: "pbp-epodonnell"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -324,10 +340,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Supervisor | Peggy Clark |
 | Production Assistant | Richard Beckhard |
-| Source Material | E.P. O'Donnell |
-| Writer | Albert Hackett, Frances Goodrich |
 | costume supervisor | Peggy Clark |
-| playwright | Albert Hackett |
 | production assistant | Richard Beckhard |
 | theatre owner / operator | Select Operating Corporation |
 

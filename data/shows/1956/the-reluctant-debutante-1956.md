@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Douglas Home"
+      person_id: "110514"
+    - department: "writing"
+      role: "Writer"
+      name: "William Douglas Home"
+      person_id: "110514"
     - department: "direction"
       role: "director"
       name: "Cyril Ritchard"
@@ -375,8 +383,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | EP Clift |
 | Produced in association with | Loew's, Inc |
-| Writer | William Douglas Home |
-| playwright | William Douglas Home |
 | production assistant | Sallie Wilensky |
 
 ## Box Office

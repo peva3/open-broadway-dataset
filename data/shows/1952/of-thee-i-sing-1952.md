@@ -581,6 +581,10 @@ people:
       role: "Musical Supervisor"
       name: "David Craig"
       person_id: "21641"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "director"
       name: "George S Kaufman"
@@ -958,7 +962,6 @@ No orchestra credits recorded.
 | Production Associate | Charles F. Spalding, William Tiernan |
 | Production Coordinator | Ann Noyes |
 | assistant to irene sharaff | Florence Klotz |
-| bookwriter | Morrie Ryskind |
 | music contractor | Meyer Davis |
 | production associate | William Tiernan |
 | production coordinator | Ann Noyes |

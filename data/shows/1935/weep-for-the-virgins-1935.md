@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nellise Child"
+      person_id: "84372"
+    - department: "writing"
+      role: "Writer"
+      name: "Nellise Child"
+      person_id: "84372"
     - department: "direction"
       role: "director (staging)"
       name: "Cheryl Crawford"
@@ -430,10 +438,7 @@ No stage crew credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nellise Child |
-| playwright | Nellise Child |
+No other credits credits recorded.
 
 ## Box Office
 

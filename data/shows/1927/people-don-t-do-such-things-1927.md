@@ -82,7 +82,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edgar M Schoenberg"
+      person_id: "26925"
+    - department: "writing"
+      role: "Writer"
+      name: "Lyon Mearson"
+      person_id: "70529"
+    - department: "writing"
+      role: "Writer"
+      name: "Edgar M Schoenberg"
+      person_id: "26925"
   producers:
     - role: "producer"
       name: "A L Jones"
@@ -230,10 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edgar M Schoenberg, Lyon Mearson |
-| playwright | Edgar M Schoenberg |
+No other credits credits recorded.
 
 ## Box Office
 

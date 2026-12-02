@@ -622,6 +622,14 @@ people:
       role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "source material (suggested by memoirs)"
+      name: "Gypsy Rose Lee"
+      person_id: "42489"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -1553,10 +1561,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1837,7 +1845,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Jim Laev |
 | Special Promotions | Margery Singer Company |
 | Suggested by the Memoirs of | Gypsy Rose Lee |
-| bookwriter | Arthur Laurents |
 | concert master | Ann Labin |
 | dance captain | Pamela Remler |
 | dialect coach | Timothy Monich |
@@ -1845,7 +1852,6 @@ No guest appearances recorded.
 | musical coordinator | Michael Keller |
 | production photographer | Joan Marcus |
 | production supervisor | Arthur Siccardi |
-| source material (suggested by memoirs) | Gypsy Rose Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

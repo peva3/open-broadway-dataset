@@ -221,6 +221,18 @@ people:
       role: "composer (original music)"
       name: "Maury Yeston"
       person_id: "77278"
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Edna Ferber"
+      person_id: "27428"
     - department: "direction"
       role: "assistant director"
       name: "David Hilder"
@@ -778,10 +790,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -958,9 +970,7 @@ No orchestra credits recorded.
 | Animals | Bill Berloni |
 | Original Music | Maury Yeston |
 | Photographer | Joan Marcus |
-| Writer | Edna Ferber, George S Kaufman |
 | animal trainer | William Berloni |
-| playwright | George S Kaufman |
 | production photographer | Joan Marcus |
 | theatre owner/operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

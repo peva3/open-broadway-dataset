@@ -423,6 +423,14 @@ people:
       role: "Additional Music and Vocal Arrangements"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Tullio Pinelli"
+      person_id: "106309"
     - department: "direction"
       role: "associate choreographer"
       name: "Corinne McFadden"
@@ -1268,10 +1276,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1530,7 +1538,6 @@ No guest appearances recorded.
 | Produced in Association with | Edwin W Schloss |
 | Production Photography | Paul Kolnik |
 | Production Supervisor | Arthur P Siccardi |
-| bookwriter | Neil Simon |
 | conceiver | Bob Fosse |
 | dance captain | Reginald Holden Jennings |
 | for clear channel entertainment | Jennifer Costello |
@@ -1538,7 +1545,6 @@ No guest appearances recorded.
 | music copyist | Kaye Houston Music |
 | production photographer | Paul Kolnik |
 | production supervisor | Arthur Siccardi |
-| source material (based on screenplay) | Tullio Pinelli |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

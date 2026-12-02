@@ -360,6 +360,18 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Kathryn Forbes"
+      person_id: "62616"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "director"
       name: "Cy Feuer"
@@ -713,12 +725,9 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Supervisor | Jerry Adler |
 | Technical Coordinator | Arthur P Siccardi |
-| bookwriter | Thomas Meehan |
 | music contractor | John Monaco |
 | production photographer | Martha Swope |
 | production supervisor | Jerry Adler |
-| source material (based on play) | John Van+Druten |
-| source material (based on stories) | Kathryn Forbes |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

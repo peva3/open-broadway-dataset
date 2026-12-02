@@ -107,6 +107,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "David Grindley"
@@ -522,9 +530,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Consultant | Kate Wilson |
-| Playwright | Richard Greenberg |
 | Production Photographer | Carol Rosegg |
-| playwright | Richard Greenberg |
 
 ## Box Office
 

@@ -161,6 +161,10 @@ people:
       role: "Incidental Music"
       name: "Jim Doherty"
       person_id: "55472"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
     - department: "direction"
       role: "director"
       name: "Joe Dowling"
@@ -500,7 +504,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Tom Lawlor |
-| Writer | Sean O'Casey |
 | production photographer | Tom Lawlor |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

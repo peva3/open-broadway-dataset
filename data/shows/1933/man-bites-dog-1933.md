@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Lochbiler"
+      person_id: "24024"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Barton"
+      person_id: "6847"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Lochbiler"
+      person_id: "24024"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Barton"
@@ -369,10 +381,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Barton, Don Lochbiler |
-| playwright | Don Lochbiler |
+No other credits credits recorded.
 
 ## Box Office
 

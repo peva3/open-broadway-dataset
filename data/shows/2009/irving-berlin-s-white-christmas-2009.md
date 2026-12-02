@@ -369,6 +369,14 @@ people:
       role: "Dance & Vocal Arrangements"
       name: "Bruce Pomahac"
       person_id: "13234"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Norman Panama"
+      person_id: "85468"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
     - department: "direction"
       role: "choreographer"
       name: "Randy Skinner"
@@ -862,10 +870,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1072,8 +1080,6 @@ No guest appearances recorded.
 | Set Design | Anna Louizos |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | Brian Lynch, Theatretech, Inc. |
-| source material (based on film) | Paramount Pictures Corporation |
-| source material (based on screenplay) | Norman Panama |
 
 ## Box Office
 

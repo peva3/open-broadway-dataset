@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Agnes Christine Johnston"
+      person_id: "1289"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Mitchell Dazey"
+      person_id: "pbp-frankmitchelldazey"
+    - department: "writing"
+      role: "Writer"
+      name: "Agnes Christine Johnston"
+      person_id: "1289"
     - department: "direction"
       role: "director (staging)"
       name: "Worthington Miner"
@@ -262,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Agnes Christine Johnston, Frank Mitchell Dazey |
-| playwright | Agnes Christine Johnston |
+No other credits credits recorded.
 
 ## Box Office
 

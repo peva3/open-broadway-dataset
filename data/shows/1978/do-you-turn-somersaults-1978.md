@@ -60,6 +60,14 @@ people:
       role: "Incidental Music"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "writing"
+      role: "playwright"
+      name: "Aleksei Arbuzov"
+      person_id: "2429"
+    - department: "writing"
+      role: "Writer"
+      name: "Aleksei Arbuzov"
+      person_id: "2429"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -320,8 +328,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Produced in Association with | Cheryl Crawford |
 | Translator | Ariadne Nicolaeff |
-| Writer | Aleksei Arbuzov |
-| playwright | Aleksei Arbuzov |
 
 ## Box Office
 

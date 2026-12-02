@@ -153,6 +153,14 @@ people:
       role: "composer (original music)"
       name: "Justin Ellington"
       person_id: "61568"
+    - department: "writing"
+      role: "playwright"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
     - department: "direction"
       role: "lct managing director"
       name: "Adam Siegel"
@@ -713,10 +721,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -876,12 +884,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Justin Ellington |
 | Photographer | Joan Marcus |
-| Playwright | Jon Robin Baitz |
 | Produced in Association with | Bob Boyett |
 | Rachel Griffiths is appearing with the permission of | Actors' Equity Association |
 | Set Design | John Lee Beatty |
 | Technical Supervision | Patrick Merryman, William Nagle |
-| playwright | Jon Robin Baitz |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

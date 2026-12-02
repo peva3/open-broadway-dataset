@@ -348,6 +348,14 @@ people:
       role: "Musical Supervisor"
       name: "Robert Mandell"
       person_id: "94487"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "associate director"
       name: "Claude Chagrin"
@@ -723,10 +731,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -908,10 +916,8 @@ No orchestra credits recorded.
 | Produced by arrangement with | National Theatre |
 | Production Sound | Robert Maybaum |
 | Tragedians Masks | Randy Echols |
-| Writer | Tom Stoppard |
 | assistant to mr. merrick | Helen Nickerson |
 | musician | Bruce Levine |
-| playwright | Tom Stoppard |
 | production associate | Juliet Taylor |
 
 ## Box Office

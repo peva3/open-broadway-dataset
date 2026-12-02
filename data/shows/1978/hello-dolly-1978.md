@@ -512,6 +512,14 @@ people:
       role: "Dance and Incidental Music Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Thornton Wilder"
+      person_id: "104851"
     - department: "direction"
       role: "choreographer"
       name: "Jack Craig"
@@ -713,10 +721,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -913,10 +921,8 @@ No orchestra credits recorded.
 | Music | Jerry Herman |
 | Produced In Conjunction | Charles Lowe Productions, Inc. |
 | Production Supervisor | Jerry Herman |
-| bookwriter | Michael Stewart |
 | dance captain | Ron Crofoot |
 | production supervisor | Jerry Herman |
-| source material (based on play) | Thornton Wilder |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -168,6 +168,14 @@ people:
       role: "Incidental Music"
       name: "Lukas Foss"
       person_id: "70157"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -394,8 +402,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Dudley Fitts, Robert Fitzgerald |
-| Writer | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Theodore Mann"
@@ -355,10 +363,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -484,10 +492,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Assistant | Jonathan Sand, Randy Warren |
 | Production Associate | Linda Howes |
-| Writer | Eugene O'Neill |
 | assistant to mr. fisher | Marc B Weiss |
 | assistant to mr. taylor | Charles Gelatt |
-| playwright | Eugene O'Neill |
 | production assistant | Randy Warren |
 | production associate | Linda Howes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

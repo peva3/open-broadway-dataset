@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Osborne"
+      person_id: "58272"
+    - department: "writing"
+      role: "Writer"
+      name: "John Osborne"
+      person_id: "58272"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
@@ -296,10 +304,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -411,8 +419,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music for songs by | Tom Eastwood |
 | Setting, Lighting and Costumes Supervisor | Howard Bay |
-| Writer | John Osborne |
-| playwright | John Osborne |
 
 ## Box Office
 

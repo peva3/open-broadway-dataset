@@ -287,6 +287,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conor Cruise O'Brien"
+      person_id: "19486"
+    - department: "writing"
+      role: "Writer"
+      name: "Conor Cruise O'Brien"
+      person_id: "19486"
     - department: "direction"
       role: "director"
       name: "Gordon Davidson"
@@ -553,8 +561,6 @@ No orchestra credits recorded.
 | Film sequences | Group One Productions, Jack Coddington, Sterling Johnson |
 | Produced arrangement with | Elliot Martin |
 | Produced by Arrangement with | George W George |
-| Writer | Conor Cruise O'Brien |
-| playwright | Conor Cruise O'Brien |
 
 ## Box Office
 

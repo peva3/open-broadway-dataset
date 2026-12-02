@@ -214,6 +214,14 @@ people:
       role: "Music Supervisor"
       name: "Alex Weston"
       person_id: "pbp-alexweston"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Sam Gold"
@@ -639,10 +647,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -801,14 +809,12 @@ No guest appearances recorded.
 | Music Coordinator | Seymour Red Press |
 | Music Preparation and Copying | Cory Davis |
 | Original Music | Philip Glass |
-| Playwright | William Shakespeare |
 | Production Management | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
 | Special Effects | Jeremy Chernick |
 | Text Consultant | Michael Sexton |
 | Vocal Coach | Andrew Wade |
 | original score | Philip Glass |
-| playwright | William Shakespeare |
 
 ## Box Office
 

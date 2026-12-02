@@ -375,6 +375,10 @@ people:
       role: "Orchestrations"
       name: "Duncan Sheik"
       person_id: "25938"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Frank Wedekind"
+      person_id: "36078"
     - department: "direction"
       role: "director"
       name: "Michael Arden"
@@ -1286,10 +1290,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1496,7 +1500,6 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | US Sound Associate | Josh Liebert |
 | general management | DTE Management |
-| source material (based on play) | Frank Wedekind |
 
 ## Box Office
 

@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Ackroyd"
+      person_id: "88994"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Ackroyd"
+      person_id: "88994"
     - department: "direction"
       role: "director"
       name: "Patrick Garland"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | Commissioned by | ACT Productions, ATG Entertainment |
 | Design | Christopher Woods |
 | Production Supervisor | Tech Production Services, Inc. |
-| Writer | Peter Ackroyd |
-| playwright | Peter Ackroyd |
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

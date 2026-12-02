@@ -396,6 +396,14 @@ people:
       role: "Original Dance Music"
       name: "Neil Warner"
       person_id: "84176"
+    - department: "writing"
+      role: "source material (suggested by life and works)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
@@ -1166,10 +1174,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1417,14 +1425,12 @@ No guest appearances recorded.
 | Promotions | TMG - The Marketing Group |
 | Rehearsal Pianist | Cherie Rosen, John Mulcahy |
 | Tympani | Michael Hinton |
-| Writer | Dale Wasserman |
 | costume assistant | Rachel Attridge |
 | fight captain | Richard Montoya |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Michael Keller |
 | production photographer | Joan Marcus |
 | settings/costumes | "ii" Paul Brown |
-| source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

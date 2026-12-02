@@ -384,6 +384,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "director (staging)"
       name: "Moss Hart"
@@ -620,10 +628,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Moss Hart |
-| playwright | Moss Hart |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Jacobs"
+      person_id: "78805"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Jacobs"
+      person_id: "78805"
     - department: "direction"
       role: "director"
       name: "Robert Drivas"
@@ -395,8 +403,6 @@ No orchestra credits recorded.
 | Logo Art | Frank Verlizzo |
 | Photographer | Joe Abeles Studio |
 | Production Supervisor | Larry Forde |
-| Writer | Michael Jacobs |
-| playwright | Michael Jacobs |
 | production photographer | Joe Abeles Studio |
 | theatre operator | Arthur Rubin |
 | theatre owner | David J Cogan |

@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alexander Woollcott"
+      person_id: "2725"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexander Woollcott"
+      person_id: "2725"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director"
       name: "Alexander Woollcott"
@@ -344,8 +356,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Dale's Gowns and Hats | Bruck-Weiss |
 | Miss Gillmore's and Miss Maricle's gowns | Hattie Carnegie |
-| Writer | Alexander Woollcott, George S Kaufman |
-| playwright | Alexander Woollcott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

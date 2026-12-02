@@ -150,6 +150,22 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "musical adaptation"
+      name: "Michael Dansicker"
+      person_id: "78581"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Music Adaptation"
+      name: "Michael Dansicker"
+      person_id: "78581"
     - department: "direction"
       role: "Director"
       name: "John Dexter"
@@ -462,16 +478,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Adaptation | Michael Dansicker |
 | Music Arrangements | Michael Dansicker |
 | Photographer | Ken Howard |
 | Poster Design | Gilbert Lesser |
 | Production Coordinator | Mary T Nealon |
 | Voice and Dialect Consultant | Cindia Huppeler |
-| Writer | Tennessee Williams |
 | glass figurines | The Glass Garden |
-| musical adaptation | Michael Dansicker |
-| playwright | Tennessee Williams |
 | production coordinator | Mary Nealon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | voice and dialect consultant | Cindia Huppeler |

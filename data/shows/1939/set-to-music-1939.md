@@ -393,6 +393,10 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "Sketches"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Noel Coward"
@@ -677,7 +681,6 @@ No orchestra credits recorded.
 | Serge | Sanders Draper |
 | She | Beatrice Lillie |
 | Singer | Eva Otega |
-| Sketches | Noel Coward |
 | Society Woman's Friend | Rosemary Lomax |
 | Special Arrangement for "Never Again" | Will Irwin |
 | The Countess | Beatrice Lillie |

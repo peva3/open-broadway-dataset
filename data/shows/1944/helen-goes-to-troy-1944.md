@@ -531,6 +531,10 @@ people:
       role: "Choral Director"
       name: "Irving Landau"
       person_id: "48774"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Gottfried Reinhardt"
+      person_id: "41382"
     - department: "direction"
       role: "director"
       name: "Herbert Graf"
@@ -807,7 +811,6 @@ No orchestra credits recorded.
 | Music | Jacques Offenbach |
 | New Book | Gottfried Reinhardt, John Meehan, Jr. |
 | New Musical Version | EW Korngold |
-| bookwriter | Gottfried Reinhardt |
 
 ## Box Office
 

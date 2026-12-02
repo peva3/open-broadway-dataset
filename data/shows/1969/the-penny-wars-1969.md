@@ -293,6 +293,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elliott Baker"
+      person_id: "30067"
+    - department: "writing"
+      role: "Writer"
+      name: "Elliott Baker"
+      person_id: "30067"
     - department: "direction"
       role: "director"
       name: "Barbara Harris"
@@ -535,10 +543,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elliott Baker |
-| playwright | Elliott Baker |
+No other credits credits recorded.
 
 ## Box Office
 

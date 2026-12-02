@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Wallsten"
+      person_id: "94957"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Wallsten"
+      person_id: "94957"
+    - department: "writing"
+      role: "Writer"
+      name: "Mignon G. Eberhart"
+      person_id: "pbp-mignongeberhart"
     - department: "direction"
       role: "director"
       name: "Luther Greene"
@@ -284,10 +296,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mignon G. Eberhart, Robert Wallsten |
-| playwright | Robert Wallsten |
+No other credits credits recorded.
 
 ## Box Office
 

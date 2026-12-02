@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Bobby Clark"
+      person_id: "12259"
     - department: "direction"
       role: "director"
       name: "John Kennedy"
@@ -387,11 +399,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Bobby Clark |
-| Writer | Molière |
-| playwright | Molière |
+No other credits credits recorded.
 
 ## Box Office
 

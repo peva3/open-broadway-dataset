@@ -577,6 +577,14 @@ people:
       role: "Vocal Arrangements"
       name: "Samuel Krachmalnick"
       person_id: "98367"
+    - department: "writing"
+      role: "adaptation"
+      name: "Max Hampton"
+      person_id: "77343"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Max Hampton"
+      person_id: "77343"
     - department: "direction"
       role: "choreographer"
       name: "Lee Scott"
@@ -905,9 +913,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional lyrics | Paul Nassau |
 | Additional music | Paul Nassau |
-| Book Adaptation | Max Hampton |
 | Music | Gordon Duffy |
-| adaptation | Max Hampton |
 | costumes | J Michael Travis |
 
 ## Box Office

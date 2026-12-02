@@ -90,6 +90,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonid Andreyev"
+      person_id: "66496"
     - department: "direction"
       role: "director"
       name: "Celia Avramo"
@@ -233,9 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Leonid Andreyev |
+No other credits credits recorded.
 
 ## Box Office
 

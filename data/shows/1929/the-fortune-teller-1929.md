@@ -448,6 +448,14 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "librettist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "writing"
+      role: "Libretto"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -661,9 +669,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Harry B Smith |
 | Music | Victor Herbert |
-| librettist | Harry B Smith |
 
 ## Box Office
 

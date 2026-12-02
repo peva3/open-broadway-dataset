@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas A Johnstone"
+      person_id: "104324"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas A Johnstone"
+      person_id: "104324"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -327,8 +335,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Jingles | William B Friedlander |
-| Writer | Thomas A Johnstone |
-| playwright | Thomas A Johnstone |
 
 ## Box Office
 

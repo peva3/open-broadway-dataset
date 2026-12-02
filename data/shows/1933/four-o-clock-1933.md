@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nan O'Reilly"
+      person_id: "83372"
+    - department: "writing"
+      role: "Writer"
+      name: "Rupert Darrell"
+      person_id: "96871"
+    - department: "writing"
+      role: "Writer"
+      name: "Nan O'Reilly"
+      person_id: "83372"
     - department: "direction"
       role: "director (staging)"
       name: "Rupert Darrell"
@@ -326,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Nan O'Reilly, Rupert Darrell |
-| playwright | Nan O'Reilly |
+No other credits credits recorded.
 
 ## Box Office
 

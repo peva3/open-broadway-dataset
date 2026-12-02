@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Hogan"
+      person_id: "104533"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Duggan"
+      person_id: "104438"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Hogan"
+      person_id: "104533"
     - department: "direction"
       role: "director"
       name: "Melville Burke"
@@ -345,10 +357,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Thomas Duggan, Thomas Hogan |
-| playwright | Thomas Hogan |
+No other credits credits recorded.
 
 ## Box Office
 

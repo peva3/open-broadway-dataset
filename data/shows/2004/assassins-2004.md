@@ -282,6 +282,14 @@ people:
       role: "Music Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Charles S. Gilbert Jr."
+      person_id: "16933"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Weidman"
+      person_id: "58806"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -1076,10 +1084,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1298,13 +1306,11 @@ No guest appearances recorded.
 | Rehearsal Pianist | Nicholas Archer, Paul Ford |
 | Roundabout Technical Supervisor | Steve Beers |
 | Synthesizer Programmer | Bruce Samuels |
-| bookwriter | John Weidman |
 | italian language coach | Franco D'Allesandro |
 | music copyist | Emily Grishman Music Preparation |
 | production assistant | David Solomon |
 | rehearsal pianist | Paul Ford |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on idea) | Charles S. Gilbert Jr. |
 | synthesizer programmer | Bruce Samuels |
 | theatre manager | Matthew Mundinger |
 

@@ -131,7 +131,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Saxon Kling"
+      person_id: "98895"
+    - department: "writing"
+      role: "Writer"
+      name: "Saxon Kling"
+      person_id: "98895"
   producers:
     - role: "producer"
       name: "Oliver D Bailey"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Saxon Kling |
-| playwright | Saxon Kling |
+No other credits credits recorded.
 
 ## Box Office
 

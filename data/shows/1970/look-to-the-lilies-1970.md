@@ -397,6 +397,14 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leonard Spigelgass"
+      person_id: "66455"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "William E Barrett"
+      person_id: "110535"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -673,9 +681,7 @@ No orchestra credits recorded.
 | Dance Captain | Maria Di Dia |
 | Lyrics | Sammy Cahn |
 | Music | Jule Styne |
-| bookwriter | Leonard Spigelgass |
 | dance captain | Maria Di Dia |
-| source material (based on novel) | William E Barrett |
 
 ## Box Office
 

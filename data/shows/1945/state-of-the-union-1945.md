@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -440,8 +452,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Gowns | Hattie Carnegie |
-| Writer | Howard Lindsay, Russel Crouse |
-| playwright | Howard Lindsay |
 | theatre owner / operator | Howard Lindsay |
 
 ## Box Office

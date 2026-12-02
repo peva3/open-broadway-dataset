@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aimee Stuart"
+      person_id: "1499"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Stewart"
+      person_id: "pbp-philipstewart"
+    - department: "writing"
+      role: "Writer"
+      name: "Aimee Stuart"
+      person_id: "1499"
     - department: "direction"
       role: "director (staging)"
       name: "Auriol Lee"
@@ -317,10 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aimee Stuart, Philip Stewart |
-| playwright | Aimee Stuart |
+No other credits credits recorded.
 
 ## Box Office
 

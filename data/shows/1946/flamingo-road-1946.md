@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Wilder"
+      person_id: "94998"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Wilder"
+      person_id: "94998"
+    - department: "writing"
+      role: "Writer"
+      name: "Sally Wilder"
+      person_id: "pbp-sallywilder"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -363,8 +375,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From "Flamingo Road" | Robert Wilder |
-| Writer | Robert Wilder, Sally Wilder |
-| playwright | Robert Wilder |
 
 ## Box Office
 

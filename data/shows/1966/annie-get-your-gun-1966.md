@@ -741,6 +741,10 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
     - department: "direction"
       role: "choreographer"
       name: "Danny Daniels"
@@ -1075,7 +1079,6 @@ No orchestra credits recorded.
 | Lyrics | Irving Berlin |
 | Music | Irving Berlin |
 | book revisions | Dorothy Fields |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Haggart"
+      person_id: "57633"
+    - department: "writing"
+      role: "Writer"
+      name: "John Haggart"
+      person_id: "57633"
     - department: "direction"
       role: "director (staging)"
       name: "John Roche"
@@ -280,8 +288,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | John Tuerk |
-| Writer | John Haggart |
-| playwright | John Haggart |
 
 ## Box Office
 

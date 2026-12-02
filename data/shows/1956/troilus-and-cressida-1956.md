@@ -308,6 +308,14 @@ people:
       role: "Incidental Music"
       name: "Frederick Marshall"
       person_id: "36990"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "Bernard Hepton"
@@ -617,12 +625,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Elizabeth Montgomery |
-| Playwright | William Shakespeare |
 | Produced under the management of | S Hurok |
 | Scenic Supervisor | Mordecai Gorelik |
 | Tour Manager | Douglas Morris |
 | costume supervisor | Elizabeth Montgomery |
-| playwright | William Shakespeare |
 | scenic supervisor | Mordecai Gorelik |
 | theatre owner / operator | The Shubert Organization |
 

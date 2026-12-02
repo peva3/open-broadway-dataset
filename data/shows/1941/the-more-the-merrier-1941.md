@@ -265,6 +265,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irvin Pincus"
+      person_id: "48710"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Gabrielson"
+      person_id: "35470"
+    - department: "writing"
+      role: "Writer"
+      name: "Irvin Pincus"
+      person_id: "48710"
     - department: "direction"
       role: "director (staging)"
       name: "Otto Preminger"
@@ -469,10 +481,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Gabrielson, Irvin Pincus |
-| playwright | Irvin Pincus |
+No other credits credits recorded.
 
 ## Box Office
 

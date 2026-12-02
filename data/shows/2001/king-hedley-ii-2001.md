@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "director of marketing"
       name: "Carla J Simpson"
@@ -604,10 +612,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -746,11 +754,9 @@ No orchestra credits recorded.
 | Assistant Set Design | Jerome Martin, Robert John Andrusko |
 | Fight Captain | Keith Randolph Smith |
 | Photographer | Joan Marcus |
-| Playwright | August Wilson |
 | Promotions | The Walton Group |
 | Technical Supervision | Unitech II, Corp |
 | fight captain | Keith Randolph Smith |
-| playwright | August Wilson |
 | promotions | The Walton Group |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

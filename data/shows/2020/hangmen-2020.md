@@ -197,6 +197,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "fight choreographer"
       name: "J David Brimmer"
@@ -614,7 +618,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Captain | Sebastian Beacon |
 | General Management | Bespoke Theatricals |
-| Playwright | Martin McDonagh |
 | Production Management | Hudson Theatrical Associates |
 | author | Martin McDonagh |
 | dialects | Stephen Gabis |

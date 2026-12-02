@@ -182,6 +182,14 @@ people:
       role: "Lullaby Composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Maxine Wood"
+      person_id: "77519"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxine Wood"
+      person_id: "77519"
     - department: "direction"
       role: "director"
       name: "Margo Jones"
@@ -414,9 +422,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | George McLain |
-| Writer | Maxine Wood |
 | assistant to mr. oenslager | Charles Elson |
-| playwright | Maxine Wood |
 
 ## Box Office
 

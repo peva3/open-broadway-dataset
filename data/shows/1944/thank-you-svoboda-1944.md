@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "HS Kraft"
+      person_id: "42821"
+    - department: "writing"
+      role: "Source Material"
+      name: "John Pen"
+      person_id: "pbp-johnpen"
     - department: "direction"
       role: "director"
       name: "H S Kraft"
@@ -325,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | John Pen |
-| Writer | HS Kraft |
+No other credits credits recorded.
 
 ## Box Office
 

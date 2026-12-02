@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry James Smith"
+      person_id: "44094"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry James Smith"
+      person_id: "44094"
     - department: "direction"
       role: "director (staging)"
       name: "Harrison Grey Fiske"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry James Smith |
-| playwright | Harry James Smith |
+No other credits credits recorded.
 
 ## Box Office
 

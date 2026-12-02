@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Shyre"
+      person_id: "87987"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Shyre"
+      person_id: "87987"
     - department: "direction"
       role: "technical director"
       name: "Jeremiah Harris Associates"
@@ -333,8 +341,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Pianist | Dennis Buck |
 | Produced in Association with | Warner / Chappell Music, Inc. |
-| Writer | Paul Shyre |
-| playwright | Paul Shyre |
 | production assistant | Doug Lange |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

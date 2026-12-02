@@ -141,6 +141,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Rabe"
+      person_id: "22174"
     - department: "direction"
       role: "nysf director of play development"
       name: "Gail Merrifield"
@@ -410,7 +414,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | nysf production supervisor | Jason Steven Cohen |
-| playwright | David Rabe |
 | production photographer | George E Joseph |
 
 ## Box Office

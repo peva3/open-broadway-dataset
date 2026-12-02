@@ -272,6 +272,14 @@ people:
       role: "composer"
       name: "Michael Friedman"
       person_id: "78676"
+    - department: "writing"
+      role: "adaptation"
+      name: "Rob Barron"
+      person_id: "93580"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -818,13 +826,11 @@ No guest appearances recorded.
 | Fight Direction | Thomas Schall |
 | In Association with | Douglas Smith |
 | Movement Direction | Nancy Bannon |
-| Playwright | William Shakespeare |
 | Produced in Association with | Jonathan M Tisch, Manny Bello, Peter May |
 | Special Effects | J&amp;M Special Effects |
 | Technical Supervisor | Hudson Theatrical Associates |
 | Vocal Coach | Andrew Wade |
 | Voice Coach | Patsy Rodenburg |
-| adaptation | Rob Barron |
 | moving light programmer | Alex Fogel |
 | music | Jonathan Sanborn |
 | technical supervisor | Hudson Theatrical Associates |

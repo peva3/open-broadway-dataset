@@ -425,6 +425,10 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "choreographer"
       name: "Gemze De+Lappe"
@@ -645,7 +649,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | settings/lighting | Paul C McGuire |
-| source material (based on play) | Lynn Riggs |
 
 ## Box Office
 

@@ -106,6 +106,10 @@ people:
       role: "Musical Director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "writing"
+      role: "librettist"
+      name: "Luigi Illica"
+      person_id: "70113"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -283,9 +287,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| librettist | Luigi Illica |
+No other credits credits recorded.
 
 ## Box Office
 

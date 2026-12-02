@@ -205,6 +205,14 @@ people:
       role: "Incidental Music"
       name: "Ilona Sekacz"
       person_id: "48151"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Howard Davies"
@@ -610,10 +618,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -764,8 +772,6 @@ No orchestra credits recorded.
 | Sound Effects Programming | Dan Tramon |
 | Speech and Dialect Coach | Sam Chwat |
 | Technical Supervisor | Arthur P Siccardi |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -280,6 +280,10 @@ people:
       role: "Musical Director"
       name: "Gershon Kingsley"
       person_id: "40131"
+    - department: "writing"
+      role: "sketches"
+      name: "Jack Wilson"
+      person_id: "50759"
     - department: "direction"
       role: "choreographer"
       name: "Jonathan Lucas"
@@ -530,7 +534,6 @@ No orchestra credits recorded.
 | Original Costumes | Ray Aghayan, Ret Turner |
 | Produced in Association with | Zev Buffman |
 | Production Supervisor | Michael Ross |
-| sketches | Jack Wilson |
 
 ## Box Office
 

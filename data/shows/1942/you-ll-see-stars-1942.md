@@ -444,6 +444,10 @@ people:
       role: "composer"
       name: "Leo Edwards"
       person_id: "66066"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herman Timberg"
+      person_id: "46849"
     - department: "direction"
       role: "choreographer"
       name: "Eric Victor"
@@ -671,7 +675,6 @@ No orchestra credits recorded.
 | Book | Herman Timberg |
 | Lyrics | Herman Timberg |
 | Music | Leo Edwards |
-| bookwriter | Herman Timberg |
 
 ## Box Office
 

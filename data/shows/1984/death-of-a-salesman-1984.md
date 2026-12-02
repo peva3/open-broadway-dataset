@@ -181,6 +181,14 @@ people:
       role: "Incidental Music"
       name: "Alex North"
       person_id: "2530"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Michael Rudman"
@@ -451,10 +459,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -592,8 +600,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Inge Morath |
 | Sound Consultant | Thomas Morse |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 | production associate | Doris Blum |
 | production photographer | Inge Morath |
 | sound consultant | Tom Morse |

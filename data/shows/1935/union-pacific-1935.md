@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Nicolas Nabokoff"
       person_id: "84762"
+    - department: "writing"
+      role: "playwright"
+      name: "Archibald MacLeish"
+      person_id: "6452"
+    - department: "writing"
+      role: "Writer"
+      name: "Archibald MacLeish"
+      person_id: "6452"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -211,8 +219,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Nicolas Nabokoff |
-| Writer | Archibald MacLeish |
-| playwright | Archibald MacLeish |
 
 ## Box Office
 

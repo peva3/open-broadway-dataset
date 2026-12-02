@@ -33,6 +33,14 @@ people:
       role: "composer"
       name: "Cole Porter"
       person_id: "19271"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
+    - department: "writing"
+      role: "adaptation"
+      name: "Tommy Krasker"
+      person_id: "105741"
     - department: "direction"
       role: "director/choreographer"
       name: "Ted Pappa"
@@ -199,10 +207,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| adaptation | Tommy Krasker |
-| bookwriter | Herbert Fields |
+No other credits credits recorded.
 
 ## Box Office
 

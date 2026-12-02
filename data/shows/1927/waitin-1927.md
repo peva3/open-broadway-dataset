@@ -61,7 +61,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elizabeth Copmann"
+      person_id: "29527"
+    - department: "writing"
+      role: "Writer"
+      name: "Elizabeth Copmann"
+      person_id: "29527"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -206,10 +214,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elizabeth Copmann |
-| playwright | Elizabeth Copmann |
+No other credits credits recorded.
 
 ## Box Office
 

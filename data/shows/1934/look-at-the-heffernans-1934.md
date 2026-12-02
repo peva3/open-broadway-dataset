@@ -110,7 +110,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brinsley MacNamara"
+      person_id: "13007"
+    - department: "writing"
+      role: "Writer"
+      name: "Brinsley MacNamara"
+      person_id: "13007"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -262,8 +270,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Elbert A Wickes |
-| Writer | Brinsley MacNamara |
-| playwright | Brinsley MacNamara |
 | presenter | Elbert A Wickes |
 
 ## Box Office

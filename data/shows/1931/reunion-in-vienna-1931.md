@@ -237,6 +237,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director"
       name: "C Worthington Miner"
@@ -450,7 +454,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Robert E Sherwood |
 | theatre owner / operator | Martin Beck |
 
 ## Box Office

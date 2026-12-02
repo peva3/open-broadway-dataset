@@ -548,6 +548,14 @@ people:
       role: "Sound Designer & Composer"
       name: "Nick Powell"
       person_id: "84699"
+    - department: "writing"
+      role: "playwright"
+      name: "Jez Butterworth"
+      person_id: "55353"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jez Butterworth"
+      person_id: "55353"
     - department: "direction"
       role: "director"
       name: "Sam Mendes"
@@ -1390,10 +1398,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1600,7 +1608,6 @@ No orchestra credits recorded.
 | Animal Trainer | Bill Berloni |
 | Dance Captain | Fra Fee, Julia Nightingale |
 | Fight Captain | Jill Cordle |
-| Playwright | Jez Butterworth |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | U.K. Vocal Coach | Barbara Houseman |
@@ -1609,7 +1616,6 @@ No orchestra credits recorded.
 | UK General Management | Ben Canning, Sonia Friedman Productions |
 | US Dialect Coach | Deborah Hecht |
 | US General Management | Bespoke Theatricals |
-| playwright | Jez Butterworth |
 
 ## Box Office
 

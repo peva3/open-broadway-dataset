@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Mooney"
+      person_id: "75324"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomson Burtis"
+      person_id: "pbp-thomsonburtis"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Mooney"
+      person_id: "75324"
     - department: "direction"
       role: "director (staging)"
       name: "Ralph Murphy"
@@ -313,10 +325,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martin Mooney, Thomson Burtis |
-| playwright | Martin Mooney |
+No other credits credits recorded.
 
 ## Box Office
 

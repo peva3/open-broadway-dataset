@@ -96,6 +96,14 @@ people:
       role: "Incidental Music"
       name: "Charles Fox"
       person_id: "16300"
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Michaels"
+      person_id: "100134"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Michaels"
+      person_id: "100134"
     - department: "direction"
       role: "Director"
       name: "Gilbert Cates"
@@ -363,8 +371,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Jay Thompson |
 | Produced in Association with | Matthew Alexander |
-| Writer | Sidney Michaels |
-| playwright | Sidney Michaels |
 | production associate | Tom Folino |
 | production photographer | Jay Thompson |
 | theatre owner / operator | The Nederlander Organization |

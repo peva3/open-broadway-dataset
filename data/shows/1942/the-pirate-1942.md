@@ -329,6 +329,14 @@ people:
       role: "Incidental Music"
       name: "Herbert Kingsley"
       person_id: "46647"
+    - department: "writing"
+      role: "playwright"
+      name: "SN Behrman"
+      person_id: "97710"
+    - department: "writing"
+      role: "Writer"
+      name: "SN Behrman"
+      person_id: "97710"
     - department: "direction"
       role: "choreographer"
       name: "Felicia Sorel"
@@ -608,9 +616,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Suggested by an Idea in a Play | Ludwig Fulda |
-| Writer | SN Behrman |
 | assistant to mr. white | Sylvia Saal |
-| playwright | SN Behrman |
 
 ## Box Office
 

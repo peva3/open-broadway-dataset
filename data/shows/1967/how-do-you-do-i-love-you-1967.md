@@ -42,6 +42,10 @@ people:
       role: "lyricist"
       name: "Richard Maltby Jr."
       person_id: "92949"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
   producers: []
   crew: []
   orchestra: []
@@ -180,9 +184,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Michael Stewart |
+No other credits credits recorded.
 
 ## Box Office
 

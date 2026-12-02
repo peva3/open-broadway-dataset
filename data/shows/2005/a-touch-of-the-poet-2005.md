@@ -159,6 +159,14 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -491,10 +499,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -652,13 +660,11 @@ No orchestra credits recorded.
 | Fight Direction | Rick Sordelet |
 | Movement Consultant | Barry McNabb |
 | Photographer | Joan Marcus |
-| Playwright | Eugene O'Neill |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Santo Loquasto |
 | Uilleann Pipes | David Power |
 | consulting dramaturg | Robert Scanlan |
 | dialect coach | Stephen Gabis |
-| playwright | Eugene O'Neill |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

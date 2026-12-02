@@ -83,6 +83,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Source Material (\"Oktobertag\")"
+      name: "Georg Kaiser"
+      person_id: "38241"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
@@ -244,7 +248,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Source Material ("Oktobertag") | Georg Kaiser |
 | Translation | Adolph E. Meyer, Herman Bernstein |
 
 ## Box Office

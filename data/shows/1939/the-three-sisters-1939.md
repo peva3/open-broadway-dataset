@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "design"
       role: "scenic designer"
       name: "Johannes Larsen"
@@ -315,7 +319,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Acting Version | Samuel Rosen |
 | Translation | Guilbert Guerney |
-| Writer | Anton Chekhov |
 
 ## Box Office
 

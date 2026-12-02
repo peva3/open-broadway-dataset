@@ -97,6 +97,14 @@ people:
       role: "Incidental Music"
       name: "Kim Sherman"
       person_id: "63821"
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Rudnick"
+      person_id: "87957"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Rudnick"
+      person_id: "87957"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -440,10 +448,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -572,8 +580,6 @@ No orchestra credits recorded.
 | Dance Consultant | Peter Anastos |
 | Originally Developed | Capital Repertory Company |
 | Technical Supervisor | Peter Fulbright |
-| Writer | Paul Rudnick |
-| playwright | Paul Rudnick |
 | technical supervisor | Peter Fulbright |
 
 ## Box Office

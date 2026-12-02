@@ -34,6 +34,18 @@ people:
       role: "composer"
       name: "Arthur Sullivan"
       person_id: "7333"
+    - department: "writing"
+      role: "bookwriter"
+      name: "FC Burnand"
+      person_id: "33316"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "J Madison Morton"
+      person_id: "49621"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
   producers: []
   crew: []
   orchestra: []
@@ -169,11 +181,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | FC Burnand |
-| librettist | W S Gilbert |
-| source material (based on play) | J Madison Morton |
+No other credits credits recorded.
 
 ## Box Office
 

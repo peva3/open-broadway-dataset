@@ -117,6 +117,14 @@ people:
       role: "Incidental Music"
       name: "Clifford Lang"
       person_id: "19090"
+    - department: "writing"
+      role: "playwright"
+      name: "Jo Milward"
+      person_id: "55772"
+    - department: "writing"
+      role: "Writer"
+      name: "Jo Milward"
+      person_id: "55772"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Edouard Martin"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jo Milward |
-| playwright | Jo Milward |
+No other credits credits recorded.
 
 ## Box Office
 

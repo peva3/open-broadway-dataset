@@ -456,6 +456,10 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Alden"
+      person_id: "54781"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "D J Giagni"
@@ -873,7 +877,6 @@ No guest appearances recorded.
 | Originally Produced at | The Tampa Bay Performing Arts Center |
 | Produced in Association with | Jon Cutler |
 | Technical Supervisor | Theatrical Services, Inc. |
-| bookwriter | Jerome Alden |
 | creative consultant | Alan Jay Lerner |
 | music (original) | Richard Kapp |
 | music contractor | George Berg |

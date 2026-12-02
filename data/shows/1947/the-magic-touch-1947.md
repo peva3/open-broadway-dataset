@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Raddock"
+      person_id: "pbp-charlesraddock"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Sherman"
+      person_id: "16977"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Rosten"
@@ -281,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Raddock, Charles Sherman |
-| playwright | Charles Sherman |
+No other credits credits recorded.
 
 ## Box Office
 

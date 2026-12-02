@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "John Cecil Holm"
@@ -320,10 +332,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Abbott, John Cecil Holm |
-| playwright | John Cecil Holm |
+No other credits credits recorded.
 
 ## Box Office
 

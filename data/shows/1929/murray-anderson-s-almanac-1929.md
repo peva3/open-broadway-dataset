@@ -216,6 +216,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Anna Wynne"
+      person_id: "5738"
+    - department: "writing"
+      role: "Writer"
+      name: "Rube Goldberg"
+      person_id: "pbp-rubegoldberg"
+    - department: "writing"
+      role: "Writer"
+      name: "Anna Wynne"
+      person_id: "5738"
     - department: "direction"
       role: "director"
       name: "Harry Ruskin"
@@ -417,8 +429,6 @@ No orchestra credits recorded.
 | Book | Harry Ruskin, John McGowan, Noel Coward, Paul Gerard Smith, Peter Arno, Ronald Jeans |
 | Lyrics | Jack Yellen |
 | Music | Henry Sullivan, Milton Ager |
-| Writer | Anna Wynne, Rube Goldberg |
-| bookwriter | Anna Wynne |
 
 ## Box Office
 

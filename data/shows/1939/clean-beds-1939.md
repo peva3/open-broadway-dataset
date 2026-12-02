@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George S George"
+      person_id: "39346"
+    - department: "writing"
+      role: "Writer"
+      name: "George S George"
+      person_id: "39346"
     - department: "direction"
       role: "director (staging)"
       name: "Vadim Uraneff"
@@ -345,10 +353,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George S George |
-| playwright | George S George |
+No other credits credits recorded.
 
 ## Box Office
 

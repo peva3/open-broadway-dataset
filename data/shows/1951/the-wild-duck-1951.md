@@ -195,6 +195,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Max Faber"
+      person_id: "pbp-maxfaber"
     - department: "direction"
       role: "director (staging)"
       name: "Morton DaCosta"
@@ -409,11 +421,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Max Faber |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
+No other credits credits recorded.
 
 ## Box Office
 

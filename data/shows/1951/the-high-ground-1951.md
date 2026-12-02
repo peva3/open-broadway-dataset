@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charlotte Hastings"
+      person_id: "17312"
+    - department: "writing"
+      role: "Writer"
+      name: "Charlotte Hastings"
+      person_id: "17312"
     - department: "direction"
       role: "director"
       name: "Herman Shumlin"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charlotte Hastings |
-| playwright | Charlotte Hastings |
+No other credits credits recorded.
 
 ## Box Office
 

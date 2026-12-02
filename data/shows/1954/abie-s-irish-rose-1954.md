@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anne Nichols"
+      person_id: "5889"
+    - department: "writing"
+      role: "Writer"
+      name: "Anne Nichols"
+      person_id: "5889"
     - department: "direction"
       role: "director (staging)"
       name: "Anne Nichols"
@@ -325,10 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Anne Nichols |
-| playwright | Anne Nichols |
+No other credits credits recorded.
 
 ## Box Office
 

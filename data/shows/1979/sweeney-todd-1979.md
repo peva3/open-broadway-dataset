@@ -486,6 +486,14 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Christopher Bond"
+      person_id: "18020"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -1160,10 +1168,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1391,12 +1399,10 @@ No orchestra credits recorded.
 | assistant to mr. prince | Ruth Mitchell |
 | assistant to ms. lee | Carr Garnett |
 | associate to ms. lee | Karen Roston |
-| bookwriter | Hugh Wheeler |
 | dance captain | Duane Bodin |
 | management associate | Douglas C Baker |
 | music preparation | Mathilde Pincus |
 | rehearsal pianist | Jim Stenborg |
-| source material (based on play) | Christopher Bond |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bayard Veiller"
+      person_id: "8700"
+    - department: "writing"
+      role: "Writer"
+      name: "Bayard Veiller"
+      person_id: "8700"
+    - department: "writing"
+      role: "Writer"
+      name: "Becky Gardiner"
+      person_id: "pbp-beckygardiner"
     - department: "direction"
       role: "director"
       name: "Bayard Veiller"
@@ -299,10 +311,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bayard Veiller, Becky Gardiner |
-| playwright | Bayard Veiller |
+No other credits credits recorded.
 
 ## Box Office
 

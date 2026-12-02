@@ -321,6 +321,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Victor Wolfson"
+      person_id: "107265"
+    - department: "writing"
+      role: "Writer"
+      name: "Victor Wolfson"
+      person_id: "107265"
+    - department: "writing"
+      role: "Source Material (\"Fontamara\")"
+      name: "Ignazio Silone"
+      person_id: "pbp-ignaziosilone"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Freidman"
@@ -525,11 +537,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("Fontamara") | Ignazio Silone |
-| Writer | Victor Wolfson |
-| playwright | Victor Wolfson |
+No other credits credits recorded.
 
 ## Box Office
 

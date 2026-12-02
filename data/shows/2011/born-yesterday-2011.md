@@ -202,6 +202,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "assistant director"
       name: "Alexander Greenfield"
@@ -642,10 +650,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -809,11 +817,9 @@ No orchestra credits recorded.
 | General Management | RichardsCliman Inc |
 | Original Music | David Van+Tieghem |
 | Photographer | Carol Rosegg |
-| Playwright | Garson Kanin |
 | Production Staff | Actors' Equity Association |
 | Technical Supervisor | Larry Morley |
 | fight captain | Fred Arsenault |
-| playwright | Garson Kanin |
 | production photographer | Joan Marcus |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

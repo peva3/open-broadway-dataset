@@ -697,6 +697,10 @@ people:
       role: "Music Orchestration"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -1128,7 +1132,6 @@ No orchestra credits recorded.
 | Production Design | Oliver Smith |
 | music | Leonard Bernstein |
 | production assistant | Peter Foster |
-| source material (based on idea) | Jerome Robbins |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

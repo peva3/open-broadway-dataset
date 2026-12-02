@@ -260,6 +260,10 @@ people:
       role: "Associate Music Director"
       name: "Cynthia Meng"
       person_id: "pbp-cynthiameng"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Carson Kreitzer"
+      person_id: "15186"
     - department: "direction"
       role: "director"
       name: "Rachel Chavkin"
@@ -784,10 +788,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -981,7 +985,6 @@ No guest appearances recorded.
 | Production Management | Juniper Street Productions |
 | Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Vocal and Dialect Coach | Dawn-Elin Fraser |
-| bookwriter | Carson Kreitzer |
 
 ## Box Office
 

@@ -107,6 +107,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Russel O'Neil"
+      person_id: "96917"
+    - department: "writing"
+      role: "Writer"
+      name: "Russel O'Neil"
+      person_id: "96917"
     - department: "direction"
       role: "director"
       name: "Len Cariou"
@@ -358,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Russel O'Neil |
-| playwright | Russel O'Neil |
+No other credits credits recorded.
 
 ## Box Office
 

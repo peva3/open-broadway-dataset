@@ -409,6 +409,10 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Rene deKnight"
       person_id: "92171"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sally Benson"
+      person_id: "97890"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -670,7 +674,6 @@ No orchestra credits recorded.
 | Lyrics | Don Walker, H Clay Warnick |
 | Music | Don Walker, H Clay Warnick |
 | Production Supervisor | Vinton Freedley |
-| bookwriter | Sally Benson |
 
 ## Box Office
 

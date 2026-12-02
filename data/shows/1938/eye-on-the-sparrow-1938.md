@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Selser"
+      person_id: "77535"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Selser"
+      person_id: "77535"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -316,10 +324,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Maxwell Selser |
-| playwright | Maxwell Selser |
+No other credits credits recorded.
 
 ## Box Office
 

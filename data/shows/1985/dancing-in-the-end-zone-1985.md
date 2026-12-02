@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill C Davis"
+      person_id: "11064"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill C Davis"
+      person_id: "11064"
     - department: "direction"
       role: "director"
       name: "Melvin Bernhardt"
@@ -359,8 +367,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in association with | Sally Sears |
-| Writer | Bill C Davis |
-| playwright | Bill C Davis |
 | production associate | Dennis Aspland |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

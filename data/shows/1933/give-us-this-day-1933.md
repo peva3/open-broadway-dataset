@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Koch"
+      person_id: "47454"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Koch"
+      person_id: "47454"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -300,10 +308,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard Koch |
-| playwright | Howard Koch |
+No other credits credits recorded.
 
 ## Box Office
 

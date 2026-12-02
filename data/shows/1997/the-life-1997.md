@@ -386,6 +386,10 @@ people:
       role: "Dance & Vocal Arrangements"
       name: "Doug Katsaros"
       person_id: "25589"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Newman"
+      person_id: "22102"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -1612,10 +1616,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1847,7 +1851,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Joseph Baker |
 | Technical Supervisor | Neil A Mazzella |
 | Vari*Lite Programmer | David Arch |
-| bookwriter | David Newman |
 | dance captain | Lynn Sterling |
 | musical coordinator | John Miller |
 | production assistant | Patrick Janson |

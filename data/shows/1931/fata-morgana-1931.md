@@ -138,7 +138,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernest Vajda"
+      person_id: "31598"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Vajda"
+      person_id: "31598"
   producers:
     - role: "producer"
       name: "Jimmie Cooper"
@@ -304,8 +312,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | James L. A. Burrell |
-| Writer | Ernest Vajda |
-| playwright | Ernest Vajda |
 
 ## Box Office
 

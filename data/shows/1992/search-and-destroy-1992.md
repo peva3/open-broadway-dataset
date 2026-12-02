@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Korder"
+      person_id: "47456"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Korder"
+      person_id: "47456"
     - department: "direction"
       role: "director"
       name: "David Chambers"
@@ -560,8 +568,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Commissioned and Originally Produced by | South Coast Repertory |
-| Writer | Howard Korder |
-| playwright | Howard Korder |
 
 ## Box Office
 

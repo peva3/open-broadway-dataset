@@ -560,6 +560,14 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Sholom Aleichem"
+      person_id: "99985"
     - department: "direction"
       role: "director"
       name: "Jerome Robbins"
@@ -940,10 +948,8 @@ No orchestra credits recorded.
 | Produced in Association with | Theatre Now, Inc. |
 | Production Supervisor | Mitch Miller |
 | Technical Supervisor | Peter Mavoides |
-| bookwriter | Joseph Stein |
 | dance captain | Vito Durante |
 | production supervisor | Mitch Miller |
-| source material (based on stories) | Sholom Aleichem |
 | technical supervisor | Peter Mavoides |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

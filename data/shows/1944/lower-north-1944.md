@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martin Bidwell"
+      person_id: "75218"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin Bidwell"
+      person_id: "75218"
     - department: "direction"
       role: "director (staging)"
       name: "David Burton"
@@ -425,10 +433,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martin Bidwell |
-| playwright | Martin Bidwell |
+No other credits credits recorded.
 
 ## Box Office
 

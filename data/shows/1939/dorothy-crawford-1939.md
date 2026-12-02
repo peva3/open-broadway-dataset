@@ -40,7 +40,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorothy Crawford"
+      person_id: "24972"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorothy Crawford"
+      person_id: "24972"
   producers: []
   crew: []
   orchestra: []
@@ -171,10 +179,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorothy Crawford |
-| playwright | Dorothy Crawford |
+No other credits credits recorded.
 
 ## Box Office
 

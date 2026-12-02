@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "W D Hepenstall"
+      person_id: "108374"
+    - department: "writing"
+      role: "Writer"
+      name: "W D Hepenstall"
+      person_id: "108374"
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Cullinan"
+      person_id: "91036"
     - department: "direction"
       role: "director"
       name: "Charles J Mulligan"
@@ -311,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ralph Cullinan, W D Hepenstall |
-| playwright | W D Hepenstall |
+No other credits credits recorded.
 
 ## Box Office
 

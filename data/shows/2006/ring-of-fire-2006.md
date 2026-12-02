@@ -350,6 +350,10 @@ people:
       role: "Associate Musical Director"
       name: "August Eriksmoen"
       person_id: "7666"
+    - department: "writing"
+      role: "source material (based on music)"
+      name: "Johnny Cash"
+      person_id: "58915"
     - department: "direction"
       role: "choreographer"
       name: "Lisa Shriver"
@@ -927,7 +931,6 @@ No orchestra credits recorded.
 | moving light programmer | David Arch |
 | producing associate | Doug MacArthur |
 | production photographer | Joan Marcus |
-| source material (based on music) | Johnny Cash |
 | technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

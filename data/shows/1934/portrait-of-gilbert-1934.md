@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carlton Miles"
+      person_id: "14568"
+    - department: "writing"
+      role: "Writer"
+      name: "Carlton Miles"
+      person_id: "14568"
     - department: "direction"
       role: "director"
       name: "Herbert V Gellendre"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carlton Miles |
-| playwright | Carlton Miles |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -303,6 +303,14 @@ people:
       role: "Conductor"
       name: "Alexander Smallens"
       person_id: "2701"
+    - department: "writing"
+      role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "director"
       name: "Robert Ross"
@@ -577,12 +585,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Founded on the Play "Porgy" | Dorothy Heyward, DuBose Heyward |
-| Libretto | DuBose Heyward |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
 | Orchestra Personnel Manager | Charles Kunen |
 | Theatre Operator | Magoro Operating Corporation |
-| librettist | DuBose Heyward |
 | orchestra personnel manager | Charles Kunen |
 | theatre operator | Magoro Operating Corporation |
 

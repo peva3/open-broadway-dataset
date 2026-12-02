@@ -47,6 +47,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Jamie Wax"
+      person_id: "pbp-jamiewax"
     - department: "direction"
       role: "Director"
       name: "Sarna Lapine"
@@ -510,7 +514,6 @@ No orchestra credits recorded.
 | Dramaturg | Chelsea Marcantel |
 | General Management | Live Wire Theatrical |
 | Original Music Composition | David Mansfield, T Bone Burnett |
-| Playwright | Jamie Wax |
 | Production Photography | Emilio Madrid |
 | Technical Supervisor | Juniper Street Productions |
 | Voice and Speech Coach | Kate Wilson |

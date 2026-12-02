@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Gillette"
+      person_id: "110682"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gillette"
+      person_id: "110682"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -345,8 +353,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Revisions | Helen Jerome |
-| Writer | William Gillette |
-| playwright | William Gillette |
 
 ## Box Office
 

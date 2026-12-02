@@ -61,7 +61,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Green"
+      person_id: "87647"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Green"
+      person_id: "87647"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -206,10 +214,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Green |
-| playwright | Paul Green |
+No other credits credits recorded.
 
 ## Box Office
 

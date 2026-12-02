@@ -131,6 +131,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Roerick"
+      person_id: "111408"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Coley"
+      person_id: "104399"
+    - department: "writing"
+      role: "Writer"
+      name: "William Roerick"
+      person_id: "111408"
     - department: "direction"
       role: "director (staging)"
       name: "James Neilson"
@@ -336,8 +348,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Thomas Coley, William Roerick |
-| playwright | William Roerick |
 | theatre operator | George S Kaufman |
 
 ## Box Office

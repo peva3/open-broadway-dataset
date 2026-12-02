@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Kerr"
+      person_id: "53612"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -594,9 +602,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Collin Productions, Inc. |
-| Writer | Jean Kerr |
 | assistant to miss aldredge | Margot Williamson |
-| playwright | Jean Kerr |
 
 ## Box Office
 

@@ -405,6 +405,14 @@ people:
       role: "Vocal Arrangements"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Hans Christian Andersen"
+      person_id: "43094"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jay Thompson"
+      person_id: "53360"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -1227,12 +1235,10 @@ No guest appearances recorded.
 | Synthesizer Programmer | Bruce Samuels |
 | assistant to ms. gennaro | Bill Badolato |
 | assistant to ms. greenwood | Milan Shahani |
-| bookwriter | Jay Thompson |
 | concert master | Michael Roth |
 | dance captain | Thomas Titone |
 | musical coordinator | John Miller |
 | production supervisor | Steven Beckler |
-| source material (based on story) | Hans Christian Andersen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Jonson"
+      person_id: "9225"
     - department: "direction"
       role: "director"
       name: "Philip Moeller"
@@ -352,8 +360,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Ruth Langner |
-| Writer | Ben Jonson |
-| playwright | Ben Jonson |
 
 ## Box Office
 

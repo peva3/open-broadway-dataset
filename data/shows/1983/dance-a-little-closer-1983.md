@@ -385,6 +385,10 @@ people:
       role: "Dance Music"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director"
       name: "Alan Jay Lerner"
@@ -756,7 +760,6 @@ No orchestra credits recorded.
 | music contractor | Barbara Strouse |
 | production photographer | Peter Cunningham |
 | production supervisor | Stone Widney |
-| source material (based on play) | Robert E Sherwood |
 | technical supervisor | Jeremiah Harris |
 
 ## Box Office

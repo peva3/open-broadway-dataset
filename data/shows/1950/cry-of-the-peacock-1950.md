@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Cecil Robson"
+      person_id: "pbp-cecilrobson"
     - department: "direction"
       role: "director (staging)"
       name: "Martin Ritt"
@@ -309,11 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Cecil Robson |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
+No other credits credits recorded.
 
 ## Box Office
 

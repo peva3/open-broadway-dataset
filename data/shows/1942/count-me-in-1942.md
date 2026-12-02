@@ -811,6 +811,10 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Walter Kerr"
+      person_id: "109151"
     - department: "direction"
       role: "choreographer"
       name: "Robert Alton"
@@ -1170,7 +1174,6 @@ No orchestra credits recorded.
 | Special Orchestral Arrangements | Don Walker, Hans Spialek |
 | assistant to mr. alton | Lauretta Jefferson |
 | assistant to mr. kaufman | Archie Thomson |
-| bookwriter | Walter Kerr |
 | production supervisor | Harry Kaufman |
 | theatre owner / operator | Barrymore Theatre Corporation |
 

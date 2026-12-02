@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Hodge"
+      person_id: "110859"
+    - department: "writing"
+      role: "Writer"
+      name: "William Hodge"
+      person_id: "110859"
     - department: "direction"
       role: "director (staging)"
       name: "Maurice Barrett"
@@ -269,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Hodge |
-| playwright | William Hodge |
+No other credits credits recorded.
 
 ## Box Office
 

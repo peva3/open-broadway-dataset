@@ -96,7 +96,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Vincent Carroll"
+      person_id: "88066"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -243,10 +251,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Vincent Carroll |
-| playwright | Paul Vincent Carroll |
+No other credits credits recorded.
 
 ## Box Office
 

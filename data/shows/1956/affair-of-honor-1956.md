@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Hoffman"
+      person_id: "11157"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Hoffman"
+      person_id: "11157"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Douglas"
@@ -397,8 +405,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Theatre 200 Inc. |
-| Writer | Bill Hoffman |
-| playwright | Bill Hoffman |
 
 ## Box Office
 

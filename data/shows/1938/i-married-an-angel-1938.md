@@ -568,6 +568,14 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Johann Vaszary"
+      person_id: "56687"
+    - department: "writing"
+      role: "Source Material (from a Hungarian Play)"
+      name: "Johann Vaszary"
+      person_id: "56687"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -894,9 +902,7 @@ No guest appearances recorded.
 | Book | Lorenz Hart, Richard Rodgers |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Source Material (from a Hungarian Play) | Johann Vaszary |
 | assistant to mr. logan | Carmen Lewis |
-| source material (based on play) | Johann Vaszary |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -162,6 +162,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Enid Bagnold"
+      person_id: "31022"
+    - department: "writing"
+      role: "Writer"
+      name: "Enid Bagnold"
+      person_id: "31022"
     - department: "direction"
       role: "assistant to the director"
       name: "Ann McIntosh"
@@ -445,9 +453,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant | Ann McIntosh |
 | Production Assistant to Miss Rosenthal | Anne Sullivan |
-| Writer | Enid Bagnold |
 | assistant to mr. smith | Jack Brown |
-| playwright | Enid Bagnold |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -306,6 +306,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tony Kushner"
+      person_id: "105913"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tony Kushner"
+      person_id: "105913"
+    - department: "writing"
+      role: "Design Adaptation"
+      name: "Edward Pierce"
+      person_id: "28208"
     - department: "direction"
       role: "director"
       name: "Marianne Elliott"
@@ -987,7 +999,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Captain | Curt James |
-| Design Adaptation | Edward Pierce |
 | Dialect & Vocal Coach | Deborah Hecht |
 | Fight Captain | Lee Aaron Rosen |
 | Illusions | Chris Fisher |
@@ -997,7 +1008,6 @@ No music credits recorded.
 | Movement Consultant | Steven Hoggett |
 | Music | Adrian Sutton |
 | Original Movement | Robby Graham |
-| Playwright | Tony Kushner |
 | Production Management | Aurora Productions |
 | Production Photography | Birgit and Ralf Brinkhoff |
 | Puppet Design | Finn Caldwell, Nick Barnes |
@@ -1005,7 +1015,6 @@ No music credits recorded.
 | illusions | Chris Fisher |
 | movement | Robby Graham |
 | music | Adrian Sutton |
-| playwright | Tony Kushner |
 
 ## Box Office
 

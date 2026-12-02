@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Pedro Calderón de la Barca"
+      person_id: "pbp-pedrocalderondelabarca"
     - department: "direction"
       role: "Director"
       name: "James Light"
@@ -311,8 +319,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Edward Fitzgerald |
-| Writer | Pedro Calderón de la Barca |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

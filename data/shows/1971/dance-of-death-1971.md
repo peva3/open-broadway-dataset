@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "direction"
       role: "director"
       name: "Alfred Ryder"
@@ -264,8 +272,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Paul Avila Mayer |
 | In association with | Portales Productions, Inc. |
-| Writer | August Strindberg |
-| playwright | August Strindberg |
 
 ## Box Office
 

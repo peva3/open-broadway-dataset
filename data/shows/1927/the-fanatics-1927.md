@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Miles Malleson"
+      person_id: "79938"
+    - department: "writing"
+      role: "Writer"
+      name: "Miles Malleson"
+      person_id: "79938"
     - department: "direction"
       role: "director"
       name: "Leon M Lion"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Miles Malleson |
-| playwright | Miles Malleson |
+No other credits credits recorded.
 
 ## Box Office
 

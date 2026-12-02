@@ -464,6 +464,10 @@ people:
       role: "Vocal Arrangements"
       name: "Leonard De Paur"
       person_id: "87"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William K Wells"
+      person_id: "110976"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -719,7 +723,6 @@ No orchestra credits recorded.
 | Book | Eleanor Wells, William K Wells |
 | Lyrics | Raymond Leveen |
 | Musical Arrangements | Charles L Cooke |
-| bookwriter | William K Wells |
 
 ## Box Office
 

@@ -411,6 +411,10 @@ people:
       role: "Choral Arrangements"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ossie Davis"
+      person_id: "86291"
     - department: "direction"
       role: "choreographer"
       name: "Louis Johnson"
@@ -682,7 +686,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Luther Henderson |
 | Lyrics | Peter Udell |
 | music arrangements (additional) | Ray Wright |
-| source material (based on play) | Ossie Davis |
 
 ## Box Office
 

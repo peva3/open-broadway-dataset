@@ -351,6 +351,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -783,10 +791,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -967,12 +975,10 @@ No orchestra credits recorded.
 | Production Supervisor | Martin Herzer |
 | Sound Consultant | Bill Hennigh |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Neil Simon |
 | assistant to mr. mitchell | Steve Saklad |
 | assistant to ms. musser | Kirk Bookman |
 | assistant to ms. zipprodt | Richard Hornung |
 | management assistant | Cathy Wilson |
-| playwright | Neil Simon |
 | production photographer | Jay Thompson Visuals |
 | sound consultant | Bill Hennigh |
 | technical supervisor | Inc. Theatrical Services |

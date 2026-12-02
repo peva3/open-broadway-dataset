@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Langner"
+      person_id: "65337"
     - department: "direction"
       role: "director (staging)"
       name: "Rouben Mamoulian"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lawrence Langner |
-| playwright | Lawrence Langner |
+No other credits credits recorded.
 
 ## Box Office
 

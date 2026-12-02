@@ -158,6 +158,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
     - department: "direction"
       role: "Director"
       name: "Kenny Leon"
@@ -658,10 +662,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -799,7 +803,6 @@ No orchestra credits recorded.
 | Chief Strategy and Communications Officer, Manhattan Theatre Club | Amy Gilkes Loe |
 | Fight Captain | Tripp Phillips |
 | Fight Direction | Thomas Schall |
-| Playwright | David Lindsay Abaire |
 | Production Photography | Jeremy Daniel |
 | Vocal Coach | Deborah Hecht |
 

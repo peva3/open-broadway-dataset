@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vincent Duffey"
+      person_id: "107416"
+    - department: "writing"
+      role: "Writer"
+      name: "Vincent Duffey"
+      person_id: "107416"
+    - department: "writing"
+      role: "Writer"
+      name: "Irene Alexander"
+      person_id: "pbp-irenealexander"
     - department: "direction"
       role: "director (staging)"
       name: "George Somnes"
@@ -334,10 +346,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irene Alexander, Vincent Duffey |
-| playwright | Vincent Duffey |
+No other credits credits recorded.
 
 ## Box Office
 

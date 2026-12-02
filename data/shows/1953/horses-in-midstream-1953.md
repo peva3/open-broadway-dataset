@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Andrew Rosenthal"
+      person_id: "4787"
+    - department: "writing"
+      role: "Writer"
+      name: "Andrew Rosenthal"
+      person_id: "4787"
     - department: "direction"
       role: "director (staging)"
       name: "Cedric Hardwicke"
@@ -251,8 +259,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Donald Oenslager |
-| Writer | Andrew Rosenthal |
-| playwright | Andrew Rosenthal |
 
 ## Box Office
 

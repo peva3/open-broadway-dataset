@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Les White"
+      person_id: "66616"
+    - department: "writing"
+      role: "Writer"
+      name: "Les White"
+      person_id: "66616"
+    - department: "writing"
+      role: "Writer"
+      name: "Bud Pearson"
+      person_id: "13383"
     - department: "direction"
       role: "director"
       name: "Les White"
@@ -382,10 +394,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bud Pearson, Les White |
-| playwright | Les White |
+No other credits credits recorded.
 
 ## Box Office
 

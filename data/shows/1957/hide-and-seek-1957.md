@@ -110,6 +110,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stanley Mann"
+      person_id: "100918"
+    - department: "writing"
+      role: "Writer"
+      name: "Stanley Mann"
+      person_id: "100918"
+    - department: "writing"
+      role: "Writer"
+      name: "Roger MacDougall"
+      person_id: "95418"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -328,10 +340,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roger MacDougall, Stanley Mann |
-| playwright | Stanley Mann |
+No other credits credits recorded.
 
 ## Box Office
 

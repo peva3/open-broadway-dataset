@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James B Allardice"
+      person_id: "51167"
+    - department: "writing"
+      role: "Writer"
+      name: "James B Allardice"
+      person_id: "51167"
     - department: "direction"
       role: "director (staging)"
       name: "Ezra Stone"
@@ -427,10 +435,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James B Allardice |
-| playwright | James B Allardice |
+No other credits credits recorded.
 
 ## Box Office
 

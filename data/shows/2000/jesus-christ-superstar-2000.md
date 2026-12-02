@@ -517,6 +517,10 @@ people:
       role: "Musical Supervisor"
       name: "Simon Lee"
       person_id: "100288"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom O'Horgan"
+      person_id: "105542"
     - department: "direction"
       role: "assistant choreographer"
       name: "Denny Berry"
@@ -1050,10 +1054,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1305,7 +1309,6 @@ No guest appearances recorded.
 | Production Supervisor | Arthur P Siccardi |
 | Rehearsal Pianist | Tim Stella |
 | Synthesizer Programmer | Stuart Andrews |
-| bookwriter | Tom O'Horgan |
 | dance captain | Bernard Dotson |
 | music preparation | Miller Music Services |
 | musical coordinator | David Lai |

@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "associate director"
       name: "Kim Weild"
@@ -705,10 +713,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -854,11 +862,9 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management Assistant | Cesar Hawas |
 | General Management Associate | Jeromy Smith |
-| Playwright | Noel Coward |
 | Production Photographer | Robert J Saferstein |
 | Production Supervisor | Steven Zweigbaum |
 | Psychic Consultant | Paula Roberts |
-| playwright | Noel Coward |
 | production photographer | Robert J Saferstein |
 | psychic consultant | Paula Roberts |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

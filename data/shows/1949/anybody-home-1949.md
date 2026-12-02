@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Pyzel"
+      person_id: "94687"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Pyzel"
+      person_id: "94687"
     - department: "direction"
       role: "director (staging)"
       name: "Ralph Forbes"
@@ -276,10 +284,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Pyzel |
-| playwright | Robert Pyzel |
+No other credits credits recorded.
 
 ## Box Office
 

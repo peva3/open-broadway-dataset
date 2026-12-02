@@ -53,6 +53,10 @@ people:
       role: "Composer"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "writing"
+      role: "Writer"
+      name: "Joyce Grenfell"
+      person_id: "60514"
     - department: "direction"
       role: "director"
       name: "Joyce Grenfell"
@@ -247,7 +251,6 @@ No design credits recorded.
 | --- | --- |
 | Lyrics | Joyce Grenfell |
 | Miss Grenfell\'s dresses | Victor Stiebel |
-| Writer | Joyce Grenfell |
 
 ## Box Office
 

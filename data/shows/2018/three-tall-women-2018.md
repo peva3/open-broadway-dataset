@@ -101,6 +101,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -820,7 +824,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Playwright | Edward Albee |
 | Production Photographer | Brigitte Lacombe |
 
 ## Box Office

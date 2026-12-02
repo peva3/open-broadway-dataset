@@ -175,6 +175,14 @@ people:
       role: "Incidental Music"
       name: "Larry Grossman"
       person_id: "64709"
+    - department: "writing"
+      role: "playwright"
+      name: "Joanna M Glass"
+      person_id: "56091"
+    - department: "writing"
+      role: "Writer"
+      name: "Joanna M Glass"
+      person_id: "56091"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -383,10 +391,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -526,8 +534,6 @@ No orchestra credits recorded.
 | Production Supervisor | Robert L Borod |
 | Sound Consultant | Rob Gorton |
 | Technical Coordinator | Arthur P Siccardi |
-| Writer | Joanna M Glass |
-| playwright | Joanna M Glass |
 | production supervisor | Bob Borod |
 | sound consultant | Rob Gorton |
 | technical coordinator | Arthur Siccardi |

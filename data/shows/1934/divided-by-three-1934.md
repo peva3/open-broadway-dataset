@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margaret Leech"
+      person_id: "72520"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Leech"
+      person_id: "72520"
+    - department: "writing"
+      role: "Writer"
+      name: "Beatrice Kaufman"
+      person_id: "pbp-beatricekaufman"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -285,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Beatrice Kaufman, Margaret Leech |
-| playwright | Margaret Leech |
+No other credits credits recorded.
 
 ## Box Office
 

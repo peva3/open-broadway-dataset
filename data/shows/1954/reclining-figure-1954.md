@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Kurnitz"
+      person_id: "44137"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Kurnitz"
+      person_id: "44137"
     - department: "direction"
       role: "director"
       name: "Abe Burrows"
@@ -374,9 +382,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Painting of "The Reclining Figure" | Tully Filmus |
 | Produced In Association With | Peter Cusick |
-| Writer | Harry Kurnitz |
 | assistant to mr. fox | Margery Quitzau |
-| playwright | Harry Kurnitz |
 
 ## Box Office
 

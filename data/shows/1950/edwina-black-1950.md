@@ -69,6 +69,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Morum"
+      person_id: "111209"
+    - department: "writing"
+      role: "Writer"
+      name: "William Dunner"
+      person_id: "pbp-williamdunner"
+    - department: "writing"
+      role: "Writer"
+      name: "William Morum"
+      person_id: "111209"
     - department: "direction"
       role: "director (staging)"
       name: "David Alexander"
@@ -270,8 +282,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original London production Staged | Chloe Gibson |
 | Produced by arrangement with | Peter Daubney Productions, Ltd. |
-| Writer | William Dunner, William Morum |
-| playwright | William Morum |
 
 ## Box Office
 

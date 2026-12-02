@@ -47,7 +47,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alfred Kreymborg"
+      person_id: "2992"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -190,9 +194,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Alfred Kreymborg |
+No other credits credits recorded.
 
 ## Box Office
 

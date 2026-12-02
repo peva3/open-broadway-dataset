@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gordon Kean"
+      person_id: "41304"
+    - department: "writing"
+      role: "Writer"
+      name: "Gordon Kean"
+      person_id: "41304"
     - department: "direction"
       role: "director (staging)"
       name: "Rollo Lloyd"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gordon Kean |
-| playwright | Gordon Kean |
+No other credits credits recorded.
 
 ## Box Office
 

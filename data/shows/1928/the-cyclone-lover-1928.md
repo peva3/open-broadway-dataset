@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Ballard"
+      person_id: "36863"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Bickford"
+      person_id: "15980"
     - department: "direction"
       role: "director"
       name: "Roy Walling"
@@ -273,9 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles Bickford, Frederick Ballard |
+No other credits credits recorded.
 
 ## Box Office
 

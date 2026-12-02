@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Langston Hughes"
+      person_id: "64592"
+    - department: "writing"
+      role: "Writer"
+      name: "Langston Hughes"
+      person_id: "64592"
     - department: "direction"
       role: "director (staging)"
       name: "Martin Jones"
@@ -292,10 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Langston Hughes |
-| playwright | Langston Hughes |
+No other credits credits recorded.
 
 ## Box Office
 

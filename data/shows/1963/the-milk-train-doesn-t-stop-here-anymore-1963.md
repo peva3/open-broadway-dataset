@@ -110,6 +110,18 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Design from sketches by"
+      name: "Peter Hall"
+      person_id: "89204"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert Machiz"
@@ -352,10 +364,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Design from sketches by | Peter Hall |
 | Produced in Association with | Lyn Austin, Victor Samrock |
-| Writer | Tennessee Williams |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

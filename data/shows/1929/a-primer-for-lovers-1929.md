@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William J Hurlbut"
+      person_id: "110914"
+    - department: "writing"
+      role: "Writer"
+      name: "William J Hurlbut"
+      person_id: "110914"
     - department: "direction"
       role: "director (staging)"
       name: "William P Adams"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William J Hurlbut |
-| playwright | William J Hurlbut |
+No other credits credits recorded.
 
 ## Box Office
 

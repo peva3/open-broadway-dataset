@@ -81,6 +81,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Suzan Lori Parks"
+      person_id: "102292"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -583,10 +587,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -722,7 +726,6 @@ No orchestra credits recorded.
 | Originally Produced in July 2001 by | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Photographer | Michal Daniel |
 | Technical Supervisor | Tech Production Services, Inc. |
-| Writer | Suzan Lori Parks |
 | production photographer | Michal Daniel |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

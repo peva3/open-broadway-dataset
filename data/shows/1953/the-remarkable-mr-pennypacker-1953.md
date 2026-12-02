@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Liam O'Brien"
+      person_id: "67112"
+    - department: "writing"
+      role: "Writer"
+      name: "Liam O'Brien"
+      person_id: "67112"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -449,9 +457,7 @@ No orchestra credits recorded.
 | Assistant to Mr. Schneider | Joy Small |
 | Music | Jack Kelly's Ensemble |
 | Radio-TV Representative | Maxine Keith |
-| Writer | Liam O'Brien |
 | assistant to mr. schneider | Joy Small |
-| playwright | Liam O'Brien |
 | production associate | Virginia Bolen |
 
 ## Box Office

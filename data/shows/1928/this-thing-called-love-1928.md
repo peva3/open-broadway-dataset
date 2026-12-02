@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edwin Burke"
+      person_id: "28448"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin Burke"
+      person_id: "28448"
     - department: "direction"
       role: "director (staging)"
       name: "Howard Lindsay"
@@ -279,10 +287,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edwin Burke |
-| playwright | Edwin Burke |
+No other credits credits recorded.
 
 ## Box Office
 

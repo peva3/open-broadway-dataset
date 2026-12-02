@@ -411,6 +411,10 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -704,7 +708,6 @@ No orchestra credits recorded.
 | Orchestra Manager | Morris Stonzek |
 | Produced by Arrangement With | Laurence Olivier Productions, Ltd. |
 | Swordplay | Clement McCallin |
-| Writer | William Shakespeare |
 | orchestra manager | Morris Stonzek |
 
 ## Box Office

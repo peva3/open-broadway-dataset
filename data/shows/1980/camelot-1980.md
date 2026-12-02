@@ -572,6 +572,10 @@ people:
       role: "Incidental Music"
       name: "Robert Kreis"
       person_id: "94359"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "T H White"
+      person_id: "102789"
     - department: "direction"
       role: "choreographer"
       name: "Buddy Schwab"
@@ -975,7 +979,6 @@ No orchestra credits recorded.
 | production photographer | Martha Swope |
 | production supervisor | Jerry Adler |
 | settings/costumes | Desmond Heeley |
-| source material (based on novel) | T H White |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

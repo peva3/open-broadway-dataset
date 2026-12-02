@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Massey"
+      person_id: "28119"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Massey"
+      person_id: "28119"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Massey"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Massey |
-| playwright | Edward Massey |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -248,6 +248,10 @@ people:
       role: "composer"
       name: "Serge Walter"
       person_id: "99295"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes Morgan"
@@ -433,7 +437,6 @@ No orchestra credits recorded.
 | Book | Agnes Morgan |
 | Lyrics | Agnes Morgan |
 | Music | Lily Hyland, Max Ewing, Serge Walter |
-| bookwriter | Agnes Morgan |
 
 ## Box Office
 

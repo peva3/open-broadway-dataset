@@ -93,6 +93,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Dominique Morisseau"
+      person_id: "23891"
     - department: "direction"
       role: "Director"
       name: "Ruben Santiago Hudson"
@@ -547,10 +551,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -677,7 +681,6 @@ No orchestra credits recorded.
 | Artistic Advisor | Ruben Santiago Hudson |
 | Dance Captain | Adesola Osakalumi |
 | Original Music and Lyrics | Jimmy Keys |
-| Playwright | Dominique Morisseau |
 | Production Photographer | Julieta Cervantes, Matthew Murphy |
 | Vocal Coach | Kate Wilson |
 | Vocal Foley Artist | Chesney Snow |

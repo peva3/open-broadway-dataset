@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Colton"
+      person_id: "57150"
+    - department: "writing"
+      role: "Writer"
+      name: "John Colton"
+      person_id: "57150"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -359,10 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Colton |
-| playwright | John Colton |
+No other credits credits recorded.
 
 ## Box Office
 

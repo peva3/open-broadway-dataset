@@ -139,6 +139,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Morton"
+      person_id: "79005"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Morton"
+      person_id: "79005"
+    - department: "writing"
+      role: "Adaptation"
+      name: "John Anderson"
+      person_id: "56774"
+    - department: "writing"
+      role: "Source Material (\"The Murder of Roger Ackroyd\")"
+      name: "Agatha Christie"
+      person_id: "pbp-agathachristie"
     - department: "direction"
       role: "director"
       name: "Charles Laughton"
@@ -302,12 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | John Anderson |
-| Source Material ("The Murder of Roger Ackroyd") | Agatha Christie |
-| Writer | Michael Morton |
-| playwright | Michael Morton |
+No other credits credits recorded.
 
 ## Box Office
 

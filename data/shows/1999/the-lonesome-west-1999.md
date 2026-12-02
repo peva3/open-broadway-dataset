@@ -84,6 +84,14 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "writing"
+      role: "playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "director"
       name: "Garry Hynes"
@@ -442,10 +450,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -578,10 +586,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Paddy Cunneen |
 | Photographer | Joan Marcus |
-| Playwright | Martin McDonagh |
 | Promotions | Pro-Marketing |
 | Special Effects | Gregory Meeh |
-| playwright | Martin McDonagh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

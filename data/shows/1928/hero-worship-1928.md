@@ -68,7 +68,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frances Hargis"
+      person_id: "34653"
+    - department: "writing"
+      role: "Writer"
+      name: "Frances Hargis"
+      person_id: "34653"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -214,10 +222,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frances Hargis |
-| playwright | Frances Hargis |
+No other credits credits recorded.
 
 ## Box Office
 

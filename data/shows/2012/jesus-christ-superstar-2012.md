@@ -382,6 +382,10 @@ people:
       role: "Assistant Conductor"
       name: "Sonny Paladino"
       person_id: "100565"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom O'Horgan"
+      person_id: "105542"
     - department: "direction"
       role: "associate choreographer"
       name: "Bradley Rapier"
@@ -939,10 +943,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1164,7 +1168,6 @@ No guest appearances recorded.
 | Technical Supervisor | Hudson Theatrical Associates |
 | Video Design | Sean Nieuwenhuis |
 | aerial stunt coordinator | Simon Fon |
-| bookwriter | Tom O'Horgan |
 | dramaturge | Chad Sylvain |
 
 ## Box Office

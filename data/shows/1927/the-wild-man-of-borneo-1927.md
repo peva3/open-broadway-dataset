@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herman J Mankiewicz"
+      person_id: "46803"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Writer"
+      name: "Herman J Mankiewicz"
+      person_id: "46803"
     - department: "direction"
       role: "director (staging)"
       name: "Marc Connelly"
@@ -334,10 +346,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herman J Mankiewicz, Marc Connelly |
-| playwright | Herman J Mankiewicz |
+No other credits credits recorded.
 
 ## Box Office
 

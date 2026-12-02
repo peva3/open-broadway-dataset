@@ -118,6 +118,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Basil Mitchell"
+      person_id: "8674"
+    - department: "writing"
+      role: "Writer"
+      name: "Basil Mitchell"
+      person_id: "8674"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Leonardo Bercovici"
+      person_id: "66475"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "William Jourdan Rapp"
+      person_id: "110969"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Bach"
@@ -290,11 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Leonardo Bercovici, William Jourdan Rapp |
-| Writer | Basil Mitchell |
-| playwright | Basil Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

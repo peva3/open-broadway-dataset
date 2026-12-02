@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Redman"
+      person_id: "39299"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Macloon"
+      person_id: "69183"
+    - department: "writing"
+      role: "Writer"
+      name: "George Redman"
+      person_id: "39299"
     - department: "direction"
       role: "director (staging)"
       name: "Monty Collins"
@@ -332,8 +344,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Scenic Painting | Peter J. Donigan |
 | Set Conception | Clive A Rickabaugh |
-| Writer | George Redman, Louis Macloon |
-| playwright | George Redman |
 
 ## Box Office
 

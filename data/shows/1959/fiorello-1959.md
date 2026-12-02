@@ -653,6 +653,10 @@ people:
       role: "Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jerome Weidman"
+      person_id: "54860"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -1174,10 +1178,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1420,7 +1424,6 @@ No orchestra credits recorded.
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Poster Design | Fay Gage |
-| bookwriter | Jerome Weidman |
 | copyist supervisor | Mathilde Pincus |
 | settings/costume/lighting | Jean Eckart |
 | settings/costumes/lighting | William Eckart |

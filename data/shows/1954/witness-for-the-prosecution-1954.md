@@ -244,6 +244,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Agatha Christie"
+      person_id: "pbp-agathachristie"
     - department: "direction"
       role: "assistant to the director"
       name: "Judd Mathison"
@@ -419,10 +423,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -553,7 +557,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Raymond Sovey |
-| Writer | Agatha Christie |
 | production assistant | Betsy Holland |
 | theatre owner / operator | Gilbert Miller |
 

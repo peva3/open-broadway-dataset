@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "R B Lackey"
+      person_id: "90623"
+    - department: "writing"
+      role: "Writer"
+      name: "R B Lackey"
+      person_id: "90623"
     - department: "direction"
       role: "director (staging)"
       name: "H McRae Webster"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | R B Lackey |
-| playwright | R B Lackey |
+No other credits credits recorded.
 
 ## Box Office
 

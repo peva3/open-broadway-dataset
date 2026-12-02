@@ -281,6 +281,18 @@ people:
       role: "Composer"
       name: "Jerry Livingston"
       person_id: "54968"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "bookwriter (additional dialogue)"
+      name: "Joseph Erens"
+      person_id: "59575"
+    - department: "writing"
+      role: "Collaborating Writer"
+      name: "Joseph Ehrens"
+      person_id: "pbp-josephehrens"
     - department: "direction"
       role: "director"
       name: "Dan Eckley"
@@ -532,10 +544,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Charles Sherman, Norman H Anthony |
-| Collaborating Writer | Joseph Ehrens |
 | Lyrics | Mack David |
-| bookwriter | Charles Sherman |
-| bookwriter (additional dialogue) | Joseph Erens |
 | music arrangements | Hans Spiaiek |
 
 ## Box Office

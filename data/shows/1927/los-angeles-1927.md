@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Ogden Stewart"
+      person_id: "24344"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Marcin"
+      person_id: "77366"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Ogden Stewart"
+      person_id: "24344"
     - department: "direction"
       role: "director (staging)"
       name: "Sam Forrest"
@@ -324,10 +336,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Donald Ogden Stewart, Max Marcin |
-| playwright | Donald Ogden Stewart |
+No other credits credits recorded.
 
 ## Box Office
 

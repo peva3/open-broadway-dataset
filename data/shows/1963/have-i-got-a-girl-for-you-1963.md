@@ -184,6 +184,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Cooper"
+      person_id: "48733"
     - department: "direction"
       role: "director"
       name: "Don Richardson"
@@ -418,8 +426,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On A Story | Helen Cooper |
 | Produced in Association with | David Kaufman |
-| Writer | Irving Cooper |
-| playwright | Irving Cooper |
 
 ## Box Office
 

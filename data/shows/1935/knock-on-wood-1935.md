@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allen Rivkin"
+      person_id: "3808"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen Rivkin"
+      person_id: "3808"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -361,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allen Rivkin |
-| playwright | Allen Rivkin |
+No other credits credits recorded.
 
 ## Box Office
 

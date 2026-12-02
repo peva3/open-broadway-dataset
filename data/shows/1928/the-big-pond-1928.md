@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A E Thomas"
+      person_id: "176"
+    - department: "writing"
+      role: "Writer"
+      name: "George Middleton"
+      person_id: "39132"
+    - department: "writing"
+      role: "Writer"
+      name: "AE Thomas"
+      person_id: "398"
     - department: "direction"
       role: "director (staging)"
       name: "Edwin H Knopf"
@@ -261,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | AE Thomas, George Middleton |
-| playwright | A E Thomas |
+No other credits credits recorded.
 
 ## Box Office
 

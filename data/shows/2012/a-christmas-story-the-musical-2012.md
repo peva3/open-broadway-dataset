@@ -231,6 +231,30 @@ people:
       role: "Dance Music Arrangements"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Jean Shepherd"
+      person_id: "53749"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Robinette"
+      person_id: "59967"
+    - department: "writing"
+      role: "source material (based on motion picture)"
+      name: "Turner Entertainment Co"
+      person_id: "106319"
+    - department: "writing"
+      role: "source material (motion picture distributor)"
+      name: "Warner Brothers"
+      person_id: "109459"
+    - department: "writing"
+      role: "Motion Picture Director/Co-Screenwriter"
+      name: "Benjamin \"Bob\" Clark"
+      person_id: "pbp-benjaminbobclark"
+    - department: "writing"
+      role: "Motion Picture Co-Screenwriter"
+      name: "Leigh Brown"
+      person_id: "pbp-leighbrown"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -239,10 +263,6 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
-    - department: "direction"
-      role: "Motion Picture Director/Co-Screenwriter"
-      name: "Benjamin \"Bob\" Clark"
-      person_id: "pbp-benjaminbobclark"
     - department: "direction"
       role: "Director"
       name: "John Rando"
@@ -777,10 +797,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -883,7 +903,6 @@ No guest appearances recorded.
 | Associate Choreographer | James Gray |
 | Choreographer | Warren Carlyle |
 | Director | John Rando |
-| Motion Picture Director/Co-Screenwriter | Benjamin "Bob" Clark |
 | choreographer | Warren Carlyle |
 | director | John Rando |
 
@@ -977,7 +996,6 @@ No guest appearances recorded.
 | Mary Beth | Beatrice Tulchin |
 | Miss Shields | Caroline O’Connor |
 | Mother | Erin Dilly |
-| Motion Picture Co-Screenwriter | Leigh Brown |
 | Mrs. Schwartz | Kirsten Wyatt |
 | Music | Benj Pasek, Justin Paul |
 | Music Coordinator | Talitha Fehr |
@@ -1002,10 +1020,6 @@ No guest appearances recorded.
 | Waiter | Andrew Cristi |
 | Waitress | Sarah Min-Kyung Park |
 | World premiere produced by | Kansas City Repertory Theatre |
-| bookwriter | Joseph Robinette |
-| source material (based on motion picture) | Turner Entertainment Co |
-| source material (based on screenplay) | Jean Shepherd |
-| source material (motion picture distributor) | Warner Brothers |
 
 ## Box Office
 

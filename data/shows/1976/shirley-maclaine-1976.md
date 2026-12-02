@@ -66,6 +66,14 @@ people:
       role: "composer"
       name: "Cy Coleman"
       person_id: "20159"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "writing"
+      role: "Writer"
+      name: "Fred Ebb"
+      person_id: "36386"
     - department: "direction"
       role: "choreographer"
       name: "Alan Johnson"
@@ -243,8 +251,6 @@ No orchestra credits recorded.
 | Lyrics | Dorothy Fields |
 | Music | Cy Coleman |
 | Music Arrangements | Cy Coleman |
-| Writer | Fred Ebb |
-| bookwriter | Fred Ebb |
 
 ## Box Office
 

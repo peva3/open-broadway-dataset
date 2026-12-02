@@ -147,6 +147,10 @@ people:
       role: "lyricist"
       name: "Arnold Weinstein"
       person_id: "6753"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Arnold Weinstein"
+      person_id: "6753"
     - department: "direction"
       role: "director"
       name: "Paul Sills"
@@ -410,7 +414,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted and translated from "Metamorphoses" by | Ovid |
-| Book Adaptation | Arnold Weinstein |
 | Conception | Paul Sills |
 | Lyrics | Arnold Weinstein |
 | Music | The True Brethren |

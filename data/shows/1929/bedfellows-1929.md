@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louise Carter"
+      person_id: "69385"
+    - department: "writing"
+      role: "Writer"
+      name: "Louise Carter"
+      person_id: "69385"
     - department: "direction"
       role: "director"
       name: "Bernard W Suss"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louise Carter |
-| playwright | Louise Carter |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -500,6 +500,14 @@ people:
       role: "Music Director"
       name: "Kimberly Grigsby"
       person_id: "63848"
+    - department: "writing"
+      role: "Playwright"
+      name: "Aaron Sorkin"
+      person_id: "503"
+    - department: "writing"
+      role: "Source Material"
+      name: "Harper Lee"
+      person_id: "pbp-harperlee"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -1604,10 +1612,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1822,9 +1830,7 @@ No guest appearances recorded.
 | Digital Consultant | Ian Tarbert, Tyler Fowler |
 | Fight Captain | Ted Koch |
 | Original Music by | Adam Guettel |
-| Playwright | Aaron Sorkin |
 | Production Photographer | Julieta Cervantes |
-| Source Material | Harper Lee |
 | author | Aaron Sorkin |
 | music | Adam Guettel |
 

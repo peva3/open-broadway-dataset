@@ -83,6 +83,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -268,9 +272,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Clare Boothe Luce |
+No other credits credits recorded.
 
 ## Box Office
 

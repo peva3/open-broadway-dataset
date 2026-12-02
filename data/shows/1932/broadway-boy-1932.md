@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Isaac Paul"
+      person_id: "48863"
+    - department: "writing"
+      role: "Writer"
+      name: "Wallace A Manheimer"
+      person_id: "108805"
+    - department: "writing"
+      role: "Writer"
+      name: "Isaac Paul"
+      person_id: "48863"
     - department: "direction"
       role: "director"
       name: "Jacob A Weiser"
@@ -327,10 +339,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Isaac Paul, Wallace A Manheimer |
-| playwright | Isaac Paul |
+No other credits credits recorded.
 
 ## Box Office
 

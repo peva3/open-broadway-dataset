@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Romney Brent"
+      person_id: "95589"
+    - department: "writing"
+      role: "Writer"
+      name: "Romney Brent"
+      person_id: "95589"
     - department: "direction"
       role: "director (staging)"
       name: "Bela Blau"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Romney Brent |
-| playwright | Romney Brent |
+No other credits credits recorded.
 
 ## Box Office
 

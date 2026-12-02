@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "A J Kronengold"
+      person_id: "234"
+    - department: "writing"
+      role: "Writer"
+      name: "A J Kronengold"
+      person_id: "234"
     - department: "direction"
       role: "director"
       name: "Jerry Douglas"
@@ -315,8 +323,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Mark Segal |
-| Writer | A J Kronengold |
-| playwright | A J Kronengold |
 
 ## Box Office
 

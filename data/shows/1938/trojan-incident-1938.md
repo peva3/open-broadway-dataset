@@ -129,6 +129,22 @@ people:
       role: "composer"
       name: "Wallingford Riegger"
       person_id: "108864"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
+    - department: "writing"
+      role: "Writer"
+      name: "Homer"
+      person_id: "pbp-homer"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Philip H. Davis"
+      person_id: "pbp-philiphdavis"
     - department: "direction"
       role: "director (staging)"
       name: "Helen Tamiris"
@@ -312,10 +328,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Philip H. Davis |
 | Music | Wallingford Riegger |
-| Writer | Euripides, Homer |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

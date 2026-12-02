@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Seymour Hicks"
+      person_id: "99377"
+    - department: "writing"
+      role: "Writer"
+      name: "Seymour Hicks"
+      person_id: "99377"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -289,8 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the French of | Mouesy-Eon, T. Mirande |
-| Writer | Seymour Hicks |
-| playwright | Seymour Hicks |
 
 ## Box Office
 

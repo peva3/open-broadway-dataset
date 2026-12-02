@@ -38,6 +38,14 @@ people:
       role: "composer"
       name: "Elie Siegmaster"
       person_id: "29319"
+    - department: "writing"
+      role: "playwright"
+      name: "Saul Lancourt"
+      person_id: "98868"
+    - department: "writing"
+      role: "Writer"
+      name: "Saul Lancourt"
+      person_id: "98868"
     - department: "direction"
       role: "director"
       name: "Saul Lancourt"
@@ -205,8 +213,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Elie Siegmaster |
 | Produced in Association With | Gilbert Josephson |
-| Writer | Saul Lancourt |
-| playwright | Saul Lancourt |
 
 ## Box Office
 

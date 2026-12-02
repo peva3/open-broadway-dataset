@@ -124,6 +124,46 @@ people:
       role: "Music Orchestrations"
       name: "Paul Shaffer"
       person_id: "87979"
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Zweibel"
+      person_id: "1972"
+    - department: "writing"
+      role: "Writer"
+      name: "Anne Beatts"
+      person_id: "pbp-annebeatts"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorne Michaels"
+      person_id: "68708"
+    - department: "writing"
+      role: "Writer"
+      name: "Marilyn Suzanne Miller"
+      person_id: "pbp-marilynsuzannemiller"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Novello"
+      person_id: "24055"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael O'Donoghue"
+      person_id: "pbp-michaelodonoghue"
+    - department: "writing"
+      role: "Writer"
+      name: "Gilda Radner"
+      person_id: "40534"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Shaffer"
+      person_id: "87979"
+    - department: "writing"
+      role: "Writer"
+      name: "Rosie Shuster"
+      person_id: "pbp-rosieshuster"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Zweibel"
+      person_id: "1972"
     - department: "direction"
       role: "director"
       name: "Lorne Michaels"
@@ -415,10 +455,8 @@ No orchestra credits recorded.
 | Photographer | Edie Baskin |
 | Production Design | Akira Yoshimura, Eugene Lee |
 | Slide presentation | Kenneth Kneitel |
-| Writer | Alan Zweibel, Anne Beatts, Don Novello, Gilda Radner, Lorne Michaels, Marilyn Suzanne Miller, Michael O'Donoghue, Paul Shaffer, Rosie Shuster |
 | musical coordinator | Earl Shendell |
 | musician | Maria Vidal |
-| playwright | Alan Zweibel |
 | production design | Akira Yoshimura |
 | production photographer | Edie Baskin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

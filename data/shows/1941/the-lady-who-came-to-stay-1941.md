@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kenneth White"
+      person_id: "63478"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth White"
+      person_id: "63478"
+    - department: "writing"
+      role: "Source Material"
+      name: "R.E. Spencer"
+      person_id: "pbp-respencer"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -277,11 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | R.E. Spencer |
-| Writer | Kenneth White |
-| playwright | Kenneth White |
+No other credits credits recorded.
 
 ## Box Office
 

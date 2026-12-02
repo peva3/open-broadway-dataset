@@ -363,6 +363,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Steiner"
+      person_id: "94843"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Steiner"
+      person_id: "94843"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Horner"
+      person_id: "99427"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Steiner"
@@ -579,10 +591,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Horner, Robert Steiner |
-| playwright | Robert Steiner |
+No other credits credits recorded.
 
 ## Box Office
 

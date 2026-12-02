@@ -848,6 +848,46 @@ people:
       role: "Music Orchestrations"
       name: "David Raksin"
       person_id: "22177"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Sklar"
+      person_id: "39412"
+    - department: "writing"
+      role: "Sketches"
+      name: "Paul Peters"
+      person_id: "pbp-paulpeters"
+    - department: "writing"
+      role: "Sketches"
+      name: "George Sklar"
+      person_id: "39412"
+    - department: "writing"
+      role: "Sketches"
+      name: "Frank Gabrielson"
+      person_id: "35470"
+    - department: "writing"
+      role: "Sketches"
+      name: "David Lesan"
+      person_id: "21985"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Kyle Crichton"
+      person_id: "64259"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Michael Blankfort"
+      person_id: "78473"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Alan Baxter"
+      person_id: "90485"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Harold Johnsrud"
+      person_id: "43331"
+    - department: "writing"
+      role: "Additional Sketches"
+      name: "Turner Bullock"
+      person_id: "106318"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
@@ -1146,14 +1186,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Sketches | Alan Baxter, Harold Johnsrud, Kyle Crichton, Michael Blankfort, Turner Bullock |
 | Dialogue staged | Philip Loeb |
 | Featured Songs | Marc Blitzstein, Will Irwin |
 | Featured Songs with Lyrics | Emmanuel Eisenberg, Marc Blitzstein, Michael Blankfort |
 | Lyrics | George Sklar, Kyle Crichton, Paul Peters |
 | Musical and dance numbers supervised and staged by | Robert Alton |
-| Sketches | David Lesan, Frank Gabrielson, George Sklar, Paul Peters |
-| bookwriter | George Sklar |
 
 ## Box Office
 

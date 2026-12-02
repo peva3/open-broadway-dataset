@@ -722,6 +722,10 @@ people:
       role: "Music Orchestrations"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom O'Horgan"
+      person_id: "105542"
     - department: "direction"
       role: "assistant to the director"
       name: "Harvey Milk"
@@ -1160,10 +1164,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1437,7 +1441,6 @@ No orchestra credits recorded.
 | assistant to mr. barcelo | Frank Palinski |
 | assistant to mr. fisher | Lydia Winslow |
 | assistant to mr. wagner | Paula Kauffman |
-| bookwriter | Tom O'Horgan |
 | dance captain | Tom Stovall |
 | music contractor | Mel Rodnon |
 | music preparation | Mathilde Pincus |

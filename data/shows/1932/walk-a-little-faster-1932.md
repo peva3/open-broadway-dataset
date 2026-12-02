@@ -541,6 +541,14 @@ people:
       role: "Orchestration"
       name: "Conrad Salinger"
       person_id: "19510"
+    - department: "writing"
+      role: "bookwriter"
+      name: "S J Perelman"
+      person_id: "97621"
+    - department: "writing"
+      role: "sketches"
+      name: "SJ Perelman"
+      person_id: "97701"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -845,8 +853,6 @@ No orchestra credits recorded.
 | Conception and Design | Boris Aronson |
 | Lyrics | EY Harburg |
 | Music | Vernon Duke |
-| bookwriter | S J Perelman |
-| sketches | SJ Perelman |
 
 ## Box Office
 

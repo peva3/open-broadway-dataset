@@ -272,6 +272,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
+    - department: "writing"
+      role: "Writer"
+      name: "Emlyn Williams"
+      person_id: "30817"
     - department: "direction"
       role: "director"
       name: "Herman Shumlin"
@@ -556,10 +564,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Emlyn Williams |
-| playwright | Emlyn Williams |
+No other credits credits recorded.
 
 ## Box Office
 

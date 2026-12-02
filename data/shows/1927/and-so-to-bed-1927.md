@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JB Fagan"
+      person_id: "49859"
+    - department: "writing"
+      role: "Writer"
+      name: "James Bernard Fagan"
+      person_id: "51217"
     - department: "direction"
       role: "director"
       name: "James B Fagan"
@@ -327,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Bernard Fagan |
-| playwright | JB Fagan |
+No other credits credits recorded.
 
 ## Box Office
 

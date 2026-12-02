@@ -393,6 +393,10 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -1414,10 +1418,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1674,7 +1678,6 @@ No guest appearances recorded.
 | Special Effects Assistant | Patrick Boyd, Vivien Leone |
 | Technical Supervisor | Tech Production Services, Inc. |
 | automated lighting programmer | David Arch |
-| bookwriter | James Lapine |
 | concert mistress | Marilyn Reynolds |
 | dance captain | Jennifer Malenke |
 | music contractor | Ron Sell |

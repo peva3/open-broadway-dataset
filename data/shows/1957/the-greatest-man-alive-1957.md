@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tony Webster"
+      person_id: "105989"
+    - department: "writing"
+      role: "Writer"
+      name: "Tony Webster"
+      person_id: "105989"
     - department: "direction"
       role: "Director"
       name: "Elliott Nugent"
@@ -314,8 +322,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association With | John Gerstad |
 | Produced in Association with | Elliott Nugent |
-| Writer | Tony Webster |
-| playwright | Tony Webster |
 
 ## Box Office
 

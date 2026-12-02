@@ -170,6 +170,14 @@ people:
       role: "Musical Supervisor"
       name: "Grant Hossack"
       person_id: "41812"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "director"
       name: "Peter Wood"
@@ -326,7 +334,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "58856"
+    person_id: "82765"
     productions:
       - "Travesties"
     production_ids:
@@ -389,10 +397,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -517,8 +525,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Eddie Kulukundis, S. Spencer Davids |
-| Writer | Tom Stoppard |
-| playwright | Tom Stoppard |
 
 ## Box Office
 

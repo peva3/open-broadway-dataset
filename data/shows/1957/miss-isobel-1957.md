@@ -121,6 +121,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Denis Webb"
+      person_id: "22948"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Plant"
+      person_id: "pbp-michaelplant"
+    - department: "writing"
+      role: "Writer"
+      name: "Denis Webb"
+      person_id: "22948"
     - department: "direction"
       role: "director"
       name: "Cedric Hardwicke"
@@ -366,8 +378,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Entire production supervised | Leonard Sillman |
 | Production Associate | Jacqueline Adams |
-| Writer | Denis Webb, Michael Plant |
-| playwright | Denis Webb |
 | production associate | Jacqueline Adams |
 
 ## Box Office

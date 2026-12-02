@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mel Dinelli"
+      person_id: "78006"
+    - department: "writing"
+      role: "Writer"
+      name: "Mel Dinelli"
+      person_id: "78006"
     - department: "direction"
       role: "director"
       name: "Martin Ritt"
@@ -366,9 +374,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Del Hughes |
-| Writer | Mel Dinelli |
 | assistant to mr. mielziner | John Harvey |
-| playwright | Mel Dinelli |
 | production supervisor | Del Hughes |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

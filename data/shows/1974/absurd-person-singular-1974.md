@@ -158,6 +158,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "director"
       name: "Eric Thompson"
@@ -424,10 +432,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -559,8 +567,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Michael Codron |
 | Production Crew | Eva Langner, Lola Langner |
-| Writer | Alan Ayckbourn |
-| playwright | Alan Ayckbourn |
 | production assistant | Eva Langner |
 | production assistant to mr. skelton | Robert Cohn |
 | theatre owner / operator | Select Theatres Corporation |

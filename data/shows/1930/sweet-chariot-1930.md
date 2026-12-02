@@ -152,7 +152,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Wilder"
+      person_id: "94998"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Wilder"
+      person_id: "94998"
   producers:
     - role: "producer"
       name: "Michael Mindlin"
@@ -307,10 +315,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Wilder |
-| playwright | Robert Wilder |
+No other credits credits recorded.
 
 ## Box Office
 

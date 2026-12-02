@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John P Leister"
+      person_id: "58284"
+    - department: "writing"
+      role: "Writer"
+      name: "John P Leister"
+      person_id: "58284"
     - department: "direction"
       role: "director"
       name: "J J White"
@@ -254,10 +262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John P Leister |
-| playwright | John P Leister |
+No other credits credits recorded.
 
 ## Box Office
 

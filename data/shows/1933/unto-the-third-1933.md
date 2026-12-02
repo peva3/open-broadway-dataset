@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JN Gilchrist"
+      person_id: "49963"
+    - department: "writing"
+      role: "Writer"
+      name: "JN Gilchrist"
+      person_id: "49963"
     - department: "direction"
       role: "director (staging)"
       name: "JN Gilchrist"
@@ -258,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | JN Gilchrist |
-| playwright | JN Gilchrist |
+No other credits credits recorded.
 
 ## Box Office
 

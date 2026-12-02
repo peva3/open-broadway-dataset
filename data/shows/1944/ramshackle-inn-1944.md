@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Batson"
+      person_id: "38353"
+    - department: "writing"
+      role: "Writer"
+      name: "George Batson"
+      person_id: "38353"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -384,8 +392,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | George Batson |
-| playwright | George Batson |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

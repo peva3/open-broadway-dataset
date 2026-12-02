@@ -487,6 +487,14 @@ people:
       role: "Musical Supervisor"
       name: "Gunther Schuller"
       person_id: "42167"
+    - department: "writing"
+      role: "libretto/music"
+      name: "Scott Joplin"
+      person_id: "99004"
+    - department: "writing"
+      role: "Libretto"
+      name: "Scott Joplin"
+      person_id: "99004"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -861,7 +869,6 @@ No orchestra credits recorded.
 | Conducted | Gunther Schuller |
 | Creative Consultant | Vera Brodsky Lawrence |
 | Dance Captain | James Thurston |
-| Libretto | Scott Joplin |
 | Music | Scott Joplin |
 | Music Publisher | Chappell &amp; Co. Inc. |
 | Orchestra Contractor | Charles Russo |
@@ -869,7 +876,6 @@ No orchestra credits recorded.
 | Production Associate | Marian Kinsella |
 | assistant to mr. louis | Charles Augins |
 | dance captain | James Thurston |
-| libretto/music | Scott Joplin |
 | orchestra contractor | Charles Russo |
 | production associate | Marian Kinsella |
 | production associate to mr. colavecchia | Grethe Holby |

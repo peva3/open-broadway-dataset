@@ -428,6 +428,14 @@ people:
       role: "Music Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Patrick Dennis"
+      person_id: "87168"
     - department: "direction"
       role: "assistant to the director"
       name: "Nancy Simon"
@@ -863,11 +871,9 @@ No orchestra credits recorded.
 | Music Contractor | John Miller |
 | Photographer | Martha Swope |
 | Technical Supervisor | Theatrical Services, Inc. |
-| bookwriter | Neil Simon |
 | dance captain | Meredith Murray |
 | music contractor | John Miller |
 | production photographer | Martha Swope |
-| source material (based on novel) | Patrick Dennis |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Inc. Nancy Enterprises |
 

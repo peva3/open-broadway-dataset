@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "writing"
+      role: "Writer"
+      name: "Athol Fugard"
+      person_id: "7539"
     - department: "direction"
       role: "director"
       name: "Athol Fugard"
@@ -422,10 +430,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -542,8 +550,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Athol Fugard |
-| playwright | Athol Fugard |
 | production photographer | Martha Swope |
 | technical supervisor | Inc. Theatrical Services |
 

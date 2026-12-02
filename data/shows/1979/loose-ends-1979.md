@@ -148,6 +148,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Weller"
+      person_id: "79285"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Weller"
+      person_id: "79285"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographs | Cecilia Vettraino |
-| Writer | Michael Weller |
-| playwright | Michael Weller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

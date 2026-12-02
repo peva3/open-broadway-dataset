@@ -518,6 +518,26 @@ people:
       role: "Original Vocal Arrangements"
       name: "Lyn Murray"
       person_id: "70363"
+    - department: "writing"
+      role: "script adaptation"
+      name: "Arthur Perlman"
+      person_id: "7236"
+    - department: "writing"
+      role: "adaptation"
+      name: "\"US\" Charlotte Moore"
+      person_id: "17353"
+    - department: "writing"
+      role: "script adaptation (original adaptation for new york city center encores!)"
+      name: "David Ives"
+      person_id: "21876"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Arthur Perlman"
+      person_id: "7236"
+    - department: "writing"
+      role: "Original Adaptation for <i>Encores!</i>"
+      name: "David Ives"
+      person_id: "21876"
     - department: "direction"
       role: "assistant choreographer"
       name: "Angie Canuel"
@@ -1307,10 +1327,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1564,7 +1584,6 @@ No guest appearances recorded.
 | Assistant Dance Captain | Grasan Kingsberry |
 | Based on the Presentation by | New York City Center Encores! |
 | Book | EY Harburg, Fred Saidy |
-| Book Adaptation | Arthur Perlman |
 | Concertmistress | Suzanne Ornstein |
 | Dance Captain | Elisa Van Duyne |
 | Dialect Coach | Deborah Hecht |
@@ -1574,12 +1593,10 @@ No guest appearances recorded.
 | Music | Burton Lane |
 | Music Coordinator | Seymour Red Press |
 | Music Preparation | Brian Allan Hobbs |
-| Original Adaptation for <i>Encores!</i> | David Ives |
 | Produced in Association with | Jamie deRoy, Jay Binder, Jon Bierman, Kevin Spirtas, Melly Garcia, Richard Driehaus, Stage Ventures |
 | Rehearsal Drummer | Rich Rosenzweig |
 | Rehearsal Pianist | Mark Mitchell |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
-| adaptation | "US" Charlotte Moore |
 | assistant dance captain | Grasan Kingsberry |
 | concert master | Suzanne Ornstein |
 | dance captain | Elisa Van Duyne |
@@ -1587,8 +1604,6 @@ No guest appearances recorded.
 | magic & illusions consultant | Matthew Holtzclaw |
 | music preparation | Brian Allan Hobbs |
 | musical coordinator | "Red" Seymour Press |
-| script adaptation | Arthur Perlman |
-| script adaptation (original adaptation for new york city center encores!) | David Ives |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

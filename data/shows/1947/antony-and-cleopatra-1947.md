@@ -326,6 +326,10 @@ people:
       role: "Incidental Music"
       name: "Paul Nordoff"
       person_id: "87875"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -482,10 +486,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -635,7 +639,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Men\'s costumes | John Boyt |
-| Playwright | William Shakespeare |
 | Women's Costumes | Valentina |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

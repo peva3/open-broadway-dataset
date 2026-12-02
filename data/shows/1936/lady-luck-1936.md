@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "R L Hill"
+      person_id: "90701"
+    - department: "writing"
+      role: "Writer"
+      name: "Hyman Adler"
+      person_id: "47842"
+    - department: "writing"
+      role: "Writer"
+      name: "R L Hill"
+      person_id: "90701"
     - department: "direction"
       role: "director (staging)"
       name: "Hyman Adler"
@@ -297,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hyman Adler, R L Hill |
-| playwright | R L Hill |
+No other credits credits recorded.
 
 ## Box Office
 

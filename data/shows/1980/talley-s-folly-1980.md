@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lanford Wilson"
+      person_id: "64579"
+    - department: "writing"
+      role: "Writer"
+      name: "Lanford Wilson"
+      person_id: "64579"
     - department: "direction"
       role: "assistant director"
       name: "John Bard Manulis"
@@ -521,10 +529,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -647,8 +655,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Technical Coordinator | Arthur P Siccardi |
-| Writer | Lanford Wilson |
-| playwright | Lanford Wilson |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 

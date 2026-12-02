@@ -227,6 +227,10 @@ people:
       role: "composer (incidental music)"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "David Wheeler"
@@ -457,7 +461,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | management associate | Gary Gunas |
-| playwright | William Shakespeare |
 
 ## Box Office
 

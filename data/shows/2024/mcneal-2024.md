@@ -107,6 +107,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Ayad Akhtar"
+      person_id: "7869"
     - department: "direction"
       role: "Director"
       name: "Bartlett Sher"
@@ -517,7 +521,6 @@ No orchestra credits recorded.
 | Costumes | Jennifer Moeller |
 | Jacob McNeal Digital Composite | AGBO |
 | Lighting | Donald Holder |
-| Playwright | Ayad Akhtar |
 | Produced in Association with | Team Downey |
 | Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Sets | Jake Barton, Michael Yeargan |

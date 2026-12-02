@@ -185,6 +185,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Millington Synge"
+      person_id: "58168"
+    - department: "writing"
+      role: "Writer"
+      name: "John Millington Synge"
+      person_id: "58168"
     - department: "direction"
       role: "director"
       name: "John Hirsch"
@@ -434,8 +442,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | John Duffy |
-| Writer | John Millington Synge |
-| playwright | John Millington Synge |
 
 ## Box Office
 

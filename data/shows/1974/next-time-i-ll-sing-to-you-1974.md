@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Saunders"
+      person_id: "52131"
+    - department: "writing"
+      role: "Writer"
+      name: "James Saunders"
+      person_id: "52131"
     - department: "direction"
       role: "director"
       name: "Marian Seldes"
@@ -265,8 +273,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by | Margot Harley |
-| Writer | James Saunders |
-| playwright | James Saunders |
 
 ## Box Office
 

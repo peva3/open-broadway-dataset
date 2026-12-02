@@ -43,6 +43,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ted Swindley"
+      person_id: "103290"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -193,9 +197,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Ted Swindley |
+No other credits credits recorded.
 
 ## Box Office
 

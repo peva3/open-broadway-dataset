@@ -362,6 +362,10 @@ people:
       role: "lyricist"
       name: "Reginald De Koven"
       person_id: "92032"
+    - department: "writing"
+      role: "Libretto"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -565,7 +569,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional lyrics | Clement Scott |
 | Additional music | Louis Kroll |
-| Libretto | Harry B Smith |
 | Music | Reginald De Koven |
 
 ## Box Office

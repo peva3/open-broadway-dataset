@@ -522,6 +522,18 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "writing"
+      role: "Source Material (from the Viennese)"
+      name: "Julius Brammer"
+      person_id: "pbp-juliusbrammer"
+    - department: "writing"
+      role: "Source Material (from the Viennese)"
+      name: "Alfred Grunwald"
+      person_id: "2951"
     - department: "direction"
       role: "choreographer"
       name: "Allan K Foster"
@@ -784,8 +796,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Harry B Smith |
 | Music | Emmerich Kalman |
-| Source Material (from the Viennese) | Alfred Grunwald, Julius Brammer |
-| bookwriter | Harry B Smith |
 
 ## Box Office
 

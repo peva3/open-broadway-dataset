@@ -160,6 +160,10 @@ people:
       role: "Music Orchestrations"
       name: "Christopher Bankey"
       person_id: "18010"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Edward I Koch"
+      person_id: "27991"
     - department: "direction"
       role: "choreographer"
       name: "Barbara Siman"
@@ -473,7 +477,6 @@ No orchestra credits recorded.
 | First produced off Broadway for 185 performances (5/13/85-10/21/85) at | Top of the Gate |
 | Lyrics | Charles Strouse |
 | Music | Charles Strouse |
-| source material (based on book) | Edward I Koch |
 
 ## Box Office
 

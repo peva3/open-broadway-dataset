@@ -202,6 +202,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Charles Fuller"
+      person_id: "pbp-charlesfuller"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -651,10 +655,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -801,7 +805,6 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Howard W Overshown |
-| Playwright | Charles Fuller |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | set design | Derek McLane |

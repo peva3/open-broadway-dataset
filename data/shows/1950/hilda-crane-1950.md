@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samson Raphaelson"
+      person_id: "98291"
+    - department: "writing"
+      role: "Writer"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "direction"
       role: "director (staging)"
       name: "Hume Cronyn"
@@ -326,8 +334,6 @@ No orchestra credits recorded.
 | Gowns executed by Bergdorf Goodman, supervised | Harriett Ames |
 | Production Associate | Victor Samrock |
 | Production Design | Howard Bay |
-| Writer | Samson Raphaelson |
-| playwright | Samson Raphaelson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

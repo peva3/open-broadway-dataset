@@ -92,6 +92,10 @@ people:
       role: "Composer & Sound Designer"
       name: "Clemence Williams"
       person_id: "pbp-clemencewilliams"
+    - department: "writing"
+      role: "Writer"
+      name: "Kip Williams"
+      person_id: "pbp-kipwilliams"
     - department: "direction"
       role: "Director"
       name: "Kip Williams"
@@ -624,10 +628,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -752,7 +756,6 @@ No orchestra credits recorded.
 | Production Dramaturg | Paige Rattray |
 | U.K. Production Photography | Marc Brenner |
 | U.S. Dialect Coach | Kate Wilson |
-| Writer | Kip Williams |
 
 ## Box Office
 

@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carrie Fisher"
+      person_id: "15105"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -479,7 +483,6 @@ No orchestra credits recorded.
 | Produced in Association with | Berkeley Repertory Theatre, Eva Price, Jamie Cesa, Jonathan Reinis, MEP |
 | Roundabout Technical Supervisor | Steve Beers |
 | World Premiere Presented in 2006 at | Geffen Playhouse |
-| playwright | Carrie Fisher |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 

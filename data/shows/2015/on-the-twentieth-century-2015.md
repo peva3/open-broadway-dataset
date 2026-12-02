@@ -449,6 +449,10 @@ people:
       role: "Additional Orchestrations"
       name: "Jim Abbott"
       person_id: "55429"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Bruce Milholland"
+      person_id: "13221"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -1281,10 +1285,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1521,7 +1525,6 @@ No guest appearances recorded.
 | music | Cy Coleman |
 | music coordinator | John Miller |
 | set design | David Rockwell |
-| source material (based on play) | Bruce Milholland |
 
 ## Box Office
 

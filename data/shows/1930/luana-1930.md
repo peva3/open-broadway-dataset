@@ -736,6 +736,10 @@ people:
       role: "Orchestration"
       name: "Joseph Meyer"
       person_id: "99436"
+    - department: "writing"
+      role: "Source Material (\"The Bird of Paradise\")"
+      name: "Richard Walton Tully"
+      person_id: "93238"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsey"
@@ -1042,7 +1046,6 @@ No orchestra credits recorded.
 | Lyrics | J Keirn Brennan |
 | Music | Rudolf Friml |
 | Production Supervisor | Arthur Hammerstein |
-| Source Material ("The Bird of Paradise") | Richard Walton Tully |
 
 ## Box Office
 

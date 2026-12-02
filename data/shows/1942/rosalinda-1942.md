@@ -545,6 +545,10 @@ people:
       role: "Lyricist"
       name: "Paul Kerby"
       person_id: "87749"
+    - department: "writing"
+      role: "Source Material"
+      name: "Max Reinhardt"
+      person_id: "77388"
     - department: "direction"
       role: "director"
       name: "Felix Brentano"
@@ -868,7 +872,6 @@ No orchestra credits recorded.
 | American Book | Gottfried Reinhardt, John Meehan, Jr. |
 | Music | Johann Strauss Jr. |
 | Production Supervisor | Max Reinhardt |
-| Source Material | Max Reinhardt |
 | production supervisor | Max Reinhardt |
 | theatre owner / operator | Select Theatres Corporation |
 

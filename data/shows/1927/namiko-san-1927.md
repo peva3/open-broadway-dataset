@@ -151,6 +151,10 @@ people:
       role: "Conductor"
       name: "Aldo Franchetti"
       person_id: "2368"
+    - department: "writing"
+      role: "Writer"
+      name: "Aldo Franchetti"
+      person_id: "2368"
     - department: "direction"
       role: "choreographer"
       name: "Serge Sergieff"
@@ -354,7 +358,6 @@ No orchestra credits recorded.
 | Japanese Authenticity Personal Supervisor | Sessue Hayakawa |
 | Music | Aldo Franchetti |
 | Translator | Leo Duran |
-| Writer | Aldo Franchetti |
 
 ## Box Office
 

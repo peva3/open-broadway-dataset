@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Zindel"
+      person_id: "88108"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Zindel"
+      person_id: "88108"
     - department: "direction"
       role: "director"
       name: "Frank Perry"
@@ -350,8 +358,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | Paul Zindel |
-| playwright | Paul Zindel |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

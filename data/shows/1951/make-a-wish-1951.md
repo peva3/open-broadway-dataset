@@ -476,6 +476,10 @@ people:
       role: "Dance Music Arrangements"
       name: "Richard Pribor"
       person_id: "93057"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "director"
       name: "John C Wilson"
@@ -822,7 +826,6 @@ No orchestra credits recorded.
 | Music | Hugh Martin |
 | production assistant | Rose Goldstein |
 | settings/costumes | Raoul Pène+Du+Bois |
-| source material (based on play) | Ferenc Molnár |
 
 ## Box Office
 

@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ralph Spencer Zink"
+      person_id: "91187"
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Spencer Zink"
+      person_id: "91187"
     - department: "direction"
       role: "director (staging)"
       name: "John Hayden"
@@ -306,10 +314,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ralph Spencer Zink |
-| playwright | Ralph Spencer Zink |
+No other credits credits recorded.
 
 ## Box Office
 

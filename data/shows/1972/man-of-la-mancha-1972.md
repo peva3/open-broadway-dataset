@@ -351,6 +351,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (suggested by life and works)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Dale Wasserman"
+      person_id: "20547"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -647,9 +655,7 @@ No music credits recorded.
 | Music Arrangements | Music Makers, Inc. |
 | Produced by arrangement with | Lincoln Center Theater |
 | Suggested by the life and works of | Miguel de Cervantes |
-| Writer | Dale Wasserman |
 | music arrangements | Inc. Music Makers |
-| source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

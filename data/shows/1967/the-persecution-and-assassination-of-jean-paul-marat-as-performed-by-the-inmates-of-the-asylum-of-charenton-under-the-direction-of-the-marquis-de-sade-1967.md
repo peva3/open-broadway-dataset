@@ -218,6 +218,10 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Weiss"
+      person_id: "89470"
     - department: "direction"
       role: "director"
       name: "Donald Driver"
@@ -449,9 +453,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Peter Weiss |
+No other credits credits recorded.
 
 ## Box Office
 

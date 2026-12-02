@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nunnally Johnson"
+      person_id: "85575"
+    - department: "writing"
+      role: "Writer"
+      name: "Nunnally Johnson"
+      person_id: "85575"
+    - department: "writing"
+      role: "Source Material"
+      name: "Thomas Bell"
+      person_id: "104359"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -294,11 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Thomas Bell |
-| Writer | Nunnally Johnson |
-| playwright | Nunnally Johnson |
+No other credits credits recorded.
 
 ## Box Office
 

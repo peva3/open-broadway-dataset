@@ -181,6 +181,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Molly Ricardel"
+      person_id: "81564"
+    - department: "writing"
+      role: "Writer"
+      name: "William Du Bois"
+      person_id: "110520"
+    - department: "writing"
+      role: "Writer"
+      name: "Molly Ricardel"
+      person_id: "81564"
     - department: "direction"
       role: "director (staging)"
       name: "Worthington Miner"
@@ -368,10 +380,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Molly Ricardel, William Du Bois |
-| playwright | Molly Ricardel |
+No other credits credits recorded.
 
 ## Box Office
 

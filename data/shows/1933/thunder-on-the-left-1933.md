@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Ferguson Black"
+      person_id: "53549"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Ferguson Black"
+      person_id: "53549"
     - department: "direction"
       role: "director (staging)"
       name: "Anton Bundsmann"
@@ -325,8 +333,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel by | Christopher Morley |
-| Writer | Jean Ferguson Black |
-| playwright | Jean Ferguson Black |
 
 ## Box Office
 

@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Kirkwood"
+      person_id: "51756"
+    - department: "writing"
+      role: "Writer"
+      name: "James Kirkwood"
+      person_id: "51756"
     - department: "direction"
       role: "director"
       name: "Vivian Matalon"
@@ -407,8 +415,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Special Fight Consultant | Alex Stevens |
 | Technical Consultant | John Maher |
-| Writer | James Kirkwood |
-| playwright | James Kirkwood |
 | technical consultant | John Maher |
 
 ## Box Office

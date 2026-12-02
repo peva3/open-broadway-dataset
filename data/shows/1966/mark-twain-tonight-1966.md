@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on writings)"
+      name: "Mark Twain"
+      person_id: "74829"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "director"
       name: "Hal Holbrook"
@@ -163,10 +171,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -257,9 +265,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | John Lolas |
 | Production Supervisor | Jerry Adler |
-| Writer | Mark Twain |
 | production supervisor | Jerry Adler |
-| source material (based on writings) | Mark Twain |
 
 ## Box Office
 

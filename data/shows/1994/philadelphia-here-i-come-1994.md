@@ -210,6 +210,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Friel"
+      person_id: "12854"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -564,8 +572,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | Jay Adler |
 | Technical Supervisor | Larry Morley |
-| Writer | Brian Friel |
-| playwright | Brian Friel |
 | production supervisor | Jay Adler |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

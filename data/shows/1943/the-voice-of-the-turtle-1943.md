@@ -91,6 +91,14 @@ people:
       role: "Conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director (staging)"
       name: "John Van+Druten"
@@ -333,9 +341,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Supervisor | Bianca Stroock |
 | Music Arrangements | Alexander Haas |
-| Writer | John Van+Druten |
 | costume supervisor | Bianca Stroock |
-| playwright | John Van+Druten |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

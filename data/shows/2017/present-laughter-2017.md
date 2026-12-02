@@ -170,6 +170,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Moritz von Stuelpnagel"
@@ -671,10 +679,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -816,12 +824,10 @@ No orchestra credits recorded.
 | Associate Lighting Desogmer | Kirk Fitzgerald |
 | Associate Scenic Desogmer | Tim McMath |
 | Dialect Coach | Stephen Gabis |
-| Playwright | Noel Coward |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | David Zinn |
 | dialect coach | Stephen Gabis |
-| playwright | Noel Coward |
 
 ## Box Office
 

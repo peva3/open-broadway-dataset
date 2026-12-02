@@ -47,7 +47,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "bookwriter (dialogue)"
+      name: "Victor Borge"
+      person_id: "107135"
+    - department: "writing"
+      role: "Writer"
+      name: "Victor Borge"
+      person_id: "107135"
   producers:
     - role: "producer"
       name: "Harry D Squires"
@@ -226,10 +234,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Victor Borge |
-| bookwriter (dialogue) | Victor Borge |
+No other credits credits recorded.
 
 ## Box Office
 

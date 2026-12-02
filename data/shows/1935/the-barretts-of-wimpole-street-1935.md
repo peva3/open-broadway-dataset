@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rudolf Besier"
+      person_id: "96772"
+    - department: "writing"
+      role: "Writer"
+      name: "Rudolf Besier"
+      person_id: "96772"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -361,10 +369,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Rudolf Besier |
-| playwright | Rudolf Besier |
+No other credits credits recorded.
 
 ## Box Office
 

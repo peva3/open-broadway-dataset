@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dennis J Reardon"
+      person_id: "23042"
+    - department: "writing"
+      role: "Writer"
+      name: "Dennis J Reardon"
+      person_id: "23042"
     - department: "direction"
       role: "technical director"
       name: "Mervyn Haines Jr."
@@ -594,10 +602,8 @@ No orchestra credits recorded.
 | Musician | Donald Hettinger, Efstratios Vavagiakis, Joel Kaye, Michael Lamont, Ruben Rivera |
 | Original Music | Xantheus Roh Leempoor |
 | Production Supervisor | Jason Steven Cohen |
-| Writer | Dennis J Reardon |
 | musician | Efstratios Vavagiakis |
 | nysf general mangager | Robert Kamlot |
-| playwright | Dennis J Reardon |
 | production supervisor | Jason Steven Cohen |
 | theatre owner / operator | The Shubert Organization |
 

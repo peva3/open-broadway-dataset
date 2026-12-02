@@ -147,6 +147,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Bruce Norris"
+      person_id: "13226"
     - department: "direction"
       role: "Director"
       name: "Joe Mantello"
@@ -469,7 +473,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Bruce Norris |
 | Public Relations | DKC/O&amp;M |
 | Special Effects | Paul Rubin |
 

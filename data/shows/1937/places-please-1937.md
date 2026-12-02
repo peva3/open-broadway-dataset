@@ -180,7 +180,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aurania Rouverol"
+      person_id: "7758"
+    - department: "writing"
+      role: "Writer"
+      name: "Aurania Rouverol"
+      person_id: "7758"
   producers:
     - role: "producer"
       name: "Jack Curtis"
@@ -339,10 +347,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aurania Rouverol |
-| playwright | Aurania Rouverol |
+No other credits credits recorded.
 
 ## Box Office
 

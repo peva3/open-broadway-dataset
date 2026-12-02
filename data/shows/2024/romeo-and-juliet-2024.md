@@ -146,6 +146,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "Director"
       name: "Sam Gold"
@@ -750,7 +754,6 @@ No orchestra credits recorded.
 | Music | Jack Antonoff |
 | Music Consultant | Kristy Norter |
 | Musician | Sarah Goldstone |
-| Playwright | William Shakespeare |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Photography | Evan Zimmerman, Matthew Murphy |
 | Special Effects | Lillis Meeh |

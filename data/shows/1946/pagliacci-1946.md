@@ -73,6 +73,10 @@ people:
       role: "composer"
       name: "Ruggiero Leoncavallo"
       person_id: "96856"
+    - department: "writing"
+      role: "Libretto"
+      name: "Ruggiero Leoncavallo"
+      person_id: "96856"
   producers:
     - role: "producer"
       name: "Fortune Gallo"
@@ -219,7 +223,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Ruggiero Leoncavallo |
 | Music | Ruggiero Leoncavallo |
 
 ## Box Office

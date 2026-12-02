@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H M Harwood"
+      person_id: "42658"
+    - department: "writing"
+      role: "Writer"
+      name: "H M Harwood"
+      person_id: "42658"
     - department: "direction"
       role: "director (staging)"
       name: "H M Harwood"
@@ -299,8 +307,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Arthur Hopkins |
-| Writer | H M Harwood |
-| playwright | H M Harwood |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

@@ -632,6 +632,10 @@ people:
       role: "Conductor"
       name: "Robert Kreis"
       person_id: "94359"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Crandall Diehl"
@@ -1074,7 +1078,6 @@ No orchestra credits recorded.
 | Technical Supervisor | Arthur P Siccardi |
 | music arrangements | "ii" Phil Lang |
 | production photographer | Martha Swope |
-| source material (based on play) | George Bernard Shaw |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Nederlander Organization |
 

@@ -106,6 +106,14 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -406,10 +414,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -542,12 +550,10 @@ No orchestra credits recorded.
 | General Management | James Triner, Stuart Thompson Productions |
 | Originally Produced in New York City on October 21, 1997 by | Manhattan+Theatre+Club |
 | Photographer | Joan Marcus |
-| Playwright | Richard Greenberg |
 | Production Management | Aurora Productions |
 | Rain | J&amp;M Special Effects |
 | Set Design | Santo Loquasto |
 | general managment associate | Caroline Prugh |
-| playwright | Richard Greenberg |
 | production photographer | Joan Marcus |
 | special effects (rain) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

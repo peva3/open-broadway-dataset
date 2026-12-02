@@ -161,6 +161,14 @@ people:
       role: "Incidental Music"
       name: "Thom Edlun"
       person_id: "104306"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugenie Leontovich"
+      person_id: "32508"
+    - department: "writing"
+      role: "Free adaptation of \"Medea\""
+      name: "Eugenie Leontovich"
+      person_id: "32508"
     - department: "direction"
       role: "director"
       name: "Eugenie Leontovich"
@@ -392,9 +400,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "Medea" | Euripides |
 | Based on the version | Robinson Jeffers |
-| Free adaptation of "Medea" | Eugenie Leontovich |
 | Production Coordinator | Tatiana Survillo |
-| playwright | Eugenie Leontovich |
 | production coordinator | Tatiana Survillo |
 
 ## Box Office

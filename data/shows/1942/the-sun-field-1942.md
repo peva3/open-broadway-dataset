@@ -188,6 +188,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Milton Lazarus"
+      person_id: "80099"
+    - department: "writing"
+      role: "Writer"
+      name: "Milton Lazarus"
+      person_id: "80099"
+    - department: "writing"
+      role: "Source Material"
+      name: "Heywood Broun"
+      person_id: "46935"
     - department: "direction"
       role: "director"
       name: "Edward Clarke Lilley"
@@ -379,11 +391,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Heywood Broun |
-| Writer | Milton Lazarus |
-| playwright | Milton Lazarus |
+No other credits credits recorded.
 
 ## Box Office
 

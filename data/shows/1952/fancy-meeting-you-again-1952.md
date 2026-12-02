@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leueen MacGrath"
+      person_id: "66904"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Leueen MacGrath"
+      person_id: "66904"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -325,8 +337,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | George S Kaufman, Leueen MacGrath |
-| playwright | Leueen MacGrath |
 | production associate | Ann Noyes |
 | theatre owner / operator | Magoro Operating Corporation |
 

@@ -216,6 +216,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Ballard"
+      person_id: "36863"
     - department: "direction"
       role: "director (staging)"
       name: "Harrison Grey Fiske"
@@ -400,9 +404,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Ballard |
+No other credits credits recorded.
 
 ## Box Office
 

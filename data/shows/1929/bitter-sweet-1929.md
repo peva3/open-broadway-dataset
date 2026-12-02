@@ -938,6 +938,10 @@ people:
       role: "Musical Director"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director (staging)"
       name: "Noel Coward"
@@ -1246,7 +1250,6 @@ No orchestra credits recorded.
 | Lyrics | Noel Coward |
 | Music | Noel Coward |
 | Produced by Arrangement with | Charles B Cochran |
-| bookwriter | Noel Coward |
 
 ## Box Office
 

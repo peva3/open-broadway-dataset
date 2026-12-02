@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ashley Miller"
+      person_id: "7485"
+    - department: "writing"
+      role: "Writer"
+      name: "Ashley Miller"
+      person_id: "7485"
+    - department: "writing"
+      role: "Writer"
+      name: "Hyman Adler"
+      person_id: "47842"
     - department: "direction"
       role: "director (staging)"
       name: "Hyman Adler"
@@ -282,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ashley Miller, Hyman Adler |
-| playwright | Ashley Miller |
+No other credits credits recorded.
 
 ## Box Office
 

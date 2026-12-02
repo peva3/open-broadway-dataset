@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "director"
       name: "Fred Coe"
@@ -395,10 +403,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Research Assistant to Mr. Melziner | J Robin Modereger |
-| Writer | Terence Rattigan |
 | assistant to mr. cantor | Arline Mann |
 | assistant to mr. coe | Tom Greene |
-| playwright | Terence Rattigan |
 | production photographer | Martha Swope |
 
 ## Box Office

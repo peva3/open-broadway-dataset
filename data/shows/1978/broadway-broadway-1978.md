@@ -38,6 +38,10 @@ people:
       role: "composer/lyricist"
       name: "Robert Lorick"
       person_id: "94449"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
   producers: []
   crew: []
   orchestra: []
@@ -174,9 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Terrence McNally |
+No other credits credits recorded.
 
 ## Box Office
 

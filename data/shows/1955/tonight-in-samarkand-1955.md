@@ -126,6 +126,18 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "writing"
+      role: "playwright"
+      name: "Lorenzo Semple Jr."
+      person_id: "68571"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorenzo Semple Jr."
+      person_id: "68571"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Schneider"
@@ -329,8 +341,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arrangements | Sol Kaplan |
-| Writer | Jacques Deval, Lorenzo Semple Jr. |
-| playwright | Lorenzo Semple Jr. |
 
 ## Box Office
 

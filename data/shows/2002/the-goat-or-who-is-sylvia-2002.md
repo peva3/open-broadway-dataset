@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "David Esbjornson"
@@ -849,9 +857,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Painting over the Mantle | Maude Morgan |
 | Photographer | Carol Rosegg |
-| Playwright | Edward Albee |
 | Set Design | John Arnone |
-| playwright | Edward Albee |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

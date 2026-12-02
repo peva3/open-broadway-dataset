@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John D Hess"
+      person_id: "57209"
+    - department: "writing"
+      role: "Writer"
+      name: "John D Hess"
+      person_id: "57209"
     - department: "direction"
       role: "director (staging)"
       name: "Morton Da Costa"
@@ -344,10 +352,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John D Hess |
-| playwright | John D Hess |
+No other credits credits recorded.
 
 ## Box Office
 

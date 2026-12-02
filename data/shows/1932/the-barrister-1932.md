@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sydney Stone"
+      person_id: "102580"
+    - department: "writing"
+      role: "Writer"
+      name: "Sydney Stone"
+      person_id: "102580"
     - department: "direction"
       role: "director (staging)"
       name: "Sydney Stone"
@@ -250,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sydney Stone |
-| playwright | Sydney Stone |
+No other credits credits recorded.
 
 ## Box Office
 

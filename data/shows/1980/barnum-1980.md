@@ -395,6 +395,10 @@ people:
       role: "Vocal Arrangements"
       name: "Jeremy Stone"
       person_id: "54757"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mark Bramble"
+      person_id: "74590"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -912,10 +916,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1115,7 +1119,6 @@ No orchestra credits recorded.
 | Produced in Association with | Steven A. Greenberg |
 | Production Supervisor | Mary Porter Hall |
 | Technical Supervisor | Pete Feller |
-| bookwriter | Mark Bramble |
 | music contractor | John Miller |
 | production supervisor | Mary Porter Hall |
 | technical supervisor | Peter Feller Sr. |

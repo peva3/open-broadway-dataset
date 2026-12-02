@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Edward Grant"
+      person_id: "51471"
+    - department: "writing"
+      role: "Writer"
+      name: "James Edward Grant"
+      person_id: "51471"
     - department: "direction"
       role: "director"
       name: "Marion Gering"
@@ -348,10 +356,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | James Edward Grant |
-| playwright | James Edward Grant |
+No other credits credits recorded.
 
 ## Box Office
 

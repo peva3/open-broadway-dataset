@@ -143,6 +143,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Kurnitz"
+      person_id: "44137"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Kurnitz"
+      person_id: "44137"
     - department: "direction"
       role: "director"
       name: "George Axelrod"
@@ -381,8 +389,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Costumes for Miss Francis | Scaasi |
 | Men\'s Clothes | J Michael Travis |
-| Writer | Harry Kurnitz |
-| playwright | Harry Kurnitz |
 
 ## Box Office
 

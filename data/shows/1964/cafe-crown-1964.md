@@ -460,6 +460,10 @@ people:
       role: "Vocal Arrangements"
       name: "Gershon Kingsley"
       person_id: "40131"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hy Kraft"
+      person_id: "47830"
     - department: "direction"
       role: "director"
       name: "Jerome Eskow"
@@ -793,7 +797,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Albert Hague |
 | Lyrics | Marty Brill |
 | Music | Albert Hague |
-| bookwriter | Hy Kraft |
 | settings/lighting | Sam Leve |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

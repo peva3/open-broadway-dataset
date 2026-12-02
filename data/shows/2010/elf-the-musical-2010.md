@@ -236,6 +236,14 @@ people:
       role: "musical director"
       name: "Phil Reno"
       person_id: "89615"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "David Berenbaum"
+      person_id: "21541"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "associate choreographer"
       name: "Brian J Marcum"
@@ -579,13 +587,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant dance captain | Marc Kessler |
-| bookwriter | Thomas Meehan |
 | concert master | Rick Dolan |
 | dance captain | Callie Carter |
 | moving light programmer | Hillary Knox |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
-| source material (based on screenplay) | David Berenbaum |
 | technical supervisor | Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

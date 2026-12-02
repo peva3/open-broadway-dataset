@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eugenie Courtright"
+      person_id: "32500"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugenie Courtright"
+      person_id: "32500"
     - department: "direction"
       role: "director (staging)"
       name: "Anthony Brown"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eugenie Courtright |
-| playwright | Eugenie Courtright |
+No other credits credits recorded.
 
 ## Box Office
 

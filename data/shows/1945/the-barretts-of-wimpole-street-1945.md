@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rudolf Besier"
+      person_id: "96772"
+    - department: "writing"
+      role: "Writer"
+      name: "Rudolf Besier"
+      person_id: "96772"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -395,8 +403,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Rudolf Besier |
-| playwright | Rudolf Besier |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

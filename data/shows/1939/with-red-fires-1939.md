@@ -38,6 +38,18 @@ people:
       role: "composer"
       name: "Wallingford Riegger"
       person_id: "108864"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "writing"
+      role: "Writer"
+      name: "Doris Humphrey"
+      person_id: "24694"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Weidman"
+      person_id: "17134"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -179,8 +191,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Wallingford Riegger |
-| Writer | Charles Weidman, Doris Humphrey |
-| playwright | Charles Weidman |
 
 ## Box Office
 

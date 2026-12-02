@@ -265,6 +265,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Stefan Zweig"
+      person_id: "101019"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -453,11 +465,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Stefan Zweig |
-| Writer | Ben Jonson |
-| playwright | Ben Jonson |
+No other credits credits recorded.
 
 ## Box Office
 

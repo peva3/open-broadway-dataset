@@ -40,7 +40,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Emlyn Williams"
+      person_id: "30817"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -182,7 +186,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Bleak House" and the Novels and Stories Of | Charles Dickens |
-| Book Adaptation | Emlyn Williams |
 
 ## Box Office
 

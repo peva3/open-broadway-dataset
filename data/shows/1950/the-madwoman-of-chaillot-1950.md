@@ -278,7 +278,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -462,8 +470,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adapter | Maurice Valency |
-| Writer | Jean Giraudoux |
-| playwright | Jean Giraudoux |
 
 ## Box Office
 

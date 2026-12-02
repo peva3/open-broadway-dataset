@@ -234,6 +234,14 @@ people:
       role: "Musical Supervisor"
       name: "Steven Edis"
       person_id: "101642"
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -687,10 +695,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -846,11 +854,9 @@ No orchestra credits recorded.
 | Dialect Coach | Elizabeth Smith |
 | LCT Dramaturg | Anne Cattaneo |
 | Musical Coordinator | Seymour Red Press |
-| Writer | Tom Stoppard |
 | dialect coach | Elizabeth Smith |
 | lct dramaturg | Anne Cattaneo |
 | musical coordinator | "Red" Seymour Press |
-| playwright | Tom Stoppard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

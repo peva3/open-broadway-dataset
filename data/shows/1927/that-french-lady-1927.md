@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Twomey"
+      person_id: "84173"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Shipman"
+      person_id: "98422"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Twomey"
+      person_id: "84173"
     - department: "direction"
       role: "director (staging)"
       name: "Louis Mann"
@@ -257,10 +269,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Neil Twomey, Samuel Shipman |
-| playwright | Neil Twomey |
+No other credits credits recorded.
 
 ## Box Office
 

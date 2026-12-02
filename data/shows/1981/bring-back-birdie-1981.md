@@ -446,6 +446,10 @@ people:
       role: "Vocal Arrangements"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "choreographer"
       name: "Christine Schwalenberg"
@@ -652,10 +656,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -853,7 +857,6 @@ No orchestra credits recorded.
 | Video Consultant | Lee M. Erdman |
 | Video Sequences Created | Frank O'Dowd, Wakefield Poole |
 | assistant to mr. mitchell | John Kasarda |
-| bookwriter | Michael Stewart |
 | dance captain | Zoya Leporska |
 | music contractor | Seymour Press |
 | production photographer | Barbara J Rossi |

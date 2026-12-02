@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Osborn"
+      person_id: "87887"
     - department: "direction"
       role: "director"
       name: "Paul Osborn"
@@ -439,8 +447,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Novel | Richard Hughes |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
-| Writer | Paul Osborn |
-| playwright | Paul Osborn |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

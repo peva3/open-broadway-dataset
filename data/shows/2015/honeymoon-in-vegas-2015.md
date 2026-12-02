@@ -414,6 +414,10 @@ people:
       role: "Additional Orchestrations"
       name: "James Sampliner"
       person_id: "52125"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Andrew Bergman"
+      person_id: "4646"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -1240,7 +1244,6 @@ No guest appearances recorded.
 | Vocal and Dance Arrangements | Jason Robert Brown |
 | World premiere production presented in October 2013 by | Paper Mill Playhouse |
 | book | Andrew Bergman |
-| bookwriter | Andrew Bergman |
 | music and lyrics | Jason Robert Brown |
 
 ## Box Office

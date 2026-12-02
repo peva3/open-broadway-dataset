@@ -252,6 +252,14 @@ people:
       role: "Co-Orchestrations"
       name: "Buryl Red"
       person_id: "13588"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Brian Crawley"
+      person_id: "12825"
+    - department: "writing"
+      role: "source material (based on short story)"
+      name: "Doris Betts"
+      person_id: "24622"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -843,10 +851,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1041,10 +1049,8 @@ No guest appearances recorded.
 | Set Design | David Zinn |
 | Synthesizer | Jason Michael Webb, Shawn Gough |
 | Synthesizer Programmer | Rick Bassett |
-| bookwriter | Brian Crawley |
 | dialect coach | Kate Wilson |
 | musical coordinator | Seymour Red Press |
-| source material (based on short story) | Doris Betts |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

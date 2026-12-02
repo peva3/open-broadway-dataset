@@ -139,6 +139,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Shirley Warde"
+      person_id: "99966"
+    - department: "writing"
+      role: "Writer"
+      name: "Vivian Crosby"
+      person_id: "pbp-viviancrosby"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "writing"
+      role: "Writer"
+      name: "Shirley Warde"
+      person_id: "99966"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -302,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Wagstaff Gribble, Shirley Warde, Vivian Crosby |
-| playwright | Shirley Warde |
+No other credits credits recorded.
 
 ## Box Office
 

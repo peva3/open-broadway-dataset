@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
+    - department: "writing"
+      role: "Playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "director"
       name: "Michael Blakemore"
@@ -657,10 +665,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -786,10 +794,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Management Associate | Gretchen Wagner |
 | Photographer | Joan Marcus |
-| Playwright | Michael Frayn |
 | Produced By Arrangement with | Lee Dean, Michael Codron, National Theatre |
 | costume supervisor | Charlotte Bird |
-| playwright | Michael Frayn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

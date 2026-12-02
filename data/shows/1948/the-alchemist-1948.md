@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Jonson"
+      person_id: "9225"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Jonson"
+      person_id: "9225"
     - department: "direction"
       role: "director (staging)"
       name: "Morton Da Costa"
@@ -426,8 +434,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Deems Taylor |
-| Writer | Ben Jonson |
-| playwright | Ben Jonson |
 
 ## Box Office
 

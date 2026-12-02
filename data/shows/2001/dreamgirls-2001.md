@@ -539,6 +539,10 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom Eyen"
+      person_id: "105381"
     - department: "direction"
       role: "choreographer"
       name: "Danny Herman"
@@ -1054,7 +1058,6 @@ No guest appearances recorded.
 | Music Coordinator | Charles Gordon |
 | Scenic Consultant | Michael Brown |
 | Technical Supervisor | Peter Fulbright |
-| bookwriter | Tom Eyen |
 | costume coordinator | Michael Harrell |
 | costume supervisor | Nanette Golia |
 | moving light programmer | David Arch |

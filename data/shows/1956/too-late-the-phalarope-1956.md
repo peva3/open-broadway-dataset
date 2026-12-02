@@ -279,6 +279,14 @@ people:
       role: "Incidental Music"
       name: "Joseph Marais"
       person_id: "59815"
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Yale Libott"
+      person_id: "95023"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Yale Libott"
+      person_id: "95023"
     - department: "direction"
       role: "director"
       name: "John Stix"
@@ -564,8 +572,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Alan Paton |
-| Writer | Robert Yale Libott |
-| playwright | Robert Yale Libott |
 
 ## Box Office
 

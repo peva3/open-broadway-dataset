@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Susan Glaspell"
+      person_id: "102094"
+    - department: "writing"
+      role: "Writer"
+      name: "Susan Glaspell"
+      person_id: "102094"
     - department: "direction"
       role: "director"
       name: "Stokes McCune"
@@ -232,10 +240,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Susan Glaspell |
-| playwright | Susan Glaspell |
+No other credits credits recorded.
 
 ## Box Office
 

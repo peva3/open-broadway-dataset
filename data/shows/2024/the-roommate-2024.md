@@ -61,6 +61,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Jen Silverman"
+      person_id: "pbp-jensilverman"
     - department: "direction"
       role: "Director"
       name: "Jack O'Brien"
@@ -458,10 +462,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -572,7 +576,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | David Yazbek |
-| Playwright | Jen Silverman |
 | Production Management | Juniper Street Productions |
 | Public Relations | DKC/O&amp;M |
 | Social Media Manager | And That's Strategy, Andy Drachenberg, Katharine Quinn |

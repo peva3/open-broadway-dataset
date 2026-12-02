@@ -196,6 +196,14 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "publicity director"
       name: "Ben Kornzweig"
@@ -465,9 +473,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Eugene O'Neill |
 | assistant to mr. armstrong | Peter Wingate |
-| playwright | Eugene O'Neill |
 
 ## Box Office
 

@@ -347,6 +347,14 @@ people:
       role: "Composer"
       name: "John Crook"
       person_id: "57190"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James M Barrie"
+      person_id: "51833"
+    - department: "writing"
+      role: "Writer"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "fight director"
       name: "George Santelli"
@@ -602,9 +610,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Arrangements | J Blake Scott |
 | Fight Direction | George Santelli |
-| Writer | James M Barrie |
 | assistant to aline bernstein | Irene Sharaff |
-| bookwriter | James M Barrie |
 
 ## Box Office
 

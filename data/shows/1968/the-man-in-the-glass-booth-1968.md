@@ -233,6 +233,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Robert Shaw"
+      person_id: "94804"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Shaw"
+      person_id: "94803"
     - department: "direction"
       role: "director"
       name: "Harold Pinter"
@@ -422,10 +430,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -559,8 +567,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Glasshouse Productions, Peter Bridge |
-| Writer | Robert Shaw |
-| playwright | "ii" Robert Shaw |
 
 ## Box Office
 

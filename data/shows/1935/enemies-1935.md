@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "B Lavrenoff"
+      person_id: "7946"
+    - department: "writing"
+      role: "Writer"
+      name: "B Lavrenoff"
+      person_id: "7946"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -180,10 +188,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | B Lavrenoff |
-| playwright | B Lavrenoff |
+No other credits credits recorded.
 
 ## Box Office
 

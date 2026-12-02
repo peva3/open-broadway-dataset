@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H M Harwood"
+      person_id: "42658"
+    - department: "writing"
+      role: "Writer"
+      name: "H M Harwood"
+      person_id: "42658"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -265,8 +273,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Henri Bernstein |
-| Writer | H M Harwood |
-| playwright | H M Harwood |
 
 ## Box Office
 

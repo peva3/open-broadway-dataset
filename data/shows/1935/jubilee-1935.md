@@ -1024,6 +1024,10 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "director (dialogue)"
       name: "Monty Woolley"
@@ -1412,7 +1416,6 @@ No orchestra credits recorded.
 | Orchestra | The Martinique Orchestra |
 | Production Supervisor | Hassard Short |
 | Theatre Operator | Imperial Theatre Corporation |
-| bookwriter | Moss Hart |
 | costumes | Irene Sharaff |
 | musician | The Martinique Orchestra |
 | theatre operator | Imperial Theatre Corporation |

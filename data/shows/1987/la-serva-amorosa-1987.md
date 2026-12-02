@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Carlo Goldoni"
+      person_id: "14478"
+    - department: "writing"
+      role: "Writer"
+      name: "Carlo Goldoni"
+      person_id: "14478"
     - department: "direction"
       role: "director"
       name: "Luca Ronconi"
@@ -192,10 +200,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Carlo Goldoni |
-| playwright | Carlo Goldoni |
+No other credits credits recorded.
 
 ## Box Office
 

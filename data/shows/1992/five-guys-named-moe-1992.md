@@ -162,6 +162,14 @@ people:
       role: "Musical Supervisor"
       name: "Reginald Royal"
       person_id: "92060"
+    - department: "writing"
+      role: "playwright"
+      name: "Clarke Peters"
+      person_id: "18739"
+    - department: "writing"
+      role: "Writer"
+      name: "Clarke Peters"
+      person_id: "18739"
     - department: "direction"
       role: "director/choreographer"
       name: "Charles Augins"
@@ -694,10 +702,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -913,8 +921,6 @@ No guest appearances recorded.
 | Lyrics | Louis Jordan |
 | Music | Louis Jordan |
 | Production Assistant | Beverly Jenkins |
-| Writer | Clarke Peters |
-| playwright | Clarke Peters |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

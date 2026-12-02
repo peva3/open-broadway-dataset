@@ -167,6 +167,14 @@ people:
       role: "composer (original music)"
       name: "Lindsay Jones"
       person_id: "67855"
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Simonson"
+      person_id: "31253"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eric Simonson"
+      person_id: "31253"
     - department: "direction"
       role: "director"
       name: "Eric Simonson"
@@ -540,7 +548,6 @@ No orchestra credits recorded.
 | Fight Captain | John Wernke |
 | General Management | RichardsCliman Inc |
 | Original Production | Primary Stages |
-| Playwright | Eric Simonson |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Produced in Association with | Major League Baseball, New York Yankees |
 | Production Management | Aurora Productions |
@@ -548,7 +555,6 @@ No orchestra credits recorded.
 | Production Staff | Circle in the Square Theatre School |
 | Sports Outreach | Joseph Favorito |
 | conceiver | Fran Kirmser |
-| playwright | Eric Simonson |
 
 ## Box Office
 

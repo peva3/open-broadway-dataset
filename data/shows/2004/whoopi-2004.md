@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Whoopi Goldberg"
+      person_id: "109812"
     - department: "design"
       role: "lighting designer"
       name: "Benjamin Pearcy"
@@ -355,7 +359,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Joan Marcus |
 | Production Supervisor | Arthur P Siccardi |
-| playwright | Whoopi Goldberg |
 | production photographer | Joan Marcus |
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

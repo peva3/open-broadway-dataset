@@ -88,6 +88,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robes Kossez"
+      person_id: "95113"
+    - department: "writing"
+      role: "Writer"
+      name: "Robes Kossez"
+      person_id: "95113"
     - department: "direction"
       role: "director"
       name: "Harold J Kennedy"
@@ -363,9 +371,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr King and Mr. Yeargan | William Ivey Long |
 | Special Effects | Neil Schatz, Ronald Vitelli |
-| Writer | Robes Kossez |
 | assistant to messrs. king and yeargan | William Ivey Long |
-| playwright | Robes Kossez |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -594,6 +594,10 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Seuss"
+      person_id: "25795"
     - department: "direction"
       role: "choreographer"
       name: "Bob Richard"
@@ -1385,7 +1389,6 @@ No guest appearances recorded.
 | musical coordinator | "Red" Seymour Press |
 | presenter | Target Stores |
 | production supervisor | Jack O'Brien |
-| source material (based on book) | Seuss |
 | synthesizer programmer | Bruce Samuels |
 | technical supervisor | Don S Gilmore |
 

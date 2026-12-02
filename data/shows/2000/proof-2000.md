@@ -164,6 +164,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "David Auburn"
+      person_id: "21509"
     - department: "direction"
       role: "casting director at mtc"
       name: "David Caparelliotis"
@@ -1269,10 +1273,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1430,7 +1434,6 @@ No orchestra credits recorded.
 | Dramaturg | Christian Parker |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| Playwright | David Auburn |
 | Set Design | John Lee Beatty |
 | Technical Supervisor | Neil A Mazzella |
 | dramaturg | Christian Parker |

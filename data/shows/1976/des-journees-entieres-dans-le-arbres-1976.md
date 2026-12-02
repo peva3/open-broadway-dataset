@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marguerite Duras"
+      person_id: "72946"
+    - department: "writing"
+      role: "Writer"
+      name: "Marguerite Duras"
+      person_id: "72946"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Louis Barrault"
@@ -290,10 +298,8 @@ No orchestra credits recorded.
 | Settings Supervisor | Mason Arvold |
 | Sound Effects | Carlos D'Alessio |
 | Subsequently Revised and Performed on October 15, 1975 | Théâtre d'Orsay |
-| Writer | Marguerite Duras |
 | costumes supervisor | Mason Arvold |
 | lighting supervisor | Martin Aronstein |
-| playwright | Marguerite Duras |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

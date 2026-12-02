@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dorrance Davis"
+      person_id: "25509"
+    - department: "writing"
+      role: "Writer"
+      name: "Dorrance Davis"
+      person_id: "25509"
     - department: "direction"
       role: "director (staging)"
       name: "Earle Boothe"
@@ -238,10 +246,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dorrance Davis |
-| playwright | Dorrance Davis |
+No other credits credits recorded.
 
 ## Box Office
 

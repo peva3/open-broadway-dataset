@@ -62,6 +62,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Stone"
+      person_id: "48808"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Stone"
+      person_id: "48808"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Blum"
@@ -229,10 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Irving Stone |
-| playwright | Irving Stone |
+No other credits credits recorded.
 
 ## Box Office
 

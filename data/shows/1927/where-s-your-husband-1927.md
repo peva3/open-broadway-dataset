@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben S Gross"
+      person_id: "9288"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben S Gross"
+      person_id: "9288"
     - department: "direction"
       role: "director"
       name: "George Bamman"
@@ -266,10 +274,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben S Gross |
-| playwright | Ben S Gross |
+No other credits credits recorded.
 
 ## Box Office
 

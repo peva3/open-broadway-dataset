@@ -188,6 +188,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "McElbert Moore"
+      person_id: "77912"
+    - department: "writing"
+      role: "Writer"
+      name: "Lowell Brentano"
+      person_id: "pbp-lowellbrentano"
+    - department: "writing"
+      role: "Writer"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "writing"
+      role: "Writer"
+      name: "McElbert Moore"
+      person_id: "77912"
     - department: "direction"
       role: "director"
       name: "Frank Merlin"
@@ -358,10 +374,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Earle Crooker, Lowell Brentano, McElbert Moore |
-| playwright | McElbert Moore |
+No other credits credits recorded.
 
 ## Box Office
 

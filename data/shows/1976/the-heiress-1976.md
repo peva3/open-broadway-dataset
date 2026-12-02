@@ -154,6 +154,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustus Goetz"
+      person_id: "7731"
     - department: "direction"
       role: "director"
       name: "George Keathley"
@@ -450,8 +462,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel "Washington Square" | Henry James |
 | Technical Supervisor | Mitch Miller |
-| Writer | Augustus Goetz, Ruth Goetz |
-| playwright | Ruth Goetz |
 | technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

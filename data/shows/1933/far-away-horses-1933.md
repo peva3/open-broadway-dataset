@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gilbert Emery"
+      person_id: "40470"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Birmingham"
+      person_id: "pbp-michaelbirmingham"
+    - department: "writing"
+      role: "Writer"
+      name: "Gilbert Emery"
+      person_id: "40470"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Emery"
@@ -328,10 +340,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gilbert Emery, Michael Birmingham |
-| playwright | Gilbert Emery |
+No other credits credits recorded.
 
 ## Box Office
 

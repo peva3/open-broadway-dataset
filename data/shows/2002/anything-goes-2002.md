@@ -339,6 +339,18 @@ people:
       role: "Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "writing"
+      role: "bookwriter (revised book)"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "bookwriter (revised book (1987))"
+      name: "John Weidman"
+      person_id: "58806"
+    - department: "writing"
+      role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -729,9 +741,6 @@ No orchestra credits recorded.
 | Original Book | Guy Bolton, Howard Lindsay, P G Wodehouse, Russel Crouse |
 | Poster Design | James McMullan |
 | book revisions | John Weidman |
-| bookwriter | P G Wodehouse |
-| bookwriter (revised book (1987)) | John Weidman |
-| bookwriter (revised book) | Howard Lindsay |
 | music contractor | "Red" Seymour Press |
 
 ## Box Office

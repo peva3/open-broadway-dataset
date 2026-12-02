@@ -211,6 +211,14 @@ people:
       role: "Incidental Music"
       name: "Ada Janik"
       person_id: "690"
+    - department: "writing"
+      role: "playwright"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "assistant director"
       name: "Judy Thomas"
@@ -521,10 +529,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -680,8 +688,6 @@ No orchestra credits recorded.
 | Stage Design | Bill Stabile |
 | Technical Supervisor | Jeremiah J Harris |
 | World Premiere in 1978 | La+Mama Experimental+Theatre+Club |
-| Writer | Harvey Fierstein |
-| playwright | Harvey Fierstein |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Donald Tick |
 

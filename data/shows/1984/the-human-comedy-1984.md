@@ -362,6 +362,18 @@ people:
       role: "Music Orchestrations"
       name: "Galt MacDermot"
       person_id: "37568"
+    - department: "writing"
+      role: "librettist"
+      name: "William Dumaresq"
+      person_id: "110526"
+    - department: "writing"
+      role: "source material (original author)"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "writing"
+      role: "Libretto"
+      name: "William Dumaresq"
+      person_id: "110526"
     - department: "direction"
       role: "nysf technical director"
       name: "Mervyn Haines Jr."
@@ -630,10 +642,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -808,17 +820,14 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the novel by | William Saroyan |
-| Libretto | William Dumaresq |
 | Music | Galt MacDermot |
 | Music Contractor | Charles C. Brown III |
 | Photographer | Martha Swope |
 | Poster Design | Paul Davis |
 | Vocal Consultant | Marjorie Rivingston |
 | assistant to ms. ryack | Richard Schurkamp |
-| librettist | William Dumaresq |
 | music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Martha Swope |
-| source material (original author) | William Saroyan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

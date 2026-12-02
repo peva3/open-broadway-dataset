@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mel Arrighi"
+      person_id: "77998"
+    - department: "writing"
+      role: "Writer"
+      name: "Mel Arrighi"
+      person_id: "77998"
     - department: "direction"
       role: "director"
       name: "James Burrows"
@@ -245,10 +253,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mel Arrighi |
-| playwright | Mel Arrighi |
+No other credits credits recorded.
 
 ## Box Office
 

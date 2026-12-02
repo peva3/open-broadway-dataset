@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Eldridge"
+      person_id: "87582"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Eldridge"
+      person_id: "87582"
     - department: "direction"
       role: "director"
       name: "Edward Sargent Brown"
@@ -234,10 +242,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Eldridge |
-| playwright | Paul Eldridge |
+No other credits credits recorded.
 
 ## Box Office
 

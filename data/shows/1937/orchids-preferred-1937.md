@@ -317,6 +317,10 @@ people:
       role: "Orchestration"
       name: "Paul Sprosty"
       person_id: "88013"
+    - department: "writing"
+      role: "Source Material (\"Taxi Fare\")"
+      name: "Frederick Herendeen"
+      person_id: "36941"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -547,7 +551,6 @@ No orchestra credits recorded.
 | Book | Frederick Herendeen |
 | Lyrics | Frederick Herendeen |
 | Music | Dave Stamper |
-| Source Material ("Taxi Fare") | Frederick Herendeen |
 
 ## Box Office
 

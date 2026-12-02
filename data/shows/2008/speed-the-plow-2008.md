@@ -116,6 +116,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "fight director"
       name: "J David Brimmer"
@@ -557,10 +565,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -692,11 +700,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | David Mamet |
 | Presented in Association with | Atlantic Theater Company |
 | Production Photographer | Brigitte Lacombe |
 | Technical Supervisor | Larry Morley |
-| playwright | David Mamet |
 | production photographer | Brigitte Lacombe |
 | technical supervisor | Larry Morley |
 

@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Percy Shaw"
+      person_id: "88889"
+    - department: "writing"
+      role: "Writer"
+      name: "T Wigney Percyval"
+      person_id: "102861"
+    - department: "writing"
+      role: "Writer"
+      name: "Percy Shaw"
+      person_id: "88889"
     - department: "direction"
       role: "director (staging)"
       name: "Herbert Ranson"
@@ -265,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Percy Shaw, T Wigney Percyval |
-| playwright | Percy Shaw |
+No other credits credits recorded.
 
 ## Box Office
 

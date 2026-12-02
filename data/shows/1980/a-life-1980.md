@@ -142,6 +142,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Hugh Leonard"
+      person_id: "47696"
     - department: "direction"
       role: "director"
       name: "Peter Coe"
@@ -378,10 +382,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -509,7 +513,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Produced at | The Citadel Theatre |
-| Writer | Hugh Leonard |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

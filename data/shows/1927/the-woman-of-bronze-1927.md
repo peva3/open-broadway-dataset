@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Kester"
+      person_id: "87751"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Kistemaeckers"
+      person_id: "pbp-henrykistemaeckers"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Delard"
+      person_id: "pbp-eugenedelard"
     - department: "direction"
       role: "director (staging)"
       name: "Cecil Owen"
@@ -344,8 +356,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Paul Kester |
-| Writer | Eugene Delard, Henry Kistemaeckers |
-| playwright | Paul Kester |
 
 ## Box Office
 

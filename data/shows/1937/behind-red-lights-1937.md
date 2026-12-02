@@ -342,6 +342,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Shipman"
+      person_id: "98422"
+    - department: "writing"
+      role: "Writer"
+      name: "Beth Brown"
+      person_id: "pbp-bethbrown"
+    - department: "writing"
+      role: "Source Material (\"For Men Only\")"
+      name: "Beth Brown"
+      person_id: "pbp-bethbrown"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Shipman"
+      person_id: "98422"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -545,11 +561,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("For Men Only") | Beth Brown |
-| Writer | Beth Brown, Samuel Shipman |
-| playwright | Samuel Shipman |
+No other credits credits recorded.
 
 ## Box Office
 

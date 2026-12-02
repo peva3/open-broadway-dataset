@@ -352,6 +352,18 @@ people:
       role: "Incidental Music"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "writing"
+      role: "playwright"
+      name: "Isaac Bashevis Singer"
+      person_id: "48850"
+    - department: "writing"
+      role: "Writer"
+      name: "Leah Napolin"
+      person_id: "pbp-leahnapolin"
+    - department: "writing"
+      role: "Writer"
+      name: "Isaac Bashevis Singer"
+      person_id: "48850"
     - department: "direction"
       role: "director"
       name: "Robert Kalfin"
@@ -661,10 +673,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -832,8 +844,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Robert Kalfin |
 | Photographer | Laura Pettibone |
-| Writer | Isaac Bashevis Singer, Leah Napolin |
-| playwright | Isaac Bashevis Singer |
 | production photographer | Laura Pettibone |
 | theatre owner / operator | Inc. Nancy Enterprises |
 

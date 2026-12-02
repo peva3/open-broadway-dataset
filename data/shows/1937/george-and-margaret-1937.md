@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gerald Savory"
+      person_id: "39939"
+    - department: "writing"
+      role: "Writer"
+      name: "Gerald Savory"
+      person_id: "39939"
     - department: "design"
       role: "scenic designer"
       name: "Geoffrey Nares"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Gerald Savory |
-| playwright | Gerald Savory |
+No other credits credits recorded.
 
 ## Box Office
 

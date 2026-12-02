@@ -385,6 +385,14 @@ people:
       role: "Incidental Music"
       name: "Irma Jurist"
       person_id: "48671"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Cedric Hardwicke"
@@ -791,10 +799,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | George Bernard Shaw |
 | Produced In Association With | Julius Fleischmann |
 | Production Supervisor | Theatre Production Service |
-| playwright | George Bernard Shaw |
 | production assistant | Roy A Somlyo |
 | production supervisor | Production Service |
 | theatre owner / operator | The Shubert Organization |

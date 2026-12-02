@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Igo"
+      person_id: "43321"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Igo"
+      person_id: "43321"
     - department: "direction"
       role: "director (staging)"
       name: "Ad Karns"
@@ -387,10 +395,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harold Igo |
-| playwright | Harold Igo |
+No other credits credits recorded.
 
 ## Box Office
 

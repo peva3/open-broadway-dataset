@@ -167,6 +167,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rafael Montero"
+      person_id: "90946"
     - department: "direction"
       role: "Assistant Director"
       name: "Antonio Hermoso"
@@ -414,7 +418,6 @@ No orchestra credits recorded.
 | --- | --- |
 | "Andalucia Gitana" Script and Adapation | Antonio R. Buzon, Rafael Montero |
 | Artistic Direction | Manuela Vargas |
-| playwright | Rafael Montero |
 
 ## Box Office
 

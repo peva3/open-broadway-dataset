@@ -274,6 +274,10 @@ people:
       role: "Associate Music Supervisor"
       name: "Taylor Peckham"
       person_id: "pbp-taylorpeckham"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Des McAnuff"
+      person_id: "23162"
     - department: "direction"
       role: "producer (artistic director, la jolla playhouse)"
       name: "Christopher Ashley"
@@ -1004,10 +1008,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1240,7 +1244,6 @@ No guest appearances recorded.
 | Technical Supervision | Hudson Theatrical Associates |
 | Young Dara | Kimberly Dodson |
 | Young Mary Ellen | Wonu Ogunfowora |
-| bookwriter | Des McAnuff |
 
 ## Box Office
 

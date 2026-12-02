@@ -344,6 +344,14 @@ people:
       role: "Orchestrations"
       name: "Rick Bassett"
       person_id: "93309"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -841,10 +849,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1048,14 +1056,12 @@ No guest appearances recorded.
 | Musical Coordinator | Seymour Red Press |
 | Original Music | Jeanine Tesori |
 | Photographer | Joan Marcus |
-| Playwright | William Shakespeare |
 | Produced in Association with | Lincoln Center Festival |
 | Special Effects | Gregory Meeh |
 | Vocal Coach | Elizabeth Smith |
 | lct dramaturg | Anne Cattaneo |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | "Red" Seymour Press |
-| playwright | William Shakespeare |
 | vocal coach | Elizabeth Smith |
 
 ## Box Office

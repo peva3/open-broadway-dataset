@@ -385,6 +385,10 @@ people:
       role: "Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Roger O Hirson"
+      person_id: "95437"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -1096,10 +1100,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1325,7 +1329,6 @@ No guest appearances recorded.
 | assistant to mr. fosse | Louise Quick |
 | assistant to mr. jacob | Dennis Purcell |
 | assistant to ms. zipprodt | Whitney Blausen |
-| bookwriter | Roger O Hirson |
 | music contractor | Mel Rodnon |
 | music preparation supervisor | Mathilde Pincus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

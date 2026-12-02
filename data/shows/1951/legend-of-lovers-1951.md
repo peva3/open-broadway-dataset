@@ -161,6 +161,14 @@ people:
       role: "Composer"
       name: "John Hotchkis"
       person_id: "57752"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Anouilh"
+      person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "director"
       name: "Peter Ashmore"
@@ -400,8 +408,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the French play "Eurydice" by | Kitty Black |
-| Writer | Jean Anouilh |
-| playwright | Jean Anouilh |
 
 ## Box Office
 

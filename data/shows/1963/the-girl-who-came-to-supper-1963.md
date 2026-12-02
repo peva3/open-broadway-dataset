@@ -489,6 +489,14 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Harry Kurnitz"
+      person_id: "44137"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "director (staging)"
       name: "Joe Layton"
@@ -816,9 +824,7 @@ No orchestra credits recorded.
 | Lyrics | Noel Coward |
 | Music | Noel Coward |
 | assistant to mr. layton | Wakefield Poole |
-| bookwriter | Harry Kurnitz |
 | costumes | Irene Sharaff |
-| source material (based on play) | Terence Rattigan |
 
 ## Box Office
 

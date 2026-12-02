@@ -180,6 +180,10 @@ people:
       role: "Additional Orchestrations"
       name: "Jason Livesay"
       person_id: "pbp-jasonlivesay"
+    - department: "writing"
+      role: "bookwriter"
+      name: "David Thompson"
+      person_id: "22341"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -861,7 +865,6 @@ No guest appearances recorded.
 | Reed 1 | Dustyn Richardson |
 | Reed 2 | Neil Johnson |
 | Reed 3 | Alex Hamlin |
-| bookwriter | David Thompson |
 | creative consultant | Jeffrey Seller |
 
 ## Box Office

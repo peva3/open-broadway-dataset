@@ -139,6 +139,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Maurine Dallas Watkins"
+      person_id: "77264"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Milton"
@@ -301,7 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel | Samuel Hopkins Adams |
-| Writer | Maurine Dallas Watkins |
 
 ## Box Office
 

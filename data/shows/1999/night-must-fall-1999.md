@@ -153,6 +153,14 @@ people:
       role: "composer (incidental music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
+    - department: "writing"
+      role: "Playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -650,11 +658,9 @@ No orchestra credits recorded.
 | Dialect Coach | Elizabeth Smith |
 | Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | Emlyn Williams |
 | Set Design | James Noone |
 | Technical Supervisor | Theatrical Services, Inc. |
 | dialect coach | Elizabeth Smith |
-| playwright | Emlyn Williams |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

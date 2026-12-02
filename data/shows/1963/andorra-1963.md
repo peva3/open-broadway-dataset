@@ -291,6 +291,10 @@ people:
       role: "Incidental Music"
       name: "Louis Applebaum"
       person_id: "68985"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Frisch"
+      person_id: "pbp-maxfrisch"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
@@ -537,7 +541,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | George Tabori |
-| Writer | Max Frisch |
 
 ## Box Office
 

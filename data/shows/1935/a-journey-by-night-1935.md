@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Goodrich"
+      person_id: "7022"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Goodrich"
+      person_id: "7022"
     - department: "direction"
       role: "director (staging)"
       name: "Robert B Sinclair"
@@ -476,8 +484,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the German Of | Leo Perutz |
-| Writer | Arthur Goodrich |
-| playwright | Arthur Goodrich |
 
 ## Box Office
 

@@ -133,6 +133,14 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Carlson"
+      person_id: "92579"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Carlson"
+      person_id: "92579"
     - department: "direction"
       role: "Staging"
       name: "Richard Carlson"
@@ -313,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Richard Carlson |
-| playwright | Richard Carlson |
+No other credits credits recorded.
 
 ## Box Office
 

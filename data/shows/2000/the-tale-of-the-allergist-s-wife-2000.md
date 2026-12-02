@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Busch"
+      person_id: "16028"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Busch"
+      person_id: "16028"
     - department: "direction"
       role: "director"
       name: "Lynne Meadow"
@@ -969,10 +977,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1125,8 +1133,6 @@ No orchestra credits recorded.
 | General Management Assistant | Caroline Prugh |
 | Photographer | Joan Marcus |
 | Technical Supervisor | Gene O'Donovan |
-| Writer | Charles Busch |
-| playwright | Charles Busch |
 | production photographer | Joan Marcus |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

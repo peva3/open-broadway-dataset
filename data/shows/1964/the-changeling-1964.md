@@ -353,6 +353,18 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "writing"
+      role: "playwright"
+      name: "William Rowley"
+      person_id: "111421"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Middleton"
+      person_id: "pbp-thomasmiddleton"
+    - department: "writing"
+      role: "Writer"
+      name: "William Rowley"
+      person_id: "111421"
     - department: "direction"
       role: "director"
       name: "Elia Kazan"
@@ -599,8 +611,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Manager | James Walsh |
-| Writer | Thomas Middleton, William Rowley |
-| playwright | William Rowley |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

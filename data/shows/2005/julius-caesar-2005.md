@@ -487,6 +487,14 @@ people:
       role: "composer (incidental music)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "fight director"
       name: "Robin H McFarquhar"
@@ -1038,11 +1046,9 @@ No orchestra credits recorded.
 | Set Design | Ralph Funicello |
 | Special Effects | Angelina Avallone, Gregory Meeh |
 | Vocal Consultant | Elizabeth Smith |
-| Writer | William Shakespeare |
 | assistant (to stuart thompson) | Caroline Prugh |
 | dramaturg | Dakin Matthews |
 | fight captain | Mark Mineart |
-| playwright | William Shakespeare |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | Elizabeth Smith |

@@ -66,6 +66,10 @@ people:
       role: "musical director"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Murray Horwitz"
+      person_id: "83039"
     - department: "direction"
       role: "assistant to the directors"
       name: "\"D\" Gary Sullivan"
@@ -277,7 +281,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | Murray Horwitz |
 | music contractor | "Red" Seymour Press |
 | production photographer | Kenn Duncan |
 | technical supervisor | Val Medina |

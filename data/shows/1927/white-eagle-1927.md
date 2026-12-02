@@ -923,6 +923,10 @@ people:
       role: "Music Orchestrations"
       name: "Joseph Majer"
       person_id: "59810"
+    - department: "writing"
+      role: "Source Material (from \"The Squaw Man\")"
+      name: "Edwin Milton Royle"
+      person_id: "28550"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -1256,7 +1260,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Brian Hooker, William H Post |
 | Lyrics | Brian Hooker, William H Post |
-| Source Material (from "The Squaw Man") | Edwin Milton Royle |
 
 ## Box Office
 

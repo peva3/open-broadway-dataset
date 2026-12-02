@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -644,10 +652,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -805,11 +813,9 @@ No orchestra credits recorded.
 | Dramaturg | Edward Sobel |
 | Fight Captain | Michael Rossmy |
 | Photographer | Robert J Saferstein |
-| Playwright | Tracy Letts |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | World Premiere Presented at | Steppenwolf Theatre Company |
 | dramaturg | Edward Sobel |
-| playwright | Tracy Letts |
 | production photographer | Robert J Saferstein |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

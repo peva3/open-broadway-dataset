@@ -97,6 +97,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Mawby Green"
+      person_id: "31204"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Mawby Green"
+      person_id: "31204"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Allen Feilbert"
+      person_id: "27661"
+    - department: "writing"
+      role: "Source Material"
+      name: "Elizabeth Bowen"
+      person_id: "pbp-elizabethbowen"
     - department: "direction"
       role: "director"
       name: "Clarence Derwent"
@@ -268,10 +284,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Revisions | Caroline Francke |
-| Source Material | Elizabeth Bowen |
 | Suggested Revisions | Arthur Richman |
-| Writer | Edward Allen Feilbert, Eric Mawby Green |
-| playwright | Eric Mawby Green |
 
 ## Box Office
 

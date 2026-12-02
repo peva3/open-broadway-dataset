@@ -226,6 +226,14 @@ people:
       role: "composer"
       name: "John Sebastian"
       person_id: "58526"
+    - department: "writing"
+      role: "playwright"
+      name: "Murray Schisgal"
+      person_id: "83061"
+    - department: "writing"
+      role: "Writer"
+      name: "Murray Schisgal"
+      person_id: "83061"
     - department: "direction"
       role: "director"
       name: "Donald Driver"
@@ -530,9 +538,7 @@ No orchestra credits recorded.
 | Lyrics | John Sebastian |
 | Music | John Sebastian |
 | Musician | David Nichtern, Kenneth Altman, Michael Sachs |
-| Writer | Murray Schisgal |
 | musician | Michael Sachs |
-| playwright | Murray Schisgal |
 
 ## Box Office
 

@@ -341,6 +341,10 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Michael Rubino"
       person_id: "79132"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Heru Ptah"
+      person_id: "46907"
     - department: "direction"
       role: "assistant choreographer"
       name: "Danita Salamida"
@@ -746,7 +750,6 @@ No guest appearances recorded.
 | --- | --- |
 | artwork | Frank Verlizzo |
 | automated lighting programmer | Paul J Sonnleitner |
-| bookwriter | Heru Ptah |
 | conceiver | Maurice Hines |
 | music copyist | Robert Newman and |
 | production photographer | Paul Kolnik |

@@ -207,6 +207,14 @@ people:
       role: "Musical Director"
       name: "George Lykoudis"
       person_id: "39057"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophocles"
+      person_id: "pbp-sophocles"
     - department: "direction"
       role: "director (staging)"
       name: "Dimitri Rondiris"
@@ -421,8 +429,6 @@ No orchestra credits recorded.
 | Chorus | C Capitsinea, R Michalopoulou |
 | Music | Dimitri Mitropoulos |
 | Translator | J. Gryparis |
-| Writer | Sophocles |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

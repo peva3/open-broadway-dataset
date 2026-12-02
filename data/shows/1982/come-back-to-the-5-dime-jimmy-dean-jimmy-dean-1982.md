@@ -155,6 +155,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ed Graczyk"
+      person_id: "26568"
+    - department: "writing"
+      role: "Writer"
+      name: "Ed Graczyk"
+      person_id: "26568"
     - department: "direction"
       role: "director"
       name: "Robert Altman"
@@ -459,8 +467,6 @@ No orchestra credits recorded.
 | Original New York Production | The Hudson Guild Theatre |
 | Photographer | Jean Pagliouso |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Ed Graczyk |
-| playwright | Ed Graczyk |
 | production photographer | Jean Pagliouso |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

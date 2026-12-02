@@ -177,6 +177,10 @@ people:
       role: "Music Orchestrations"
       name: "Fred Thaler"
       person_id: "36664"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bruce Vilanch"
+      person_id: "13256"
     - department: "direction"
       role: "assistant choreographer"
       name: "Damita Jo Freeman"
@@ -423,10 +427,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -576,7 +580,6 @@ No orchestra credits recorded.
 | Note: earlier script | Louis LaRusso II |
 | Originally Titled "Sunset" And Performed At | The Studio Arena Theatre |
 | Photographer | Martha Swope |
-| bookwriter | Bruce Vilanch |
 | dance captain | Bonnie Walker |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |

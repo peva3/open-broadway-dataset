@@ -543,6 +543,10 @@ people:
       role: "Musical Director"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "writing"
+      role: "Writer"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "direction"
       role: "director"
       name: "Clarence Muse"
@@ -814,7 +818,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Hall Johnson |
 | Production Supervisor | Lew Cooper |
-| Writer | Hall Johnson |
 
 ## Box Office
 

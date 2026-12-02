@@ -48,6 +48,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Jane Hinton"
+      person_id: "52616"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -230,10 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Jane Hinton |
 | Produced in Association with | Howard Young, Russell Lewis |
-| Writer | Louis Verneuil |
-| playwright | Louis Verneuil |
 
 ## Box Office
 

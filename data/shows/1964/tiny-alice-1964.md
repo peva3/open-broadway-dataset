@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -487,8 +495,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Gowns | Mainbocher |
 | Photographer | Alix Jeffry |
-| Writer | Edward Albee |
-| playwright | Edward Albee |
 | production photographer | Alix Jeffry |
 
 ## Box Office

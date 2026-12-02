@@ -48,6 +48,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Hacks"
+      person_id: "89200"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Hacks"
+      person_id: "89200"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Uta Hagen"
+      person_id: "106477"
     - department: "direction"
       role: "director"
       name: "Herbert Berghof"
@@ -301,14 +313,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Uta Hagen |
 | Adapted | Herbert Berghof |
 | Photographer | Martha Swope |
 | Produced in Association with | Marlene Mancini |
 | Silhouettes | Jane Eakin |
 | Translator | Herbert Berghof, Uta Hagen |
-| Writer | Peter Hacks |
-| playwright | Peter Hacks |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

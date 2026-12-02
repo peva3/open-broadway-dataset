@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Charles Roberts"
+      person_id: "108976"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Charles Roberts"
+      person_id: "108976"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -372,10 +380,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Walter Charles Roberts |
-| playwright | Walter Charles Roberts |
+No other credits credits recorded.
 
 ## Box Office
 

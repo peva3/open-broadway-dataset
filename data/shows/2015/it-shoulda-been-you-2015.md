@@ -243,6 +243,10 @@ people:
       role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Brian Hargrove"
+      person_id: "12866"
     - department: "direction"
       role: "director"
       name: "David Hyde Pierce"
@@ -1028,7 +1032,6 @@ No guest appearances recorded.
 | Technical Supervision | Juniper Street Productions |
 | additional lyrics | Will Randall |
 | book and lyrics | Brian Hargrove |
-| bookwriter | Brian Hargrove |
 | music | Barbara Anselmi |
 | set design | Anna Louizas |
 

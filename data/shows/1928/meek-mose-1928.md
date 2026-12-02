@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frank Wilson"
+      person_id: "36095"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Wilson"
+      person_id: "36095"
     - department: "direction"
       role: "director"
       name: "George MacEntee"
@@ -334,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frank Wilson |
-| playwright | Frank Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

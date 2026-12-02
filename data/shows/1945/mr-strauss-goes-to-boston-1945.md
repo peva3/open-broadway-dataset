@@ -498,6 +498,18 @@ people:
       role: "Music Orchestrator"
       name: "George Lessner"
       person_id: "39033"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leonard Levinson"
+      person_id: "66409"
+    - department: "writing"
+      role: "Source Material"
+      name: "Geza Herczeg"
+      person_id: "pbp-gezaherczeg"
+    - department: "writing"
+      role: "Source Material"
+      name: "Alfred Grunwald"
+      person_id: "2951"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -747,8 +759,6 @@ No orchestra credits recorded.
 | Hotel Manager | Lee Edwards |
 | Lyrics | Robert Sour |
 | Music | Robert Stolz |
-| Source Material | Alfred Grunwald, Geza Herczeg |
-| bookwriter | Leonard Levinson |
 
 ## Box Office
 

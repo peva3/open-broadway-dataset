@@ -521,6 +521,18 @@ people:
       role: "Orchestrations"
       name: "Christopher Jahnke"
       person_id: "18099"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Amanda Brown"
+      person_id: "4168"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Heather Hach"
+      person_id: "44860"
+    - department: "writing"
+      role: "book writer"
+      name: "Heather Hach"
+      person_id: "44860"
     - department: "direction"
       role: "associate choreographer"
       name: "Denis Jones"
@@ -1898,10 +1910,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2208,8 +2220,6 @@ No guest appearances recorded.
 | animal trainer | William Berloni |
 | associate conducter | Matt Gallagher |
 | automated lighting programmer | Timothy F Rogers |
-| book writer | Heather Hach |
-| bookwriter | Heather Hach |
 | copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
 | dance captain | Rusty Mowery |
 | dialect coach | Stephen Gabis |
@@ -2217,7 +2227,6 @@ No guest appearances recorded.
 | musical coordinator | Michael Keller |
 | production photographer | Paul Kolnik |
 | reed 3 | Chad Smith |
-| source material (based on novel) | Amanda Brown |
 | synthesizer programmer | Leland Music Co |
 | technical supervisor | Smitty |
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Zoe Akins"
+      person_id: "112611"
+    - department: "writing"
+      role: "Writer"
+      name: "Zoe Akins"
+      person_id: "112611"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Novel | Edith Wharton |
-| Writer | Zoe Akins |
-| playwright | Zoe Akins |
 
 ## Box Office
 

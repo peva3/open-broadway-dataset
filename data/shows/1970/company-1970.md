@@ -498,6 +498,10 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "associate choreographer"
       name: "Bob Avian"
@@ -1065,10 +1069,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1271,7 +1275,6 @@ No orchestra credits recorded.
 | Production Supervisor | Ruth Mitchell |
 | assistant to mr. ornbo | William H Batchelder |
 | assistant to mr. prince | Annette Brafman Meyers |
-| bookwriter | George Furth |
 | music preparation | Mathilde Pincus |
 
 ## Box Office

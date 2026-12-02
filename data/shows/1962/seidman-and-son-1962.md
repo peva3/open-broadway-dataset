@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elick Moll"
+      person_id: "29315"
+    - department: "writing"
+      role: "Writer"
+      name: "Elick Moll"
+      person_id: "29315"
     - department: "direction"
       role: "director"
       name: "Carmen Capalbo"
@@ -499,8 +507,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Elick Moll |
 | Production Design | William Pitkin |
-| Writer | Elick Moll |
-| playwright | Elick Moll |
 
 ## Box Office
 

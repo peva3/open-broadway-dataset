@@ -134,6 +134,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "David Cromer"
@@ -566,10 +574,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Stephen Gabis |
-| Playwright | Neil Simon |
 | Production Supervisor | Barclay Stiff |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
-| playwright | Neil Simon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

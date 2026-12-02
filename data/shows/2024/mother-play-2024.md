@@ -73,6 +73,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Paula Vogel"
+      person_id: "88192"
     - department: "direction"
       role: "Director"
       name: "Tina Landau"
@@ -537,10 +541,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -663,7 +667,6 @@ No orchestra credits recorded.
 | Chief Development Officer, Second Stage Theater | Lindsey Forden |
 | Illusion Consultant | Vinny DePonto |
 | In Association With | Alix Ritchie, Courtney Lederer and Mark Thierfelder, Jayne Baron Sherman, Jerry and Roz Meyer, Salman and Vienn Al-Rashid |
-| Playwright | Paula Vogel |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Gigi Buffington |
 

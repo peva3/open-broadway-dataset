@@ -400,6 +400,10 @@ people:
       role: "Orchestrations"
       name: "Charles L Cooke"
       person_id: "16590"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sandy Wilson"
+      person_id: "98564"
     - department: "direction"
       role: "choreographer"
       name: "John Heawood"
@@ -777,7 +781,6 @@ No orchestra credits recorded.
 | Lyrics | Sandy Wilson |
 | Music | Sandy Wilson |
 | Music Contractor | Louis Topper |
-| bookwriter | Sandy Wilson |
 | costumes (supervision) | "ii" Robert Mackintosh |
 | dance captain | Merritt Thompson |
 | music contractor | Louis Topper |

@@ -199,6 +199,14 @@ people:
       role: "lyricist"
       name: "Benny Davis"
       person_id: "9495"
+    - department: "writing"
+      role: "playwright"
+      name: "Eduardo De Filippo"
+      person_id: "27620"
+    - department: "writing"
+      role: "Writer"
+      name: "Eduardo De Filippo"
+      person_id: "27620"
     - department: "direction"
       role: "director"
       name: "Laurence Olivier"
@@ -539,8 +547,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | Mecca Productions |
 | Speech Consultant | Edith Skinner |
-| Writer | Eduardo De Filippo |
-| playwright | Eduardo De Filippo |
 | production photographer | Martha Swope |
 | speech consultant | Edith Skinner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

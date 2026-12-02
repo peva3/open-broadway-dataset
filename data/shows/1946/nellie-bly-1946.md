@@ -272,6 +272,10 @@ people:
       role: "Musical Supervisor"
       name: "Joseph J Lilley"
       person_id: "59689"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -492,7 +496,6 @@ No orchestra credits recorded.
 | Book | Joseph Quillan |
 | Lyrics | Johnny Burke |
 | Music | James Van+Heusen |
-| bookwriter | Morrie Ryskind |
 
 ## Box Office
 

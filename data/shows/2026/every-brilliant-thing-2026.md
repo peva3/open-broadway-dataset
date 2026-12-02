@@ -55,6 +55,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Duncan MacMillan"
+      person_id: "25931"
     - department: "direction"
       role: "Co-Director"
       name: "Duncan MacMillan"
@@ -502,10 +506,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -614,7 +618,6 @@ No orchestra credits recorded.
 | General Management | Adam J Miller, Brittany Weber, TT Partners |
 | Produced in association with | Lucie Lovatt, Paines Plough |
 | Production Management | Juniper Street Productions |
-| Writer | Duncan MacMillan |
 
 ## Box Office
 

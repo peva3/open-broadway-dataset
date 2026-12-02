@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "S M Herzig"
+      person_id: "97647"
+    - department: "writing"
+      role: "Writer"
+      name: "S M Herzig"
+      person_id: "97647"
     - department: "direction"
       role: "director"
       name: "Frank Mandel"
@@ -412,8 +420,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Uniforms | Brooks Costume Company |
-| Writer | S M Herzig |
-| playwright | S M Herzig |
 
 ## Box Office
 

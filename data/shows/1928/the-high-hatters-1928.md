@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Sobol"
+      person_id: "69271"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Sobol"
+      person_id: "69271"
     - department: "direction"
       role: "director (staging)"
       name: "Ralph Murphy"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Louis Sobol |
-| playwright | Louis Sobol |
+No other credits credits recorded.
 
 ## Box Office
 

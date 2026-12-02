@@ -209,6 +209,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clyde North"
+      person_id: "19220"
+    - department: "writing"
+      role: "Writer"
+      name: "Clyde North"
+      person_id: "19220"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert C. Fuller"
+      person_id: "pbp-albertcfuller"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack T. Nelson"
+      person_id: "pbp-jacktnelson"
     - department: "direction"
       role: "director"
       name: "Clyde North"
@@ -385,10 +401,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Albert C. Fuller, Clyde North, Jack T. Nelson |
-| playwright | Clyde North |
+No other credits credits recorded.
 
 ## Box Office
 

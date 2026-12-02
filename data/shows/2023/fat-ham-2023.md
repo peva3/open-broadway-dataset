@@ -113,6 +113,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "James Ijames"
+      person_id: "pbp-jamesijames"
     - department: "direction"
       role: "Director"
       name: "Saheem Ali"
@@ -628,10 +632,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -769,7 +773,6 @@ No orchestra credits recorded.
 | Digital Content & Community | Super Awesome Friends |
 | General Management | Baseline Theatrical |
 | Illusions Design | Skylar Fox |
-| Playwright | James Ijames |
 | Produced in Association with | Roundabout Theatre Company |
 | Singing Coach | Deborah Lapidus |
 | Vocal Coach | Julie Congress |

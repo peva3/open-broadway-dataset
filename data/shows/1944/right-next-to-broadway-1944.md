@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul K Paley"
+      person_id: "87739"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul K Paley"
+      person_id: "87739"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
@@ -345,10 +353,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul K Paley |
-| playwright | Paul K Paley |
+No other credits credits recorded.
 
 ## Box Office
 

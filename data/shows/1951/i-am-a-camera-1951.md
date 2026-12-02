@@ -98,6 +98,14 @@ people:
       role: "Conductor"
       name: "Arthur Kleiner"
       person_id: "7115"
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director"
       name: "John Van+Druten"
@@ -380,10 +388,10 @@ sources:
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -500,9 +508,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "The Berlin Stories" | Christopher Isherwood |
 | Produced in Association with | Walter Starke |
-| Writer | John Van+Druten |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | John Van+Druten |
 | production assistant | Paul Bigelow |
 
 ## Box Office

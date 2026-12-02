@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Allen Feilbert"
+      person_id: "27661"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Mawby Green"
+      person_id: "31204"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Allen Feilbert"
+      person_id: "27661"
     - department: "direction"
       role: "director"
       name: "Richard Vath"
@@ -325,8 +337,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the French farce "Moumou" | Jean De Le Traz |
 | Production Coordinator | Kip Cohen, Michael Keith |
-| Writer | Edward Allen Feilbert, Eric Mawby Green |
-| playwright | Edward Allen Feilbert |
 
 ## Box Office
 

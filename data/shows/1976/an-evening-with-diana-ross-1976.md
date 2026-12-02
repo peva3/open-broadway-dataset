@@ -119,6 +119,10 @@ people:
       role: "Musical Director"
       name: "Gil Askey"
       person_id: "40433"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Billy Goldenberg"
+      person_id: "11523"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -364,7 +368,6 @@ No orchestra credits recorded.
 | Sound Consultant | Trevor Jordan |
 | Special material | Bill Dyer, Billy Goldenberg |
 | additional material | Bruce Vilanch |
-| bookwriter | Billy Goldenberg |
 | sound consultant | Trevor Jordan |
 | special material | Bill Goldenberg |
 | theatre owner / operator | The Messrs Nederlander |

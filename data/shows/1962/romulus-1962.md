@@ -253,6 +253,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Gore Vidal"
+      person_id: "41374"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -552,10 +564,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Gore Vidal |
 | Produced in Association with | Henry Guettel |
-| Writer | Friedrich Duerrenmatt |
-| playwright | Friedrich Duerrenmatt |
 | production assistant | Michael Mabry |
 | theatre owner / operator | J J Shubert |
 

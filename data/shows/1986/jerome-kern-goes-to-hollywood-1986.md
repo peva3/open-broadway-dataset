@@ -109,6 +109,10 @@ people:
       role: "Musical Director"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dick Vosburgh"
+      person_id: "23538"
     - department: "direction"
       role: "Director"
       name: "David Kernan"
@@ -311,10 +315,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -441,7 +445,6 @@ No orchestra credits recorded.
 | Music Arrangements | Barry Booth, Chris Walker, Clive Chaplin, Jonathan Cohen, Peter Howard |
 | Photographer | Martha Swope |
 | Produced by arrangement with | Peter Wilson, Showpeople |
-| bookwriter | Dick Vosburgh |
 | conceiver | David Kernan |
 | production associate | Eric Friedheim |
 | production photographer | Martha Swope |

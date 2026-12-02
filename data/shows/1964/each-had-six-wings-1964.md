@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hanoch Bartov"
+      person_id: "43089"
+    - department: "writing"
+      role: "Writer"
+      name: "Hanoch Bartov"
+      person_id: "43089"
     - department: "direction"
       role: "director"
       name: "Avraham Ninio"
@@ -348,10 +356,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Hanoch Bartov |
-| playwright | Hanoch Bartov |
+No other credits credits recorded.
 
 ## Box Office
 

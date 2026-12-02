@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director (staging)"
       name: "Noel Coward"
@@ -351,8 +359,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Oliver Smith |
-| Writer | Noel Coward |
-| playwright | Noel Coward |
 
 ## Box Office
 

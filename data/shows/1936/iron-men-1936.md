@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Francis Gallagher"
+      person_id: "35010"
+    - department: "writing"
+      role: "Writer"
+      name: "Francis Gallagher"
+      person_id: "35010"
     - department: "direction"
       role: "director (staging)"
       name: "Norman Bel Geddes"
@@ -429,10 +437,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Francis Gallagher |
-| playwright | Francis Gallagher |
+No other credits credits recorded.
 
 ## Box Office
 

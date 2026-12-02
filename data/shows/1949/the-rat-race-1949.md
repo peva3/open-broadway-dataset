@@ -196,6 +196,14 @@ people:
       role: "Incidental Music"
       name: "Joe Bushkin"
       person_id: "56258"
+    - department: "writing"
+      role: "playwright"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Writer"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "director (staging)"
       name: "Garson Kanin"
@@ -513,8 +521,6 @@ No guest appearances recorded.
 | Miss Field\'s costumes designed | Lucinda Ballard |
 | Music Arrangements | Joe Bushkin |
 | Tenor Sax | Georgie Auld |
-| Writer | Garson Kanin |
-| playwright | Garson Kanin |
 | production associate | William Hammerstein |
 | tenor sax | Georgie Auld |
 

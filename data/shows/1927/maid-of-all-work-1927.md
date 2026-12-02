@@ -33,7 +33,23 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dermot Darby"
+      person_id: "23146"
+    - department: "writing"
+      role: "Writer"
+      name: "Dermot Darby"
+      person_id: "23146"
+    - department: "writing"
+      role: "Source Material (from \"Petite Bonne Serieuse\")"
+      name: "M. Eminory"
+      person_id: "pbp-meminory"
+    - department: "writing"
+      role: "Source Material"
+      name: "Jean Manoussi"
+      person_id: "pbp-jeanmanoussi"
   producers:
     - role: "producer"
       name: "American Grand Guignol"
@@ -170,12 +186,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Jean Manoussi |
-| Source Material (from "Petite Bonne Serieuse") | M. Eminory |
-| Writer | Dermot Darby |
-| playwright | Dermot Darby |
+No other credits credits recorded.
 
 ## Box Office
 

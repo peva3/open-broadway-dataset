@@ -2470,6 +2470,14 @@ people:
       role: "Incidental Music"
       name: "David Rose"
       person_id: "69708"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "publicity director"
       name: "Bill Doll"
@@ -3129,8 +3137,6 @@ No guest appearances recorded.
 | Musical Arrangements | David Rose |
 | Photographer | S/Sgt. Philip Ellison, Sgt. David Wurzel |
 | Theatre Operator | Select Theatres Corporation |
-| Writer | Moss Hart |
-| bookwriter | Moss Hart |
 | production photographer | David Wurzel |
 | theatre operator | Select Theatres Corporation |
 

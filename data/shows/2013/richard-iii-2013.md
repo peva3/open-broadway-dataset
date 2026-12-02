@@ -290,6 +290,14 @@ people:
       role: "composer (original music)"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "associate director"
       name: "Jenny Lord"
@@ -584,10 +592,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -757,7 +765,6 @@ No guest appearances recorded.
 | Fight Captain | Matt Harrington |
 | Lute, Theorbo, Cittern, Hurdy Gurdy | Arngeir Hauksson, Grant Herreid |
 | Music | Claire van+Kampen |
-| Playwright | William Shakespeare |
 | Shawm, Curtal, Rauschpfeife, Recorders | Kathryn Montoya |
 | Shawms, Curtal, Rauschpfeife, Recorder | Emily Baines |
 | Shawms, Curtal, Rauschpfeife, Recorders | Elizabeth Hardy |
@@ -769,7 +776,6 @@ No guest appearances recorded.
 | alto sackbut, tenor sackbut, tenor recorder | Greg Ingles |
 | fight captain | Matt Harrington |
 | lute, theorbo, cittern | Arngeir Hauksson |
-| playwright | William Shakespeare |
 | shawm, dulcian, curtal, sopranino rauschpfeife, recorder | Priscilla Herreid |
 | shawm, dulcian, curtal, soprano rauschpfeife, recorder | Emily Baines |
 | technical supervisor (us) | Hudson Theatrical Associates |

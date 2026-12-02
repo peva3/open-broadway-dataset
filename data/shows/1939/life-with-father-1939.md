@@ -384,6 +384,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "direction"
       role: "production director"
       name: "AH Van Buren"
@@ -671,7 +675,6 @@ No orchestra credits recorded.
 | Based on Stories by | Clarence Day |
 | Dramatization | Howard Lindsay, Russel Crouse |
 | Production Advisor | Katherine B. Day |
-| bookwriter | Howard Lindsay |
 | theatre owner / operator | Al Hayman |
 
 ## Box Office

@@ -273,6 +273,14 @@ people:
       role: "Incidental Music"
       name: "Haven Johnson"
       person_id: "44661"
+    - department: "writing"
+      role: "playwright"
+      name: "Bernie Angus"
+      person_id: "9779"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernadine Angus"
+      person_id: "9563"
     - department: "direction"
       role: "Staging"
       name: "George Abbott"
@@ -477,10 +485,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernadine Angus |
-| playwright | Bernie Angus |
+No other credits credits recorded.
 
 ## Box Office
 

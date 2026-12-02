@@ -307,6 +307,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Source Material"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblock"
+      person_id: "28045"
     - department: "direction"
       role: "director (staging)"
       name: "Julian Wylie"
@@ -504,11 +520,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | JB Priestley |
-| Writer | Edward Knoblock, JB Priestley |
-| playwright | JB Priestley |
+No other credits credits recorded.
 
 ## Box Office
 

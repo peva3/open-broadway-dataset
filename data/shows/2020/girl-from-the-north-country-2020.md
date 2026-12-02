@@ -327,6 +327,10 @@ people:
       role: "Associate Music Director"
       name: "Wiley DeWeese"
       person_id: "pbp-wileydeweese"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Conor McPherson"
+      person_id: "19490"
     - department: "direction"
       role: "associate director"
       name: "Barbara Rubin"
@@ -1074,7 +1078,6 @@ No guest appearances recorded.
 | Production Vocal Consultant | Aimée Steele |
 | Rehearsal Pianist/Music Associate | Wiley DeWeese |
 | Technical Supervision | Hudson Theatrical Associates |
-| bookwriter | Conor McPherson |
 | music coordinator | Dean Sharenow |
 
 ## Box Office

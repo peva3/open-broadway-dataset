@@ -87,6 +87,26 @@ people:
       role: "composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "writing"
+      role: "librettist"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Victorien Sardou"
+      person_id: "107328"
+    - department: "writing"
+      role: "Libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto"
+      name: "Victorien Sardou"
+      person_id: "107328"
   producers:
     - role: "producer"
       name: "Fortune Gallo"
@@ -243,10 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Giuseppe Giacosa, Luigi Illica, Victorien Sardou |
 | Music | Giacomo Puccini |
-| bookwriter | Victorien Sardou |
-| librettist | Luigi Illica |
 
 ## Box Office
 

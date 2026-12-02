@@ -578,6 +578,10 @@ people:
       role: "lyricist"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "direction"
       role: "Director"
       name: "George Abbott"
@@ -844,7 +848,6 @@ No orchestra credits recorded.
 | Book | Ben Hecht, Charles MacArthur |
 | Lyrics | Lorenz Hart, Richard Rodgers |
 | Music | Lorenz Hart, Richard Rodgers |
-| bookwriter | Charles MacArthur |
 | puppets | Remo Bufano |
 
 ## Box Office

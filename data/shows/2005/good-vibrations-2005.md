@@ -408,6 +408,10 @@ people:
       role: "Musical Supervisor"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Richard Dresser"
+      person_id: "92674"
     - department: "direction"
       role: "director"
       name: "David Warren"
@@ -1201,7 +1205,6 @@ No guest appearances recorded.
 | Promotions | HHC Marketing |
 | Synthesizer Programmer | Henry Aronson |
 | Technical Supervision | Teckeneally, Inc. |
-| bookwriter | Richard Dresser |
 | dance captain | Carlos L Encinias |
 | fight captain | Steve Morgan |
 | music consultant | Van Dyke Parks |

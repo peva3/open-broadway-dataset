@@ -537,6 +537,14 @@ people:
       role: "Choral Director"
       name: "Charles Smith"
       person_id: "pbp-charlessmith"
+    - department: "writing"
+      role: "source material (translation)"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "choreographer"
       name: "Robert Pagent"
@@ -868,8 +876,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| source material (based on play) | Ferenc Molnár |
-| source material (translation) | Benjamin F Glazer |
 
 ## Box Office
 

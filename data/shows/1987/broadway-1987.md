@@ -223,6 +223,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - department: "writing"
+      role: "Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Donald Saddler"
@@ -562,8 +574,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | George Abbott, Philip Dunning |
-| bookwriter | Philip Dunning |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

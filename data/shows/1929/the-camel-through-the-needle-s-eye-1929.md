@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frantisek Langer"
+      person_id: "36238"
+    - department: "writing"
+      role: "Writer"
+      name: "Frantisek Langer"
+      person_id: "36238"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -281,8 +289,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Philip Moeller |
-| Writer | Frantisek Langer |
-| playwright | Frantisek Langer |
 
 ## Box Office
 

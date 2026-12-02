@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Andrew Rosenthal"
+      person_id: "4787"
+    - department: "writing"
+      role: "Writer"
+      name: "Andrew Rosenthal"
+      person_id: "4787"
     - department: "direction"
       role: "director"
       name: "Arthur Hopkins"
@@ -249,10 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Andrew Rosenthal |
-| playwright | Andrew Rosenthal |
+No other credits credits recorded.
 
 ## Box Office
 

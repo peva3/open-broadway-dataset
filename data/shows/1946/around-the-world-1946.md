@@ -707,6 +707,18 @@ people:
       role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Jules Verne"
+      person_id: "60893"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Orson Wells"
+      person_id: "86177"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "direction"
       role: "choreographer"
       name: "Nelson Barclift"
@@ -1046,7 +1058,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Jules Verne |
-| Book Adaptation | Orson Welles |
 | Circus Trainer | Barbette |
 | Film Editor | Irving Lerner |
 | Incidental Score | Cole Porter |
@@ -1056,8 +1067,6 @@ No orchestra credits recorded.
 | assistant to mr. barclift | Dorothy Bird |
 | assistant to mr. colt | Frank Leath |
 | assistant to mr. davison | Peter Wolf |
-| bookwriter | Orson Wells |
-| source material (based on novel) | Jules Verne |
 | vocal coach | Lew Kesler |
 
 ## Box Office

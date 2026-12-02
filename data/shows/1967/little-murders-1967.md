@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jules Feiffer"
+      person_id: "60854"
+    - department: "writing"
+      role: "Writer"
+      name: "Jules Feiffer"
+      person_id: "60854"
     - department: "direction"
       role: "director"
       name: "George L Sherman"
@@ -302,8 +310,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Jerry Adler |
-| Writer | Jules Feiffer |
-| playwright | Jules Feiffer |
 | production associate | Hildy Parks |
 | production supervisor | Jerry Adler |
 

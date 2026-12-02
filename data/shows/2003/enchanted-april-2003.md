@@ -137,6 +137,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Matthew Barber"
+      person_id: "76659"
+    - department: "writing"
+      role: "Playwright"
+      name: "Matthew Barber"
+      person_id: "76659"
     - department: "direction"
       role: "assistant director"
       name: "Max Williams"
@@ -749,10 +757,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -906,10 +914,8 @@ No orchestra credits recorded.
 | Dramaturg | Eric Amburg |
 | Original Music | John Gromada |
 | Photographer | Carol Rosegg |
-| Playwright | Matthew Barber |
 | Promotions | The Nancy Richards Group |
 | dialect coach | Deborah Hecht |
-| playwright | Matthew Barber |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

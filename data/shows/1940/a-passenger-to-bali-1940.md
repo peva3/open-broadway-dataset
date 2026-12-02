@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ellis St Joseph"
+      person_id: "30113"
+    - department: "writing"
+      role: "Writer"
+      name: "Ellis St Joseph"
+      person_id: "30113"
     - department: "direction"
       role: "director (staging)"
       name: "John Huston"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ellis St Joseph |
-| playwright | Ellis St Joseph |
+No other credits credits recorded.
 
 ## Box Office
 

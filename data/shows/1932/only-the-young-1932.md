@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Cecil Lewis"
+      person_id: "15601"
+    - department: "writing"
+      role: "Writer"
+      name: "Cecil Lewis"
+      person_id: "15601"
     - department: "direction"
       role: "director (staging)"
       name: "Ralph McBane"
@@ -242,10 +250,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Cecil Lewis |
-| playwright | Cecil Lewis |
+No other credits credits recorded.
 
 ## Box Office
 

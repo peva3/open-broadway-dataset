@@ -452,6 +452,10 @@ people:
       role: "Musical Director"
       name: "Earl Busby"
       person_id: "26356"
+    - department: "writing"
+      role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director"
       name: "Harry Howell"
@@ -723,7 +727,6 @@ No orchestra credits recorded.
 | Book | Guy Bolton, P G Wodehouse |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | P G Wodehouse |
 
 ## Box Office
 

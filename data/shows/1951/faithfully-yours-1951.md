@@ -118,6 +118,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Helen Fay"
+      person_id: "75859"
+    - department: "writing"
+      role: "Writer"
+      name: "Ladislaus Bush Fekete"
+      person_id: "64495"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Helen Fay"
+      person_id: "75859"
     - department: "direction"
       role: "director"
       name: "Richard Whorf"
@@ -348,10 +360,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Morrison | Richard Burns |
-| Writer | Ladislaus Bush Fekete, Mary Helen Fay |
 | assistant to mr. morrison | Richard Burns |
 | assistant to mr. whorf | Sally Ann Bianchi |
-| playwright | Mary Helen Fay |
 
 ## Box Office
 

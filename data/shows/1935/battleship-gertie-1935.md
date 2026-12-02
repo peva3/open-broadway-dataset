@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Hazlitt Brennan"
+      person_id: "36940"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Hazlitt Brennan"
+      person_id: "36940"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -409,10 +417,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Frederick Hazlitt Brennan |
-| playwright | Frederick Hazlitt Brennan |
+No other credits credits recorded.
 
 ## Box Office
 

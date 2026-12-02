@@ -525,6 +525,10 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Reed"
       person_id: "79104"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Roman Polanski"
+      person_id: "95581"
     - department: "direction"
       role: "assistant director"
       name: "David Kennedy"
@@ -1415,7 +1419,6 @@ No guest appearances recorded.
 | production photographer | Paul Kolnik |
 | production supervisor | Bonnie Panson |
 | promotions | Scott Walton |
-| source material (based on film) | Roman Polanski |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Family |
 

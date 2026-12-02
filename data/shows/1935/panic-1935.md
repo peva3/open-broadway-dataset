@@ -374,6 +374,14 @@ people:
       role: "Choral Movement"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "writing"
+      role: "playwright"
+      name: "Archibald MacLeish"
+      person_id: "6452"
+    - department: "writing"
+      role: "Writer"
+      name: "Archibald MacLeish"
+      person_id: "6452"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -591,10 +599,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Archibald MacLeish |
-| playwright | Archibald MacLeish |
+No other credits credits recorded.
 
 ## Box Office
 

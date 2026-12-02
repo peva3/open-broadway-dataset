@@ -203,6 +203,26 @@ people:
       role: "Composer"
       name: "Joseph Wood"
       person_id: "60116"
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Bein"
+      person_id: "2017"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Bein"
+      person_id: "2017"
+    - department: "writing"
+      role: "Source Material"
+      name: "Albert Bein"
+      person_id: "2017"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Bein"
+      person_id: "pbp-marybein"
+    - department: "writing"
+      role: "Source Material"
+      name: "Charles Paver"
+      person_id: "pbp-charlespaver"
     - department: "direction"
       role: "Director"
       name: "Albert Bein"
@@ -392,11 +412,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Albert Bein, Charles Paver |
-| Writer | Albert Bein, Mary Bein |
-| playwright | Albert Bein |
+No other credits credits recorded.
 
 ## Box Office
 

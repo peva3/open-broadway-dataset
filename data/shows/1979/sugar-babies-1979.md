@@ -465,14 +465,22 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Ralph Blane"
       person_id: "91008"
+    - department: "writing"
+      role: "director (sketches director)"
+      name: "Rudy Tronto"
+      person_id: "96830"
+    - department: "writing"
+      role: "Sketches based on traditional material written by"
+      name: "Ralph G. Allen"
+      person_id: "pbp-ralphgallen"
+    - department: "writing"
+      role: "Sketches Directed"
+      name: "Rudy Tronto"
+      person_id: "96830"
     - department: "direction"
       role: "director (staging)"
       name: "Ernest Flatt"
       person_id: "31490"
-    - department: "direction"
-      role: "director (sketches director)"
-      name: "Rudy Tronto"
-      person_id: "96830"
     - department: "direction"
       role: "assistant choreographer"
       name: "Toni Kaye"
@@ -859,10 +867,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1007,7 +1015,6 @@ No guest appearances recorded.
 | Choreographer | Ernest O Flatt |
 | Staging | Ernest O Flatt |
 | assistant choreographer | Toni Kaye |
-| director (sketches director) | Rudy Tronto |
 | director (staging) | Ernest Flatt |
 
 ## Design
@@ -1070,8 +1077,6 @@ No orchestra credits recorded.
 | Music | Jimmy McHugh |
 | Poster Art | Hilary Knight |
 | Produced In Association With | Columbia Pictures |
-| Sketches Directed | Rudy Tronto |
-| Sketches based on traditional material written by | Ralph G. Allen |
 | assistant to mr. hemsley | James Sprading |
 | conceiver | Harry Rigby |
 | dance captain | Laurie Sloan |

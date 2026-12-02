@@ -157,6 +157,14 @@ people:
       role: "composer"
       name: "John Herbert McDowell"
       person_id: "57708"
+    - department: "writing"
+      role: "playwright"
+      name: "Leo Lehman"
+      person_id: "66102"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Lehman"
+      person_id: "66102"
     - department: "direction"
       role: "director"
       name: "Robert Symonds"
@@ -357,8 +365,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | John Herbert McDowell |
-| Writer | Leo Lehman |
-| playwright | Leo Lehman |
 
 ## Box Office
 

@@ -119,6 +119,14 @@ people:
       role: "composer/lyricist"
       name: "Micki Grant"
       person_id: "79504"
+    - department: "writing"
+      role: "source material (based on books)"
+      name: "Lewis Carroll"
+      person_id: "67003"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Vinnette Carroll"
+      person_id: "107510"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -291,10 +299,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Vinnette Carroll |
-| source material (based on books) | Lewis Carroll |
+No other credits credits recorded.
 
 ## Box Office
 

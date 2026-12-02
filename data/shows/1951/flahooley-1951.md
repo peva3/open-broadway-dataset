@@ -612,6 +612,14 @@ people:
       role: "Music Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Saidy"
+      person_id: "36625"
+    - department: "writing"
+      role: "bookwriter (addional material)"
+      name: "Moises Vivanco"
+      person_id: "81478"
     - department: "direction"
       role: "director"
       name: "Fred Saidy"
@@ -965,8 +973,6 @@ No orchestra credits recorded.
 | Music | Sammy Fain |
 | Produced in association with | EY Harburg, Fred Saidy |
 | Special material for Miss Sumac written by | Moises Vivanco |
-| bookwriter | Fred Saidy |
-| bookwriter (addional material) | Moises Vivanco |
 
 ## Box Office
 

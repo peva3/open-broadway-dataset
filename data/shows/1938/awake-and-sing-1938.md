@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Chaver Paver"
+      person_id: "pbp-chaverpaver"
     - department: "direction"
       role: "director"
       name: "Jacob Mestel"
@@ -282,10 +290,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Chaver Paver |
-| Writer | Clifford Odets |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
     - department: "direction"
       role: "director"
       name: "Dexter Bullard"
@@ -552,10 +560,8 @@ No orchestra credits recorded.
 | In Association With | Center Theatre Group |
 | Intimacy Consultant | Claire Warden |
 | Original Production | Steppenwolf Theatre Company |
-| Playwright | Tracy Letts |
 | Production Photographer | Joan Marcus |
 | Vocal Coach | Gigi Buffington |
-| playwright | Tracy Letts |
 
 ## Box Office
 

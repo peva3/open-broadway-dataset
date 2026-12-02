@@ -169,6 +169,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Richard Bean"
+      person_id: "92509"
+    - department: "writing"
+      role: "Playwright"
+      name: "Richard Bean"
+      person_id: "92509"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -580,11 +588,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Ben Furey |
-| Playwright | Richard Bean |
 | Production Photographer | Joan Marcus |
 | Snooker Coach | Ahmed Aly Elsayed |
 | dialect coach | Ben Furey |
-| playwright | Richard Bean |
 
 ## Box Office
 

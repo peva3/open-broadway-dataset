@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur F Brash"
+      person_id: "6984"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur F Brash"
+      person_id: "6984"
     - department: "direction"
       role: "director (staging)"
       name: "Jessie Bonstelle"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur F Brash |
-| playwright | Arthur F Brash |
+No other credits credits recorded.
 
 ## Box Office
 

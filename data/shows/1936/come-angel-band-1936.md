@@ -217,6 +217,18 @@ people:
       role: "Musical Director"
       name: "Chauncey Northern"
       person_id: "17441"
+    - department: "writing"
+      role: "playwright"
+      name: "Dudley Nichols"
+      person_id: "25889"
+    - department: "writing"
+      role: "Writer"
+      name: "Stuart Anthony"
+      person_id: "pbp-stuartanthony"
+    - department: "writing"
+      role: "Writer"
+      name: "Dudley Nichols"
+      person_id: "25889"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -404,10 +416,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dudley Nichols, Stuart Anthony |
-| playwright | Dudley Nichols |
+No other credits credits recorded.
 
 ## Box Office
 

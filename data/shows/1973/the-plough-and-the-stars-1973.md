@@ -270,6 +270,14 @@ people:
       role: "Incidental Music"
       name: "John Duffy"
       person_id: "57323"
+    - department: "writing"
+      role: "playwright"
+      name: "Sean O'Casey"
+      person_id: "99162"
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -588,10 +596,8 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Assistant | Jane E Neufeld |
 | Production Supervisor | Frank Bayer |
-| Writer | Sean O'Casey |
 | assistant to miss robbins | David James |
 | assistant to mr. schmidt | Paul Zalon |
-| playwright | Sean O'Casey |
 | production assistant | Jane E Neufeld |
 | production photographer | Martha Swope |
 | production supervisor | Frank Bayer |

@@ -374,6 +374,10 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "writing"
+      role: "bookwriter (new book)"
+      name: "Peter Parnell"
+      person_id: "89376"
     - department: "direction"
       role: "associate director"
       name: "Austin Regan"
@@ -855,10 +859,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1068,7 +1072,6 @@ No guest appearances recorded.
 | Technical Supervision | Hudson Theatrical Associates |
 | Technical Supervisor | Sam Ellis |
 | Vocal & Instrumental Music Arrangements | Lawrence Yurman |
-| bookwriter (new book) | Peter Parnell |
 
 ## Box Office
 

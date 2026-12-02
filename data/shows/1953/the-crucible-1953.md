@@ -231,6 +231,10 @@ people:
       role: "Hymn Composer"
       name: "Alex Miller"
       person_id: "pbp-alexmiller"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -474,10 +478,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -624,7 +628,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Arthur Miller |
 | assistant to edith lutyens | Evelyn Erb |
 | assistant to mr. aronson | Lisa Jalowetz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

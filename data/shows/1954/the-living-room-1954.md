@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Graham Greene"
+      person_id: "41775"
+    - department: "writing"
+      role: "Writer"
+      name: "Graham Greene"
+      person_id: "41775"
     - department: "direction"
       role: "director (staging)"
       name: "Hugh Hunt"
@@ -293,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Graham Greene |
-| playwright | Graham Greene |
+No other credits credits recorded.
 
 ## Box Office
 

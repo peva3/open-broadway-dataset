@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas Job"
+      person_id: "104574"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas Job"
+      person_id: "104574"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -289,8 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Novel By | Anthony Trollope |
-| Writer | Thomas Job |
-| playwright | Thomas Job |
 
 ## Box Office
 

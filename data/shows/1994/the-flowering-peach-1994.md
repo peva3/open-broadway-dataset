@@ -176,6 +176,14 @@ people:
       role: "Incidental Music"
       name: "Keith Levenson"
       person_id: "62997"
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "managing director"
       name: "Fred Walker"
@@ -517,8 +525,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Artistic Advisor | Michael Langham |
 | Founder and Artistic Advisor | Tony Randall |
-| Writer | Clifford Odets |
-| playwright | Clifford Odets |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

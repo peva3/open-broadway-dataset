@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Carle Gillette"
+      person_id: "23923"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Carle Gillette"
+      person_id: "23923"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCormack"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Don Carle Gillette |
-| playwright | Don Carle Gillette |
+No other credits credits recorded.
 
 ## Box Office
 

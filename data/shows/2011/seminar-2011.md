@@ -133,6 +133,14 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "writing"
+      role: "playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
+    - department: "writing"
+      role: "Playwright"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "director"
       name: "Sam Gold"
@@ -647,8 +655,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | John Gromada |
 | Photographer | Jeremy Daniel |
-| Playwright | Theresa Rebeck |
-| playwright | Theresa Rebeck |
 
 ## Box Office
 

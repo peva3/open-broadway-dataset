@@ -175,6 +175,14 @@ people:
       role: "composer/lyricist"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leonard Gershe"
+      person_id: "66376"
+    - department: "writing"
+      role: "Playwright"
+      name: "Leonard Gershe"
+      person_id: "66376"
     - department: "direction"
       role: "director"
       name: "Milton Katselas"
@@ -430,10 +438,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -578,8 +586,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featuring the song "Butterflies Are Free" by | Stephen Schwartz |
-| Playwright | Leonard Gershe |
-| bookwriter | Leonard Gershe |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

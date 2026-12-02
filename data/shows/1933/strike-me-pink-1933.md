@@ -730,11 +730,23 @@ people:
       role: "Orchestration"
       name: "Edward Powell"
       person_id: "28218"
-    - department: "direction"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack McGowan"
+      person_id: "50487"
+    - department: "writing"
       role: "director (sketches director)"
       name: "Jack McGowan"
       person_id: "50487"
-    - department: "direction"
+    - department: "writing"
+      role: "Sketches"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "writing"
+      role: "Sketches"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "writing"
       role: "Sketches Director"
       name: "John McGowan"
       person_id: "pbp-johnmcgowan"
@@ -987,8 +999,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance and Ensemble Staging | Seymour Felix |
-| Sketches Director | John McGowan |
-| director (sketches director) | Jack McGowan |
 
 ## Design
 
@@ -1022,8 +1032,6 @@ No orchestra credits recorded.
 | Lyrics | Lew Brown |
 | Music | Ray Henderson |
 | Production Supervisor | Lew Brown, Ray Henderson |
-| Sketches | Lew Brown, Ray Henderson |
-| bookwriter | Jack McGowan |
 
 ## Box Office
 

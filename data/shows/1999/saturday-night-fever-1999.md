@@ -706,6 +706,42 @@ people:
       role: "Dance and Vocal Arrangements"
       name: "Phil Edwards"
       person_id: "89565"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nan Knighton"
+      person_id: "83363"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Nik Cohn"
+      person_id: "84831"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Norman Wexler"
+      person_id: "85523"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "ParamountRSO"
+      person_id: "86724"
+    - department: "writing"
+      role: "bookwriter (in collaboration with)"
+      name: "Robert Stigwood"
+      person_id: "94850"
+    - department: "writing"
+      role: "Stage Adaptation"
+      name: "Nan Knighton"
+      person_id: "83363"
+    - department: "writing"
+      role: "Adaptation in Collaboration with"
+      name: "Arlene Phillips"
+      person_id: "6580"
+    - department: "writing"
+      role: "Adaptation in Collaboration with"
+      name: "Paul Nicholas"
+      person_id: "pbp-paulnicholas"
+    - department: "writing"
+      role: "Adaptation in Collaboration with"
+      name: "Robert Stigwood"
+      person_id: "94850"
     - department: "direction"
       role: "choreographer"
       name: "Arlene Phillips"
@@ -1869,7 +1905,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation in Collaboration with | Arlene Phillips, Paul Nicholas, Robert Stigwood |
 | Based on a Story by | Nik Cohn |
 | Based on the Picture Owned by | Paramount Pictures Corporation |
 | Based on the Screenplay by | Norman Wexler |
@@ -1894,19 +1929,13 @@ No guest appearances recorded.
 | Production Supervisor | Arthur P Siccardi |
 | Public Relations | Chuck Mirarchi, Howard Rubenstein, Marcia Horowitz, Rubenstein Associates |
 | Rehearsal Pianist | Eddie Rabin, Lon Hoyt |
-| Stage Adaptation | Nan Knighton |
 | ZFX Flying Supervisor | Paul Rubin |
-| bookwriter | Nan Knighton |
-| bookwriter (in collaboration with) | Robert Stigwood |
 | dance captain | Marcia Urani |
 | dialect coach | Robert Blumenfeld |
 | fight captain | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | William Meade |
 | production supervisor | Arthur Siccardi |
 | public relations | Rubenstein Associates |
-| source material (based on film) | ParamountRSO |
-| source material (based on screenplay) | Norman Wexler |
-| source material (based on story) | Nik Cohn |
 | theatre owner / operator | James M Nederlander |
 
 ## Box Office

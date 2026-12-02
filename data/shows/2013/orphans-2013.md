@@ -88,6 +88,14 @@ people:
       role: "Composer"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "writing"
+      role: "playwright"
+      name: "Lyle Kessler"
+      person_id: "70341"
+    - department: "writing"
+      role: "Playwright"
+      name: "Lyle Kessler"
+      person_id: "70341"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -399,10 +407,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -527,12 +535,10 @@ No guest appearances recorded.
 | Digital Outreach and Website | Serino Coyne |
 | Fight Direction | Thomas Schall |
 | General Management | Lisa M Poyer, Robert Cole Productions, Inc. |
-| Playwright | Lyle Kessler |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Tom Sturridge is appearing with the support of | Actors' Equity Association |
 | dialect coach | Deborah Hecht |
-| playwright | Lyle Kessler |
 
 ## Box Office
 

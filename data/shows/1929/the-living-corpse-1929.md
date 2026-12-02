@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leo Nikolayevitch Tolstoy"
+      person_id: "66123"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Nikolayevitch Tolstoy"
+      person_id: "66123"
     - department: "direction"
       role: "director (staging)"
       name: "Jacob Ben Ami"
@@ -553,10 +561,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leo Nikolayevitch Tolstoy |
-| playwright | Leo Nikolayevitch Tolstoy |
+No other credits credits recorded.
 
 ## Box Office
 

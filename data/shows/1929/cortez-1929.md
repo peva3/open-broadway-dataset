@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ralph Murphy"
+      person_id: "91136"
+    - department: "writing"
+      role: "Writer"
+      name: "Le Roy Clemens"
+      person_id: "65441"
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Murphy"
+      person_id: "91136"
     - department: "direction"
       role: "director (staging)"
       name: "Ira Hards"
@@ -342,10 +354,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Le Roy Clemens, Ralph Murphy |
-| playwright | Ralph Murphy |
+No other credits credits recorded.
 
 ## Box Office
 

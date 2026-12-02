@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ambrose Ellwell Jr."
+      person_id: "4236"
+    - department: "writing"
+      role: "Writer"
+      name: "Ambrose Ellwell Jr."
+      person_id: "4236"
     - department: "direction"
       role: "director (staging)"
       name: "Freeman Hammond"
@@ -297,10 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ambrose Ellwell Jr. |
-| playwright | Ambrose Ellwell Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

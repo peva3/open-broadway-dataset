@@ -152,6 +152,10 @@ people:
       role: "composer/lyricist (additional)"
       name: "John Schimmel"
       person_id: "58516"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - department: "design"
       role: "sound designer"
       name: "Bill Dreisbach"
@@ -372,10 +376,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -502,7 +506,6 @@ No orchestra credits recorded.
 | Music | Pump Boys and Dinettes |
 | Photographer | Susan Cook |
 | Production Coordinator | Sherman Warner |
-| bookwriter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production coordinator | Sherman Warner |
 | production photographer | Susan Cook |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anthony Shaffer"
+      person_id: "6264"
+    - department: "writing"
+      role: "Writer"
+      name: "Anthony Shaffer"
+      person_id: "6264"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -399,10 +407,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -535,8 +543,6 @@ No orchestra credits recorded.
 | Photographer | Bert Andrews |
 | Production Assistant | EJ Oshins |
 | Scenery Supervisor | William Ritman |
-| Writer | Anthony Shaffer |
-| playwright | Anthony Shaffer |
 | production assistant | EJ Oshins |
 | production photographer | Bert Andrews |
 | theatre owner / operator | Select Theatres Corporation |

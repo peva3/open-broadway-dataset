@@ -608,6 +608,10 @@ people:
       role: "Vocal Arrangements and Vocal Direction"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Chad Block"
@@ -932,10 +936,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1166,7 +1170,6 @@ No orchestra credits recorded.
 | assistant to miss sharaff | Florence Klotz |
 | assistant to mr. aronson | Ming Cho Lee |
 | assistant to mr. hartley | Robert Schear |
-| bookwriter | Garson Kanin |
 | costumes | Irene Sharaff |
 | music contractor | Morris Stonzek |
 | production supervisor | Neil Hartley |

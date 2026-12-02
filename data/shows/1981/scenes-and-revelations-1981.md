@@ -104,6 +104,14 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "writing"
+      role: "playwright"
+      name: "Elan Garonzik"
+      person_id: "28938"
+    - department: "writing"
+      role: "Writer"
+      name: "Elan Garonzik"
+      person_id: "28938"
     - department: "direction"
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
@@ -356,8 +364,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Produced Off-Broadway | The Production Company |
-| Writer | Elan Garonzik |
-| playwright | Elan Garonzik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

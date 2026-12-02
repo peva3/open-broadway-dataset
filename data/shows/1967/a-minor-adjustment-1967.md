@@ -120,6 +120,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eric Nicol"
+      person_id: "31217"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Nicol"
+      person_id: "31217"
     - department: "direction"
       role: "director"
       name: "Henry Kaplan"
@@ -334,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eric Nicol |
-| playwright | Eric Nicol |
+No other credits credits recorded.
 
 ## Box Office
 

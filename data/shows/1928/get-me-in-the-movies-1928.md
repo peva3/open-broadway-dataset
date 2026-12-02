@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - department: "writing"
+      role: "Writer"
+      name: "Charlton Andrews"
+      person_id: "pbp-charltonandrews"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "direction"
       role: "director"
       name: "Ralph Murphy"
@@ -302,10 +314,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charlton Andrews, Philip Dunning |
-| playwright | Philip Dunning |
+No other credits credits recorded.
 
 ## Box Office
 

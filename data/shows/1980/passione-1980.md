@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Innaurato"
+      person_id: "2119"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Innaurato"
+      person_id: "2119"
     - department: "direction"
       role: "director"
       name: "Frank Langella"
@@ -492,8 +500,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Special Effects | Scott Glenn |
 | Stunt Coordinator | Michael Mann |
-| Writer | Albert Innaurato |
-| playwright | Albert Innaurato |
 
 ## Box Office
 

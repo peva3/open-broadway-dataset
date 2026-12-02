@@ -105,6 +105,18 @@ people:
       role: "Incidental Music"
       name: "Joe Raposo"
       person_id: "56476"
+    - department: "writing"
+      role: "playwright"
+      name: "Mike Mortman"
+      person_id: "79623"
+    - department: "writing"
+      role: "Writer"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
+      role: "Writer"
+      name: "Mike Mortman"
+      person_id: "79623"
     - department: "direction"
       role: "director"
       name: "Jeremy Stevens"
@@ -330,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jackie Mason, Mike Mortman |
-| playwright | Mike Mortman |
+No other credits credits recorded.
 
 ## Box Office
 

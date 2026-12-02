@@ -719,6 +719,14 @@ people:
       role: "Dance and Incidental Music Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "writing"
+      role: "source material (based on book \"tales of the south pacific\")"
+      name: "James A Michener"
+      person_id: "51135"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -2646,12 +2654,10 @@ No guest appearances recorded.
 | Set Design | Michael Yeargan |
 | Vocal Coach | Deborah Hecht |
 | assistant dance captain | George Psomas |
-| bookwriter | Joshua Logan |
 | concert master | Belinda Whitney |
 | music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
 | musical coordinator | David Lai |
 | production photographer | Joan Marcus |
-| source material (based on book "tales of the south pacific") | James A Michener |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Fresh Produce Productions |
 

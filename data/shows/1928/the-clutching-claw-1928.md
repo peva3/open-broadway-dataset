@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ralph Thomas Kettering"
+      person_id: "91207"
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Thomas Kettering"
+      person_id: "91207"
     - department: "direction"
       role: "director (staging)"
       name: "Rollo Lloyd"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ralph Thomas Kettering |
-| playwright | Ralph Thomas Kettering |
+No other credits credits recorded.
 
 ## Box Office
 

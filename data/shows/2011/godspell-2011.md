@@ -276,6 +276,10 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Holland"
       person_id: "78771"
+    - department: "writing"
+      role: "source material (original author)"
+      name: "St Matthew"
+      person_id: "100734"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -1009,7 +1013,6 @@ No guest appearances recorded.
 | conceiver | John Michael Tebelak |
 | dance captain | Julia Mattison |
 | musical coordinator | John Miller |
-| source material (original author) | St Matthew |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | website | Davenport Theatrical Enterprises |

@@ -256,6 +256,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Robert Falls"
@@ -557,10 +565,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -714,10 +722,8 @@ No orchestra credits recorded.
 | Animals | Dawn Animal Agency, Inc. |
 | Dialect Coach | KC Ligon |
 | Management Consultant | Gordon G Forbes |
-| Writer | Tennessee Williams |
 | circle in the square management consultant | Gordon G Forbes |
 | dialect coach | KC Ligon |
-| playwright | Tennessee Williams |
 
 ## Box Office
 

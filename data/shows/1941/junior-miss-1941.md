@@ -237,6 +237,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
     - department: "direction"
       role: "director (staging)"
       name: "Moss Hart"
@@ -482,8 +494,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Stories | Sally Benson |
-| Writer | Jerome Chodorov, Joseph A Fields |
-| playwright | Jerome Chodorov |
 | theatre operator | George S Kaufman |
 
 ## Box Office

@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Gray"
+      person_id: "57584"
+    - department: "writing"
+      role: "Writer"
+      name: "John Gray"
+      person_id: "57584"
     - department: "design"
       role: "scenic designer"
       name: "Denise Stansfield"
@@ -247,8 +255,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Marty Hom |
-| Writer | John Gray |
-| playwright | John Gray |
 | production supervisor | Marty Hom |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -257,6 +257,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -542,12 +550,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Coach | Marguerite Lamkin |
-| Writer | Lillian Hellman |
 | assistant to miss zipprodt | Patricia Quinn Stuart |
 | assistant to mr. adler | Steve Atha |
 | assistant to mr. bay | Robert Guerra |
 | dialect coach | Marguerite Lamkin |
-| playwright | Lillian Hellman |
 
 ## Box Office
 

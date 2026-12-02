@@ -333,6 +333,14 @@ people:
       role: "Adapted Orchestrations"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Miklos Laszlo"
+      person_id: "79675"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -1227,10 +1235,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1459,11 +1467,9 @@ No guest appearances recorded.
 | Special Effects | Sebastian Schulherr |
 | Synthesizer | David Loud, Todd Ellison |
 | Technical Supervisor | Harris Production Services, Sam Gossard |
-| bookwriter | Joe Masteroff |
 | dance captain | Bill Badolato |
 | dialect coach | KC Ligon |
 | musical coordinator | "Red" Seymour Press |
-| source material (based on play) | Miklos Laszlo |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

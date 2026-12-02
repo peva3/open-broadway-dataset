@@ -174,6 +174,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Margaret Curtis"
+      person_id: "72358"
+    - department: "writing"
+      role: "Writer"
+      name: "Margaret Curtis"
+      person_id: "72358"
     - department: "direction"
       role: "director (staging)"
       name: "George Abbott"
@@ -359,10 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Margaret Curtis |
-| playwright | Margaret Curtis |
+No other credits credits recorded.
 
 ## Box Office
 

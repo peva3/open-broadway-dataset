@@ -505,6 +505,14 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "writing"
+      role: "playwright"
+      name: "John Osborne"
+      person_id: "58272"
+    - department: "writing"
+      role: "Writer"
+      name: "John Osborne"
+      person_id: "58272"
     - department: "direction"
       role: "director"
       name: "Peter Glenville"
@@ -765,10 +773,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -966,9 +974,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | John Osborne |
 | assistant to mr. wittop | Joseph E Miller |
-| playwright | John Osborne |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

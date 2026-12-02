@@ -884,6 +884,14 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "sketches"
+      name: "Arnold Auerbach"
+      person_id: "6695"
+    - department: "writing"
+      role: "Sketches"
+      name: "Arnold M. Auerbach"
+      person_id: "pbp-arnoldmauerbach"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -1293,13 +1301,11 @@ No orchestra credits recorded.
 | Music | Harold J Rome |
 | Music Contractor | Morris Stonzek |
 | Production Design | Oliver Smith |
-| Sketches | Arnold M. Auerbach |
 | assistant to miss tamaris | Daniel Nagrin |
 | assistant to mr. white | Frank Spencer |
 | assistant to mr. wilson | RT Ingham |
 | dance arrangements (ballet) | Don Walker |
 | music contractor | Morris Stonzek |
-| sketches | Arnold Auerbach |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

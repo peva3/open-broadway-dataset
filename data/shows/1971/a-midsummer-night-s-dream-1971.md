@@ -221,6 +221,18 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "adaptation"
+      name: "Caca Rosset"
+      person_id: "13957"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Peter Brook"
@@ -443,10 +455,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -579,10 +591,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Samuel Liff |
-| Writer | William Shakespeare |
-| adaptation | Caca Rosset |
 | music | Michael Philip Ward |
-| playwright | William Shakespeare |
 | production supervisor | Samuel Liff |
 
 ## Box Office

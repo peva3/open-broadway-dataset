@@ -100,6 +100,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -571,10 +579,8 @@ No music credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | Fight Consultant | Thomas Schall |
-| Playwright | Edward Albee |
 | Production Management | Aurora Productions |
 | Production Photographer | Brigitte Lacombe |
-| playwright | Edward Albee |
 
 ## Box Office
 

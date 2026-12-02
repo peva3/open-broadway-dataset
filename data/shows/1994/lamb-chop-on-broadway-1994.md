@@ -93,6 +93,10 @@ people:
       role: "Music Orchestrations"
       name: "Stormy Sacks"
       person_id: "101786"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sol Turtletaub"
+      person_id: "100483"
     - department: "direction"
       role: "director"
       name: "Kevin Carlisle"
@@ -361,7 +365,6 @@ No orchestra credits recorded.
 | Production Coordinator | Robert Kernen |
 | Production Supervisor | Fred Allen |
 | Puppet Characters & Costumes Created | Pat Brymer |
-| bookwriter | Sol Turtletaub |
 | production coordinator | Robert Kernen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

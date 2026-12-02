@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Turner Bullock"
+      person_id: "106318"
+    - department: "writing"
+      role: "Writer"
+      name: "Turner Bullock"
+      person_id: "106318"
     - department: "direction"
       role: "director (staging)"
       name: "Dmitri Ostrov"
@@ -295,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Turner Bullock |
-| playwright | Turner Bullock |
+No other credits credits recorded.
 
 ## Box Office
 

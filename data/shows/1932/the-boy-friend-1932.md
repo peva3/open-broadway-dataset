@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Montague"
+      person_id: "58186"
+    - department: "writing"
+      role: "Writer"
+      name: "John Montague"
+      person_id: "58186"
     - department: "direction"
       role: "director (staging)"
       name: "Carl Hunt"
@@ -322,10 +330,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Montague |
-| playwright | John Montague |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Eldon Fillmore"
+      person_id: "57377"
+    - department: "writing"
+      role: "Writer"
+      name: "John Eldon Fillmore"
+      person_id: "57377"
     - department: "direction"
       role: "director (staging)"
       name: "Donald Lamotte Hathway"
@@ -401,10 +409,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Eldon Fillmore |
-| playwright | John Eldon Fillmore |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -1914,6 +1914,18 @@ people:
       role: "Conductor"
       name: "Oscar Levant"
       person_id: "86240"
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -2436,8 +2448,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Oscar Levant |
-| Writer | George S Kaufman, Moss Hart |
-| playwright | George S Kaufman |
 
 ## Box Office
 

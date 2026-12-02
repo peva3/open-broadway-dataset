@@ -131,6 +131,10 @@ people:
       role: "Vocal Arrangements"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "writing"
+      role: "playwright"
+      name: "Bruce Vilanch"
+      person_id: "13256"
     - department: "direction"
       role: "director (staging)"
       name: "Bette Midler"
@@ -455,7 +459,6 @@ No guest appearances recorded.
 | Special material written | Bruce Vilanch, Jerry Blatt |
 | Tour Manager | Steve Schulman |
 | music contractor | Earl Shendell |
-| playwright | Bruce Vilanch |
 | production associate | Bonnie Bruckheimer |
 | production coordinator | Janet Beroza |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

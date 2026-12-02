@@ -300,6 +300,14 @@ people:
       role: "composer (incidental music)"
       name: "Carlos Valdez"
       person_id: "14535"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -885,7 +893,6 @@ No guest appearances recorded.
 | NYSF Literary Manager | Shelby Jiggetts |
 | Original Music | Carlos Valdez, Dan Moses Schreier |
 | Photographer | Carol Rosegg, Michal Daniel |
-| Playwright | William Shakespeare |
 | Puppet Design | Barbara Pollitt |
 | Rehearsal Dance Captain | Midori Nakamura |
 | Sword Consultant | J Steven White |
@@ -893,7 +900,6 @@ No guest appearances recorded.
 | Voice and Text Coach | Deborah Hecht |
 | dance captain | Michelle M Robinson |
 | musical coordinator | "Red" Seymour Press |
-| playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Teresa Bowers Parker |
 

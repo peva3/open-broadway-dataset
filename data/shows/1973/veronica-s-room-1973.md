@@ -114,6 +114,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Levin"
+      person_id: "48363"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -285,10 +293,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -408,11 +416,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Writer | Ira Levin |
 | assistant to miss potts | Patricia Adshead |
 | assistant to mr. gleason | Shirley Prendergast |
 | assistant to mr. schmidt | Paul Zalon |
-| playwright | Ira Levin |
 | production assistant | Quentin Vidor |
 | production photographer | Martha Swope |
 | theatre owner / operator | Select Theatres Corporation |

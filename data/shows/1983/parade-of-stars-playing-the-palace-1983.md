@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - department: "writing"
+      role: "Writer"
+      name: "Hildy Parks"
+      person_id: "47057"
     - department: "direction"
       role: "director"
       name: "Clark Jones"
@@ -215,8 +223,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Benefiting | The Entertainment Community Fund |
-| Writer | Hildy Parks |
-| playwright | Hildy Parks |
 
 ## Box Office
 

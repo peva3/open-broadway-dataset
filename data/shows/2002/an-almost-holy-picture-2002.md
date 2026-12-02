@@ -63,6 +63,14 @@ people:
       role: "Incidental Music"
       name: "Mitch Greenhill"
       person_id: "81167"
+    - department: "writing"
+      role: "playwright"
+      name: "Heather McDonald"
+      person_id: "44879"
+    - department: "writing"
+      role: "Writer"
+      name: "Heather McDonald"
+      person_id: "44879"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -469,8 +477,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Karalee Dawn, Roy Gabay |
 | Roundabout Technical Supervisor | Steve Beers |
-| Writer | Heather McDonald |
-| playwright | Heather McDonald |
 | technical supervisor | Steve Beers |
 
 ## Box Office

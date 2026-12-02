@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mark Linder"
+      person_id: "74709"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Linder"
+      person_id: "74709"
     - department: "direction"
       role: "director"
       name: "Mark Linder"
@@ -369,10 +377,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Mark Linder |
-| playwright | Mark Linder |
+No other credits credits recorded.
 
 ## Box Office
 

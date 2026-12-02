@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Katherine Roberts"
+      person_id: "62370"
+    - department: "writing"
+      role: "Writer"
+      name: "Katherine Roberts"
+      person_id: "62370"
     - department: "direction"
       role: "Staging"
       name: "Antoinette Perry"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Katherine Roberts |
-| playwright | Katherine Roberts |
+No other credits credits recorded.
 
 ## Box Office
 

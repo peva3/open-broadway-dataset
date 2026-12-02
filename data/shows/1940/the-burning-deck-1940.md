@@ -147,6 +147,14 @@ people:
       role: "Incidental Music"
       name: "Lillian Wood Krob"
       person_id: "67594"
+    - department: "writing"
+      role: "playwright"
+      name: "Andrew Rosenthal"
+      person_id: "4787"
+    - department: "writing"
+      role: "Writer"
+      name: "Andrew Rosenthal"
+      person_id: "4787"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Milton"
@@ -324,10 +332,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Andrew Rosenthal |
-| playwright | Andrew Rosenthal |
+No other credits credits recorded.
 
 ## Box Office
 

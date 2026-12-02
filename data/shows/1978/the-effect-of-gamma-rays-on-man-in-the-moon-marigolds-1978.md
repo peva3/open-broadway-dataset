@@ -96,6 +96,14 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Zindel"
+      person_id: "88108"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Zindel"
+      person_id: "88108"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
@@ -361,8 +369,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Crew | Blossom Horowitz |
-| Writer | Paul Zindel |
-| playwright | Paul Zindel |
 | production associate | Blossom Horowitz |
 | theatre owner / operator | David J Cogan |
 

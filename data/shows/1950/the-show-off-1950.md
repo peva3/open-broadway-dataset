@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "writing"
+      role: "Writer"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "direction"
       role: "director"
       name: "Martin Manulis"
@@ -300,10 +308,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Kelly |
-| playwright | George Kelly |
+No other credits credits recorded.
 
 ## Box Office
 

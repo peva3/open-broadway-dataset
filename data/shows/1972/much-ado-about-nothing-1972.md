@@ -377,6 +377,14 @@ people:
       role: "Musical Supervisor"
       name: "John Morris"
       person_id: "58197"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
@@ -784,10 +792,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -987,11 +995,9 @@ No guest appearances recorded.
 | Production Assistant | Mary Colquhoun |
 | Production Associate | Meir Zvi Ribalow |
 | Production Staff | The Blaine Thompson Agency |
-| Writer | William Shakespeare |
 | assistant to miss aldredge | Mary Colquhoun |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. saddler | Helen Gallagher |
-| playwright | William Shakespeare |
 | production associate | Meir Zvi Ribalow |
 | production photographer | George E Joseph |
 

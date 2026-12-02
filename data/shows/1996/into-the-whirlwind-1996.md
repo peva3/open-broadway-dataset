@@ -363,6 +363,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Euginia Ginzburg"
+      person_id: "32519"
+    - department: "writing"
+      role: "Playwright"
+      name: "Euginia Ginzburg"
+      person_id: "32519"
     - department: "direction"
       role: "director"
       name: "Vladimir Poglazov"
@@ -663,10 +671,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Playwright | Euginia Ginzburg |
 | Production Design | Mikhail Frenkel |
 | Simultaneous Translator | Erika Warmbrunn |
-| playwright | Euginia Ginzburg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

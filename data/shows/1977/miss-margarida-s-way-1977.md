@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roberto Athayde"
+      person_id: "95094"
+    - department: "writing"
+      role: "Writer"
+      name: "Roberto Athayde"
+      person_id: "95094"
     - department: "direction"
       role: "director"
       name: "Roberto Athayde"
@@ -236,10 +244,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -357,9 +365,7 @@ No orchestra credits recorded.
 | --- | --- |
 | NYSF Production Supervisor | Jason Steven Cohen |
 | Produced By Arrangement with | James Goldie |
-| Writer | Roberto Athayde |
 | nysf production supervisor | Jason Steven Cohen |
-| playwright | Roberto Athayde |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

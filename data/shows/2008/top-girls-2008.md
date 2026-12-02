@@ -133,6 +133,14 @@ people:
       role: "composer (original music)"
       name: "Matthew Herbert"
       person_id: "76706"
+    - department: "writing"
+      role: "playwright"
+      name: "Caryl Churchill"
+      person_id: "15214"
+    - department: "writing"
+      role: "Playwright"
+      name: "Caryl Churchill"
+      person_id: "15214"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -494,10 +502,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -661,10 +669,8 @@ No orchestra credits recorded.
 | Original Music | Matthew Herbert |
 | Originally Produced (First performed on August 28, 1982) | The Royal Court Theatre |
 | Photographer | Joan Marcus |
-| Playwright | Caryl Churchill |
 | Transferred to the Joseph Papp Public Theatre, New York on December 29, 1982 | New York Shakespeare Festival |
 | dialect consultant | Elizabeth Smith |
-| playwright | Caryl Churchill |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

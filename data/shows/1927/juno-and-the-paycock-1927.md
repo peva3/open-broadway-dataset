@@ -180,7 +180,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Sean O'Casey"
+      person_id: "99162"
   producers:
     - role: "producer"
       name: "The Irish Players"
@@ -348,9 +352,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sean O'Casey |
+No other credits credits recorded.
 
 ## Box Office
 

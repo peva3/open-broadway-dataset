@@ -305,6 +305,14 @@ people:
       role: "Incidental Music"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "George Schaefer"
@@ -618,9 +626,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Conducted | William Brooks |
 | Musical Contractor | Charles Kunen |
-| Writer | William Shakespeare |
 | music contractor | Charles Kunen |
-| playwright | William Shakespeare |
 | theatre owner / operator | Michael Todd |
 
 ## Box Office

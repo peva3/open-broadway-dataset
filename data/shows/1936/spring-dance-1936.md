@@ -132,6 +132,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Source Material"
+      name: "Eloise Barrangon"
+      person_id: "pbp-eloisebarrangon"
+    - department: "writing"
+      role: "Source Material"
+      name: "Eleanor Golden"
+      person_id: "29055"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -301,11 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Eleanor Golden, Eloise Barrangon |
-| Writer | Philip Barry |
-| playwright | Philip Barry |
+No other credits credits recorded.
 
 ## Box Office
 

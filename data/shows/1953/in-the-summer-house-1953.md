@@ -147,6 +147,14 @@ people:
       role: "Musical Conductor"
       name: "Frank Weisberg"
       person_id: "pbp-frankweisberg"
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Bowles"
+      person_id: "52487"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Bowles"
+      person_id: "52487"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Paul Bowles |
-| Writer | Jane Bowles |
-| playwright | Jane Bowles |
 | production assistant to oliver smith | Adrian Moore |
 | theatre owner / operator | The Shubert Organization |
 

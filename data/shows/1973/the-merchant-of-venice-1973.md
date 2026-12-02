@@ -363,6 +363,14 @@ people:
       role: "Musical Supervisor"
       name: "Cathy MacDonald"
       person_id: "15523"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -691,9 +699,7 @@ No orchestra credits recorded.
 | Lincoln Center Public Relations Associate | William Schelble |
 | Photographer | Martha Swope |
 | Production Supervisor | Frank Bayer |
-| Writer | William Shakespeare |
 | assistant to miss roth | David Charles |
-| playwright | William Shakespeare |
 | production photographer | Martha Swope |
 | production supervisor | Frank Bayer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -618,6 +618,18 @@ people:
       role: "Dance Music Arrangements"
       name: "Joseph Baker"
       person_id: "59403"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dean Pitchford"
+      person_id: "22587"
+    - department: "writing"
+      role: "Stage Adaptation"
+      name: "Dean Pitchford"
+      person_id: "22587"
+    - department: "writing"
+      role: "Stage Adaptation"
+      name: "Walter Bobbie"
+      person_id: "108942"
     - department: "direction"
       role: "choreographer"
       name: "AC Ciulla"
@@ -1653,10 +1665,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1943,10 +1955,8 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Production Supervisor | Steven Beckler |
 | Rehearsal Pianist | Lon Hoyt |
-| Stage Adaptation | Dean Pitchford, Walter Bobbie |
 | Synthesizer Programming | Joseph Baker |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| bookwriter | Dean Pitchford |
 | management associate | Robert C Strickstein |
 | musical coordinator | John Miller |
 | production supervisor | Steven Beckler |

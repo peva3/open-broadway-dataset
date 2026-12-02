@@ -41,6 +41,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Andy Nyman"
+      person_id: "pbp-andynyman"
+    - department: "writing"
+      role: "Writer"
+      name: "Derren Brown"
+      person_id: "23150"
+    - department: "writing"
+      role: "Writer"
+      name: "Andrew O'Connor"
+      person_id: "4770"
     - department: "direction"
       role: "director"
       name: "Andrew O'Connor"
@@ -427,7 +439,6 @@ No orchestra credits recorded.
 | Production Video | Adam Bishop |
 | Social Media | Marathon Digital, Xavior Spade |
 | Technical Supervision | Hudson Theatrical Associates |
-| Writer | Andrew O'Connor, Andy Nyman, Derren Brown |
 | author | Andrew O'Connor |
 
 ## Box Office

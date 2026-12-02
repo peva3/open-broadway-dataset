@@ -509,6 +509,10 @@ people:
       role: "Orchestration"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Daniel Kusell"
+      person_id: "20975"
     - department: "direction"
       role: "director (staging)"
       name: "John Harwood"
@@ -761,7 +765,6 @@ No orchestra credits recorded.
 | Music | Harry Tierney |
 | Orchestra | The Rialto Trio's Brunswick Recording Orchestra |
 | Production Supervisor | Sammy Lee |
-| bookwriter | Daniel Kusell |
 
 ## Box Office
 

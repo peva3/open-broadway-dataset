@@ -84,6 +84,10 @@ people:
       role: "Incidental Music"
       name: "Norman L Berman"
       person_id: "85429"
+    - department: "writing"
+      role: "Writer"
+      name: "Lanford Wilson"
+      person_id: "64579"
     - department: "direction"
       role: "director"
       name: "Marshall W Mason"
@@ -283,10 +287,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -397,9 +401,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lanford Wilson |
+No other credits credits recorded.
 
 ## Box Office
 

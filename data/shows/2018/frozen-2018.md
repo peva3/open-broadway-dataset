@@ -676,6 +676,10 @@ people:
       role: "Associate Music Director"
       name: "Annbritt duChateau"
       person_id: "5767"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jennifer Lee"
+      person_id: "54560"
     - department: "direction"
       role: "associate director"
       name: "Adrian Sarple"
@@ -1954,10 +1958,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2266,7 +2270,6 @@ No guest appearances recorded.
 | Special Effects Design | Jeremy Chernick |
 | Technical Supervision | Aurora Productions |
 | Video Design | Finn Ross |
-| bookwriter | Jennifer Lee |
 | music consultant | Chris Montan |
 | music coordinator | Michael Keller |
 | musical supervision | Stephen Oremus |

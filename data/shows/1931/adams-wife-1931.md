@@ -82,7 +82,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Theodore St John"
+      person_id: "104197"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore St John"
+      person_id: "104197"
   producers:
     - role: "producer"
       name: "William A Brady"
@@ -227,10 +235,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Theodore St John |
-| playwright | Theodore St John |
+No other credits credits recorded.
 
 ## Box Office
 

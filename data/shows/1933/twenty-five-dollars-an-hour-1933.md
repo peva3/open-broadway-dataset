@@ -111,6 +111,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "Writer"
+      name: "Leyla Georgie"
+      person_id: "67093"
+    - department: "writing"
+      role: "Writer"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "Source Material"
+      name: "Erno Balogh"
+      person_id: "pbp-ernobalogh"
     - department: "direction"
       role: "director (staging)"
       name: "Thomas Mitchell"
@@ -280,11 +296,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Erno Balogh |
-| Writer | Gladys Unger, Leyla Georgie |
-| playwright | Gladys Unger |
+No other credits credits recorded.
 
 ## Box Office
 

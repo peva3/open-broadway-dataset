@@ -176,6 +176,18 @@ people:
       role: "Musical Director"
       name: "Gene Salzer"
       person_id: "38032"
+    - department: "writing"
+      role: "bookwriter"
+      name: "R P Weston"
+      person_id: "90731"
+    - department: "writing"
+      role: "Source Material (\"Nothing but the Truth\")"
+      name: "Frederic S. Isham"
+      person_id: "pbp-fredericsisham"
+    - department: "writing"
+      role: "Source Material (\"Nothing But the Truth\")"
+      name: "James Montgomery"
+      person_id: "51930"
     - department: "direction"
       role: "director"
       name: "Henry Thomas"
@@ -380,9 +392,6 @@ No orchestra credits recorded.
 | Book | Bert Lee, RP Weston |
 | Lyrics | Bert Lee, RP Weston |
 | Music | Jack Waller, Joseph Tunbridge |
-| Source Material ("Nothing But the Truth") | James Montgomery |
-| Source Material ("Nothing but the Truth") | Frederic S. Isham |
-| bookwriter | R P Weston |
 
 ## Box Office
 

@@ -143,6 +143,14 @@ people:
       role: "Incidental Music"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -482,8 +490,6 @@ No orchestra credits recorded.
 | Roundabout Artistic Associate | Gloria Muzio |
 | Technical Supervisor | Larry Morley |
 | Translator | Frank McGuinness |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

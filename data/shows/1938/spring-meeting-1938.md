@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Perry"
+      person_id: "58332"
+    - department: "writing"
+      role: "Writer"
+      name: "M. J. Farrell"
+      person_id: "pbp-mjfarrell"
+    - department: "writing"
+      role: "Writer"
+      name: "John Perry"
+      person_id: "58332"
     - department: "direction"
       role: "director (stage director)"
       name: "Hal Burton"
@@ -324,8 +336,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | George Jessel, Lee Ephraim |
-| Writer | John Perry, M. J. Farrell |
-| playwright | John Perry |
 
 ## Box Office
 

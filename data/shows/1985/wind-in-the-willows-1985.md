@@ -300,6 +300,14 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Rogers"
       person_id: "94746"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jane Iredale"
+      person_id: "52627"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Kenneth Grahame"
+      person_id: "63346"
     - department: "direction"
       role: "fight director"
       name: "Conal O'Brien"
@@ -729,12 +737,10 @@ No orchestra credits recorded.
 | Production Supervisor | Steven Zweigbaum |
 | Technical Coordinator | Arthur P Siccardi |
 | assistant to tony stevens | Scott Taylor |
-| bookwriter | Jane Iredale |
 | dance captain | Mary C Robare |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope |
 | production supervisor | Steven Zweigbaum |
-| source material (based on book) | Kenneth Grahame |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 

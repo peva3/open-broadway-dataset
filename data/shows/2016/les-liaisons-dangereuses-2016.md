@@ -188,6 +188,22 @@ people:
       role: "Associate Music Supervisor"
       name: "Greg Jarrett"
       person_id: "pbp-gregjarrett"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Choderlos de+Laclos"
+      person_id: "17654"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "writing"
+      role: "adaptation"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "director"
       name: "Josie Rourke"
@@ -665,13 +681,9 @@ No guest appearances recorded.
 | Dialect/Vocal Coach | Kate Wilson |
 | From the novel by | Choderlos de+Laclos |
 | Music Coordinator | Antoine Silverman |
-| Playwright | Christopher Hampton |
 | Production Photographer | Joan Marcus |
 | Production Supervisor | Aurora Productions |
-| adaptation | Christopher Hampton |
 | general management | Ltd. 101 Productions |
-| playwright | Christopher Hampton |
-| source material (based on novel) | Choderlos de+Laclos |
 
 ## Box Office
 

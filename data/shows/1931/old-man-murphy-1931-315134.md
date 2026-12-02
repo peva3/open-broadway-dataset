@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Kearney"
+      person_id: "87208"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Kearney"
+      person_id: "87208"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -266,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Wagstaff Gribble, Patrick Kearney |
-| playwright | Patrick Kearney |
+No other credits credits recorded.
 
 ## Box Office
 

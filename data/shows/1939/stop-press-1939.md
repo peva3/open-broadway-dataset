@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Stradley"
+      person_id: "58616"
+    - department: "writing"
+      role: "Writer"
+      name: "John Stradley"
+      person_id: "58616"
     - department: "direction"
       role: "director (staging)"
       name: "Charles De Sheim"
@@ -358,10 +366,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Stradley |
-| playwright | John Stradley |
+No other credits credits recorded.
 
 ## Box Office
 

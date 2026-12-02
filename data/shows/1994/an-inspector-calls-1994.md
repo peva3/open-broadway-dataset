@@ -327,6 +327,14 @@ people:
       role: "Incidental Music"
       name: "Stephen Warbeck"
       person_id: "101431"
+    - department: "writing"
+      role: "playwright"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "JB Priestley"
+      person_id: "49863"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -1099,10 +1107,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1294,11 +1302,9 @@ No guest appearances recorded.
 | Production Supervisor | Jeremiah J Harris |
 | Special Effects | Gregory Meeh |
 | Technical Supervisor | Harris Production Services |
-| Writer | JB Priestley |
 | associate to joseph harris | Nancy Simmons |
 | fight captain | John Lantz |
 | musical coordinator | John Miller |
-| playwright | JB Priestley |
 | production associate | Hillary Blanken |
 | production photographer | Joan Marcus |
 | production supervisor | Jeremiah J Harris |

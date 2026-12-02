@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Chodorov"
+      person_id: "27765"
     - department: "direction"
       role: "director"
       name: "Edward Chodorov"
@@ -310,9 +318,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to the Eckarts | Ralph Holmes |
 | Produced in association with | Anderson Lawler |
-| Writer | Edward Chodorov |
 | assistant to the eckarts | Ralph Holmes |
-| playwright | Edward Chodorov |
 
 ## Box Office
 

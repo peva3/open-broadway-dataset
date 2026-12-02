@@ -129,6 +129,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Askins"
+      person_id: "93705"
+    - department: "writing"
+      role: "Playwright"
+      name: "Robert Askins"
+      person_id: "93705"
     - department: "direction"
       role: "producer (artistic director, mcc theater)"
       name: "Bernard Telsey"
@@ -718,10 +726,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -852,7 +860,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Captain | Alex Mandell, James FitzSimmons |
-| Playwright | Robert Askins |
 | Production Photographer | Joan Marcus |
 | Production Prop Supervisor | Susan Barras |
 | Production Supervisor | Brian Lynch, Theatretech, Inc. |
@@ -861,7 +868,6 @@ No orchestra credits recorded.
 | Special FX | The Specialist Ltd. |
 | Vocal Coach | Ellen Lettrich |
 | fight direction | Robert Westley |
-| playwright | Robert Askins |
 | puppet design | Marte Johanne Ekhougen |
 
 ## Box Office

@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "director"
       name: "Warren Enters"
@@ -371,8 +379,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Joe Masteroff |
-| playwright | Joe Masteroff |
 | production assistant | Gertrude Appelbaum |
 
 ## Box Office

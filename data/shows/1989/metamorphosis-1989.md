@@ -129,6 +129,10 @@ people:
       role: "Musical Director"
       name: "Larry Spivack"
       person_id: "64804"
+    - department: "writing"
+      role: "playwright"
+      name: "Steven Berkoff"
+      person_id: "101622"
     - department: "direction"
       role: "technical director"
       name: "Jeremiah Harris"
@@ -413,10 +417,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -547,7 +551,6 @@ No orchestra credits recorded.
 | Sound Consultant | Peter Fitzgerald |
 | Vocal Coach | Robert Neff Williams |
 | lighting supervisor | Brian Nason |
-| playwright | Steven Berkoff |
 | production photographer | Martha Swope |
 | scenic supervisor | Durfee |
 | sound consultant | Peter Fitzgerald |

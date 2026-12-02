@@ -120,6 +120,26 @@ people:
       role: "Musical Director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "writing"
+      role: "source material (based on material)"
+      name: "Henri Murger"
+      person_id: "45915"
+    - department: "writing"
+      role: "libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
+    - department: "writing"
+      role: "Libretto"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Source Material"
+      name: "Henri Murger"
+      person_id: "45915"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -297,12 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Libretto | Giuseppe Giacosa, Luigi Illica |
-| Source Material | Henri Murger |
-| libretto | Luigi Illica |
-| source material (based on material) | Henri Murger |
+No other credits credits recorded.
 
 ## Box Office
 

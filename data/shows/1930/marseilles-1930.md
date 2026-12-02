@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Source Material"
+      name: "Marcel Pagnol"
+      person_id: "72089"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -322,11 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Marcel Pagnol |
-| Writer | Sidney Howard |
-| playwright | Sidney Howard |
+No other credits credits recorded.
 
 ## Box Office
 

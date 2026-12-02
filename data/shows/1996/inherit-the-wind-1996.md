@@ -492,6 +492,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Playwright"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -813,10 +825,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1001,10 +1013,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Billington | Benjamin Pearcy |
 | General Management | Niko Companies, Ltd. |
-| Playwright | Jerome Lawrence, Robert E Lee |
 | Production Supervisor | Maureen F Gibson |
 | Technical Supervisor | Arthur P Siccardi |
-| playwright | Robert E Lee |
 | production supervisor | Maureen F Gibson |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

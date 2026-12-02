@@ -407,6 +407,18 @@ people:
       role: "Musical Director"
       name: "Royston Nash"
       person_id: "96685"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "libretto"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Michael Heyland"
@@ -686,9 +698,6 @@ No orchestra credits recorded.
 | Production Assistant | Kim Sellon, Sandra Mandel |
 | Production Supervisor | Ben Janney |
 | Property Man | Barry-Robert Molitch |
-| Writer | W S Gilbert |
-| librettist | W S Gilbert |
-| libretto | William S Gilbert |
 | orchestra contractor | Mel Rodnon |
 | production assistant | Kim Sellon |
 | production supervisor | Ben Janney |

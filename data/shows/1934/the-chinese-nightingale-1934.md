@@ -206,6 +206,18 @@ people:
       role: "composer"
       name: "Alan Shulman"
       person_id: "1932"
+    - department: "writing"
+      role: "playwright"
+      name: "Hans Schmiedel"
+      person_id: "43122"
+    - department: "writing"
+      role: "Writer"
+      name: "Hans Schmiedel"
+      person_id: "43122"
+    - department: "writing"
+      role: "Writer"
+      name: "Lasar Galpern"
+      person_id: "pbp-lasargalpern"
     - department: "direction"
       role: "director (staging)"
       name: "Percival Vivian"
@@ -401,8 +413,6 @@ No orchestra credits recorded.
 | From A Story By | Hans Christian Andersen |
 | Masks and marionettes | Remo Bufano |
 | Music | Alan Shulman |
-| Writer | Hans Schmiedel, Lasar Galpern |
-| playwright | Hans Schmiedel |
 
 ## Box Office
 

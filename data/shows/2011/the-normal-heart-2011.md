@@ -164,6 +164,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Larry Kramer"
+      person_id: "64734"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Kramer"
+      person_id: "64734"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -695,10 +703,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -847,8 +855,6 @@ No orchestra credits recorded.
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| Writer | Larry Kramer |
-| playwright | Larry Kramer |
 | production photographer | Joan Marcus |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

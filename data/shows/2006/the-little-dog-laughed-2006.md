@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
+    - department: "writing"
+      role: "Playwright"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
     - department: "direction"
       role: "director"
       name: "Scott Ellis"
@@ -441,10 +449,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -573,10 +581,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Lewis Flinn |
-| Playwright | Douglas Carter Beane |
 | Production Photographer | Carol Rosegg |
 | World Premiere Produced by | Second Stage Theater |
-| playwright | Douglas Carter Beane |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

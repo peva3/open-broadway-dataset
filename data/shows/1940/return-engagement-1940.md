@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Riley"
+      person_id: "65374"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Riley"
+      person_id: "65374"
     - department: "direction"
       role: "director"
       name: "Frank Merlin"
@@ -336,10 +344,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lawrence Riley |
-| playwright | Lawrence Riley |
+No other credits credits recorded.
 
 ## Box Office
 

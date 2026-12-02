@@ -135,6 +135,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alan Simpson"
+      person_id: "1934"
+    - department: "writing"
+      role: "Writer"
+      name: "Ray Galton"
+      person_id: "pbp-raygalton"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Simpson"
+      person_id: "1934"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -355,8 +367,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from a play by | Rene De Obaldia |
-| Writer | Alan Simpson, Ray Galton |
-| playwright | Alan Simpson |
 
 ## Box Office
 

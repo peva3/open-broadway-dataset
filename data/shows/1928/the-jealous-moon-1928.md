@@ -209,6 +209,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Cowl"
+      person_id: "52523"
+    - department: "writing"
+      role: "Writer"
+      name: "Theodore Charles"
+      person_id: "pbp-theodorecharles"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Cowl"
+      person_id: "52523"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -385,10 +397,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jane Cowl, Theodore Charles |
-| playwright | Jane Cowl |
+No other credits credits recorded.
 
 ## Box Office
 

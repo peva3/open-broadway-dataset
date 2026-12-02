@@ -581,6 +581,10 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "T H White"
+      person_id: "102789"
     - department: "direction"
       role: "choreographer"
       name: "Buddy Schwab"
@@ -753,10 +757,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -952,7 +956,6 @@ No orchestra credits recorded.
 | Musical Coordinator | Robert Kreis |
 | Original New York Production Staged | Moss Hart |
 | musical coordinator | Robert Kreis |
-| source material (based on novel) | T H White |
 
 ## Box Office
 

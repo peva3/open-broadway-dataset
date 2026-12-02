@@ -126,6 +126,14 @@ people:
       role: "music arranger"
       name: "Arthur Norris"
       person_id: "7206"
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Barry"
+      person_id: "89661"
     - department: "direction"
       role: "director"
       name: "John C Wilson"
@@ -362,10 +370,8 @@ No orchestra credits recorded.
 | Music | Arthur Norris |
 | Music Arrangements | Arthur Norris |
 | Production Supervisor | Armina Marshall |
-| Writer | Philip Barry |
 | assistant to mr. mielziner | John Harvey |
 | assistant to mr. wilson | Lisa Jalowetz |
-| playwright | Philip Barry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

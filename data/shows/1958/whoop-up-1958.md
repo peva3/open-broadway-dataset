@@ -470,6 +470,10 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Dan Cushman"
+      person_id: "20624"
     - department: "direction"
       role: "Music and Vocal Director"
       name: "Stanley Lebowsky"
@@ -832,7 +836,6 @@ No orchestra credits recorded.
 | Lyrics | Norman Gimbel |
 | Music | Mark Charlap |
 | assistant to miss white | Eugene Louis |
-| source material (based on novel) | Dan Cushman |
 
 ## Box Office
 

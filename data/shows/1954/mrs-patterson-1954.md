@@ -242,6 +242,18 @@ people:
       role: "Orchestrator"
       name: "George Siravo"
       person_id: "39407"
+    - department: "writing"
+      role: "playwright"
+      name: "Charles Sebree"
+      person_id: "16966"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles Sebree"
+      person_id: "16966"
+    - department: "writing"
+      role: "Writer"
+      name: "Greer Johnson"
+      person_id: "pbp-greerjohnson"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
@@ -490,10 +502,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Lyrics | Charles Sebree, Greer Johnson |
 | Orchestra Personnel Manager | Meyer Davis |
-| Writer | Charles Sebree, Greer Johnson |
 | assistant to mr. du bois | Willa Kim |
 | orchestra personnel manager | Meyer Davis |
-| playwright | Charles Sebree |
 
 ## Box Office
 

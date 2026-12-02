@@ -415,6 +415,14 @@ people:
       role: "Musical Supervisor"
       name: "Jason Howland"
       person_id: "53134"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "writing"
+      role: "source material (based on novella)"
+      name: "Robert Louis Stevenson"
+      person_id: "94452"
     - department: "direction"
       role: "director"
       name: "Jeff Calhoun"
@@ -929,9 +937,7 @@ No guest appearances recorded.
 | Production Photographer | Chris Bennion |
 | Production Supervisor | MB Productions |
 | This production originally produced by | La Mirada Theatre for the Performing Arts, McCoy Rigby Entertainment |
-| bookwriter | Leslie Bricusse |
 | conceiver | Frank Wildhorn |
-| source material (based on novella) | Robert Louis Stevenson |
 
 ## Box Office
 

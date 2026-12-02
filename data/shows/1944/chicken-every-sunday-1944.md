@@ -181,6 +181,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julius J Epstein"
+      person_id: "61347"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip G. Epstein"
+      person_id: "pbp-philipgepstein"
+    - department: "writing"
+      role: "Writer"
+      name: "Julius J Epstein"
+      person_id: "61347"
+    - department: "writing"
+      role: "Source Material"
+      name: "Rosemary Taylor"
+      person_id: "pbp-rosemarytaylor"
     - department: "direction"
       role: "director"
       name: "Lester Vail"
@@ -383,11 +399,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Rosemary Taylor |
-| Writer | Julius J Epstein, Philip G. Epstein |
-| playwright | Julius J Epstein |
+No other credits credits recorded.
 
 ## Box Office
 

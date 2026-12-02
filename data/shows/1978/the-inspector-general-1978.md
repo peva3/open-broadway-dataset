@@ -369,6 +369,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
+    - department: "writing"
+      role: "Writer"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
     - department: "direction"
       role: "director"
       name: "Liviu Ciulei"
@@ -695,8 +703,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Betsy Hulick |
-| Writer | Nikolai Vassilievitch Gogol |
-| playwright | Nikolai Vassilievitch Gogol |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

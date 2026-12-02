@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Cecil Holm"
+      person_id: "57104"
+    - department: "writing"
+      role: "Writer"
+      name: "John Cecil Holm"
+      person_id: "57104"
     - department: "direction"
       role: "director (staging)"
       name: "George Schaefer"
@@ -286,8 +294,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From The Novel By | Mildred Walker |
-| Writer | John Cecil Holm |
-| playwright | John Cecil Holm |
 
 ## Box Office
 

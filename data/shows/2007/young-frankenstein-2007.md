@@ -482,6 +482,10 @@ people:
       role: "Vocal Arrangements"
       name: "Patrick Brady"
       person_id: "87151"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "associate choreographer"
       name: "Chris Peterson"
@@ -1672,10 +1676,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1963,7 +1967,6 @@ No guest appearances recorded.
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | associate technical supervisor | Sam Ellis |
 | book | Thomas Meehan |
-| bookwriter | Thomas Meehan |
 | concert master | Rick Dolan |
 | dance assistant | Christina Marie Norrup |
 | dance captain | Courtney Young |

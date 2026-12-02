@@ -43,6 +43,10 @@ people:
       role: "lyricist"
       name: "Sammy Cahn"
       person_id: "98270"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
   producers: []
   crew: []
   orchestra: []
@@ -180,9 +184,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Fred Thompson |
+No other credits credits recorded.
 
 ## Box Office
 

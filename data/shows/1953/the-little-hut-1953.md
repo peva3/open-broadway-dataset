@@ -69,6 +69,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Andre Roussin"
+      person_id: "4551"
+    - department: "writing"
+      role: "Writer"
+      name: "Andre Roussin"
+      person_id: "4551"
+    - department: "writing"
+      role: "Writer"
+      name: "Nancy Mitford"
+      person_id: "pbp-nancymitford"
     - department: "direction"
       role: "director"
       name: "Peter Brook"
@@ -294,9 +306,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Frank Thompson |
-| Writer | Andre Roussin, Nancy Mitford |
 | costume supervisor | Frank Thompson |
-| playwright | Andre Roussin |
 
 ## Box Office
 

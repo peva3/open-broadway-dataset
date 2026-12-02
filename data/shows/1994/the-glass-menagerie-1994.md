@@ -150,6 +150,14 @@ people:
       role: "Incidental Music"
       name: "Miriam Sturm"
       person_id: "80449"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -543,9 +551,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Deborah Hecht |
 | Technical Supervisor | Larry Morley |
-| Writer | Tennessee Williams |
 | dialect coach | Deborah Hecht |
-| playwright | Tennessee Williams |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

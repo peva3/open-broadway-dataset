@@ -317,6 +317,14 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Fisher"
       person_id: "94100"
+    - department: "writing"
+      role: "adaptation"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -581,13 +589,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Dance Arrangements | Robert Fisher |
 | Book | George M Cohan |
-| Book Adaptation | Alfred Uhry |
 | Dance Arrangements | Russell Warner |
 | Lyrics | George M Cohan |
 | Music | George M Cohan |
 | Music Consultant | Alfred Simon |
 | Production Supervisor | Robert V Straus |
-| adaptation | Alfred Uhry |
 | dance arrangements (additional) | Robert Fisher |
 | production associate | Warren Pincus |
 | production supervisor | Robert V Straus |

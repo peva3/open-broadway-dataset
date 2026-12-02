@@ -163,6 +163,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Tugend"
+      person_id: "44469"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Tugend"
+      person_id: "44469"
     - department: "direction"
       role: "director"
       name: "Dan Levin"
@@ -382,10 +390,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Tugend |
-| playwright | Harry Tugend |
+No other credits credits recorded.
 
 ## Box Office
 

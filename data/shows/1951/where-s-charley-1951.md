@@ -414,6 +414,14 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Brandon Thomas"
+      person_id: "12672"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -737,8 +745,6 @@ No orchestra credits recorded.
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | assistant to david ffolkes | Frank Thompson |
-| bookwriter | George Abbott |
-| source material (based on play) | Brandon Thomas |
 
 ## Box Office
 

@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "direction"
       role: "director"
       name: "Ferenc Molnár"
@@ -481,10 +489,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ferenc Molnár |
-| playwright | Ferenc Molnár |
+No other credits credits recorded.
 
 ## Box Office
 

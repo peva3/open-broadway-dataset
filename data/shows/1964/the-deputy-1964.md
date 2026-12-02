@@ -309,6 +309,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rolf Hochhuth"
+      person_id: "95538"
+    - department: "writing"
+      role: "Writer"
+      name: "Rolf Hochhuth"
+      person_id: "95538"
     - department: "direction"
       role: "Director"
       name: "Herman Shumlin"
@@ -634,8 +642,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Jerome Rothenberg |
-| Writer | Rolf Hochhuth |
-| playwright | Rolf Hochhuth |
 
 ## Box Office
 

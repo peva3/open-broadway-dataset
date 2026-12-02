@@ -286,6 +286,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Conrad Seiler"
+      person_id: "19511"
+    - department: "writing"
+      role: "Writer"
+      name: "Conrad Seiler"
+      person_id: "19511"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Marcin"
+      person_id: "77366"
     - department: "direction"
       role: "director (staging)"
       name: "Max Marcin"
@@ -481,10 +493,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Conrad Seiler, Max Marcin |
-| playwright | Conrad Seiler |
+No other credits credits recorded.
 
 ## Box Office
 

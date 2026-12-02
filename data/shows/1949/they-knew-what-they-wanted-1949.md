@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Howard"
+      person_id: "100109"
     - department: "direction"
       role: "director"
       name: "Robert Perry"
@@ -412,9 +420,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Fox | Kenn Barr |
-| Writer | Sidney Howard |
 | assistant to mr. fox | Kenn Barr |
-| playwright | Sidney Howard |
 
 ## Box Office
 

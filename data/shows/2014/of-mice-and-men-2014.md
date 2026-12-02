@@ -148,6 +148,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Steinbeck"
+      person_id: "58604"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Steinbeck"
+      person_id: "58604"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -609,10 +617,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -756,10 +764,8 @@ No music credits recorded.
 | Fight Captain | James McMenamin |
 | General Management | 101 Productions, Ltd. |
 | Original Music | David Singer |
-| Playwright | John Steinbeck |
 | Production Photographer | Richard Phibbs |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
-| playwright | John Steinbeck |
 | set design | Todd Rosenthal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

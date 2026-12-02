@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Marlow"
+      person_id: "12906"
+    - department: "writing"
+      role: "Writer"
+      name: "Vina Delmar"
+      person_id: "107372"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Marlow"
+      person_id: "12906"
     - department: "direction"
       role: "director (staging)"
       name: "Marion Gering"
@@ -294,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Brian Marlow, Vina Delmar |
-| playwright | Brian Marlow |
+No other credits credits recorded.
 
 ## Box Office
 

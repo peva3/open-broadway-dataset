@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julius J Epstein"
+      person_id: "61347"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip G. Epstein"
+      person_id: "pbp-philipgepstein"
+    - department: "writing"
+      role: "Writer"
+      name: "Julius J Epstein"
+      person_id: "61347"
     - department: "direction"
       role: "director (staging)"
       name: "Philip Moeller"
@@ -265,10 +277,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Julius J Epstein, Philip G. Epstein |
-| playwright | Julius J Epstein |
+No other credits credits recorded.
 
 ## Box Office
 

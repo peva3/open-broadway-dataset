@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Percival Wilde"
+      person_id: "88831"
+    - department: "writing"
+      role: "Writer"
+      name: "Percival Wilde"
+      person_id: "88831"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
@@ -252,10 +260,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Percival Wilde |
-| playwright | Percival Wilde |
+No other credits credits recorded.
 
 ## Box Office
 

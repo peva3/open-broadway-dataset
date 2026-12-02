@@ -141,6 +141,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "writer"
+      name: "Joe DiPietro"
+      person_id: "56292"
+    - department: "writing"
+      role: "Playwright"
+      name: "Joe DiPietro"
+      person_id: "56292"
     - department: "direction"
       role: "producer (artistic director emeritus, williamstown theatre festival)"
       name: "Jenny Gersten"
@@ -519,13 +527,11 @@ No orchestra credits recorded.
 | Based on the Play <i>Peccadillo</i> by | Garson Kanin |
 | General Management | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Maggie Brohn, Nina Lannan |
 | Music Consultant | Rob Fisher |
-| Playwright | Joe DiPietro |
 | Prop Supervisor | Kathy FabianPropstar |
 | Technical Supervisor | Aurora Productions |
 | based on peccadillo by | Garson Kanin |
 | general management | Mandy Greenfield |
 | music consultant | Rob Fisher |
-| writer | Joe DiPietro |
 
 ## Box Office
 

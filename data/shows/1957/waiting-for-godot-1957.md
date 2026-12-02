@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Beckett"
+      person_id: "98304"
     - department: "direction"
       role: "director"
       name: "Herbert Berghof"
@@ -305,8 +313,6 @@ No orchestra credits recorded.
 | Production Arrangement | Independent Plays Limited |
 | Production Assistant | Frank Baldwin |
 | Production Crew | Frank Baldwin |
-| Writer | Samuel Beckett |
-| playwright | Samuel Beckett |
 | production assistant | Frank Baldwin |
 
 ## Box Office

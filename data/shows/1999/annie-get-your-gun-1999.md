@@ -712,6 +712,10 @@ people:
       role: "Vocal Arrangements"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
     - department: "direction"
       role: "director"
       name: "Graciela Daniele"
@@ -2169,10 +2173,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2508,7 +2512,6 @@ No guest appearances recorded.
 | assistant to mr. long | Brian Russman |
 | assistant to mr. walton | Joshua Sherman |
 | book revisions | Peter Stone |
-| bookwriter | Herbert Fields |
 | concert master | Todd Reynolds |
 | moving light programmer | Laura Frank |
 | music copyist | Emily Grishman Music Preparation |

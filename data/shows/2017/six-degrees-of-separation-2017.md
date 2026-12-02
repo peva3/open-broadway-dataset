@@ -222,6 +222,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "producer (director, lincoln center theater)"
       name: "Gregory Mosher"
@@ -628,10 +636,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -786,11 +794,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Thompson Turner Productions, Toni Marie Davis |
-| Playwright | John Guare |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | costumes | Clint Ramos |
-| playwright | John Guare |
 | set desginer | Mark Wendland |
 
 ## Box Office

@@ -126,6 +126,14 @@ people:
       role: "Incidental Music"
       name: "Kirk Nurock"
       person_id: "63931"
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "direction"
       role: "director"
       name: "Göran Graffman"
@@ -399,8 +407,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Harry G. Carlson |
-| Writer | August Strindberg |
-| playwright | August Strindberg |
 
 ## Box Office
 

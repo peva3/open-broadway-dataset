@@ -75,6 +75,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Michael Moore"
+      person_id: "79000"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -392,7 +396,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | 101 Productions, Ltd. |
 | Movement Assistant | Sara Brians |
-| Playwright | Michael Moore |
 | Production Management | Aurora Productions |
 | Script Consultant | Colleen Werthmann |
 | author | Michael Moore |

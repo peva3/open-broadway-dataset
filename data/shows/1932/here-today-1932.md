@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Oppenheimer"
+      person_id: "39206"
+    - department: "writing"
+      role: "Writer"
+      name: "George Oppenheimer"
+      person_id: "39206"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -265,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Oppenheimer |
-| playwright | George Oppenheimer |
+No other credits credits recorded.
 
 ## Box Office
 

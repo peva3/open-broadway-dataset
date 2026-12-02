@@ -238,6 +238,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Pierre Gredy"
+      person_id: "53845"
+    - department: "writing"
+      role: "Writer"
+      name: "Pierre Barillet"
+      person_id: "pbp-pierrebarillet"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Pierre Gredy"
+      person_id: "53845"
     - department: "direction"
       role: "director"
       name: "Abe Burrows"
@@ -620,12 +632,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted by | Jay Presson Allen |
 | Produced in association with | Beresford Productions, Ltd. |
-| Writer | Jean Pierre Gredy, Pierre Barillet |
 | assistant to mr. adler | Ray Iagnocco |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. merrick | Helen Nickerson |
 | assistant to mr. schlissel | Joel Thurm |
-| playwright | Jean Pierre Gredy |
 | theatre owner | Bankers Trust Company |
 
 ## Box Office

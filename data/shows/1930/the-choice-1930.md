@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Thomas C Stowell"
+      person_id: "104382"
+    - department: "writing"
+      role: "Writer"
+      name: "Thomas C Stowell"
+      person_id: "104382"
     - department: "direction"
       role: "director"
       name: "Thomas C Stowell"
@@ -268,8 +276,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Thomas C Stowell |
-| playwright | Thomas C Stowell |
 
 ## Box Office
 

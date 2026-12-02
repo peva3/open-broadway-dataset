@@ -61,6 +61,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Luce"
+      person_id: "111097"
+    - department: "writing"
+      role: "Writer"
+      name: "William Luce"
+      person_id: "111097"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -465,10 +473,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -591,8 +599,6 @@ No orchestra credits recorded.
 | Assistant Set Design | Hyun Joo Kim, James Schuette |
 | Associate Design | Peter Eastman |
 | Photographer | Cylla von+Tiedemann |
-| Writer | William Luce |
-| playwright | William Luce |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

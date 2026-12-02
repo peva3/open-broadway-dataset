@@ -514,6 +514,10 @@ people:
       role: "Music Supervisor"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sylvester Stallone"
+      person_id: "102603"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -1436,10 +1440,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1691,7 +1695,6 @@ No guest appearances recorded.
 | Technical Supervision | Jake Bell, Lily Twining |
 | Video Design | Dan Scully, Pablo N. Molina |
 | book | Sylvester Stallone |
-| bookwriter | Sylvester Stallone |
 | dialect coach | Kate Wilson |
 | music coordinator | John Miller |
 | prop supervisor | Kathy Fabian |

@@ -133,6 +133,18 @@ people:
       role: "Incidental Music"
       name: "Rudolf Forst"
       person_id: "96775"
+    - department: "writing"
+      role: "playwright"
+      name: "Vincent York"
+      person_id: "107485"
+    - department: "writing"
+      role: "Writer"
+      name: "Vincent York"
+      person_id: "107485"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Pohl"
+      person_id: "pbp-frederickpohl"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Derwent"
@@ -311,8 +323,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From "Emily Dickenson" | Josephine Pollitt |
-| Writer | Frederick Pohl, Vincent York |
-| playwright | Vincent York |
 
 ## Box Office
 

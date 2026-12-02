@@ -188,6 +188,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "writing"
+      role: "Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "director (staging)"
       name: "Peter Glenville"
@@ -435,8 +443,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | George Jenkins |
-| Writer | John Patrick |
-| playwright | John Patrick |
 
 ## Box Office
 

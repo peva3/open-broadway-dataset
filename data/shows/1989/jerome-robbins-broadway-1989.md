@@ -1324,6 +1324,14 @@ people:
       role: "Music Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "writing"
+      role: "bookwriter (narrative continuity)"
+      name: "Jason Alexander"
+      person_id: "53102"
+    - department: "writing"
+      role: "bookwriter (additional text)"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Cynthia Onrubia"
@@ -2499,10 +2507,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2964,8 +2972,6 @@ No guest appearances recorded.
 | assistant to mr. aulisi | Douglas C Petitjean |
 | assistant to mr. munderloh | Serge Ossorguine |
 | assistant to oliver smith | Campbell Baird |
-| bookwriter (additional text) | Joseph Stein |
-| bookwriter (narrative continuity) | Jason Alexander |
 | dance captain | George Russell |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Charles Blackwell |

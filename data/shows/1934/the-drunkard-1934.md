@@ -154,6 +154,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H S Smith"
+      person_id: "42720"
+    - department: "writing"
+      role: "bookwriter"
+      name: "William H Smith"
+      person_id: "110774"
+    - department: "writing"
+      role: "Writer"
+      name: "H S Smith"
+      person_id: "42720"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Bannister"
@@ -334,11 +346,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | H S Smith |
-| bookwriter | William H Smith |
-| playwright | H S Smith |
+No other credits credits recorded.
 
 ## Box Office
 

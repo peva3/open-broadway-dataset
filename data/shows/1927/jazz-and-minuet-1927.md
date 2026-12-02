@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Giorloff"
+      person_id: "97173"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Giorloff"
+      person_id: "97173"
     - department: "direction"
       role: "director"
       name: "Ethel Rea"
@@ -253,10 +261,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ruth Giorloff |
-| playwright | Ruth Giorloff |
+No other credits credits recorded.
 
 ## Box Office
 

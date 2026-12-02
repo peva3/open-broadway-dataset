@@ -795,6 +795,10 @@ people:
       role: "Musical Director"
       name: "Gene Salzer"
       person_id: "38032"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Herbert Fields"
+      person_id: "46592"
     - department: "direction"
       role: "director"
       name: "Edgar M Woolley"
@@ -1102,7 +1106,6 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Production Supervisor | E Ray Goetz |
-| bookwriter | Herbert Fields |
 
 ## Box Office
 

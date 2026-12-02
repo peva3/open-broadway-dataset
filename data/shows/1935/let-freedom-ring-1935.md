@@ -489,6 +489,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Albert Bein"
+      person_id: "2017"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Bein"
+      person_id: "2017"
+    - department: "writing"
+      role: "Source Material (\"To Make My Bread\")"
+      name: "Grace Lumpkin"
+      person_id: "pbp-gracelumpkin"
     - department: "direction"
       role: "director (staging)"
       name: "C Worthington Miner"
@@ -803,11 +815,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("To Make My Bread") | Grace Lumpkin |
-| Writer | Albert Bein |
-| playwright | Albert Bein |
+No other credits credits recorded.
 
 ## Box Office
 

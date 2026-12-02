@@ -112,6 +112,14 @@ people:
       role: "Incidental Music"
       name: "Mark Hardwick"
       person_id: "74651"
+    - department: "writing"
+      role: "playwright"
+      name: "John Steinbeck"
+      person_id: "58604"
+    - department: "writing"
+      role: "Writer"
+      name: "John Steinbeck"
+      person_id: "58604"
     - department: "direction"
       role: "director"
       name: "Edwin Sherin"
@@ -323,8 +331,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Mortimer Levitt |
-| Writer | John Steinbeck |
-| playwright | John Steinbeck |
 
 ## Box Office
 

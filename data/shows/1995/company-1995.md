@@ -245,6 +245,10 @@ people:
       role: "Original Dance Music Arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -660,10 +664,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -857,7 +861,6 @@ No guest appearances recorded.
 | Roundabout Artistic Associate | Jim Carnahan |
 | Roundabout Production Supervisor | Jay Adler |
 | Special Effects | Sebasco Inc. |
-| bookwriter | George Furth |
 | dance captain | Nancy Hess |
 | musical coordinator | "Red" Seymour Press |
 | production supervisor | Jay Adler |

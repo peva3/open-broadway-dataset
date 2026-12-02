@@ -202,6 +202,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruby Gabel"
+      person_id: "96723"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Conrad"
+      person_id: "32331"
+    - department: "writing"
+      role: "Writer"
+      name: "Zac Gabel"
+      person_id: "pbp-zacgabel"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruby Gabel"
+      person_id: "96723"
     - department: "direction"
       role: "director"
       name: "Milton Stiefel"
@@ -385,10 +401,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eugene Conrad, Ruby Gabel, Zac Gabel |
-| playwright | Ruby Gabel |
+No other credits credits recorded.
 
 ## Box Office
 

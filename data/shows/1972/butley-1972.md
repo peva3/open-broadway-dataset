@@ -122,6 +122,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Simon Gray"
+      person_id: "100283"
+    - department: "writing"
+      role: "Writer"
+      name: "Simon Gray"
+      person_id: "100283"
     - department: "direction"
       role: "assistant director"
       name: "Michael Matthews"
@@ -360,10 +368,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -495,9 +503,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Original production directed | Harold Pinter |
 | Produced in association with | Michael Codron |
-| Writer | Simon Gray |
 | dialect coach | Stephen Gabis |
-| playwright | Simon Gray |
 
 ## Box Office
 

@@ -138,6 +138,10 @@ people:
       role: "Music Supervisor"
       name: "Chris Fenwick"
       person_id: "17703"
+    - department: "writing"
+      role: "Playwright"
+      name: "Doug Wright"
+      person_id: "25624"
     - department: "direction"
       role: "Director"
       name: "Lisa Peterson"
@@ -620,10 +624,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -752,7 +756,6 @@ No guest appearances recorded.
 | Creative Consultant | Tramell Tillman |
 | Dramaturg | Jacqueline E. Lawton |
 | General Management | Allan Williams, Andrew Joy, Foresight Theatrical |
-| Playwright | Doug Wright |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
 | Set Design | Rachel Hauck |

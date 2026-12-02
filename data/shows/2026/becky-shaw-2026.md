@@ -87,6 +87,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Gina Gionfriddo"
+      person_id: "pbp-ginagionfriddo"
     - department: "direction"
       role: "Director"
       name: "Trip Cullman"
@@ -545,10 +549,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -670,7 +674,6 @@ No orchestra credits recorded.
 | Chief Development Officer, Second Stage Theater | Lindsey Forden |
 | General Manger, Second Stage Theater | Chris McGinnis |
 | Intimacy Consultant | David Anzuelo |
-| Playwright | Gina Gionfriddo |
 | Production Prop Supervisor | Matt Carlin |
 | Vocal Coach | Kate Wilson |
 

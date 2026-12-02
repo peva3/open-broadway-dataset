@@ -132,6 +132,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Boothe Luce"
+      person_id: "18555"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
@@ -327,7 +331,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical Arrangements and Orchestra | Alexander Haas |
-| Writer | Clare Boothe Luce |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

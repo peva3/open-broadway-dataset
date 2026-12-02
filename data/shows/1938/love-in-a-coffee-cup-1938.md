@@ -38,6 +38,18 @@ people:
       role: "composer"
       name: "Johann Sebastian Bach"
       person_id: "56683"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Frederick Woodhouse"
+      person_id: "37100"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Geoffrey Dunn"
+      person_id: "38191"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Gwenn Knight"
+      person_id: "pbp-gwennknight"
   producers:
     - role: "producer"
       name: "Wendell Phillips Dodge"
@@ -182,7 +194,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Frederick Woodhouse, Geoffrey Dunn, Gwenn Knight |
 | Music | Johann Sebastian Bach |
 
 ## Box Office

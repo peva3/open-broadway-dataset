@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacques Deval"
+      person_id: "51016"
     - department: "direction"
       role: "director"
       name: "Jacques Deval"
@@ -273,10 +281,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jacques Deval |
-| playwright | Jacques Deval |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -252,6 +252,14 @@ people:
       role: "lyricist"
       name: "Edward Heyman"
       person_id: "27969"
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - department: "direction"
       role: "director (staging)"
       name: "Howard Lindsay"
@@ -450,8 +458,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From a Novel by | Edward Hope |
-| Writer | Howard Lindsay |
-| playwright | Howard Lindsay |
 
 ## Box Office
 

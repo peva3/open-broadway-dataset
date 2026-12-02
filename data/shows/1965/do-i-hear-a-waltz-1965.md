@@ -425,6 +425,10 @@ people:
       role: "Assistant Conductor"
       name: "Robert Stanley"
       person_id: "94835"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -868,7 +872,6 @@ No guest appearances recorded.
 | orchestra personnel manager | Sol Gusikoff |
 | production assistant to mr. fisher | Carl Seltzer |
 | production supervisor | Jerome Whyte |
-| source material (based on play) | Arthur Laurents |
 
 ## Box Office
 

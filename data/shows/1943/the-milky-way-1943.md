@@ -97,6 +97,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lynn Root"
+      person_id: "70469"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Clork"
+      person_id: "pbp-harryclork"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Root"
+      person_id: "70469"
     - department: "direction"
       role: "director"
       name: "Rodney Hale"
@@ -260,10 +272,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Clork, Lynn Root |
-| playwright | Lynn Root |
+No other credits credits recorded.
 
 ## Box Office
 

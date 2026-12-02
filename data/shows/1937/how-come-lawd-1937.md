@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Heywood"
+      person_id: "24272"
     - department: "direction"
       role: "director (staging)"
       name: "Charles J Adler"
@@ -313,10 +321,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Donald Heywood |
-| playwright | Donald Heywood |
+No other credits credits recorded.
 
 ## Box Office
 

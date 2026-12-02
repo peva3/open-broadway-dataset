@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Denker"
+      person_id: "46084"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Denker"
+      person_id: "46084"
     - department: "direction"
       role: "director"
       name: "Rod Amateau"
@@ -306,10 +314,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Henry Denker |
-| playwright | Henry Denker |
+No other credits credits recorded.
 
 ## Box Office
 

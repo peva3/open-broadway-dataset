@@ -52,6 +52,10 @@ people:
       role: "composer/lyricist"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "writing"
+      role: "bookwriter"
+      name: "\"ii\" Leslie Stevens"
+      person_id: "66772"
     - department: "direction"
       role: "director"
       name: "\"ii\" Leslie Stevens"
@@ -199,7 +203,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| bookwriter | "ii" Leslie Stevens |
 | settings | Donald Oenslager |
 
 ## Box Office

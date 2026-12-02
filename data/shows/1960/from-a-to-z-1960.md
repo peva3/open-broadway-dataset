@@ -272,6 +272,14 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Nina Warner Hook"
+      person_id: "84991"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Nina Warner Hook"
+      person_id: "84991"
     - department: "direction"
       role: "director"
       name: "Christopher Hewett"
@@ -566,13 +574,11 @@ No orchestra credits recorded.
 | --- | --- |
 | "On the Beach" Devised by | Christopher Hewett, Mark Epstein |
 | Book | Herbert Farjeon, Woody Allen |
-| Book Adaptation | Nina Warner Hook |
 | Dance Arrangements | Jack Holmes |
 | Featured Songs | Charles Zwar, Dickson Hughes, Everett Sloane, Fred Ebb, Jack Holmes, Jay Thompson, Jerry Herman, Mary Rodgers, Norman L. Martin, Paul Klein, William Dyer |
 | Featured Songs with Lyrics | Alan Melville, Dickson Hughes, Don Parks, Everett Sloane, Fred Ebb, Jack Holmes, Jay Thompson, Jerry Herman, Lee Goldsmith, Marshall Barer, Norman L. Martin |
 | Miss Gingold's Couturier Gowns | Scaasi |
 | Music Contractor | Morris Stonzek |
-| bookwriter | Nina Warner Hook |
 | music contractor | Morris Stonzek |
 | theatre owner / operator | The Shubert Organization |
 

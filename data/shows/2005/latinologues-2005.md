@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rick Najera"
+      person_id: "93344"
+    - department: "writing"
+      role: "Writer"
+      name: "Rick Najera"
+      person_id: "93344"
     - department: "direction"
       role: "director"
       name: "Cheech Marin"
@@ -496,8 +504,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | AEG Live, Alan Spivak, Icon Entertainment, Juan Carlos Zapata, Rene Lavan, Richard Martini Entertainment, Rick Najera, TATI Incorporated |
 | Video Design | Dennis Diamond |
-| Writer | Rick Najera |
-| playwright | Rick Najera |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Donald Tick |
 

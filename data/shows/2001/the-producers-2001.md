@@ -660,6 +660,10 @@ people:
       role: "Vocal Arrangements"
       name: "Patrick Brady"
       person_id: "87151"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "assistant choreographer"
       name: "Lisa Shriver"
@@ -3566,10 +3570,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3902,7 +3906,6 @@ No guest appearances recorded.
 | Technical Supervisor | Juniper Street Productions |
 | assistant to william ivey long | Laura Oppenheimer |
 | automated lighting programmer | Josh Weitzman |
-| bookwriter | Thomas Meehan |
 | concert master | Rick Dolan |
 | dance captain | Courtney Young |
 | music preparation | Miller Music Services |

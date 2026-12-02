@@ -217,6 +217,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph O Kesselring"
+      person_id: "59893"
     - department: "direction"
       role: "director"
       name: "Brian Murray"
@@ -656,7 +660,6 @@ No orchestra credits recorded.
 | Original N.Y. Production | Howard Lindsay, Russel Crouse |
 | Original Presenter | Great Lakes Theater Festival |
 | Photographer | Martha Swope and Associates |
-| Writer | Joseph O Kesselring |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Messrs Nederlander |
 

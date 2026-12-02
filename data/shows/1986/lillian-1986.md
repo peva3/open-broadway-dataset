@@ -77,6 +77,14 @@ people:
       role: "Incidental Music"
       name: "David Gooding"
       person_id: "21782"
+    - department: "writing"
+      role: "playwright"
+      name: "William Luce"
+      person_id: "111097"
+    - department: "writing"
+      role: "Writer"
+      name: "William Luce"
+      person_id: "111097"
     - department: "direction"
       role: "director"
       name: "Robert Whitehead"
@@ -389,8 +397,6 @@ No orchestra credits recorded.
 | Based on the autobiographical works of | Lillian Hellman |
 | First performed on October 11, 1985 | Cleveland Play House |
 | Photographer | Joan Marcus |
-| Writer | William Luce |
-| playwright | William Luce |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

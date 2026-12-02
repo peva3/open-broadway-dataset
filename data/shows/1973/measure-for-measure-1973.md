@@ -189,6 +189,14 @@ people:
       role: "Incidental Music"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "Director"
       name: "John Houseman"
@@ -426,10 +434,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Shakespeare |
-| playwright | William Shakespeare |
+No other credits credits recorded.
 
 ## Box Office
 

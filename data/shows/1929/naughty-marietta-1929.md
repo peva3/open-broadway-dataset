@@ -771,6 +771,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "writing"
+      role: "Libretto"
+      name: "Rida Johnson Young"
+      person_id: "93393"
     - department: "direction"
       role: "director"
       name: "Milton Aborn"
@@ -1031,7 +1035,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | Rida Johnson Young |
 | Music | Victor Herbert |
 
 ## Box Office

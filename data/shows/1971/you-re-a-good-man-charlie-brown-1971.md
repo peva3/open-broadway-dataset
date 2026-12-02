@@ -127,6 +127,14 @@ people:
       role: "Musical Supervisor"
       name: "Joe Raposo"
       person_id: "56476"
+    - department: "writing"
+      role: "source material (based on characters)"
+      name: "Charles M Schulz"
+      person_id: "16665"
+    - department: "writing"
+      role: "bookwriter (1999 broadway revival)"
+      name: "Clark Gesner"
+      person_id: "18710"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -366,9 +374,7 @@ No orchestra credits recorded.
 | Lyrics | Clark Gesner |
 | Music | Clark Gesner |
 | Music Arrangements | Joe Raposo |
-| bookwriter (1999 broadway revival) | Clark Gesner |
 | settings/costumes | Alan Kimmel |
-| source material (based on characters) | Charles M Schulz |
 
 ## Box Office
 

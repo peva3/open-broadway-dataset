@@ -176,6 +176,14 @@ people:
       role: "composer/lyricist"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Marcel Pagnol"
+      person_id: "72089"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -378,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Joseph Stein |
-| source material (based on film) | Marcel Pagnol |
+No other credits credits recorded.
 
 ## Box Office
 

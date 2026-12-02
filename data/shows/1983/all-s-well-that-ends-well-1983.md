@@ -378,6 +378,10 @@ people:
       role: "Incidental Music Arrangements"
       name: "Guy Woolfenden"
       person_id: "42390"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Trevor Nunn"
@@ -722,10 +726,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -901,7 +905,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Production Coordinator | Mary T Nealon |
 | Sound Supervision | T Richard Fitzgerald |
-| Writer | William Shakespeare |
 | music | Richard Weinstock |
 | music contractor | Mel Rodnon |
 | production coordinator | Mary T Nealon |

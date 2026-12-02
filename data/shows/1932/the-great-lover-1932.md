@@ -181,6 +181,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederic Hatton"
+      person_id: "36805"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Ditrichstein"
+      person_id: "66060"
+    - department: "writing"
+      role: "Writer"
+      name: "Fanny Hatton"
+      person_id: "33445"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederic Hatton"
+      person_id: "36805"
     - department: "direction"
       role: "director (staging)"
       name: "Gustav Bowhan"
@@ -370,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fanny Hatton, Frederic Hatton, Leo Ditrichstein |
-| playwright | Frederic Hatton |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Starr"
+      person_id: "9306"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Starr"
+      person_id: "9306"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
@@ -453,8 +461,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Ann Rork |
-| Writer | Ben Starr |
-| playwright | Ben Starr |
 
 ## Box Office
 

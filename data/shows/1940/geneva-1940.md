@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "Staging"
       name: "Maurice Colbourne"
@@ -329,8 +337,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced In Association with | Maurice Colbourne |
 | Produced in Association With | Barry Jones |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 
 ## Box Office
 

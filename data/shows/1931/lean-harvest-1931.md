@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ronald Jeans"
+      person_id: "95772"
+    - department: "writing"
+      role: "Writer"
+      name: "Ronald Jeans"
+      person_id: "95772"
     - department: "direction"
       role: "director (staging)"
       name: "Leslie Banks"
@@ -378,10 +386,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ronald Jeans |
-| playwright | Ronald Jeans |
+No other credits credits recorded.
 
 ## Box Office
 

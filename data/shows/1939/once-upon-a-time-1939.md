@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawrence Joseph Dugan"
+      person_id: "65326"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawrence Joseph Dugan"
+      person_id: "65326"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Z Segal"
@@ -307,10 +315,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lawrence Joseph Dugan |
-| playwright | Lawrence Joseph Dugan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -149,6 +149,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Selina Fillinger"
+      person_id: "pbp-selinafillinger"
     - department: "direction"
       role: "Director"
       name: "Susan Stroman"
@@ -574,10 +578,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -711,7 +715,6 @@ No orchestra credits recorded.
 | Fight Captain | J E Nash |
 | General Management | Foresight Theatrical, Mark Shacket |
 | Music Direction | Sonny Paladino |
-| Playwright | Selina Fillinger |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Paul Kolnik |
 | Social Media | Marathon Digital |

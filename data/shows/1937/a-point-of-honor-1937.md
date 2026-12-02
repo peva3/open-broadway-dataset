@@ -124,7 +124,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Stephen Van Gluck"
+      person_id: "101425"
+    - department: "writing"
+      role: "Writer"
+      name: "Jo Eisinger"
+      person_id: "pbp-joeisinger"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Van Gluck"
+      person_id: "101425"
   producers:
     - role: "producer"
       name: "Luther Greene"
@@ -276,10 +288,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jo Eisinger, Stephen Van Gluck |
-| playwright | Stephen Van Gluck |
+No other credits credits recorded.
 
 ## Box Office
 

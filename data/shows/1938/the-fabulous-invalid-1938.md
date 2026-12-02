@@ -570,6 +570,18 @@ people:
       role: "conductor"
       name: "Harry S Levant"
       person_id: "44364"
+    - department: "writing"
+      role: "playwright"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -828,8 +840,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conducted | Harry S Levant, Oscar Levant |
-| Writer | George S Kaufman, Moss Hart |
-| playwright | George S Kaufman |
 
 ## Box Office
 

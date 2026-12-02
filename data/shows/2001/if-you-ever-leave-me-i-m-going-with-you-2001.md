@@ -52,6 +52,18 @@ people:
       role: "music arranger"
       name: "Dick De Benedictis"
       person_id: "23455"
+    - department: "writing"
+      role: "playwright"
+      name: "Renée Taylor"
+      person_id: "92273"
+    - department: "writing"
+      role: "Writer"
+      name: "Renée Taylor"
+      person_id: "92273"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Bologna"
+      person_id: "59434"
     - department: "direction"
       role: "director"
       name: "Renée Taylor"
@@ -427,8 +439,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Kenneth Foy |
 | Video Editor | Ken Welch, Mitzi Welch |
-| Writer | Joseph Bologna, Renée Taylor |
-| playwright | Renée Taylor |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

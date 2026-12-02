@@ -247,6 +247,10 @@ people:
       role: "Vocal Arrangements"
       name: "Norman L Berman"
       person_id: "85429"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Israel Zangwill"
+      person_id: "49065"
     - department: "direction"
       role: "director"
       name: "Grover Dale"
@@ -565,7 +569,6 @@ No guest appearances recorded.
 | Photographer | Suzanne Karp Krebs |
 | Script Editor | Amy Seidman |
 | production photographer | Suzanne Karp Krebs |
-| source material (based on novel) | Israel Zangwill |
 | theatre owner / operator | Paramount Pictures Corporation |
 
 ## Box Office

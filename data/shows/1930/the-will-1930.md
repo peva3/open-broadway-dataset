@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James M Barrie"
+      person_id: "51833"
+    - department: "writing"
+      role: "Writer"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director"
       name: "Harry Sikofsky"
@@ -253,8 +261,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | James M Barrie |
-| playwright | James M Barrie |
 
 ## Box Office
 

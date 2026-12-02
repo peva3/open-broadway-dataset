@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferenc Molnár"
+      person_id: "33674"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "P G Wodehouse"
+      person_id: "86454"
     - department: "direction"
       role: "director"
       name: "Holbrook Blinn"
@@ -282,11 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | P G Wodehouse |
-| Writer | Ferenc Molnár |
-| playwright | Ferenc Molnár |
+No other credits credits recorded.
 
 ## Box Office
 

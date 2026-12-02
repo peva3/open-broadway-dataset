@@ -62,6 +62,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rodney Ackland"
+      person_id: "95303"
+    - department: "writing"
+      role: "Writer"
+      name: "Rodney Ackland"
+      person_id: "95303"
+    - department: "writing"
+      role: "Source Material (\"The Old Ladies\")"
+      name: "Hugh Walpole"
+      person_id: "pbp-hughwalpole"
     - department: "direction"
       role: "director (staging)"
       name: "Donald Blackwell"
@@ -225,11 +237,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material ("The Old Ladies") | Hugh Walpole |
-| Writer | Rodney Ackland |
-| playwright | Rodney Ackland |
+No other credits credits recorded.
 
 ## Box Office
 

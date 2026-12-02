@@ -265,6 +265,14 @@ people:
       role: "Incidental Music"
       name: "Richard Weinstock"
       person_id: "93251"
+    - department: "writing"
+      role: "playwright"
+      name: "Nikolai Erdman"
+      person_id: "84863"
+    - department: "writing"
+      role: "Writer"
+      name: "Nikolai Erdman"
+      person_id: "84863"
     - department: "direction"
       role: "director"
       name: "Jonas Jurasas"
@@ -500,10 +508,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -672,10 +680,8 @@ No orchestra credits recorded.
 | Poster Design | Gilbert Lesser |
 | Technical Coordinator | Arthur P Siccardi |
 | Translator | George Genereux, Jr., Jacob Volkov |
-| Writer | Nikolai Erdman |
 | music contractor | John Monaco |
 | musician | Andy Seligson |
-| playwright | Nikolai Erdman |
 | production photographer | Peter Cunningham |
 | technical coordinator | Arthur Siccardi |
 

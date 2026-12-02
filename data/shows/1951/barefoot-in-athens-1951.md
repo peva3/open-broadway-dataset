@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director"
       name: "Alan Anderson"
@@ -416,9 +424,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Mr. Aronson | Lisa Jalowetz |
-| Writer | Maxwell Anderson |
 | assistant to mr. aronson | Lisa Jalowetz |
-| playwright | Maxwell Anderson |
 | production assistant | Malcolm Wells |
 
 ## Box Office

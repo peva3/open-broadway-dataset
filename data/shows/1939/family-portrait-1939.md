@@ -231,6 +231,18 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "William Joyce Cowen"
+      person_id: "110971"
+    - department: "writing"
+      role: "Writer"
+      name: "Lenore Coffee"
+      person_id: "pbp-lenorecoffee"
+    - department: "writing"
+      role: "Writer"
+      name: "William Joyce Cowen"
+      person_id: "110971"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -438,8 +450,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Day Tuttle, Richard Skinner |
-| Writer | Lenore Coffee, William Joyce Cowen |
-| playwright | William Joyce Cowen |
 
 ## Box Office
 

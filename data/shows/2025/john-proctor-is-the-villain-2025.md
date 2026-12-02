@@ -134,6 +134,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Kimberly Belflower"
+      person_id: "pbp-kimberlybelflower"
     - department: "direction"
       role: "Director"
       name: "Danya Taymor"
@@ -797,10 +801,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -929,7 +933,6 @@ No orchestra credits recorded.
 | Intimacy Direction | Ann James |
 | Movement | Tilly Evans Krueger |
 | Original Composition | Palmer Hefferan |
-| Playwright | Kimberly Belflower |
 | Scenography | AMP Scenography, Teresa L. Williams |
 | Social Media | Austin Spero |
 | Special Effects | Jeremy Chernick, Lillis Meeh |

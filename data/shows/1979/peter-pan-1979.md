@@ -525,6 +525,10 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James M Barrie"
+      person_id: "51833"
     - department: "direction"
       role: "director"
       name: "Rob Iscove"
@@ -831,10 +835,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1072,7 +1076,6 @@ No orchestra credits recorded.
 | Special Laser Effects | Laser Media, Inc. |
 | Technical Supervisor | Mitch Miller |
 | assistant to mr. iscove | Penny Peters McGuire |
-| bookwriter | James M Barrie |
 | dance arrangements (additional) | David Krane |
 | dance captain | Bonnie Walker |
 | orchestra personnel manager | Earl Shendell |

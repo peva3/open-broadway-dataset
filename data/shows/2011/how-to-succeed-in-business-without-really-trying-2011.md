@@ -523,6 +523,14 @@ people:
       role: "Orchestrations"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Shepherd Mead"
+      person_id: "99751"
     - department: "direction"
       role: "director"
       name: "Rob Ashford"
@@ -1702,10 +1710,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1954,8 +1962,6 @@ No guest appearances recorded.
 | Music Preparation | Anixter Rice Music Services |
 | Original Author | Shepherd Mead |
 | Photographer | Ari Mintz |
-| bookwriter | Jack Weinstock |
-| source material (based on book) | Shepherd Mead |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

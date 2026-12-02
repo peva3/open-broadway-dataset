@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lucienne Hill"
+      person_id: "69810"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucienne Hill"
+      person_id: "69810"
     - department: "direction"
       role: "director"
       name: "Raymond Gerome"
@@ -289,8 +297,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from a novel by | Colette |
-| Writer | Lucienne Hill |
-| playwright | Lucienne Hill |
 | production associate | Jacqueline Adams |
 
 ## Box Office

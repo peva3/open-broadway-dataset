@@ -256,6 +256,10 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "assistant choreographer"
       name: "Caitlin Carter"
@@ -922,10 +926,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1156,7 +1160,6 @@ No guest appearances recorded.
 | music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on play) | N Richard Nash |
 | synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

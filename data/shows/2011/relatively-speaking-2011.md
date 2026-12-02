@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright (\"george is dead\")"
+      name: "Elaine May"
+      person_id: "28908"
+    - department: "writing"
+      role: "playwright (\"talking cure\")"
+      name: "Ethan Coen"
+      person_id: "31911"
+    - department: "writing"
+      role: "playwright (\"honeymoon motel\")"
+      name: "Woody Allen"
+      person_id: "112112"
     - department: "direction"
       role: "director"
       name: "John Turturro"
@@ -518,9 +530,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright ("george is dead") | Elaine May |
-| playwright ("honeymoon motel") | Woody Allen |
-| playwright ("talking cure") | Ethan Coen |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

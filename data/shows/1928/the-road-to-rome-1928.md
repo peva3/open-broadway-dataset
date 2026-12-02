@@ -213,6 +213,10 @@ people:
       role: "composer"
       name: "Douglas Moore"
       person_id: "25717"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "director (staging)"
       name: "Lester Lonergan"
@@ -402,7 +406,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Robert E Sherwood |
 | theatre owner / operator | Inc. Brady Enterprises |
 
 ## Box Office

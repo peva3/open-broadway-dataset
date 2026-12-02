@@ -161,6 +161,10 @@ people:
       role: "composer"
       name: "Percy Wenrich"
       person_id: "88900"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Kenneth Webb"
+      person_id: "63474"
     - department: "direction"
       role: "director"
       name: "George Vivian"
@@ -342,7 +346,6 @@ No orchestra credits recorded.
 | Book | Bertrand Robinson, Edward Clarke Lilley, John Cantwell, Kenneth Webb |
 | Lyrics | Harry Clarke |
 | Music | Percy Wenrich |
-| bookwriter | Kenneth Webb |
 
 ## Box Office
 

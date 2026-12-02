@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Gow"
+      person_id: "51572"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnaud D'Usseau"
+      person_id: "pbp-arnauddusseau"
+    - department: "writing"
+      role: "Writer"
+      name: "James Gow"
+      person_id: "51572"
     - department: "direction"
       role: "director"
       name: "Elia Kazan"
@@ -380,8 +392,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Assistant | Coby Ruskin |
-| Writer | Arnaud D'Usseau, James Gow |
-| playwright | James Gow |
 | production assistant | Coby Ruskin |
 
 ## Box Office

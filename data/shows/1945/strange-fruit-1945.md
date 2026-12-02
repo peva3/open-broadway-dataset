@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Smith"
+      person_id: "67549"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Smith"
+      person_id: "67549"
     - department: "direction"
       role: "director (staging)"
       name: "José Ferrer"
@@ -488,8 +496,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel | Lillian Smith |
 | Production Supervisor | Arthur S Friend |
-| Writer | Lillian Smith |
-| playwright | Lillian Smith |
 | production supervisor | Arthur S Friend |
 
 ## Box Office

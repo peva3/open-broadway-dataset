@@ -201,7 +201,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Cushing Donnell"
+      person_id: "20153"
   producers:
     - role: "producer"
       name: "Cushing Donnell"
@@ -363,9 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Cushing Donnell |
+No other credits credits recorded.
 
 ## Box Office
 

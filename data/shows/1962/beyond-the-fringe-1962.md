@@ -95,6 +95,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "bookwriter"
+      name: "Dudley Moore"
+      person_id: "25888"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander H Cohen"
@@ -322,10 +326,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -449,7 +453,6 @@ No orchestra credits recorded.
 | Music Contractor | Vincent Rifici |
 | Produced by Arrangement with | Donald Albery, William Donaldson |
 | Production Associate | Andre Goulston, Gabriel Katzka |
-| bookwriter | Dudley Moore |
 | music contractor | Vincent Rifici |
 | production assistant | Virigina Snow |
 | production associate | Gabriel Katzka |

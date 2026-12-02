@@ -136,6 +136,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Muriel Resnik"
+      person_id: "82984"
+    - department: "writing"
+      role: "Writer"
+      name: "Muriel Resnik"
+      person_id: "82984"
     - department: "direction"
       role: "director"
       name: "Henry Kaplan"
@@ -347,10 +355,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -481,9 +489,7 @@ No orchestra credits recorded.
 | Assistant to Mr. Randolph | Richard Burns |
 | Photographer | Wallace Litwin |
 | Special Assistant to Miss Aldredge | Lohr Wilson |
-| Writer | Muriel Resnik |
 | assistant to mr. randolph | Richard Burns |
-| playwright | Muriel Resnik |
 | production assistant | Nelle Nugent |
 | production photographer | Wallace Litwin |
 | theatre owner / operator | J J Shubert |

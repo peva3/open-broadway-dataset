@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "William Edwin Barry"
+      person_id: "110562"
+    - department: "writing"
+      role: "Source Material (from the novel)"
+      name: "Alan Sullivan"
+      person_id: "pbp-alansullivan"
     - department: "direction"
       role: "director"
       name: "Walter Greenough"
@@ -262,10 +270,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from the novel) | Alan Sullivan |
-| Writer | William Edwin Barry |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -48,6 +48,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "direction"
       role: "director"
       name: "John Kanaley"
@@ -201,10 +209,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | August Strindberg |
-| playwright | August Strindberg |
+No other credits credits recorded.
 
 ## Box Office
 

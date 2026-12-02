@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -402,9 +410,7 @@ No orchestra credits recorded.
 | Dialect Consultant | Elizabeth Smith |
 | Produced in association with | Spencer H Berlin |
 | Production Supervisor | Anne Keefe |
-| Writer | Lillian Hellman |
 | dialect consultant | Elizabeth Smith |
-| playwright | Lillian Hellman |
 | production supervisor | Anne Keefe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

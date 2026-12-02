@@ -179,6 +179,18 @@ people:
       role: "Incidental Music"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Maurice Valency"
+      person_id: "77245"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -416,11 +428,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | Maurice Valency |
 | Musical Supervision | Albert Hague |
 | Production Design | Robert Edmond Jones |
-| Writer | Jean Giraudoux |
-| playwright | Jean Giraudoux |
 | production associate | Sue Davidson |
 
 ## Box Office

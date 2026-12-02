@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Adeline Leitzbach"
+      person_id: "1069"
+    - department: "writing"
+      role: "Writer"
+      name: "Adeline Leitzbach"
+      person_id: "1069"
     - department: "direction"
       role: "director"
       name: "J Kent Thurber"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Adeline Leitzbach |
-| playwright | Adeline Leitzbach |
+No other credits credits recorded.
 
 ## Box Office
 

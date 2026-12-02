@@ -428,6 +428,10 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Franz Werfel"
+      person_id: "36260"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -693,10 +697,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -894,7 +898,6 @@ No orchestra credits recorded.
 | Produced in Association with | Carole Shorenstein Hays, Stewart F Lane |
 | dance captain | Tina Paul |
 | production photographer | Roger Greenawalt |
-| source material (based on play) | Franz Werfel |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

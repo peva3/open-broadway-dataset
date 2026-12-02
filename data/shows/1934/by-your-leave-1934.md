@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Emma Wells"
+      person_id: "30921"
+    - department: "writing"
+      role: "Writer"
+      name: "Gladys Hurlbut"
+      person_id: "40810"
+    - department: "writing"
+      role: "Writer"
+      name: "Emma Wells"
+      person_id: "30921"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -291,10 +303,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Emma Wells, Gladys Hurlbut |
-| playwright | Emma Wells |
+No other credits credits recorded.
 
 ## Box Office
 

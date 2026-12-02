@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
     - department: "direction"
       role: "director (staging)"
       name: "Alan Dinehart"
@@ -264,8 +272,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Robert Whittier |
-| Writer | August Strindberg |
-| playwright | August Strindberg |
 
 ## Box Office
 

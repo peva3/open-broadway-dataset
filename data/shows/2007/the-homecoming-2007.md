@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "assistant director"
       name: "Joshua Brody"
@@ -656,10 +664,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -803,14 +811,12 @@ No orchestra credits recorded.
 | Associate Set Design | Nick Francone |
 | Dialect Coach | Elizabeth Smith |
 | Photographer | Scott Landis |
-| Playwright | Harold Pinter |
 | Produced in Association with | Joseph Piacentile |
 | Set Design | Eugene Lee |
 | Special Promotions | TMG - The Marketing Group |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | associate technical supervisor | Sam Ellis |
 | dialect coach | Elizabeth Smith |
-| playwright | Harold Pinter |
 | production assistant | Sean M Thorne |
 | production photographer | Scott Landis |
 | special promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

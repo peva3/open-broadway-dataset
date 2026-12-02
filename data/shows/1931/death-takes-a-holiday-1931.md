@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alberto Casella"
+      person_id: "2336"
+    - department: "writing"
+      role: "Writer"
+      name: "Alberto Casella"
+      person_id: "2336"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Walter Ferris"
+      person_id: "109052"
     - department: "direction"
       role: "director"
       name: "Lawrence Marston"
@@ -293,11 +305,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Walter Ferris |
-| Writer | Alberto Casella |
-| playwright | Alberto Casella |
+No other credits credits recorded.
 
 ## Box Office
 

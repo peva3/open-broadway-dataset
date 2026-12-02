@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leopold L Atlas"
+      person_id: "66564"
+    - department: "writing"
+      role: "Writer"
+      name: "Leopold L Atlas"
+      person_id: "66564"
     - department: "direction"
       role: "director (staging)"
       name: "H C Potter"
@@ -354,10 +362,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Leopold L Atlas |
-| playwright | Leopold L Atlas |
+No other credits credits recorded.
 
 ## Box Office
 

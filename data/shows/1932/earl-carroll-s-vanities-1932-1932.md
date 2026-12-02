@@ -741,6 +741,10 @@ people:
       role: "Orchestrator"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack McGowan"
+      person_id: "50487"
     - department: "direction"
       role: "director (stage director)"
       name: "Howard Deighton"
@@ -1065,7 +1069,6 @@ No orchestra credits recorded.
 | Lyrics | Ted Koehler |
 | Music | Harold Arlen |
 | The Vanities Band | A. Singer, Al Stumkoff, Al Ulin, Albert Pearl, Arthur Cremashi, Arthur Faltin, Cookie Hanneford, Dick Landon, Edmond Ruggerio, Fred Hartman, Jack Swerdlow, Joseph Gingold, Mel Raub, Murray Blashe, Paul Nichamkus, Peter Altmayer, Ray Kavanaugh, Rudy Sims, Sam Verber, Samuel Spergel, Sol Deutsch, Steve Schultz, Wayne Lewis |
-| bookwriter | Jack McGowan |
 
 ## Box Office
 

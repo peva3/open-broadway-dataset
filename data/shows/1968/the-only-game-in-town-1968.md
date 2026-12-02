@@ -86,6 +86,14 @@ people:
       role: "composer"
       name: "Don Elliott"
       person_id: "23954"
+    - department: "writing"
+      role: "playwright"
+      name: "Frank D Gilroy"
+      person_id: "35347"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank D Gilroy"
+      person_id: "35347"
     - department: "direction"
       role: "director"
       name: "Barry Nelson"
@@ -302,8 +310,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Don Elliott |
 | Produced in association with | TDJ Prods, Inc |
-| Writer | Frank D Gilroy |
-| playwright | Frank D Gilroy |
 
 ## Box Office
 

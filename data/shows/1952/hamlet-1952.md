@@ -218,6 +218,14 @@ people:
       role: "Incidental Music"
       name: "Arthur Honegger"
       person_id: "7070"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Louis Barrault"
@@ -458,9 +466,7 @@ No orchestra credits recorded.
 | Produced Under the Auspices Of | L'Association Francaise D'Action Artistique |
 | Produced with the Cooperation of | Ministry of Foreign Affairs of the French Government |
 | Translator | Andre Gide |
-| Writer | William Shakespeare |
 | orchestra manager | Morris Stonzek |
-| playwright | William Shakespeare |
 
 ## Box Office
 

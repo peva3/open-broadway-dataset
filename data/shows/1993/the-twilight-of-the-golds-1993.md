@@ -121,6 +121,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jonathan Tolins"
+      person_id: "59209"
+    - department: "writing"
+      role: "Writer"
+      name: "Jonathan Tolins"
+      person_id: "59209"
     - department: "direction"
       role: "director"
       name: "Arvin Brown"
@@ -442,8 +450,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Thomas Ware |
-| Writer | Jonathan Tolins |
-| playwright | Jonathan Tolins |
 | production associate | Shyrl Ponder |
 | production supervisor | Thomas Ware |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

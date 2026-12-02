@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "C Stafford Dickens"
+      person_id: "13842"
+    - department: "writing"
+      role: "Writer"
+      name: "C Stafford Dickens"
+      person_id: "13842"
     - department: "direction"
       role: "director (staging)"
       name: "Clifford Brooke"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | C Stafford Dickens |
-| playwright | C Stafford Dickens |
+No other credits credits recorded.
 
 ## Box Office
 

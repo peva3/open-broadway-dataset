@@ -244,6 +244,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Reginald Lawrence"
+      person_id: "92049"
+    - department: "writing"
+      role: "Writer"
+      name: "Dr. John Haynes Holmes"
+      person_id: "pbp-drjohnhaynesholmes"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Lawrence"
+      person_id: "92049"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -433,10 +445,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dr. John Haynes Holmes, Reginald Lawrence |
-| playwright | Reginald Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Herbert Kubly"
+      person_id: "46651"
+    - department: "writing"
+      role: "Writer"
+      name: "Herbert Kubly"
+      person_id: "46651"
     - department: "direction"
       role: "Staging"
       name: "Eddie Dowling"
@@ -355,10 +363,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Herbert Kubly |
-| playwright | Herbert Kubly |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -489,6 +489,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "direction"
       role: "director"
       name: "Sidney Kingsley"
@@ -927,9 +935,7 @@ No orchestra credits recorded.
 | Costume Supervisor | Frances Waite |
 | Scenic Supervisor | Robert Barnhart |
 | Sound Engineer | August Lynch |
-| Writer | Sidney Kingsley |
 | costume supervisor | Frances Waite |
-| playwright | Sidney Kingsley |
 | scenic supervisor | Robert Barnhart |
 
 ## Box Office

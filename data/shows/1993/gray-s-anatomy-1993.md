@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Spalding Gray"
+      person_id: "100658"
+    - department: "writing"
+      role: "Writer"
+      name: "Spalding Gray"
+      person_id: "100658"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -309,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Spalding Gray |
-| playwright | Spalding Gray |
+No other credits credits recorded.
 
 ## Box Office
 

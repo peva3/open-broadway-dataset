@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William W Pratt"
+      person_id: "111653"
+    - department: "writing"
+      role: "Writer"
+      name: "William W Pratt"
+      person_id: "111653"
+    - department: "writing"
+      role: "Source Material"
+      name: "T. S. Arthur"
+      person_id: "pbp-tsarthur"
     - department: "direction"
       role: "director"
       name: "Billy Bryant"
@@ -295,11 +307,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | T. S. Arthur |
-| Writer | William W Pratt |
-| playwright | William W Pratt |
+No other credits credits recorded.
 
 ## Box Office
 

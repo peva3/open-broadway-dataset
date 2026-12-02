@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Annie Nathan Meyer"
+      person_id: "6071"
+    - department: "writing"
+      role: "Writer"
+      name: "Annie Nathan Meyer"
+      person_id: "6071"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -285,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Annie Nathan Meyer |
-| playwright | Annie Nathan Meyer |
+No other credits credits recorded.
 
 ## Box Office
 

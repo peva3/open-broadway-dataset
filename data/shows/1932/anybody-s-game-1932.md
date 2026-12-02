@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Barton"
+      person_id: "87448"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Barton"
+      person_id: "87448"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore J Hammerstein"
@@ -298,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Paul Barton |
-| playwright | Paul Barton |
+No other credits credits recorded.
 
 ## Box Office
 

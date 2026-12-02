@@ -279,6 +279,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ivan Sergeyevitch Turgenev"
+      person_id: "49130"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivan Sergeyevitch Turgenev"
+      person_id: "49130"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -592,10 +600,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -750,8 +758,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Duncan C Weldon |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Translator | Richard Freeborn |
-| Writer | Ivan Sergeyevitch Turgenev |
-| playwright | Ivan Sergeyevitch Turgenev |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

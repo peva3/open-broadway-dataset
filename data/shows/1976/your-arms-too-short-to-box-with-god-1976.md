@@ -242,6 +242,10 @@ people:
       role: "composer (additional music)"
       name: "Micki Grant"
       person_id: "79504"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Vinnette Carroll"
+      person_id: "107510"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -638,7 +642,6 @@ No guest appearances recorded.
 | Conceived from the Gospel of St. Matthew | Vinnette Carroll |
 | Lyrics | Alex Bradford |
 | Music | Alex Bradford |
-| bookwriter | Vinnette Carroll |
 
 ## Box Office
 

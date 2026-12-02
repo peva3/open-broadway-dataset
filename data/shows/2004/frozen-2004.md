@@ -96,6 +96,14 @@ people:
       role: "Incidental Music"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright"
+      name: "Bryony Lavery"
+      person_id: "13347"
+    - department: "writing"
+      role: "Writer"
+      name: "Bryony Lavery"
+      person_id: "13347"
     - department: "direction"
       role: "assistant director"
       name: "David Hilder"
@@ -604,10 +612,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -760,9 +768,7 @@ No orchestra credits recorded.
 | MCC Literary Manager | Stephen Willems |
 | Photographer | Joan Marcus |
 | Production Supervisor | Arthur P Siccardi |
-| Writer | Bryony Lavery |
 | dialect coach | Stephen Gabis |
-| playwright | Bryony Lavery |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

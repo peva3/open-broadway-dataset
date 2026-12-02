@@ -458,6 +458,14 @@ people:
       role: "New Orchestrations"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "source material (based on stories)"
+      name: "Sholom Aleichem"
+      person_id: "99985"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -1503,10 +1511,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1758,10 +1766,8 @@ No guest appearances recorded.
 | Synthesizer | John Bell |
 | Vocal Coach | Liz Caplan |
 | book | Joseph Stein |
-| bookwriter | Joseph Stein |
 | lyrics | Sheldon Harnick |
 | music | Jerry Bock |
-| source material (based on stories) | Sholom Aleichem |
 
 ## Box Office
 

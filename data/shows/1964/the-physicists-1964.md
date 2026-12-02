@@ -275,6 +275,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
     - department: "direction"
       role: "director"
       name: "Peter Brook"
@@ -549,9 +557,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | James Kirkup |
 | Produced by arrangement with | Robert Whitehead |
-| Writer | Friedrich Duerrenmatt |
 | assistant to mr. allen | Stephanie Sills |
-| playwright | Friedrich Duerrenmatt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

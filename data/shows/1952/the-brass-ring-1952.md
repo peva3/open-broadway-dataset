@@ -146,6 +146,14 @@ people:
       role: "Incidental Music"
       name: "John Barrows"
       person_id: "56852"
+    - department: "writing"
+      role: "playwright"
+      name: "Irving Elman"
+      person_id: "48741"
+    - department: "writing"
+      role: "Writer"
+      name: "Irving Elman"
+      person_id: "48741"
     - department: "direction"
       role: "director"
       name: "Stanley Gould"
@@ -407,8 +415,6 @@ No orchestra credits recorded.
 | Additional Music | John Barrows |
 | Legal Representation | Harold L. Schiff |
 | Produced in Association with | Donald Flamm |
-| Writer | Irving Elman |
-| playwright | Irving Elman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

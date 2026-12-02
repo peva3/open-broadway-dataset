@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Bach"
@@ -328,8 +336,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Arch Selwyn |
-| Writer | Frederick Lonsdale |
-| playwright | Frederick Lonsdale |
 
 ## Box Office
 

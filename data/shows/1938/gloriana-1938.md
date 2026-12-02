@@ -311,6 +311,14 @@ people:
       role: "composer"
       name: "Thomas Jefferson Scott"
       person_id: "104573"
+    - department: "writing"
+      role: "playwright"
+      name: "Ferdinand Bruckner"
+      person_id: "33663"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferdinand Bruckner"
+      person_id: "33663"
     - department: "direction"
       role: "director (staging)"
       name: "Tom Powers"
@@ -529,8 +537,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Thomas Jefferson Scott |
 | Production Staff | Garret H Leverton |
-| Writer | Ferdinand Bruckner |
-| playwright | Ferdinand Bruckner |
 
 ## Box Office
 

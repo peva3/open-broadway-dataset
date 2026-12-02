@@ -95,6 +95,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Saul Bellow"
+      person_id: "98862"
+    - department: "writing"
+      role: "Writer"
+      name: "Saul Bellow"
+      person_id: "98862"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -301,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Saul Bellow |
-| playwright | Saul Bellow |
+No other credits credits recorded.
 
 ## Box Office
 

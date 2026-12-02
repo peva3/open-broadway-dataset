@@ -190,6 +190,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "writing"
+      role: "Writer"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "direction"
       role: "Director"
       name: "Dore Schary"
@@ -447,9 +455,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
-| Writer | Dore Schary |
 | assistant to mr. oenslager | Klaus Holm |
-| playwright | Dore Schary |
 | production assistant | Daniel Selznick |
 | production associate | Marshall Young |
 | theatre owner / operator | The Shubert Organization |

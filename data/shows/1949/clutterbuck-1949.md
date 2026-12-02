@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "writing"
+      role: "Writer"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "direction"
       role: "director"
       name: "Norris Houghton"
@@ -427,9 +435,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Costumes Supervisor | Alvin Colt |
 | Produced In Association with | David Merrick |
-| Writer | Benn W Levy |
 | costumes supervisor | Alvin Colt |
-| playwright | Benn W Levy |
 | theatre operator | Bernard Klawans |
 
 ## Box Office

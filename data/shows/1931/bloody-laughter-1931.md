@@ -286,6 +286,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ernst Toller"
+      person_id: "31669"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernst Toller"
+      person_id: "31669"
+    - department: "writing"
+      role: "Adaptation"
+      name: "William Schack"
+      person_id: "pbp-williamschack"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Forrest Wilson"
+      person_id: "34452"
     - department: "direction"
       role: "director (staging)"
       name: "Maurice Schwartz"
@@ -466,11 +482,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Forrest Wilson, William Schack |
-| Writer | Ernst Toller |
-| playwright | Ernst Toller |
+No other credits credits recorded.
 
 ## Box Office
 

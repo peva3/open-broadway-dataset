@@ -381,6 +381,10 @@ people:
       role: "music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "Adaptation"
+      name: "George Middleton"
+      person_id: "39132"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -637,7 +641,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | George Middleton |
 | From the French of | Marcelle Maurette |
 | Music Arrangements | Lehman Engel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -718,11 +726,9 @@ No orchestra credits recorded.
 | Associate Set Design | Edward E. Haynes, Jr., Eric Renschler |
 | Media Advisor | Alan Bernhard |
 | Photographer | Carol Rosegg |
-| Playwright | Neil Simon |
 | Production Supervisor | David O'Brien |
 | Set Design | John Lee Beatty |
 | Technical Supervision | Unitech II, Corp |
-| playwright | Neil Simon |
 | technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Irving Berlin |
 

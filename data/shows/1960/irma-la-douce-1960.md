@@ -352,6 +352,10 @@ people:
       role: "Vocal Arrangements"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "writing"
+      role: "bookwriter (original french version)"
+      name: "Alexandre Breffort"
+      person_id: "2775"
     - department: "direction"
       role: "assistant to the director"
       name: "Frank Stevens"
@@ -817,7 +821,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Henry Hall |
 | Produced in Association with | Donald Albery, H.M. Tennent, Ltd. |
 | Production Supervisor | Neil C Hartley |
-| bookwriter (original french version) | Alexandre Breffort |
 | music contractor | Morris Stonzek |
 | production supervisor | Neil Hartley |
 | theatre owner / operator | The Shubert Organization |

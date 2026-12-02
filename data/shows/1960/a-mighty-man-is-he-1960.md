@@ -120,6 +120,18 @@ people:
       role: "Incidental Music"
       name: "Sherman Edwards"
       person_id: "99786"
+    - department: "writing"
+      role: "playwright"
+      name: "George Oppenheimer"
+      person_id: "39206"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Kober"
+      person_id: "7117"
+    - department: "writing"
+      role: "Writer"
+      name: "George Oppenheimer"
+      person_id: "39206"
     - department: "direction"
       role: "director"
       name: "Reginald Denham"
@@ -347,10 +359,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Kober, George Oppenheimer |
-| playwright | George Oppenheimer |
+No other credits credits recorded.
 
 ## Box Office
 

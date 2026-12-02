@@ -346,6 +346,14 @@ people:
       role: "composer"
       name: "Wolfgang Zeller"
       person_id: "112086"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Johann Wolfgang von Goethe"
+      person_id: "pbp-johannwolfgangvongoethe"
     - department: "direction"
       role: "director"
       name: "Friederich Holl"
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Wolfgang Zeller |
-| Writer | Johann Wolfgang von Goethe |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

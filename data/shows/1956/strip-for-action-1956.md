@@ -42,6 +42,10 @@ people:
       role: "composer"
       name: "Jimmy McHugh"
       person_id: "55682"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Paul Streger"
+      person_id: "88032"
   producers: []
   crew: []
   orchestra: []
@@ -179,9 +183,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Paul Streger |
+No other credits credits recorded.
 
 ## Box Office
 

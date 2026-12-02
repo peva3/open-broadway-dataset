@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vina Delmar"
+      person_id: "107372"
+    - department: "writing"
+      role: "Writer"
+      name: "Vina Delmar"
+      person_id: "107372"
     - department: "direction"
       role: "director (staging)"
       name: "Gilbert Miller"
@@ -261,10 +269,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Vina Delmar |
-| playwright | Vina Delmar |
+No other credits credits recorded.
 
 ## Box Office
 

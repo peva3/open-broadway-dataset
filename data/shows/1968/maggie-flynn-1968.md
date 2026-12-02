@@ -478,6 +478,18 @@ people:
       role: "Vocal Arrangements"
       name: "John Lesko"
       person_id: "57977"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Hugo Peretti"
+      person_id: "47775"
+    - department: "writing"
+      role: "source material (based on idea)"
+      name: "John Flaxman"
+      person_id: "57459"
+    - department: "writing"
+      role: "bookwriter (additional)"
+      name: "Morton Da Costa"
+      person_id: "81929"
     - department: "direction"
       role: "choreographer"
       name: "Brian Macdonald"
@@ -836,10 +848,7 @@ No orchestra credits recorded.
 | Lyrics | George Weiss, Hugo Peretti, Luigi Creatore |
 | Music | George Weiss, Hugo Peretti, Luigi Creatore |
 | Produced in association with | Harris Associates, Levin Townsend Enterprises |
-| bookwriter | Hugo Peretti |
-| bookwriter (additional) | Morton Da Costa |
 | settings | Jean Eckart |
-| source material (based on idea) | John Flaxman |
 
 ## Box Office
 

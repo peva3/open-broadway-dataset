@@ -729,6 +729,10 @@ people:
       role: "Lyricist"
       name: "Moe Jaffe"
       person_id: "81458"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Edgar Smith"
+      person_id: "26953"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -1032,7 +1036,6 @@ No orchestra credits recorded.
 | Featuring Songs by | J Fred Coots, Phil Svigals, Ralph Erwin |
 | Featuring Songs with Lyrics by | Clifford Grey, J Keirn Brennan, Joseph Young, Samuel M. Lewis |
 | Music | Lee David, Maurice Rubens, Sam Timberg |
-| bookwriter | Edgar Smith |
 
 ## Box Office
 

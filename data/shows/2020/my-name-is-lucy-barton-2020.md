@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Elizabeth Strout"
+      person_id: "pbp-elizabethstrout"
     - department: "direction"
       role: "director"
       name: "Richard Eyre"
@@ -324,10 +328,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -443,7 +447,6 @@ No orchestra credits recorded.
 | Adapter | Rona Munro |
 | Production Photographer | Matthew Murphy |
 | Video Design | Luke Halls |
-| Writer | Elizabeth Strout |
 | playwrite | Elizabeth Stroute |
 
 ## Box Office

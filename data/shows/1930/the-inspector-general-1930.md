@@ -237,6 +237,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
+    - department: "writing"
+      role: "Adaptation"
+      name: "John Anderson"
+      person_id: "56774"
+    - department: "writing"
+      role: "Source Material"
+      name: "Nikolai Vassilievitch Gogol"
+      person_id: "84872"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -423,11 +435,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | John Anderson |
-| Source Material | Nikolai Vassilievitch Gogol |
-| playwright | Nikolai Vassilievitch Gogol |
+No other credits credits recorded.
 
 ## Box Office
 

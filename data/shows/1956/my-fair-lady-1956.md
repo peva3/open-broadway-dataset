@@ -858,6 +858,10 @@ people:
       role: "Choral Arrangements"
       name: "Gino Smart"
       person_id: "pbp-ginosmart"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "David Nillo"
@@ -1603,10 +1607,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1926,7 +1930,6 @@ No orchestra credits recorded.
 | assistant to mr. lerner | Jeanette Kamins |
 | dance captain | Crandall Diehl |
 | music contractor | Sol Gusikoff |
-| source material (based on play) | George Bernard Shaw |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

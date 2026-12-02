@@ -150,6 +150,14 @@ people:
       role: "music arranger"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "writing"
+      role: "playwright"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Lewis Galantiere"
+      person_id: "pbp-lewisgalantiere"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -374,12 +382,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Lewis Galantiere |
 | From the play by | Jean Anouilh |
 | Inspired by the play by | Sophocles |
 | Music Arrangements | Alexander Haas |
 | Produced in Association with | Gilbert Miller |
-| playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

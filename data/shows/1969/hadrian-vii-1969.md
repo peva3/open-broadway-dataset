@@ -339,6 +339,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Peter Luke"
+      person_id: "89304"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Luke"
+      person_id: "89304"
     - department: "direction"
       role: "director"
       name: "Peter Dews"
@@ -623,10 +631,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -784,8 +792,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "Hadrian the Seventh" and other works by | Fr. Rolfe |
 | Vocal Coach | Robert Shattuck |
-| Writer | Peter Luke |
-| playwright | Peter Luke |
 | theatre owner / operator | Lester Osterman |
 | vocal coach | Robert Shattuck |
 

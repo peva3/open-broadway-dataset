@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "director"
       name: "H C Potter"
@@ -378,10 +386,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervision | Bianca Stroock |
-| Writer | Samuel Taylor |
 | assistant to mr. oenslager | Klaus Holm |
 | costume supervisor | Bianca Stroock |
-| playwright | Samuel Taylor |
 | production assistant | Malcolm Wells |
 | theatre owner / operator | The Shubert Organization |
 

@@ -148,6 +148,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "John Houseman"
@@ -396,8 +404,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Hugh O'Brien, The John F. Kennedy Center for the Performing Arts |
 | Production Supervisor | Max Allentuck |
-| Writer | Clifford Odets |
-| playwright | Clifford Odets |
 
 ## Box Office
 

@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Philip Yordan"
+      person_id: "89877"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Yordan"
+      person_id: "89877"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
@@ -330,10 +338,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Philip Yordan |
-| playwright | Philip Yordan |
+No other credits credits recorded.
 
 ## Box Office
 

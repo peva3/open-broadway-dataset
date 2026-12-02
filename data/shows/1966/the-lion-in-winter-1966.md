@@ -143,6 +143,14 @@ people:
       role: "Incidental Music"
       name: "Thomas Wagner"
       person_id: "104803"
+    - department: "writing"
+      role: "playwright"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Writer"
+      name: "James Goldman"
+      person_id: "51569"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
@@ -453,10 +461,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | James Goldman |
 | assistant to mr. armstrong | Larry Reehling |
 | assistant to mr. willman | Janet O'Morrison |
-| playwright | James Goldman |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -177,6 +177,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Naughton"
+      person_id: "11222"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Naughton"
+      person_id: "11222"
     - department: "direction"
       role: "assistant to the director"
       name: "Fred Herbert"
@@ -424,9 +432,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced By Arrangement With | Mermaid Theatre Trust, Peter Saunders |
 | Production Design | Lloyd Burlingame |
-| Writer | Bill Naughton |
 | assistant to mr. burlingame | Betty Williams |
-| playwright | Bill Naughton |
 
 ## Box Office
 

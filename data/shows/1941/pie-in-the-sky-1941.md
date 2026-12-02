@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bernadine Angus"
+      person_id: "9563"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernadine Angus"
+      person_id: "9563"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -324,10 +332,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Bernadine Angus |
-| playwright | Bernadine Angus |
+No other credits credits recorded.
 
 ## Box Office
 

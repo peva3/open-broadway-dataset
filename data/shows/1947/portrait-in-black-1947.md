@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ben Roberts"
+      person_id: "9279"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivan Goff"
+      person_id: "pbp-ivangoff"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Roberts"
+      person_id: "9279"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
@@ -282,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ben Roberts, Ivan Goff |
-| playwright | Ben Roberts |
+No other credits credits recorded.
 
 ## Box Office
 

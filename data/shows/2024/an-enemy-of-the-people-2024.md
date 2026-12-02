@@ -158,6 +158,14 @@ people:
       role: "Vocal Arranger"
       name: "Jason Hart"
       person_id: "53127"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Amy Herzog"
+      person_id: "pbp-amyherzog"
     - department: "direction"
       role: "Director"
       name: "Sam Gold"
@@ -659,10 +667,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -791,7 +799,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Amy Herzog |
 | Chief Operating Officer, Circle in the Square | Susan Frankel |
 | Fight Captain | Max Roll |
 | HR/DEI Consulting | K+K Reset |
@@ -802,7 +809,6 @@ No orchestra credits recorded.
 | Social Media | Marathon Digital |
 | Technical Supervision | Juniper Street Productions |
 | Vocal Coach | Kate Wilson |
-| Writer | Henrik Ibsen |
 
 ## Box Office
 

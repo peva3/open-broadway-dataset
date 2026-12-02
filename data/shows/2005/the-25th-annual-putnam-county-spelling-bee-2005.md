@@ -300,6 +300,10 @@ people:
       role: "Vocal Arrangements"
       name: "Carmel Dean"
       person_id: "14595"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rachel Sheinkin"
+      person_id: "90876"
     - department: "direction"
       role: "choreographer"
       name: "Dan Knechtges"
@@ -1736,10 +1740,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1956,7 +1960,6 @@ No guest appearances recorded.
 | additional material | Jay Reiss |
 | automated lights programmer | Laura Frank |
 | book | Rachel Sheinkin |
-| bookwriter | Rachel Sheinkin |
 | conceiver | Rebecca Feldman |
 | dance captain | Jacqui Polk |
 | musical coordinator | Michael Keller |

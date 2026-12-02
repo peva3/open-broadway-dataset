@@ -175,6 +175,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Choderlos de+Laclos"
+      person_id: "17654"
+    - department: "writing"
+      role: "playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -777,10 +789,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -946,16 +958,13 @@ No orchestra credits recorded.
 | --- | --- |
 | Events Photographer | Anita Shevett, Steve Shevett |
 | From the novel by | Choderlos de+Laclos |
-| Playwright | Christopher Hampton |
 | Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Rehearsal Pianist | Chris Fenwick |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Scott Pask |
 | Voice and Speech Coach | Deborah Hecht |
-| playwright | Christopher Hampton |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on novel) | Choderlos de+Laclos |
 | vocal coach | Deborah Hecht |
 
 ## Box Office

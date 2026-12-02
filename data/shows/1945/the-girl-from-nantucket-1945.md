@@ -233,6 +233,10 @@ people:
       role: "Vocal Arrangements"
       name: "Jacques Belasco"
       person_id: "51003"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "Director"
       name: "Henry Adrian"
@@ -450,7 +454,6 @@ No orchestra credits recorded.
 | Book | Harold Sherman, Hi Cooper, Paul Stamford |
 | Lyrics | Kay Twomey |
 | Music | Jacques Belasco |
-| source material (based on book) | Fred Thompson |
 
 ## Box Office
 

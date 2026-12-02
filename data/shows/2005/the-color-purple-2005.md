@@ -660,6 +660,22 @@ people:
       role: "Dance Music Arrangements"
       name: "Daryl Waters"
       person_id: "21371"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Alice Walker"
+      person_id: "3493"
+    - department: "writing"
+      role: "source material (based on motion picture)"
+      name: "Amblin Entertainment Inc"
+      person_id: "4231"
+    - department: "writing"
+      role: "book writer"
+      name: "Marsha Norman"
+      person_id: "74954"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Regina Taylor"
+      person_id: "92009"
     - department: "direction"
       role: "choreographer"
       name: "Donald Byrd"
@@ -2220,10 +2236,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2549,8 +2565,6 @@ No guest appearances recorded.
 | Original Production | Alliance Theatre |
 | Photographer | Joan Marcus, Paul Kolnik |
 | Synthesizer Programmer | Bruce Samuels |
-| book writer | Marsha Norman |
-| bookwriter | Regina Taylor |
 | copyist | Emily Grishman Music Preparation |
 | dance captain | Stephanie Guiland Brown |
 | dialect coach | Deborah Hecht |
@@ -2558,8 +2572,6 @@ No guest appearances recorded.
 | musical coordinator | "Red" Seymour Press |
 | original author | Alice Walker |
 | production photographer | Joan Marcus |
-| source material (based on motion picture) | Amblin Entertainment Inc |
-| source material (based on novel) | Alice Walker |
 | synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

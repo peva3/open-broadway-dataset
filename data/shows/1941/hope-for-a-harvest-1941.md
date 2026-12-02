@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sophie Treadwell"
+      person_id: "100630"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophie Treadwell"
+      person_id: "100630"
     - department: "direction"
       role: "director"
       name: "Lester Vail"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sophie Treadwell |
-| playwright | Sophie Treadwell |
+No other credits credits recorded.
 
 ## Box Office
 

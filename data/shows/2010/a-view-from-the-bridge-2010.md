@@ -229,6 +229,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Gregory Mosher"
@@ -763,10 +771,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,10 +935,8 @@ No orchestra credits recorded.
 | Fight Captain | Corey Stoll |
 | General Management | David Turner, Stuart Thompson Productions |
 | Photographer | Joan Marcus |
-| Playwright | Arthur Miller |
 | Production Management | Hudson Theatrical Associates, Neil A Mazzella |
 | dialect coach | Stephen Gabis |
-| playwright | Arthur Miller |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

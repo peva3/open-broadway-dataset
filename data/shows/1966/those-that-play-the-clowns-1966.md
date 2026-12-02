@@ -322,6 +322,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "director"
       name: "Robin Midgley"
@@ -576,8 +584,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Nathan Friedman |
-| Writer | Michael Stewart |
-| playwright | Michael Stewart |
 
 ## Box Office
 

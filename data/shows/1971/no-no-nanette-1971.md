@@ -492,6 +492,18 @@ people:
       role: "Vocal Arrangements by"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "adaptation"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Emil Nyitray"
+      person_id: "30597"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Burt Shevelove"
+      person_id: "13562"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Donald Saddler"
@@ -912,10 +924,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1122,7 +1134,6 @@ No guest appearances recorded.
 | --- | --- |
 | Beach Ball Instructor | Ernestine Mercer |
 | Book | Frank Mandel, Otto Harbach |
-| Book Adaptation | Burt Shevelove |
 | Copyist | Lilette Hindin |
 | Costume Assistant | David Toser |
 | Dance Arrangements | Luther Henderson |
@@ -1139,14 +1150,12 @@ No guest appearances recorded.
 | Scenic Assistant | Mason Arvold |
 | Tap Supervisor | Mary Ann Niles, Ted Cappy |
 | The Berkeley Girls' Coiffures | Bruce Steier |
-| adaptation | Burt Shevelove |
 | copyist | Lilette Hindin |
 | costume assistant | David Toser |
 | dance captain | Bob Becker |
 | music contractor | Morris Stonzek |
 | production supervisor | Busby Berkeley |
 | scenic assistant | Mason Arvold |
-| source material (based on play) | Emil Nyitray |
 
 ## Box Office
 

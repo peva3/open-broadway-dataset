@@ -34,6 +34,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Howard Payne"
+      person_id: "57757"
+    - department: "writing"
+      role: "Writer"
+      name: "John Howard Payne"
+      person_id: "57757"
     - department: "direction"
       role: "director"
       name: "M Verdi"
@@ -172,10 +180,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Howard Payne |
-| playwright | John Howard Payne |
+No other credits credits recorded.
 
 ## Box Office
 

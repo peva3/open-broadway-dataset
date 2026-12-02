@@ -197,6 +197,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Garry Marshall"
+      person_id: "37655"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerry Belson"
+      person_id: "54886"
+    - department: "writing"
+      role: "Writer"
+      name: "Garry Marshall"
+      person_id: "37655"
     - department: "direction"
       role: "director"
       name: "Carl Reiner"
@@ -491,8 +503,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Garry Marshall, Jerry Belson |
-| playwright | Garry Marshall |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

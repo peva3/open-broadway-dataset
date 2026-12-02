@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "director (staging)"
       name: "John Van+Druten"
@@ -277,9 +285,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Costumes Supervisor | Burton J Miller |
 | Production Design | Boris Aronson |
-| Writer | John Van+Druten |
 | costumes supervisor | Burton J Miller |
-| playwright | John Van+Druten |
 
 ## Box Office
 

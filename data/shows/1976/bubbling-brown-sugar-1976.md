@@ -441,6 +441,10 @@ people:
       role: "Choral Arrangements"
       name: "Chapman Roberts"
       person_id: "15817"
+    - department: "writing"
+      role: "source material (based on concept)"
+      name: "Rosetta LeNoire"
+      person_id: "96322"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Dyann Robinson"
@@ -820,10 +824,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1032,7 +1036,6 @@ No guest appearances recorded.
 | pianist | Neal Tate |
 | production photographer | Bert Andrews |
 | production supervisor | I Mitchell Miller |
-| source material (based on concept) | Rosetta LeNoire |
 
 ## Box Office
 

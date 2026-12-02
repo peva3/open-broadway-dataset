@@ -156,6 +156,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "JB Priestley"
+      person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "Iris Murdoch"
+      person_id: "pbp-irismurdoch"
+    - department: "writing"
+      role: "Writer"
+      name: "JB Priestley"
+      person_id: "49863"
     - department: "direction"
       role: "director"
       name: "Val May"
@@ -368,8 +380,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Supervisor | Samuel Liff |
-| Writer | Iris Murdoch, JB Priestley |
-| playwright | JB Priestley |
 | production supervisor | Samuel Liff |
 
 ## Box Office

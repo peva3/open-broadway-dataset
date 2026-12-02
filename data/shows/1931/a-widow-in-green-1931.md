@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lea Freeman"
+      person_id: "65469"
+    - department: "writing"
+      role: "Writer"
+      name: "Lea Freeman"
+      person_id: "65469"
     - department: "direction"
       role: "director (staging)"
       name: "AH Van Buren"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lea Freeman |
-| playwright | Lea Freeman |
+No other credits credits recorded.
 
 ## Box Office
 

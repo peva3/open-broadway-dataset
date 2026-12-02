@@ -357,6 +357,18 @@ people:
       role: "Vocal Arrangement"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Mark Davies"
+      person_id: "74609"
+    - department: "writing"
+      role: "Music Co-Writer"
+      name: "John Themis"
+      person_id: "58673"
+    - department: "writing"
+      role: "Music Co-Writer"
+      name: "Richie Stevens"
+      person_id: "pbp-richiestevens"
     - department: "direction"
       role: "director"
       name: "Christopher Renshaw"
@@ -1004,10 +1016,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1234,7 +1246,6 @@ No guest appearances recorded.
 | General Management Associate | Susan Bell |
 | Lyrics | Boy George |
 | Music | Boy George |
-| Music Co-Writer | John Themis, Richie Stevens |
 | Music Preparation | Emily Grishman Music Preparation |
 | Musical Coordinator | Michael Keller |
 | Original Concept | Boy George, Christopher Renshaw |
@@ -1244,7 +1255,6 @@ No guest appearances recorded.
 | Set Design | Tim Goodchild |
 | Synthesizer Programmer | Peter Fish |
 | book revisions | Charles Busch |
-| bookwriter | Mark Davies |
 | conceiver | Christopher Renshaw |
 | dance captain | James Tabeek |
 | dialect coach | Stephen Gabis |

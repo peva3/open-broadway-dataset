@@ -130,6 +130,10 @@ people:
       role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
+    - department: "writing"
+      role: "Writer"
+      name: "Lanford Wilson"
+      person_id: "64579"
     - department: "direction"
       role: "director"
       name: "Marshall W Mason"
@@ -665,10 +669,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -798,7 +802,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Lanford Wilson |
 | music | Peter Kater |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

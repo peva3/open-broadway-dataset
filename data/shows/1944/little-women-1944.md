@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Marian De Forest"
+      person_id: "73194"
+    - department: "writing"
+      role: "Writer"
+      name: "Marian De Forest"
+      person_id: "73194"
     - department: "direction"
       role: "director (staging)"
       name: "Jessie Royce Landis"
@@ -285,8 +293,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Louisa May Alcott |
-| Writer | Marian De Forest |
-| playwright | Marian De Forest |
 
 ## Box Office
 

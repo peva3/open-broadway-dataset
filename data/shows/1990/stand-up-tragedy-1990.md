@@ -143,6 +143,14 @@ people:
       role: "Incidental Music"
       name: "Craig Sibley"
       person_id: "19995"
+    - department: "writing"
+      role: "playwright"
+      name: "Bill Cain"
+      person_id: "11065"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Cain"
+      person_id: "11065"
     - department: "direction"
       role: "director"
       name: "Ron Link"
@@ -476,10 +484,8 @@ No orchestra credits recorded.
 | Originally Developed and Produced at | Center Theatre Group |
 | Production Coordinator | Robert Routolo |
 | Production Supervisor | Frank Bayer |
-| Writer | Bill Cain |
 | dance captain | Anthony Barrile |
 | dramaturg | Corey Beth Madden |
-| playwright | Bill Cain |
 | production coordinator | Robert Routolo |
 | production supervisor | Frank Bayer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

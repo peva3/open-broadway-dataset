@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ferdinand Bruckner"
+      person_id: "33663"
+    - department: "writing"
+      role: "Writer"
+      name: "Ferdinand Bruckner"
+      person_id: "33663"
+    - department: "writing"
+      role: "Source Material"
+      name: "Gotthold Ephraim Lessing"
+      person_id: "pbp-gottholdephraimlessing"
     - department: "direction"
       role: "director"
       name: "James Light"
@@ -301,11 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material | Gotthold Ephraim Lessing |
-| Writer | Ferdinand Bruckner |
-| playwright | Ferdinand Bruckner |
+No other credits credits recorded.
 
 ## Box Office
 

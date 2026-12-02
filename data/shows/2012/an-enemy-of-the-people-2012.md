@@ -187,6 +187,22 @@ people:
       role: "composer (original music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "writing"
+      role: "playwright (new version)"
+      name: "Rebecca Lenkiewicz"
+      person_id: "91880"
+    - department: "writing"
+      role: "henrik ibsen (source material)"
+      name: "Group"
+      person_id: "103671"
+    - department: "writing"
+      role: "Playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Rebecca Lenkiewicz"
+      person_id: "91880"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -620,16 +636,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Rebecca Lenkiewicz |
 | Literal Translation | Charlotte Barslund |
-| Playwright | Henrik Ibsen |
 | Production Dramaturg | Mark Bly |
 | Production Photographer | Joan Marcus |
 | Production support provided by | Alfred P. Sloan Foundation |
 | This version was commissioned and first produced by | Arcola Theatre |
 | adaptor | Rebecca Lenkiewicz |
-| henrik ibsen (source material) | Group |
-| playwright (new version) | Rebecca Lenkiewicz |
 
 ## Box Office
 

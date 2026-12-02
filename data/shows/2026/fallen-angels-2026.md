@@ -100,6 +100,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "Director"
       name: "Scott Ellis"
@@ -549,10 +553,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -675,7 +679,6 @@ No orchestra credits recorded.
 | Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
 | French Coach | Luca Fontaine |
 | Music Consultant | Mary Mitchell Campbell |
-| Playwright | Noel Coward |
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |

@@ -206,6 +206,10 @@ people:
       role: "lyricist"
       name: "Jimmy McHugh"
       person_id: "55682"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "direction"
       role: "director"
       name: "EC Lilley"
@@ -399,7 +403,6 @@ No orchestra credits recorded.
 | Book | Lew Leslie, Nat N Dorfman |
 | Lyrics | Dorothy Fields, Jimmy McHugh |
 | Music | Dorothy Fields, Jimmy McHugh |
-| bookwriter | Lew Leslie |
 
 ## Box Office
 

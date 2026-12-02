@@ -223,6 +223,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Young"
+      person_id: "44530"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Young"
+      person_id: "44530"
     - department: "direction"
       role: "director (staging)"
       name: "Coby Ruskin"
@@ -419,10 +427,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Young |
-| playwright | Harry Young |
+No other credits credits recorded.
 
 ## Box Office
 

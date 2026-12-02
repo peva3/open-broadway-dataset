@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Warren Comstock"
+      person_id: "47559"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Warren Comstock"
+      person_id: "47559"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Bannister"
@@ -290,10 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Howard Warren Comstock |
-| playwright | Howard Warren Comstock |
+No other credits credits recorded.
 
 ## Box Office
 

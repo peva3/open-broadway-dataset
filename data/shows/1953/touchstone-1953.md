@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Stucky"
+      person_id: "111556"
+    - department: "writing"
+      role: "Writer"
+      name: "William Stucky"
+      person_id: "111556"
     - department: "direction"
       role: "director (staging)"
       name: "Hale McKeen"
@@ -270,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | William Stucky |
-| playwright | William Stucky |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -232,6 +232,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "associate director"
       name: "Barbara Rubin"
@@ -691,10 +699,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -856,14 +864,12 @@ No orchestra credits recorded.
 | Assistant to the Technical Supervisor | Elisa Kuhar |
 | Dialect Coach | Deborah Hecht |
 | Original Music | John Gromada |
-| Playwright | Tennessee Williams |
 | Presented by Arrangement with | The University of the South, Sewanee, Tennessee |
 | Production Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Robert Brill |
 | Set Design Assistant | Erica Hemminger, Michael Byrnes |
 | dialect coach | Deborah Hecht |
-| playwright | Tennessee Williams |
 | presented by arrangement with | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |

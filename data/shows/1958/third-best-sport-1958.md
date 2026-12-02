@@ -144,6 +144,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Eleanor Bayer"
+      person_id: "28979"
+    - department: "writing"
+      role: "Writer"
+      name: "Eleanor Bayer"
+      person_id: "28979"
+    - department: "writing"
+      role: "Writer"
+      name: "Leo Bayer"
+      person_id: "pbp-leobayer"
     - department: "direction"
       role: "director (staging)"
       name: "Michael Howard"
@@ -384,8 +396,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Miss Holm\'s Clothes | Robert Mackintosh |
-| Writer | Eleanor Bayer, Leo Bayer |
-| playwright | Eleanor Bayer |
 
 ## Box Office
 

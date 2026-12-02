@@ -103,7 +103,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "writing"
+      role: "Writer"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "writing"
+      role: "Writer"
+      name: "J C Nugent"
+      person_id: "49307"
   producers:
     - role: "producer"
       name: "William Caryl"
@@ -261,10 +273,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elliott Nugent, J C Nugent |
-| playwright | Elliott Nugent |
+No other credits credits recorded.
 
 ## Box Office
 

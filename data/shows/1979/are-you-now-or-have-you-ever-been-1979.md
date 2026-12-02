@@ -202,6 +202,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Bentley"
+      person_id: "31108"
     - department: "direction"
       role: "director"
       name: "John Bettenbender"
@@ -435,9 +439,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Eric Bentley |
+No other credits credits recorded.
 
 ## Box Office
 

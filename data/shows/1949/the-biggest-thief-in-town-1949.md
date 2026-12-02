@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Dalton Trumbo"
+      person_id: "20566"
+    - department: "writing"
+      role: "Writer"
+      name: "Dalton Trumbo"
+      person_id: "20566"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -318,10 +326,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Dalton Trumbo |
-| playwright | Dalton Trumbo |
+No other credits credits recorded.
 
 ## Box Office
 

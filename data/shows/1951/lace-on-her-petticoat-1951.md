@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aimee Stuart"
+      person_id: "1499"
+    - department: "writing"
+      role: "Writer"
+      name: "Aimee Stuart"
+      person_id: "1499"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -308,10 +316,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aimee Stuart |
-| playwright | Aimee Stuart |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -149,6 +149,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Tom Dulack"
+      person_id: "105369"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Dulack"
+      person_id: "105369"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -396,8 +404,6 @@ No orchestra credits recorded.
 | Graphic Artist | Gilbert Lesser |
 | Photographer | Gerry Goodstein |
 | World Premiere Presented October 21, 1980 at | The Long Wharf Theatre |
-| Writer | Tom Dulack |
-| playwright | Tom Dulack |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -200,6 +200,10 @@ people:
       role: "Composer"
       name: "Jocelyn Pook"
       person_id: "56171"
+    - department: "writing"
+      role: "Playwright"
+      name: "Mike Bartlett"
+      person_id: "pbp-mikebartlett"
     - department: "direction"
       role: "director"
       name: "Rupert Goold"
@@ -650,10 +654,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -795,7 +799,6 @@ No guest appearances recorded.
 | --- | --- |
 | Dialect Coach | Ben Furey |
 | Musician | Christa Robinson, Maria Jeffers |
-| Playwright | Mike Bartlett |
 | Production Management | Aurora Productions |
 | U.K. Production Photographer | Johan Persson |
 | U.S. Production Photographer | Joan Marcus |

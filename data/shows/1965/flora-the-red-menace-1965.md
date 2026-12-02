@@ -482,6 +482,14 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Lester Atwell"
+      person_id: "66805"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert Russell"
+      person_id: "94762"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -786,9 +794,7 @@ No orchestra credits recorded.
 | Dance Arrangements | David Baker |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| bookwriter | Robert Russell |
 | settings | Jean Eckart |
-| source material (based on novel) | Lester Atwell |
 
 ## Box Office
 

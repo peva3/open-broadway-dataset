@@ -155,6 +155,10 @@ people:
       role: "Musical Director"
       name: "Richard Lewine"
       person_id: "92920"
+    - department: "writing"
+      role: "bookwriter"
+      name: "John Van+Antwerp"
+      person_id: "58720"
     - department: "direction"
       role: "choreographer"
       name: "Ray Harrison"
@@ -370,7 +374,6 @@ No orchestra credits recorded.
 | Music | Richard Lewine |
 | Orchestra Under the Direction of | Leroy Anderson |
 | Produced in Association with | Oliver Rea |
-| bookwriter | John Van+Antwerp |
 
 ## Box Office
 

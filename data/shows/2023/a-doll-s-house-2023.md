@@ -126,6 +126,10 @@ people:
       role: "Composer"
       name: "Jason Carr"
       person_id: "53111"
+    - department: "writing"
+      role: "Playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "Director"
       name: "Anthony Page"
@@ -572,10 +576,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -692,7 +696,6 @@ No orchestra credits recorded.
 | New Version | Frank McGuinness |
 | Photographer | Joan Marcus |
 | Photographer (London) | Alistair Muir |
-| Playwright | Henrik Ibsen |
 | Technical Supervision | Aurora Productions, Gene O'Donovan |
 
 ## Box Office

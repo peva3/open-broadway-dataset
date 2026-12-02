@@ -149,6 +149,10 @@ people:
       role: "Incidental Music"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -540,7 +544,6 @@ No orchestra credits recorded.
 | Originally Developed | The Jewish Repertory Theatre |
 | Promotions | Leanne Schanzer Promotions |
 | Technical Supervisor | Peter Fulbright |
-| Writer | Donald Margulies |
 | promotions | Leanne Schanzer Promotions |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -49,6 +49,14 @@ people:
       role: "Incidental Music"
       name: "Henry Mancini"
       person_id: "46261"
+    - department: "writing"
+      role: "playwright"
+      name: "Elizabeth Forsythe Hailey"
+      person_id: "29567"
+    - department: "writing"
+      role: "Writer"
+      name: "Elizabeth Forsythe Hailey"
+      person_id: "29567"
     - department: "direction"
       role: "director"
       name: "Norman Cohen"
@@ -332,8 +340,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel | Elizabeth Forsythe Hailey |
 | Produced in Association with | Della Koenig, Sandra Moss, Warren Cowan |
-| Writer | Elizabeth Forsythe Hailey |
-| playwright | Elizabeth Forsythe Hailey |
 | production associate | Karen Leahy |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

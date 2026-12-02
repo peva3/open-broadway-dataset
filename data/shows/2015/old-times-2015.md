@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "director"
       name: "Douglas Hodge"
@@ -485,10 +493,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | Music | Thom Yorke |
-| Playwright | Harold Pinter |
 | Production Management | Aurora Productions |
 | original music | Thom Yorke |
-| playwright | Harold Pinter |
 
 ## Box Office
 

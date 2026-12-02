@@ -329,6 +329,14 @@ people:
       role: "composer (incidental music)"
       name: "Steven Edis"
       person_id: "101642"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "fight director"
       name: "Malcom Ranson"
@@ -939,10 +947,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1118,10 +1126,8 @@ No orchestra credits recorded.
 | Music | Steven Edis |
 | NY Dialect Coach | Brooks Baldwin |
 | NY Photographer | Joan Marcus |
-| Playwright | Tennessee Williams |
 | Produced By Arrangement With | The University of the South, Sewanee, Tennessee |
 | Technical Supervisor | Aurora Productions |
-| playwright | Tennessee Williams |
 | technical supervisor | Aurora Productions |
 
 ## Box Office

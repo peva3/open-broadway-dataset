@@ -704,6 +704,18 @@ people:
       role: "Assistant Choral Director"
       name: "Louvinia White"
       person_id: "69677"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "writing"
+      role: "Suggested by Southern Sketches \"Ol' Man Adam an' His Chillun\""
+      name: "Roark Bradford"
+      person_id: "93576"
     - department: "direction"
       role: "director"
       name: "Marc Connelly"
@@ -1053,9 +1065,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Harry Fromkes |
-| Suggested by Southern Sketches "Ol' Man Adam an' His Chillun" | Roark Bradford |
-| Writer | Marc Connelly |
-| bookwriter | Marc Connelly |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

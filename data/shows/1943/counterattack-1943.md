@@ -167,6 +167,26 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Janet Stevenson"
+      person_id: "52952"
+    - department: "writing"
+      role: "Writer"
+      name: "Janet Stevenson"
+      person_id: "52952"
+    - department: "writing"
+      role: "Writer"
+      name: "Philip Stevenson"
+      person_id: "pbp-philipstevenson"
+    - department: "writing"
+      role: "Source Material"
+      name: "Ilya Vershinin"
+      person_id: "pbp-ilyavershinin"
+    - department: "writing"
+      role: "Source Material"
+      name: "Mikhail Ruderman"
+      person_id: "pbp-mikhailruderman"
     - department: "direction"
       role: "director"
       name: "Margaret Webster"
@@ -397,11 +417,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Costume Supervisor | Peggy Clark |
 | Production Assistant | Bily Lindenauer |
-| Source Material | Ilya Vershinin, Mikhail Ruderman |
-| Writer | Janet Stevenson, Philip Stevenson |
 | assistant to miss webster | Thelma Chandler |
 | costume supervisor | Peggy Clark |
-| playwright | Janet Stevenson |
 | production assistant | Bily Lindenauer |
 
 ## Box Office

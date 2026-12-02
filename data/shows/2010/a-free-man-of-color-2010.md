@@ -487,6 +487,14 @@ people:
       role: "composer (original music)"
       name: "Jeanine Tesori"
       person_id: "53921"
+    - department: "writing"
+      role: "playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "lct director of casting"
       name: "Daniel Swee"
@@ -1086,11 +1094,9 @@ No orchestra credits recorded.
 | Original Music | Jeanine Tesori |
 | Originally Commissioned by | The Public Theater |
 | Photographer | T Charles Erickson |
-| Playwright | John Guare |
 | Set Design | David Rockwell |
 | dialect coach | Deborah Hecht |
 | original commissioner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| playwright | John Guare |
 | production photographer | T Charles Erickson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

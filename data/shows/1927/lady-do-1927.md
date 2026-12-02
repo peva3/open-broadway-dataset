@@ -548,6 +548,10 @@ people:
       role: "Orchestration"
       name: "Frank E Barry"
       person_id: "35409"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack McClellan"
+      person_id: "50478"
     - department: "direction"
       role: "director (stage director)"
       name: "P A Leonard"
@@ -853,7 +857,6 @@ No orchestra credits recorded.
 | Book | Albert Cowles, Jack McClellan |
 | Lyrics | Joseph Young, Samuel M. Lewis |
 | Music | Abel Baer |
-| bookwriter | Jack McClellan |
 | theatre owner / operator | AL Erlanger |
 
 ## Box Office

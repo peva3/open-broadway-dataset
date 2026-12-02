@@ -104,6 +104,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustus Goetz"
+      person_id: "7731"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goetz"
+      person_id: "97175"
     - department: "direction"
       role: "director"
       name: "Daniel Mann"
@@ -360,8 +372,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Andre Gide |
-| Writer | Augustus Goetz, Ruth Goetz |
-| playwright | Ruth Goetz |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 

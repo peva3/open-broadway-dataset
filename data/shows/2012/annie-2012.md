@@ -587,6 +587,18 @@ people:
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "writing"
+      role: "source material (based on the comic strip \"little orphan annie\")"
+      name: "Harold Gray"
+      person_id: "43293"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "source material (\"annie\" and \"little orphan annie\" rightsholder)"
+      name: "Tribune Media Services"
+      person_id: "106161"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -1533,10 +1545,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1836,7 +1848,6 @@ No guest appearances recorded.
 | Sponsorship | Rose Polidoro |
 | Vocal Coach | Deborah Hecht |
 | animal trainer | William Berloni |
-| bookwriter | Thomas Meehan |
 | dance captain | David Rossetti |
 | moving light programmer | Richard Tyndall |
 | music preparation | Emily Grishman Music Preparation-Katharine Edm Grishman |
@@ -1846,8 +1857,6 @@ No guest appearances recorded.
 | reed 2 | David Young |
 | reed 3 | Dave Noland |
 | reed 4 | Ronald Jannelli |
-| source material ("annie" and "little orphan annie" rightsholder) | Tribune Media Services |
-| source material (based on the comic strip "little orphan annie") | Harold Gray |
 | sponsorship | Rose Polidoro |
 | theatre owner / operator | James M Nederlander |
 

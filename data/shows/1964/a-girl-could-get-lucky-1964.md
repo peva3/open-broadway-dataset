@@ -61,6 +61,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Don Appell"
+      person_id: "23902"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "direction"
       role: "director"
       name: "Don Appell"
@@ -274,8 +282,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Idar Productions |
-| Writer | Don Appell |
-| playwright | Don Appell |
 
 ## Box Office
 

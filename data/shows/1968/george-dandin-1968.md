@@ -126,6 +126,14 @@ people:
       role: "Incidental Music"
       name: "Claude Lochy"
       person_id: "18793"
+    - department: "writing"
+      role: "playwright"
+      name: "Molière"
+      person_id: "81485"
+    - department: "writing"
+      role: "Writer"
+      name: "Molière"
+      person_id: "81485"
     - department: "direction"
       role: "associate director"
       name: "Jacques Rosner"
@@ -321,10 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Molière |
-| playwright | Molière |
+No other credits credits recorded.
 
 ## Box Office
 

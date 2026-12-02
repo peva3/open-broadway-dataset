@@ -253,6 +253,14 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "writing"
+      role: "playwright"
+      name: "Pierre Augustin Beaumarchais"
+      person_id: "90151"
+    - department: "writing"
+      role: "Writer"
+      name: "Pierre Augustin Beaumarchais"
+      person_id: "90151"
     - department: "direction"
       role: "director"
       name: "Andrei Serban"
@@ -634,8 +642,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Richard Nelson |
 | Translator | Richard Nelson |
-| Writer | Pierre Augustin Beaumarchais |
-| playwright | Pierre Augustin Beaumarchais |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

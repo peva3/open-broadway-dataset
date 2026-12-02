@@ -443,6 +443,14 @@ people:
       role: "Lyricist"
       name: "Nathaniel Lief"
       person_id: "83970"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Gertrude Purcell"
+      person_id: "40340"
+    - department: "writing"
+      role: "Source Material (from the French operette)"
+      name: "Andre Barde"
+      person_id: "pbp-andrebarde"
     - department: "direction"
       role: "choreographer"
       name: "Harry Puck"
@@ -692,11 +700,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Gertrude Purcell |
 | Featured Song Lyrics | Mann Holiner |
 | Featured Songs | Werner Janssen |
 | Music | Maurice Yvain |
-| Source Material (from the French operette) | Andre Barde |
 
 ## Box Office
 

@@ -160,6 +160,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Sifton"
+      person_id: "87988"
     - department: "direction"
       role: "director"
       name: "Edward Massey"
@@ -313,9 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Paul Sifton |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -183,6 +183,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Woody Allen"
+      person_id: "112112"
+    - department: "writing"
+      role: "Playwright"
+      name: "Woody Allen"
+      person_id: "112112"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -515,9 +523,7 @@ No orchestra credits recorded.
 | Assistant to Mr. Aronstein | Lawrence Metzler |
 | Assistant to Mr. Hardy | Ben Gerard |
 | Assistant to Mr. Schlissel | Joel Thurm |
-| Playwright | Woody Allen |
 | Produced in Association with | Charles Joffe, Jack Rollins |
-| playwright | Woody Allen |
 
 ## Box Office
 

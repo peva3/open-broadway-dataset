@@ -160,6 +160,14 @@ people:
       role: "Associate Conductor"
       name: "David Evans"
       person_id: "21713"
+    - department: "writing"
+      role: "playwright"
+      name: "Ken Ludwig"
+      person_id: "63187"
+    - department: "writing"
+      role: "Writer"
+      name: "Ken Ludwig"
+      person_id: "63187"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -641,10 +649,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -790,8 +798,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Production Supervisor | Steven Beckler |
 | Promotions | Aperture Public Relations, Scott Walton |
-| Writer | Ken Ludwig |
-| playwright | Ken Ludwig |
 | production supervisor | Steven Beckler |
 | promotions | Scott Walton |
 

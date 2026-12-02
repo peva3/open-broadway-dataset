@@ -258,6 +258,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Duerrenmatt"
+      person_id: "37177"
     - department: "direction"
       role: "director"
       name: "Peter Brook"
@@ -509,10 +517,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -656,8 +664,6 @@ No orchestra credits recorded.
 | Book Adaptor | Maurice Valency |
 | Production Design | Teo Otto |
 | Supervision & Lighting | Paul Morrison |
-| Writer | Friedrich Duerrenmatt |
-| playwright | Friedrich Duerrenmatt |
 | production assistant | Doris Blum |
 
 ## Box Office

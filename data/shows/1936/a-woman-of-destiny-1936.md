@@ -265,6 +265,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Jesse Warshawsky"
+      person_id: "98359"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Vail"
@@ -444,9 +448,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Samuel Jesse Warshawsky |
+No other credits credits recorded.
 
 ## Box Office
 

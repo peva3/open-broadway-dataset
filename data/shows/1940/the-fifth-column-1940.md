@@ -223,6 +223,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Adaptation"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -421,7 +425,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation | Benjamin F Glazer |
 | Adapted from a Play | Ernest Hemingway |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | production supervisor | Lawrence Langner |

@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Julie Berns"
+      person_id: "61142"
+    - department: "writing"
+      role: "Writer"
+      name: "Julie Berns"
+      person_id: "61142"
     - department: "direction"
       role: "director"
       name: "Julie Berns"
@@ -334,10 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Julie Berns |
-| playwright | Julie Berns |
+No other credits credits recorded.
 
 ## Box Office
 

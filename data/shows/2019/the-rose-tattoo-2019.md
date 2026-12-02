@@ -266,6 +266,14 @@ people:
       role: "Associate Music Director"
       name: "Jacinth Greywoode"
       person_id: "pbp-jacinthgreywoode"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Trip Cullman"
@@ -611,10 +619,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -780,14 +788,12 @@ No guest appearances recorded.
 | Fight Captain | Burke Swanson |
 | Italian Dramaturg | Marco Calvani |
 | Original Music, Arrangement & Music Direction | Jason Michael Webb |
-| Playwright | Tennessee Williams |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Southern Italian Folklore Consultant | Alessandra Belloni |
 | costumes | Clint Ramos |
 | lights | Ben Stanton |
 | original music & sound | Fitz Patton |
-| playwright | Tennessee Williams |
 | sets | Mark Wendland |
 
 ## Box Office

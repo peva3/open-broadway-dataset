@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "T C Upham"
+      person_id: "102762"
+    - department: "writing"
+      role: "Writer"
+      name: "T C Upham"
+      person_id: "102762"
     - department: "direction"
       role: "director (staging)"
       name: "James Light"
@@ -350,10 +358,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | T C Upham |
-| playwright | T C Upham |
+No other credits credits recorded.
 
 ## Box Office
 

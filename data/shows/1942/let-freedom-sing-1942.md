@@ -214,6 +214,10 @@ people:
       role: "composer/lyricist"
       name: "Harold Rome"
       person_id: "43412"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Sam Locke"
+      person_id: "98148"
     - department: "direction"
       role: "choreographer"
       name: "Dan Eckley"
@@ -426,7 +430,6 @@ No orchestra credits recorded.
 | Book | Sam Locke |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| bookwriter | Sam Locke |
 
 ## Box Office
 

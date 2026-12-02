@@ -549,6 +549,18 @@ people:
       role: "Vocal Arrangements"
       name: "Oscar Kosarin"
       person_id: "86235"
+    - department: "writing"
+      role: "bookwriter"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "source material (based on book)"
+      name: "Robert Fontaine"
+      person_id: "94110"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
@@ -903,10 +915,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1115,11 +1127,8 @@ No orchestra credits recorded.
 | Music | John Kander |
 | assistant dance captain | Lowell Purvis |
 | assistant to miss. rosenthal | William H Batchelder |
-| bookwriter | N Richard Nash |
 | dance captain | Nicole Barth |
 | film sequences | Christopher Chapman |
-| source material (based on book) | Robert Fontaine |
-| source material (based on play) | Samuel Taylor |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

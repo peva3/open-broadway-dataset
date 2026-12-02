@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -488,8 +496,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Captain | Charles Means |
 | Photographer | Craig Schwartz |
-| Playwright | David Mamet |
-| playwright | David Mamet |
 | production photographer | Craig Schwartz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

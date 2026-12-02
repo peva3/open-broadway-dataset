@@ -167,6 +167,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Kerr"
+      person_id: "53612"
     - department: "direction"
       role: "director"
       name: "Walter Kerr"
@@ -351,8 +363,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Novel | Franz Werfel |
-| Writer | Jean Kerr, Walter Kerr |
-| playwright | Jean Kerr |
 
 ## Box Office
 

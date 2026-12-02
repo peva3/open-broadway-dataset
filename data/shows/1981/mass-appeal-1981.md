@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bill C Davis"
+      person_id: "11064"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill C Davis"
+      person_id: "11064"
     - department: "direction"
       role: "director"
       name: "Geraldine Fitzgerald"
@@ -407,10 +415,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -539,8 +547,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | Ken Berman, Pearl Tisman Minsky |
 | Produced in Association with | Barry Grove, Lynne Meadow, Warner Theatre Productions, Inc. |
 | Production Coordinator | Brent Peek |
-| Writer | Bill C Davis |
-| playwright | Bill C Davis |
 | production coordinator | Brent Peek |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -239,6 +239,14 @@ people:
       role: "Composer"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Robert Falls"
@@ -1001,10 +1009,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1174,11 +1182,9 @@ No orchestra credits recorded.
 | Jujamcyn Theaters President | Rocco Landesman |
 | Original Production | The Goodman Theatre |
 | Photographer | Eric Y. Exit |
-| Playwright | Arthur Miller |
 | Production Supervisor | Martin Gold |
 | Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 | dramaturg | Tom Creamer |
-| playwright | Arthur Miller |
 | production supervisor | Martin Gold |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

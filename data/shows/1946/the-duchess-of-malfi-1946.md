@@ -239,6 +239,18 @@ people:
       role: "Incidental Music"
       name: "Benjamin Britten"
       person_id: "9378"
+    - department: "writing"
+      role: "playwright"
+      name: "John Webster"
+      person_id: "58801"
+    - department: "writing"
+      role: "Writer"
+      name: "John Webster"
+      person_id: "58801"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "W H Auden"
+      person_id: "108434"
     - department: "direction"
       role: "director"
       name: "George Rylands"
@@ -497,10 +509,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | W H Auden |
 | Music Arrangements | Ignatz Strasfogel |
-| Writer | John Webster |
-| playwright | John Webster |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

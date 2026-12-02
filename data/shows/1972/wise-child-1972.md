@@ -101,6 +101,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Simon Gray"
+      person_id: "100283"
+    - department: "writing"
+      role: "Writer"
+      name: "Simon Gray"
+      person_id: "100283"
     - department: "direction"
       role: "director"
       name: "James Hammerstein"
@@ -331,10 +339,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Simon Gray |
-| playwright | Simon Gray |
+No other credits credits recorded.
 
 ## Box Office
 

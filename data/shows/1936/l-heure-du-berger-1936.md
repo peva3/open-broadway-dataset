@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edouard Bourdet"
+      person_id: "27595"
+    - department: "writing"
+      role: "Writer"
+      name: "Edouard Bourdet"
+      person_id: "27595"
     - department: "direction"
       role: "director"
       name: "Guy De Vestel"
@@ -190,10 +198,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edouard Bourdet |
-| playwright | Edouard Bourdet |
+No other credits credits recorded.
 
 ## Box Office
 

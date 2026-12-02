@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph A Fields"
+      person_id: "59363"
     - department: "direction"
       role: "director"
       name: "Moss Hart"
@@ -359,10 +371,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Jerome Chodorov, Joseph A Fields |
 | assistant to frederick fox | Margery Quitzau |
 | assistant to robert mackintosh | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| playwright | Jerome Chodorov |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

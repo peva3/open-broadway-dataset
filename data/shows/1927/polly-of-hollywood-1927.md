@@ -210,6 +210,10 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Edmund Joseph"
+      person_id: "27318"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Walter Brooks"
@@ -411,7 +415,6 @@ No orchestra credits recorded.
 | Book | Edmund Joseph, Will Morrissey |
 | Lyrics | Edmund Joseph, Will Morrissey |
 | Music | Edmund Joseph, Will Morrissey |
-| bookwriter | Edmund Joseph |
 
 ## Box Office
 

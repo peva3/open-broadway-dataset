@@ -160,6 +160,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "\"ii\" Alan Williams"
+      person_id: "1964"
+    - department: "writing"
+      role: "Writer"
+      name: "Hatcher Hughes"
+      person_id: "44619"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Williams"
+      person_id: "1963"
     - department: "direction"
       role: "director (staging)"
       name: "Harrison Grey Fiske"
@@ -329,10 +341,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alan Williams, Hatcher Hughes |
-| playwright | "ii" Alan Williams |
+No other credits credits recorded.
 
 ## Box Office
 

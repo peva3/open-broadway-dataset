@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Patrick Garland"
+      person_id: "87179"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "direction"
       role: "director"
       name: "Patrick Garland"
@@ -287,8 +295,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted From Works | John Aubrey |
 | Scenery Supervisor | Neil Peter Jampolis |
-| Writer | Patrick Garland |
-| playwright | Patrick Garland |
 
 ## Box Office
 

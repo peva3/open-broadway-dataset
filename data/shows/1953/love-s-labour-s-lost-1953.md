@@ -185,6 +185,10 @@ people:
       role: "musical director"
       name: "William Brooks"
       person_id: "110304"
+    - department: "writing"
+      role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -360,7 +364,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | William Shakespeare |
 | production supervisor | Lemuel Ayers |
 
 ## Box Office

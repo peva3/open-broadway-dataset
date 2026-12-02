@@ -577,6 +577,10 @@ people:
       role: "Choral Arrangements"
       name: "Harold Hastings"
       person_id: "43306"
+    - department: "writing"
+      role: "bookwriter"
+      name: "James Goldman"
+      person_id: "51569"
     - department: "direction"
       role: "associate choreographer"
       name: "Bob Avian"
@@ -1184,10 +1188,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1431,7 +1435,6 @@ No orchestra credits recorded.
 | assistant to mr. bennett | Mary Jane Houdina |
 | assistant to mr. prince | Annette Brafman Meyers |
 | assistant to ms. musser | Spencer Mosse |
-| bookwriter | James Goldman |
 | dance captain | George Martin |
 | music copyist | Mathilde Pincus |
 | party musician | John Blowers |

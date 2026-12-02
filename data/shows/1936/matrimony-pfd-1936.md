@@ -97,6 +97,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "James Forbes"
+      person_id: "51521"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Grace George"
+      person_id: "41514"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -266,11 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Book Adaptation | Grace George, James Forbes |
-| Writer | Louis Verneuil |
-| playwright | Louis Verneuil |
+No other credits credits recorded.
 
 ## Box Office
 

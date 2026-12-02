@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Max Mohr"
+      person_id: "77375"
+    - department: "writing"
+      role: "Writer"
+      name: "Max Mohr"
+      person_id: "77375"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -305,8 +313,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Susanne Behn |
-| Writer | Max Mohr |
-| playwright | Max Mohr |
 
 ## Box Office
 

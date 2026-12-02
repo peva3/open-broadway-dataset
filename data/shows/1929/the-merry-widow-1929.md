@@ -267,6 +267,10 @@ people:
       role: "composer"
       name: "Franz Lehár"
       person_id: "36252"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
@@ -458,7 +462,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Leo Stein, Victor Leon |
 | Music | Franz Lehár |
-| bookwriter | Leo Stein |
 | lyrics (english) | Adrian Ross |
 
 ## Box Office

@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "George Batson"
+      person_id: "38353"
+    - department: "writing"
+      role: "Writer"
+      name: "George Batson"
+      person_id: "38353"
     - department: "direction"
       role: "director (staging)"
       name: "Carl Shain"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | George Batson |
-| playwright | George Batson |
+No other credits credits recorded.
 
 ## Box Office
 

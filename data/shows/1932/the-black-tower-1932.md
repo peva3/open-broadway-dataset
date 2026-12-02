@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ralph Murphy"
+      person_id: "91136"
+    - department: "writing"
+      role: "Writer"
+      name: "Lora Baxter"
+      person_id: "68499"
+    - department: "writing"
+      role: "Writer"
+      name: "Ralph Murphy"
+      person_id: "91136"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Salkow"
@@ -246,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lora Baxter, Ralph Murphy |
-| playwright | Ralph Murphy |
+No other credits credits recorded.
 
 ## Box Office
 

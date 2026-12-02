@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Laetitia McDonald"
+      person_id: "64508"
+    - department: "writing"
+      role: "Writer"
+      name: "Laetitia McDonald"
+      person_id: "64508"
     - department: "direction"
       role: "Staging"
       name: "David Wallace"
@@ -289,10 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Laetitia McDonald |
-| playwright | Laetitia McDonald |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -77,6 +77,14 @@ people:
       role: "Incidental Music"
       name: "Leighton Tiffault"
       person_id: "65828"
+    - department: "writing"
+      role: "playwright"
+      name: "Paul Crabtree"
+      person_id: "87529"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Crabtree"
+      person_id: "87529"
     - department: "direction"
       role: "director"
       name: "Paul Crabtree"
@@ -335,8 +343,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Writer | Paul Crabtree |
-| playwright | Paul Crabtree |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

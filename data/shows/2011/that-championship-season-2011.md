@@ -119,6 +119,14 @@ people:
       role: "composer (original music)"
       name: "Michael Barrett"
       person_id: "78447"
+    - department: "writing"
+      role: "playwright"
+      name: "Jason Miller"
+      person_id: "53164"
+    - department: "writing"
+      role: "Playwright"
+      name: "Jason Miller"
+      person_id: "53164"
     - department: "direction"
       role: "director"
       name: "Gregory Mosher"
@@ -577,9 +585,7 @@ No orchestra credits recorded.
 | General Management | Lisa M Poyer, Robert Cole Productions, Inc. |
 | Original Music | Michael Barrett |
 | Photographer | Joan Marcus |
-| Playwright | Jason Miller |
 | Set Design | Michael Yeargan |
-| playwright | Jason Miller |
 | production photographer | Joan Marcus |
 
 ## Box Office

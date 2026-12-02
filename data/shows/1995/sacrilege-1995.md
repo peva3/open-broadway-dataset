@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Diane Shaffer"
+      person_id: "23407"
+    - department: "writing"
+      role: "Writer"
+      name: "Diane Shaffer"
+      person_id: "23407"
     - department: "direction"
       role: "director"
       name: "Don Scardino"
@@ -498,8 +506,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Writer | Diane Shaffer |
-| playwright | Diane Shaffer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

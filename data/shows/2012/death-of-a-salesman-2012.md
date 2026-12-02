@@ -197,6 +197,14 @@ people:
       role: "Music Supervisor"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -783,10 +791,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -929,10 +937,8 @@ No guest appearances recorded.
 | --- | --- |
 | General Management | Patrick Gracey, Stuart Thompson Productions |
 | Original Music | Alex North |
-| Playwright | Arthur Miller |
 | Production Management | Aurora Productions |
 | Vocal Coach | Grace Zandarski |
-| playwright | Arthur Miller |
 
 ## Box Office
 

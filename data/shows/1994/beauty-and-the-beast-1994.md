@@ -1390,6 +1390,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Friedman"
       person_id: "21746"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Linda Woolverton"
+      person_id: "67840"
     - department: "direction"
       role: "choreographer"
       name: "Matt West"
@@ -6073,10 +6077,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -6581,7 +6585,6 @@ No guest appearances recorded.
 | assistant to mr. meyer | Bill Sturrock |
 | assistant to ms. hould-ward | Fabio Toblini |
 | automated lighting programmer | Aland Henderson |
-| bookwriter | Linda Woolverton |
 | concert master | Belinda Whitney |
 | dance captain | Dan Mojica |
 | fight captain | Joseph Savant |

@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Roger Gray"
+      person_id: "95387"
+    - department: "writing"
+      role: "Writer"
+      name: "Roger Gray"
+      person_id: "95387"
     - department: "direction"
       role: "director"
       name: "Homer B Mason"
@@ -301,10 +309,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Roger Gray |
-| playwright | Roger Gray |
+No other credits credits recorded.
 
 ## Box Office
 

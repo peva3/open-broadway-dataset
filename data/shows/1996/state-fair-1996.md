@@ -497,6 +497,18 @@ people:
       role: "Vocal Arrangements"
       name: "Kay Cameron"
       person_id: "62816"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Louis Mattioli"
+      person_id: "69191"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Phil Stong"
+      person_id: "89633"
     - department: "direction"
       role: "choreographer"
       name: "Randy Skinner"
@@ -1017,10 +1029,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1253,11 +1265,8 @@ No guest appearances recorded.
 | Rehearsal Pianist | Pam Sumner, Robert Berman |
 | Technical Supervisor | Gene O'Donovan |
 | Tour Management | Tour de Force International, Inc. |
-| bookwriter | Louis Mattioli |
 | dance captain | Kelli Barclay |
 | musical coordinator | John Miller |
-| source material (based on novel) | Phil Stong |
-| source material (based on screenplay) | Oscar Hammerstein II |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Irving Berlin |
 

@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "General Manager for The Playwrights\\' Company"
+      name: "Victor Samrock"
+      person_id: "107230"
     - department: "direction"
       role: "director"
       name: "Noel Coward"
@@ -195,9 +207,6 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Dutra"
       person_id: "57333"
-    - role: "General Manager for The Playwrights\\' Company"
-      name: "Victor Samrock"
-      person_id: "107230"
     - role: "General Manager for Lance Hamilton and Charles Russell"
       name: "C Edwin Knill"
       person_id: "13730"
@@ -402,7 +411,6 @@ No music credits recorded.
 | Assistant Stage Manager | John Dutra |
 | Company Manager for Lance Hamilton and Charles Russell | Richard Skinner |
 | General Manager for Lance Hamilton and Charles Russell | C Edwin Knill |
-| General Manager for The Playwrights\' Company | Victor Samrock |
 | Press Assistant | Mae Lyons |
 | Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
@@ -422,9 +430,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Oliver Smith |
-| Writer | Noel Coward |
 | assistant to oliver smith | Robert O'Hearn |
-| playwright | Noel Coward |
 | production assistant | Edward H Davis |
 | production associate | George Hamlin |
 | theatre owner / operator | The Shubert Organization |

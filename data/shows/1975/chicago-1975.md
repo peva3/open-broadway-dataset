@@ -349,6 +349,14 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Maurine Dallas Watkins"
+      person_id: "77264"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -787,10 +795,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -985,11 +993,9 @@ No orchestra credits recorded.
 | Music Contractor | Mel Rodnon |
 | Music Preparation | Al Miller, Mathilde Pincus |
 | Produced in Association with | Ira Bernstein, Joseph Harris, Martin Richards |
-| bookwriter | Bob Fosse |
 | dance captain | Graciela Daniele |
 | music contractor | Mel Rodnon |
 | music preparation | Mathilde Pincus |
-| source material (based on play) | Maurine Dallas Watkins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

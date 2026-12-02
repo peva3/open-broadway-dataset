@@ -191,6 +191,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright (adaptation)"
+      name: "David Ives"
+      person_id: "21876"
+    - department: "writing"
+      role: "playwright (source material)"
+      name: "Mark Twain"
+      person_id: "74829"
+    - department: "writing"
+      role: "Playwright"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "associate director"
       name: "Kim Weild"
@@ -584,10 +596,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -745,14 +757,11 @@ No orchestra credits recorded.
 | General Management | 101 Productions, Ltd. |
 | Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Playwright | Mark Twain |
 | Produced in Association with | Shelley Fisher Fishkin |
 | Production Staff | Mark Twain Foundation |
 | Production Supervisor | Steven Beckler |
 | Technical Supervisor | Aurora Productions |
 | dance sequences | Pamela Remler |
-| playwright (adaptation) | David Ives |
-| playwright (source material) | Mark Twain |
 | production photographer | Joan Marcus |
 | production supervisor | Steven Beckler |
 | technical supervisor | Aurora Productions |

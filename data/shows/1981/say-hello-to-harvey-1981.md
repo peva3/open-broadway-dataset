@@ -228,6 +228,10 @@ people:
       role: "musical director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -428,7 +432,6 @@ No orchestra credits recorded.
 | --- | --- |
 | music arrangements | Ian Fraser |
 | scenery/lighting | Neil Peter Jampolis |
-| source material (based on play) | Mary Chase |
 
 ## Box Office
 

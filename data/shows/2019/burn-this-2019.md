@@ -87,6 +87,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Lanford Wilson"
+      person_id: "64579"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -515,10 +519,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -649,7 +653,6 @@ No music credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | Fight Captain | Lisa Iacucci |
-| Playwright | Lanford Wilson |
 | Production Management | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | light programmer | Tommy Hague |

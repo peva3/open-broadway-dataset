@@ -384,6 +384,14 @@ people:
       role: "Vocal Arrangements"
       name: "Marvin Laird"
       person_id: "75475"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "assistant choreographer"
       name: "Ahmed Hussien"
@@ -752,11 +760,9 @@ No orchestra credits recorded.
 | Suggested by <i>The Comedy of Errors</i> | William Shakespeare |
 | Suggested by the plays of | Plautus |
 | Technical Supervisor | Jeremiah J Harris |
-| bookwriter | Donald Driver |
 | dance captain | Steve Bourneuf |
 | orchestra personnel manager | Earl Shendell |
 | production photographer | Martha Swope |
-| source material (based on play) | William Shakespeare |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

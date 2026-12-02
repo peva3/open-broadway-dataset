@@ -198,6 +198,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Saul Levitt"
+      person_id: "98869"
+    - department: "writing"
+      role: "Writer"
+      name: "Daniel Berrigan"
+      person_id: "pbp-danielberrigan"
     - department: "direction"
       role: "director"
       name: "Gordon Davidson"
@@ -354,10 +362,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -475,8 +483,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Text prepared for New York production by | Saul Levitt |
-| Writer | Daniel Berrigan |
-| playwright | Saul Levitt |
 
 ## Box Office
 

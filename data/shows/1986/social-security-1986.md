@@ -156,6 +156,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Andrew Bergman"
+      person_id: "4646"
+    - department: "writing"
+      role: "Writer"
+      name: "Andrew Bergman"
+      person_id: "4646"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -766,8 +774,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope and Associates |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Andrew Bergman |
-| playwright | Andrew Bergman |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

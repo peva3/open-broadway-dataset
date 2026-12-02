@@ -299,6 +299,14 @@ people:
       role: "composer (additional music)"
       name: "Michael Ward"
       person_id: "79275"
+    - department: "writing"
+      role: "playwright"
+      name: "Tony Kushner"
+      person_id: "105913"
+    - department: "writing"
+      role: "Writer"
+      name: "Tony Kushner"
+      person_id: "105913"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -931,10 +939,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1108,9 +1116,7 @@ No orchestra credits recorded.
 | Produced in Association with | Herb Alpert, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Production Supervisor | Gene O'Donovan, Neil A Mazzella, Perry Cline |
 | Special Effects | Gregory Meeh |
-| Writer | Tony Kushner |
 | dialect coach | Deborah Hecht |
-| playwright | Tony Kushner |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

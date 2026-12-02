@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Myron C Fagan"
+      person_id: "83154"
+    - department: "writing"
+      role: "Writer"
+      name: "Myron C Fagan"
+      person_id: "83154"
     - department: "direction"
       role: "director (staging)"
       name: "Myron C Fagan"
@@ -307,10 +315,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Myron C Fagan |
-| playwright | Myron C Fagan |
+No other credits credits recorded.
 
 ## Box Office
 

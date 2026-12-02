@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Millington Synge"
+      person_id: "58168"
+    - department: "writing"
+      role: "Writer"
+      name: "John Millington Synge"
+      person_id: "58168"
     - department: "direction"
       role: "director (staging)"
       name: "Guthrie McClintic"
@@ -364,10 +372,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Millington Synge |
-| playwright | John Millington Synge |
+No other credits credits recorded.
 
 ## Box Office
 

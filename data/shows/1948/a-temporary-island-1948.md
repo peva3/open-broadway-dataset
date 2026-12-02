@@ -241,6 +241,14 @@ people:
       role: "composer"
       name: "Lorenzo Fuller"
       person_id: "68563"
+    - department: "writing"
+      role: "playwright"
+      name: "Halstead Welles"
+      person_id: "42999"
+    - department: "writing"
+      role: "Writer"
+      name: "Halstead Welles"
+      person_id: "42999"
     - department: "direction"
       role: "director"
       name: "Halstead Welles"
@@ -459,8 +467,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Calliope Music | Lehman Engel |
 | Music | Lorenzo Fuller |
-| Writer | Halstead Welles |
-| playwright | Halstead Welles |
 
 ## Box Office
 

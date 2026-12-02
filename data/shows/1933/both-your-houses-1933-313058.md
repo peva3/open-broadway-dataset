@@ -103,7 +103,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Maxwell Anderson"
+      person_id: "77521"
   producers: []
   crew: []
   orchestra: []
@@ -267,9 +271,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Maxwell Anderson |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lula Vollmer"
+      person_id: "70180"
+    - department: "writing"
+      role: "Writer"
+      name: "Lula Vollmer"
+      person_id: "70180"
     - department: "direction"
       role: "director"
       name: "Lucille La+Verne"
@@ -257,10 +265,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lula Vollmer |
-| playwright | Lula Vollmer |
+No other credits credits recorded.
 
 ## Box Office
 

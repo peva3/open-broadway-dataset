@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles O'Brien Kennedy"
+      person_id: "16794"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles O'Brien Kennedy"
+      person_id: "16794"
     - department: "direction"
       role: "director"
       name: "Charles O'Brien Kennedy"
@@ -309,10 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles O'Brien Kennedy |
-| playwright | Charles O'Brien Kennedy |
+No other credits credits recorded.
 
 ## Box Office
 

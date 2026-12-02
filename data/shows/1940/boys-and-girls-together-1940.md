@@ -726,6 +726,10 @@ people:
       role: "Choral Numbers"
       name: "Al Siegal"
       person_id: "1679"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Ed Wynn"
+      person_id: "26649"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -1060,7 +1064,6 @@ No orchestra credits recorded.
 | Set Design | Oden Waller |
 | Talk | Ed Wynn, Pat C Flick |
 | assistant to miss sharaff | Grace Kaye |
-| bookwriter | Ed Wynn |
 | music arrangements (additional) | Don Walker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

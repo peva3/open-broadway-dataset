@@ -102,6 +102,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Oliver Hailey"
+      person_id: "85970"
+    - department: "writing"
+      role: "Writer"
+      name: "Oliver Hailey"
+      person_id: "85970"
     - department: "direction"
       role: "director"
       name: "\"i\" John Berry"
@@ -321,10 +329,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Oliver Hailey |
-| playwright | Oliver Hailey |
+No other credits credits recorded.
 
 ## Box Office
 

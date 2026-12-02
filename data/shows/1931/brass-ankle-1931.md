@@ -146,6 +146,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Writer"
+      name: "DuBose Heyward"
+      person_id: "25854"
     - department: "direction"
       role: "director (staging)"
       name: "Harold Winston"
@@ -310,10 +318,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | DuBose Heyward |
-| playwright | DuBose Heyward |
+No other credits credits recorded.
 
 ## Box Office
 

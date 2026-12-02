@@ -82,7 +82,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Elwood"
+      person_id: "109036"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Elwood"
+      person_id: "109036"
   producers:
     - role: "producer"
       name: "Mary Forrest"
@@ -227,10 +235,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Walter Elwood |
-| playwright | Walter Elwood |
+No other credits credits recorded.
 
 ## Box Office
 

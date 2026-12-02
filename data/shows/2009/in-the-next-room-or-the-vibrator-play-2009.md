@@ -87,6 +87,10 @@ people:
       role: "composer (original music)"
       name: "Jonathan Bell"
       person_id: "59096"
+    - department: "writing"
+      role: "playwright"
+      name: "Sarah Ruhl"
+      person_id: "98794"
     - department: "direction"
       role: "director"
       name: "Les Waters"
@@ -385,7 +389,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| playwright | Sarah Ruhl |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

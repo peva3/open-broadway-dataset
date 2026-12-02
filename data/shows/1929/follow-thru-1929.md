@@ -770,6 +770,10 @@ people:
       role: "Conductor"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -1105,7 +1109,6 @@ No orchestra credits recorded.
 | Musician | Billy Artzt, Bobby Dolan, Carl Loeffler, Charles Springer, David Rose, Harry Gompers, Hayden Sheppard, Irving Prager, Jack Scherr, Manny Klein, Max Weiser, Mel Franza, Nat Kass, Perry Billitzer, Rudy Sims, Sam Gurski, Sol Deutsch, Tom Gott |
 | Technical Staff | George Dunlap |
 | alfred goodman's musical ensemble | Max Weiser |
-| bookwriter | Laurence Schwab |
 
 ## Box Office
 

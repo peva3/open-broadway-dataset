@@ -56,6 +56,18 @@ people:
       role: "Incidental Music"
       name: "Billy Goldenberg"
       person_id: "11523"
+    - department: "writing"
+      role: "playwright"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "writing"
+      role: "Writer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "writing"
+      role: "Writer"
+      name: "Elaine May"
+      person_id: "28908"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -330,8 +342,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Supervisor Copyist | Mathilde Pincus |
-| Writer | Elaine May, Mike Nichols |
-| playwright | Mike Nichols |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -518,6 +518,14 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jack Heifner"
+      person_id: "50324"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Jerry Belson"
+      person_id: "54886"
     - department: "direction"
       role: "director"
       name: "Howard Ashman"
@@ -801,10 +809,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1004,10 +1012,8 @@ No orchestra credits recorded.
 | Music | Marvin Hamlisch |
 | Orchestra | Al Hunt, Andy Drelles, Ann Yarbrough, Anthony Cecere, Brian O'Flaherty, Caryl Paisner, Clarissa Howell, Dean Plank, Dennis Elliott, Eileen Folson, Eugene Scholtens, Francis Bonny, Jack Gale, John Beal, John J Moses, Les Scott, Lorraine Wolf, Marilyn Reynolds, Michael Berkowitz, Nicholas Cerrato, Ron Melrose, Ronald Sell, Steve Marzullo, Steve Uscher |
 | Technical Supervisor | Theatrical Services, Inc. |
-| bookwriter | Jack Heifner |
 | music contractor | Mike Berkowitz |
 | settings | Douglas W Schmidt |
-| source material (based on screenplay) | Jerry Belson |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 

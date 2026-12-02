@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jeanne Welty"
+      person_id: "54054"
+    - department: "writing"
+      role: "Writer"
+      name: "Jeanne Welty"
+      person_id: "54054"
     - department: "direction"
       role: "director"
       name: "Jeanne Welty"
@@ -191,10 +199,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jeanne Welty |
-| playwright | Jeanne Welty |
+No other credits credits recorded.
 
 ## Box Office
 

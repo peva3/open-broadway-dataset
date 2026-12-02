@@ -142,6 +142,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Chase"
+      person_id: "75666"
+    - department: "writing"
+      role: "Playwright"
+      name: "Mary Chase"
+      person_id: "75666"
     - department: "direction"
       role: "director"
       name: "Scott Ellis"
@@ -561,12 +569,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Coach | Kate Wilson |
 | Magic Consultant | Peter Samelson |
-| Playwright | Mary Chase |
 | Produced in Association with | Don Gregory |
 | Production Photographer | Joan Marcus |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | David Rockwell |
-| playwright | Mary Chase |
 | technical supervisor | Steve Beers |
 
 ## Box Office

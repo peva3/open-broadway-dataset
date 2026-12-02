@@ -209,6 +209,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Charles March"
+      person_id: "16695"
+    - department: "writing"
+      role: "Writer"
+      name: "Charles March"
+      person_id: "16695"
     - department: "direction"
       role: "director (staging)"
       name: "Felix Weissberger"
@@ -401,10 +409,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Charles March |
-| playwright | Charles March |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -119,6 +119,14 @@ people:
       role: "Incidental Music"
       name: "Will Irwin"
       person_id: "109984"
+    - department: "writing"
+      role: "playwright"
+      name: "A B Sheffrin"
+      person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A B Sheffrin"
+      person_id: "122"
     - department: "direction"
       role: "director"
       name: "John Larson"
@@ -344,10 +352,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | A B Sheffrin |
-| playwright | A B Sheffrin |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -343,6 +343,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Baldwin"
+      person_id: "51193"
+    - department: "writing"
+      role: "Writer"
+      name: "James Baldwin"
+      person_id: "51193"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -677,10 +685,8 @@ No orchestra credits recorded.
 | Creative Consultant | Jerome Smith |
 | Musical Coordinator | Robert Cordier |
 | Production Design | Feder |
-| Writer | James Baldwin |
 | creative consultant | Jerome Smith |
 | musical coordinator | Robert Cordier |
-| playwright | James Baldwin |
 | theatre owner / operator | Inc. Anta |
 
 ## Box Office

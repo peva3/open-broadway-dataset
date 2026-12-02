@@ -139,6 +139,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Catherine Turney"
+      person_id: "15471"
+    - department: "writing"
+      role: "Writer"
+      name: "Catherine Turney"
+      person_id: "15471"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerry Horwin"
+      person_id: "pbp-jerryhorwin"
     - department: "direction"
       role: "director"
       name: "Otto L Preminger"
@@ -359,9 +371,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Maurice Nitke |
-| Writer | Catherine Turney, Jerry Horwin |
 | assistant to mr. oenslager | Isaac Benesch |
-| playwright | Catherine Turney |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

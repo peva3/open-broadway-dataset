@@ -249,6 +249,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Wesker"
+      person_id: "6754"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Wesker"
+      person_id: "6754"
     - department: "direction"
       role: "assistant to the director"
       name: "Braham Murray"
@@ -538,8 +546,6 @@ No orchestra credits recorded.
 | Drill Instruction | R. Brittain, M.B.E. |
 | Production Design | Jocelyn Herbert |
 | Production Supervisor | Ed Wittstein |
-| Writer | Arnold Wesker |
-| playwright | Arnold Wesker |
 | production supervisor | Ed Wittstein |
 
 ## Box Office

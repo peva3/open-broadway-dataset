@@ -111,6 +111,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martha Gellhorn"
+      person_id: "75089"
+    - department: "writing"
+      role: "Writer"
+      name: "Martha Gellhorn"
+      person_id: "75089"
+    - department: "writing"
+      role: "Writer"
+      name: "Virginia Cowles"
+      person_id: "pbp-virginiacowles"
     - department: "direction"
       role: "director"
       name: "Wallace Douglas"
@@ -294,10 +306,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martha Gellhorn, Virginia Cowles |
-| playwright | Martha Gellhorn |
+No other credits credits recorded.
 
 ## Box Office
 

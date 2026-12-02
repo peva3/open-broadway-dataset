@@ -47,7 +47,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Burns"
+      person_id: "6887"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Burns"
+      person_id: "6887"
   producers:
     - role: "producer"
       name: "Joseph Harris"
@@ -190,10 +198,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arthur Burns |
-| playwright | Arthur Burns |
+No other credits credits recorded.
 
 ## Box Office
 

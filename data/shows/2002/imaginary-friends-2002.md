@@ -227,6 +227,14 @@ people:
       role: "Musical Supervisor"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "writing"
+      role: "playwright"
+      name: "Nora Ephron"
+      person_id: "85185"
+    - department: "writing"
+      role: "Playwright"
+      name: "Nora Ephron"
+      person_id: "85185"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -789,13 +797,11 @@ No guest appearances recorded.
 | Music Preparation | JoAnn Kane Music Service |
 | Musical Coordinator | Michael Keller |
 | Photographer | Joan Marcus |
-| Playwright | Nora Ephron |
 | Synthesizer Programmer | Bruce Samuels |
 | Technical Supervisor | Full Stage Productions, LLC |
 | creative consultant | Mary Pat Walsh |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Michael Keller |
-| playwright | Nora Ephron |
 | production photographer | Joan Marcus |
 | technical supervisor | Theatresmith Inc |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -481,6 +481,22 @@ people:
       role: "Vocal Arrangements"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Billy Wilder"
+      person_id: "11635"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Robert Thoeren"
+      person_id: "94891"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "associate choreographer"
       name: "Bert Michaels"
@@ -811,10 +827,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1023,16 +1039,12 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Production Associate | Samuel Liff |
 | Supervisor Music Copyist | Thomas Brown |
-| Writer | Peter Stone |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. colt | Domingo Rodriguez |
 | assistant to mr. merrick | Helen Nickerson |
-| bookwriter | Peter Stone |
 | dance captain | Sandra Brewer |
 | production associate | Samuel Liff |
 | production photographer | Martha Swope |
-| source material (based on screenplay) | Billy Wilder |
-| source material (based on story) | Robert Thoeren |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

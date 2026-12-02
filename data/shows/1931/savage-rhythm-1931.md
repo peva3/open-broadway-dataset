@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Hamilton"
+      person_id: "44029"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Foster"
+      person_id: "85403"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Hamilton"
+      person_id: "44029"
     - department: "direction"
       role: "director"
       name: "Robert Burton"
@@ -311,10 +323,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Harry Hamilton, Norman Foster |
-| playwright | Harry Hamilton |
+No other credits credits recorded.
 
 ## Box Office
 

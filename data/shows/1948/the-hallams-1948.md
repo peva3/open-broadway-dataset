@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose Franken"
+      person_id: "96105"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "direction"
       role: "director (staging)"
       name: "Rose Franken"
@@ -310,8 +318,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Associate | Richard E French |
-| Writer | Rose Franken |
-| playwright | Rose Franken |
 | production associate | Richard E French |
 
 ## Box Office

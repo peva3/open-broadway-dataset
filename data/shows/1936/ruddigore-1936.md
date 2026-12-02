@@ -116,6 +116,14 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,8 +277,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Isidore Godfrey, Sir Arthur Sullivan |
-| Writer | W S Gilbert |
-| librettist | W S Gilbert |
 
 ## Box Office
 

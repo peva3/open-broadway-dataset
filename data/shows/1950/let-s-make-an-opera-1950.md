@@ -222,6 +222,10 @@ people:
       role: "Conductor"
       name: "Norman Del Mar"
       person_id: "85392"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Crozier"
+      person_id: "31137"
     - department: "direction"
       role: "director"
       name: "Marc Blitzstein"
@@ -444,7 +448,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Eric Crozier |
 | Music | Benjamin Britten |
-| Writer | Eric Crozier |
 
 ## Box Office
 

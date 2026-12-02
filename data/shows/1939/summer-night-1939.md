@@ -307,6 +307,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Vicki Baum"
+      person_id: "107087"
+    - department: "writing"
+      role: "Writer"
+      name: "Vicki Baum"
+      person_id: "107087"
+    - department: "writing"
+      role: "Writer"
+      name: "Benjamin F Glazer"
+      person_id: "9389"
     - department: "direction"
       role: "director (staging)"
       name: "Lee Strasberg"
@@ -510,10 +522,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Benjamin F Glazer, Vicki Baum |
-| playwright | Vicki Baum |
+No other credits credits recorded.
 
 ## Box Office
 

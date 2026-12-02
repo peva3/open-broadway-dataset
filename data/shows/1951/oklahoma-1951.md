@@ -401,6 +401,10 @@ people:
       role: "Music orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Lynn Riggs"
+      person_id: "70467"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -669,7 +673,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| source material (based on play) | Lynn Riggs |
 
 ## Box Office
 

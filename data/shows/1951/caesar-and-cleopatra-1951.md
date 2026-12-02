@@ -428,6 +428,14 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "writing"
+      role: "playwright"
+      name: "George Bernard Shaw"
+      person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -743,8 +751,6 @@ No orchestra credits recorded.
 | Orchestra Manager | Jessie Barclay |
 | Produced by Arrangement With | Laurence Olivier Productions, Ltd. |
 | Swordplay | Clement McCallin |
-| Writer | George Bernard Shaw |
-| playwright | George Bernard Shaw |
 
 ## Box Office
 

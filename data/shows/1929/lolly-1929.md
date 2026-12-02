@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Fanny Heaslip Lea"
+      person_id: "33446"
+    - department: "writing"
+      role: "Writer"
+      name: "Fanny Heaslip Lea"
+      person_id: "33446"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Greenough"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Fanny Heaslip Lea |
-| playwright | Fanny Heaslip Lea |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -426,6 +426,10 @@ people:
       role: "Vocal Arrangements"
       name: "AnnMarie Milazzo"
       person_id: "5475"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Frank Wedekind"
+      person_id: "36078"
     - department: "direction"
       role: "associate director"
       name: "Beatrice Terry"
@@ -1945,10 +1949,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2205,7 +2209,6 @@ No guest appearances recorded.
 | music copyist | Steven M Alper |
 | musical coordinator | Michael Keller |
 | production photographer | Joan Marcus |
-| source material (based on play) | Frank Wedekind |
 | technical supervisor | Neil A Mazella |
 
 ## Box Office

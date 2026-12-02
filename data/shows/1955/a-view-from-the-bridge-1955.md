@@ -167,6 +167,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "Director"
       name: "Martin Ritt"
@@ -426,8 +434,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featured Song ("Paper Doll") | Johnny Black |
-| Writer | Arthur Miller |
-| playwright | Arthur Miller |
 
 ## Box Office
 

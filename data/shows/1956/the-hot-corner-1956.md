@@ -132,6 +132,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Allen Boretz"
+      person_id: "3743"
+    - department: "writing"
+      role: "Writer"
+      name: "Allen Boretz"
+      person_id: "3743"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruby Sully Boretz"
+      person_id: "pbp-rubysullyboretz"
     - department: "direction"
       role: "director"
       name: "Sam Levene"
@@ -342,10 +354,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Allen Boretz, Ruby Sully Boretz |
-| playwright | Allen Boretz |
+No other credits credits recorded.
 
 ## Box Office
 

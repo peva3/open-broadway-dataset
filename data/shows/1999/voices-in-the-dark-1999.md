@@ -113,6 +113,14 @@ people:
       role: "composer (incidental music)"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "playwright"
+      name: "John Pielmeier"
+      person_id: "58345"
+    - department: "writing"
+      role: "Playwright"
+      name: "John Pielmeier"
+      person_id: "58345"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -505,13 +513,11 @@ No orchestra credits recorded.
 | Original Music | Robert Waldman |
 | Originally Commissioned and Produced by | ACT Theatre |
 | Photographer | Carol Rosegg |
-| Playwright | John Pielmeier |
 | Pre-Broadway Tryout at the Rich Forum | Stamford Center for the Arts |
 | Produced in Association with | Mindy Utay, Steven Rappaport |
 | Show Promotions | Prism Production Services, LLC |
 | Special Effects Design Associate | Dominic McGill |
 | Technical Supervisior | Unitech II, Corp |
-| playwright | John Pielmeier |
 | public relations | Jeffrey Richards Associates |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

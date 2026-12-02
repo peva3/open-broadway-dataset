@@ -202,6 +202,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "director"
       name: "Michael Montel"
@@ -509,7 +513,6 @@ No orchestra credits recorded.
 | Produced in Association with | Robert V Straus |
 | The Revised Version of the Pulitzer-Prize Winning Comedy "Picnic" By | William Inge |
 | assistant to messrs. brown & holt | Amos Abrams |
-| playwright | William Inge |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

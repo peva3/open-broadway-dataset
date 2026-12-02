@@ -831,6 +831,10 @@ people:
       role: "Orchestration"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Laurence Schwab"
+      person_id: "65142"
     - department: "direction"
       role: "director"
       name: "Bobby Connolly"
@@ -1132,7 +1136,6 @@ No orchestra credits recorded.
 | Book | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Sigmund Romberg |
-| bookwriter | Laurence Schwab |
 
 ## Box Office
 

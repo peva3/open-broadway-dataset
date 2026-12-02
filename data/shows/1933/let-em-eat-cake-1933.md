@@ -740,6 +740,10 @@ people:
       role: "Orchestration"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
     - department: "direction"
       role: "director (book staging)"
       name: "George S Kaufman"
@@ -1031,7 +1035,6 @@ No orchestra credits recorded.
 | Dances and Ensembles | Eugene Van Grona, Ned McGurn |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| bookwriter | Morrie Ryskind |
 
 ## Box Office
 

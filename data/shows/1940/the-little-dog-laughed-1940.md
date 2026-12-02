@@ -33,6 +33,10 @@ people:
       role: "composer/lyricist"
       name: "Harold Rome"
       person_id: "43412"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Schrank"
+      person_id: "60001"
   producers: []
   crew: []
   orchestra: []
@@ -172,9 +176,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Joseph Schrank |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -747,6 +747,10 @@ people:
       role: "Musical Supervisor"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "assistant choreographer"
       name: "Lisa Shriver"
@@ -2144,10 +2148,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2483,7 +2487,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Bruce Samuels |
 | assistant to mr. gallo | Maura Sheridan |
 | assistant to mr. laing | Michael Zecker |
-| bookwriter | Peter Stone |
 | concert master | Joel Pitchon |
 | dance captain | Peter Kapetan |
 | dialect coach | Deborah Hecht |

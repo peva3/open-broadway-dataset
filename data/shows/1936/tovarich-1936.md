@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "writing"
+      role: "English Adaptation"
+      name: "Robert E Sherwood"
+      person_id: "94033"
     - department: "direction"
       role: "Director"
       name: "Gilbert Miller"
@@ -363,11 +375,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| English Adaptation | Robert E Sherwood |
 | Orchestra and Arrangements | Alexander Haas |
 | Theatre Owner / Operator | The Plymouth Theatre Corporation |
-| Writer | Jacques Deval |
-| playwright | Jacques Deval |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

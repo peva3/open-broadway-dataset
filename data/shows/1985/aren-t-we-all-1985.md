@@ -193,6 +193,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "David Filman"
       person_id: "21730"
+    - department: "writing"
+      role: "playwright"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
@@ -612,8 +620,6 @@ No orchestra credits recorded.
 | London Production Photographer | Zoë Dominic |
 | New York Production Photographer | Martha Swope |
 | Produced in Association with | Duncan C Weldon, Jerome Minskoff, Lionel Becker, Paul Gregg |
-| Writer | Frederick Lonsdale |
-| playwright | Frederick Lonsdale |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

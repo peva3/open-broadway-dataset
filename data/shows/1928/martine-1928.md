@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Jacques Bernard"
+      person_id: "53827"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Jacques Bernard"
+      person_id: "53827"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Boleslavsky"
@@ -225,8 +233,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Helen Grayson |
-| Writer | Jean Jacques Bernard |
-| playwright | Jean Jacques Bernard |
 
 ## Box Office
 

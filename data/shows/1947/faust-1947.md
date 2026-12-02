@@ -106,6 +106,14 @@ people:
       role: "Musical Director"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "writing"
+      role: "Libretto"
+      name: "L Barbier"
+      person_id: "pbp-lbarbier"
+    - department: "writing"
+      role: "Libretto"
+      name: "Michel Carré"
+      person_id: "79334"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -290,7 +298,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | L Barbier, Michel Carré |
 | Music | Charles Gounod |
 
 ## Box Office

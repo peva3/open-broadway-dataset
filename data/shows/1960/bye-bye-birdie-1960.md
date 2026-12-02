@@ -747,6 +747,10 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "associate choreographer"
       name: "Gene Bayliss"
@@ -1092,10 +1096,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1341,7 +1345,6 @@ No orchestra credits recorded.
 | Vocal Coach | Dori Davis |
 | assistant to mr. champion | Tony Mordente |
 | assistant to mr. white | Elinor Robbins |
-| bookwriter | Michael Stewart |
 | music contractor | Stanley Fishelson |
 | production assistant | Dorian Granowski |
 | production coordinator | Duane Camp |

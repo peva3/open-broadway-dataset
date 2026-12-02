@@ -139,6 +139,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Langdon Mitchell"
+      person_id: "64587"
+    - department: "writing"
+      role: "Writer"
+      name: "Langdon Mitchell"
+      person_id: "64587"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Sircom"
@@ -302,10 +310,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Langdon Mitchell |
-| playwright | Langdon Mitchell |
+No other credits credits recorded.
 
 ## Box Office
 

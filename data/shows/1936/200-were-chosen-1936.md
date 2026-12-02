@@ -265,6 +265,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ellsworth Prouty Conkle"
+      person_id: "30118"
+    - department: "writing"
+      role: "Writer"
+      name: "Ellsworth Prouty Conkle"
+      person_id: "30118"
     - department: "direction"
       role: "director (staging)"
       name: "J Edward Shugrue"
@@ -464,10 +472,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ellsworth Prouty Conkle |
-| playwright | Ellsworth Prouty Conkle |
+No other credits credits recorded.
 
 ## Box Office
 

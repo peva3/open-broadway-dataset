@@ -266,6 +266,18 @@ people:
       role: "Incidental Music"
       name: "Ray Perkins"
       person_id: "91595"
+    - department: "writing"
+      role: "playwright"
+      name: "Fulton Oursler"
+      person_id: "37238"
+    - department: "writing"
+      role: "Writer"
+      name: "Lowell Brentano"
+      person_id: "pbp-lowellbrentano"
+    - department: "writing"
+      role: "Writer"
+      name: "Fulton Oursler"
+      person_id: "37238"
     - department: "direction"
       role: "director"
       name: "Albert Lewis"
@@ -511,8 +523,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Overture | Tivoli Theatre Orchestra |
 | Scenery Painting | William Oden Waller |
-| Writer | Fulton Oursler, Lowell Brentano |
-| playwright | Fulton Oursler |
 
 ## Box Office
 

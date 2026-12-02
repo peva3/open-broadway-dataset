@@ -327,6 +327,10 @@ people:
       role: "Vocal & Dance Arranger"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Richard Bissell"
+      person_id: "92528"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -1212,10 +1216,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1443,7 +1447,6 @@ No guest appearances recorded.
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
-| source material (based on novel) | Richard Bissell |
 | synthesizer programmer | Andrew Barrett |
 
 ## Box Office

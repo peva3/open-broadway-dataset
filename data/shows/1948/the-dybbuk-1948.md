@@ -55,6 +55,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "S Ansky"
+      person_id: "97585"
+    - department: "writing"
+      role: "Writer"
+      name: "S Ansky"
+      person_id: "97585"
     - department: "direction"
       role: "director"
       name: "Eugene Vakhtangov"
@@ -235,8 +243,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | H. N. Bialik |
-| Writer | S Ansky |
-| playwright | S Ansky |
 
 ## Box Office
 

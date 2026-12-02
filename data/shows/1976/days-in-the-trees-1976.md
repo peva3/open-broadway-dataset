@@ -109,6 +109,14 @@ people:
       role: "Incidental Music"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "writing"
+      role: "playwright"
+      name: "Marguerite Duras"
+      person_id: "72946"
+    - department: "writing"
+      role: "Writer"
+      name: "Marguerite Duras"
+      person_id: "72946"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
@@ -347,8 +355,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Sonia Orwell |
-| Writer | Marguerite Duras |
-| playwright | Marguerite Duras |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

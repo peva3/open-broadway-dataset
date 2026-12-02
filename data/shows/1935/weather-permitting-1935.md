@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edward Sargent Brown"
+      person_id: "28271"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Sargent Brown"
+      person_id: "28271"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Sargent Brown"
@@ -245,10 +253,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Edward Sargent Brown |
-| playwright | Edward Sargent Brown |
+No other credits credits recorded.
 
 ## Box Office
 

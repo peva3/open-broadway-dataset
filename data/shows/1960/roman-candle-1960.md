@@ -175,6 +175,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sidney Sheldon"
+      person_id: "100169"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney Sheldon"
+      person_id: "100169"
     - department: "direction"
       role: "director"
       name: "David Pressman"
@@ -406,10 +414,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sidney Sheldon |
-| playwright | Sidney Sheldon |
+No other credits credits recorded.
 
 ## Box Office
 

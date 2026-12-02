@@ -154,6 +154,14 @@ people:
       role: "composer (original music)"
       name: "Sam Jackson"
       person_id: "98115"
+    - department: "writing"
+      role: "playwright"
+      name: "Brian Friel"
+      person_id: "12854"
+    - department: "writing"
+      role: "Playwright"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director of production (the mccarter theatre center)"
       name: "David York"
@@ -498,10 +506,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -657,11 +665,9 @@ No orchestra credits recorded.
 | Dialect Consultant | Charlotte Fleck |
 | Original Music | Sam Jackson |
 | Photographer | Joan Marcus |
-| Playwright | Brian Friel |
 | Production Staff | Actors' Equity Association |
 | automated lighting programmer | Marc Polimeni |
 | dialect consultant | Charlotte Fleck |
-| playwright | Brian Friel |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

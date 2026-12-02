@@ -158,6 +158,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Herbert Ross"
@@ -405,10 +413,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -543,12 +551,10 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Supervisor | Martin Herzer |
 | World Premiere | Center Theatre Group |
-| Writer | Neil Simon |
 | assistant to mr. ritman | Carole Lee Carroll |
 | assistant to mr. ross | Tony Elmaleh |
 | assistant to mr. taylor | Lawrence Friedman |
 | assistant to ms. musser | Rick Belzer |
-| playwright | Neil Simon |
 | production photographer | Martha Swope |
 | production supervisor | Martin Herzer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -469,6 +469,18 @@ people:
       role: "Choral Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "playwright"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
+    - department: "writing"
+      role: "Writer"
+      name: "Arnold Sundgaard"
+      person_id: "6748"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "direction"
       role: "choreographer"
       name: "Felicia Sorel"
@@ -707,10 +719,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Arnold Sundgaard, Marc Connelly |
-| playwright | Arnold Sundgaard |
+No other credits credits recorded.
 
 ## Box Office
 

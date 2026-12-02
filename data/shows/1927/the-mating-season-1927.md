@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "William A Grew"
+      person_id: "110152"
+    - department: "writing"
+      role: "Writer"
+      name: "William A Grew"
+      person_id: "110152"
     - department: "direction"
       role: "director"
       name: "William A Grew"
@@ -297,8 +305,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Dave Chasen |
-| Writer | William A Grew |
-| playwright | William A Grew |
 
 ## Box Office
 

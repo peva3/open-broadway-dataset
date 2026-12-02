@@ -125,6 +125,14 @@ people:
       role: "composer (original music)"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "writing"
+      role: "playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -671,12 +679,10 @@ No orchestra credits recorded.
 | General Management Associate | Jeromy Smith |
 | In Association with | JAM Theatricals, Jamie deRoy, Jujamcyn Theaters, Terri B. Childs, Timothy Childs |
 | Original Music | Richard Woodbury |
-| Playwright | Eugene O'Neill |
 | Previously Produced | The Goodman Theatre |
 | Production Photographer | Liz Lauren |
 | Technical Supervisor | Larry Morley |
 | dialect coach | Patricia Fletcher |
-| playwright | Eugene O'Neill |
 | production photographer | Liz Lauren |
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

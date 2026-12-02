@@ -118,6 +118,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Aleen Leslie"
+      person_id: "2409"
+    - department: "writing"
+      role: "Writer"
+      name: "Aleen Leslie"
+      person_id: "2409"
     - department: "design"
       role: "scenic designer"
       name: "Phil Raiguel"
@@ -278,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Aleen Leslie |
-| playwright | Aleen Leslie |
+No other credits credits recorded.
 
 ## Box Office
 

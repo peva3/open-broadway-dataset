@@ -586,6 +586,10 @@ people:
       role: "Orchestrator"
       name: "Eric Rogers"
       person_id: "31238"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Charles Dickens"
+      person_id: "16173"
     - department: "direction"
       role: "assistant to the director"
       name: "Larry Oaks"
@@ -1017,10 +1021,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1251,7 +1255,6 @@ No orchestra credits recorded.
 | assistant to mr. hartley | Warren Lyons |
 | music contractor | Morris Stonzek |
 | production supervisor | Neil Hartley |
-| source material (based on novel) | Charles Dickens |
 | staff associate | Sylvia Schwartz |
 | technical supervisor | Ian Albery |
 | theatre owner / operator | The Shubert Organization |

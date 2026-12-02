@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anatole France"
+      person_id: "4488"
+    - department: "writing"
+      role: "Writer"
+      name: "Anatole France"
+      person_id: "4488"
     - department: "direction"
       role: "director"
       name: "Jane Keeler"
@@ -336,8 +344,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Anatole France |
-| playwright | Anatole France |
 
 ## Box Office
 

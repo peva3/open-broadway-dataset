@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sumner Locke Elliott"
+      person_id: "101987"
+    - department: "writing"
+      role: "Writer"
+      name: "Sumner Locke Elliott"
+      person_id: "101987"
     - department: "direction"
       role: "managing director"
       name: "Albert H Rosen"
@@ -331,8 +339,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Crew | Tricia Hurst |
-| Writer | Sumner Locke Elliott |
-| playwright | Sumner Locke Elliott |
 
 ## Box Office
 

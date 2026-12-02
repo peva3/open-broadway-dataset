@@ -111,6 +111,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Harry Tighe"
+      person_id: "44458"
+    - department: "writing"
+      role: "Writer"
+      name: "J. E. Harold Terry"
+      person_id: "pbp-jeharoldterry"
+    - department: "writing"
+      role: "Writer"
+      name: "Harry Tighe"
+      person_id: "44458"
+    - department: "writing"
+      role: "Source Material, From the Dutch"
+      name: "Jan Fabricius"
+      person_id: "pbp-janfabricius"
     - department: "direction"
       role: "director"
       name: "DA Clarke Smith"
@@ -270,11 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material, From the Dutch | Jan Fabricius |
-| Writer | Harry Tighe, J. E. Harold Terry |
-| playwright | Harry Tighe |
+No other credits credits recorded.
 
 ## Box Office
 

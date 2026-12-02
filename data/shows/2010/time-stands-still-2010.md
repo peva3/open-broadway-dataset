@@ -99,6 +99,14 @@ people:
       role: "composer (original music)"
       name: "Peter Golub"
       person_id: "89178"
+    - department: "writing"
+      role: "playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
+    - department: "writing"
+      role: "Playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -702,11 +710,9 @@ No orchestra credits recorded.
 | Original Music | Peter Golub |
 | Originally Commissioned and Produced by | Geffen Playhouse |
 | Photographer | Joan Marcus |
-| Playwright | Donald Margulies |
 | Produced by Special Arrangement with | Nelle Nugent, Wendy Federman |
 | Produced in Association with | Elisabeth Morten, Jack M. Dalgleish, Joe Sirola, Sharon A. Carr |
 | Technical Supervisor | Larry Morley |
-| playwright | Donald Margulies |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

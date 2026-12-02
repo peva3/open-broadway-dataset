@@ -102,6 +102,14 @@ people:
       role: "Incidental Music"
       name: "Maurice Jarre"
       person_id: "77171"
+    - department: "writing"
+      role: "playwright"
+      name: "Martha Morton"
+      person_id: "75137"
+    - department: "writing"
+      role: "Writer"
+      name: "Carlet de Chamberlain de Marivaux"
+      person_id: "pbp-carletdechamberlaindemarivaux"
     - department: "direction"
       role: "director (staging)"
       name: "Jean Vilar"
@@ -353,8 +361,6 @@ No orchestra credits recorded.
 | General Administrator of Theatre National Populaire | Jean Rouvet |
 | Produced in Association with | Government of the French Republic |
 | Secretary of Administration of Theatre National Populaire | Rejane Bansard |
-| Writer | Carlet de Chamberlain de Marivaux |
-| playwright | Martha Morton |
 
 ## Box Office
 

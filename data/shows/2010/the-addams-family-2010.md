@@ -455,6 +455,14 @@ people:
       role: "Additional Orchestrations"
       name: "Danny Troob"
       person_id: "21214"
+    - department: "writing"
+      role: "source material (based on characters)"
+      name: "Charles Addams"
+      person_id: "15881"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Rick Elice"
+      person_id: "93317"
     - department: "direction"
       role: "associate choreographer"
       name: "Dontee Kiehn"
@@ -1831,10 +1839,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2120,7 +2128,6 @@ No guest appearances recorded.
 | Reed 2 | Charles Pillow |
 | Reed 3 | Frank Santagata, Mark Thrasher |
 | Special Effects Design | Gregory Meeh |
-| bookwriter | Rick Elice |
 | concert master | Victoria Paterson |
 | creative consultant | Jerry Zaks |
 | dance captain | Liz Ramos |
@@ -2132,7 +2139,6 @@ No guest appearances recorded.
 | reed 1 | Erica Von+Kleist |
 | reed 2 | Charles Pillow |
 | reed 3 | Mark Thrasher |
-| source material (based on characters) | Charles Addams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

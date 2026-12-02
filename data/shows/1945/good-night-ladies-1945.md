@@ -146,6 +146,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Cyrus Wood"
+      person_id: "20291"
+    - department: "writing"
+      role: "Writer"
+      name: "Cyrus Wood"
+      person_id: "20291"
+    - department: "writing"
+      role: "Adaptation from \"Ladies' Night\""
+      name: "Avery Hopwood"
+      person_id: "7831"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Clarke Lilley"
@@ -341,10 +353,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Adaptation from "Ladies' Night" | Avery Hopwood |
 | Adapted from "Ladies' Night" | Charlton Andrews |
-| Writer | Cyrus Wood |
-| playwright | Cyrus Wood |
 
 ## Box Office
 

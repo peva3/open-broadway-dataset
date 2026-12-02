@@ -412,6 +412,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Melvin Levy"
+      person_id: "78175"
+    - department: "writing"
+      role: "Writer"
+      name: "Melvin Levy"
+      person_id: "78175"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -652,8 +660,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | D.a. Doran Jr. |
-| Writer | Melvin Levy |
-| playwright | Melvin Levy |
 
 ## Box Office
 

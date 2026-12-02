@@ -216,6 +216,46 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "songwriter (\"white lexus\", \"move on\" and other songs)"
+      name: "Mike Doughty"
+      person_id: "79586"
+    - department: "writing"
+      role: "playwright (why should i vote)"
+      name: "Heritage School 12th"
+      person_id: "46768"
+    - department: "writing"
+      role: "playwright"
+      name: "Jeff Whitty"
+      person_id: "54242"
+    - department: "writing"
+      role: "Writer"
+      name: "Heritage School 12th Grade Class"
+      person_id: "pbp-heritageschool12thgradeclass"
+    - department: "writing"
+      role: "Writer"
+      name: "Jeff Whitty"
+      person_id: "54242"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Shinn"
+      person_id: "18149"
+    - department: "writing"
+      role: "Writer"
+      name: "Warren Leight"
+      person_id: "109523"
+    - department: "writing"
+      role: "Writer"
+      name: "Chris Henchy"
+      person_id: "pbp-chrishenchy"
+    - department: "writing"
+      role: "Writer"
+      name: "Julia Jordan"
+      person_id: "pbp-juliajordan"
+    - department: "writing"
+      role: "Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
     - department: "direction"
       role: "director (\"why should i vote\")"
       name: "Alison Talis"
@@ -435,7 +475,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| songwriter ("white lexus", "move on" and other songs) | Mike Doughty |
 
 ## Direction and Choreography
 
@@ -475,10 +517,6 @@ No orchestra credits recorded.
 | --- | --- |
 | "White Lexus", "Move On" and Other Songs Written and Performed by | Mike Doughty |
 | Produced In Association With | moxie pictures |
-| Writer | Chris Henchy, Christopher Shinn, David Lindsay Abaire, Heritage School 12th Grade Class, Jeff Whitty, Julia Jordan, Warren Leight |
-| playwright | Jeff Whitty |
-| playwright (why should i vote) | Heritage School 12th |
-| songwriter ("white lexus", "move on" and other songs) | Mike Doughty |
 
 ## Box Office
 

@@ -561,6 +561,10 @@ people:
       role: "Music Orchestrator"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Alan Paton"
+      person_id: "1904"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -743,10 +747,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -930,7 +934,6 @@ No orchestra credits recorded.
 | Book | Maxwell Anderson |
 | Lyrics | Maxwell Anderson |
 | Music | Kurt Weill |
-| source material (based on novel) | Alan Paton |
 
 ## Box Office
 

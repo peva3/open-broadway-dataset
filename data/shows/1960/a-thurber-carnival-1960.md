@@ -220,6 +220,14 @@ people:
       role: "composer"
       name: "Don Elliott"
       person_id: "23954"
+    - department: "writing"
+      role: "sketches"
+      name: "James Thurber"
+      person_id: "52219"
+    - department: "writing"
+      role: "Writer"
+      name: "James Thurber"
+      person_id: "52219"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -484,8 +492,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on works | James Thurber |
 | Men's Costumes | Ramsé Stevens |
-| Writer | James Thurber |
-| sketches | James Thurber |
 
 ## Box Office
 

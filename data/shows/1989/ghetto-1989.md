@@ -275,6 +275,22 @@ people:
       role: "Musical Director"
       name: "William Schimmel"
       person_id: "111461"
+    - department: "writing"
+      role: "adaptation"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joshua Sobol"
+      person_id: "60376"
+    - department: "writing"
+      role: "source material (based on original)"
+      name: "Kathleen Komar"
+      person_id: "62503"
+    - department: "writing"
+      role: "Writer"
+      name: "Joshua Sobol"
+      person_id: "60376"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -508,10 +524,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -674,11 +690,7 @@ No orchestra credits recorded.
 | Translation Commissioned by and London Premiere | National Theatre |
 | Translator | David Lan |
 | Ventriloquism Coach | George Schindler |
-| Writer | Joshua Sobol |
-| adaptation | Jack Viertel |
-| bookwriter | Joshua Sobol |
 | fight captain | William Verderber |
-| source material (based on original) | Kathleen Komar |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

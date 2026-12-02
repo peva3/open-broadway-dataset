@@ -204,6 +204,14 @@ people:
       role: "Incidental Music"
       name: "Dominic Muldowney"
       person_id: "23875"
+    - department: "writing"
+      role: "playwright"
+      name: "Michael Frayn"
+      person_id: "78673"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "director"
       name: "Christopher Morahan"
@@ -481,10 +489,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -632,8 +640,6 @@ No orchestra credits recorded.
 | Photographer | Frederic Ohringer |
 | Produced in association with | National Theatre |
 | Technical Supervisor | Jeremiah Harris Associates |
-| Writer | Michael Frayn |
-| playwright | Michael Frayn |
 | production photographer | Frederic Ohringer |
 | sound consultant | Tom Angelotti |
 | technical supervisor | Jeremiah Harris Associates |

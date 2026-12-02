@@ -553,6 +553,14 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Leonard Gershe"
+      person_id: "66376"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Max Brand"
+      person_id: "77302"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -1030,9 +1038,7 @@ No orchestra credits recorded.
 | Production Design | Oliver Smith |
 | assistant to mr. kidd | Deedee Wood |
 | assistant to mr. rome | Karen Gustafson |
-| bookwriter | Leonard Gershe |
 | music contractor | Morris Stonzek |
-| source material (based on story) | Max Brand |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

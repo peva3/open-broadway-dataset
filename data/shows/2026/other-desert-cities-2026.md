@@ -121,6 +121,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Playwright"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
     - department: "direction"
       role: "Director"
       name: "Joe Mantello"
@@ -456,7 +460,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Justin Ellington |
 | Photographer | Joan Marcus |
-| Playwright | Jon Robin Baitz |
 | Produced in Association with | Bob Boyett |
 | Rachel Griffiths is appearing with the permission of | Actors' Equity Association |
 | Set Design | John Lee Beatty |

@@ -514,6 +514,14 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Frank S Nugent"
+      person_id: "35926"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert E McEnroe"
+      person_id: "94030"
     - department: "direction"
       role: "director"
       name: "Jack Cole"
@@ -808,9 +816,7 @@ No orchestra credits recorded.
 | Lyrics | Johnny Burke |
 | Music | Johnny Burke |
 | Music Arrangements | Robert Ginzler |
-| bookwriter | Robert E McEnroe |
 | settings/costumes | Rouben Ter Arutunian |
-| source material (based on film) | Frank S Nugent |
 
 ## Box Office
 

@@ -414,6 +414,10 @@ people:
       role: "Bow Music Orchestration"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joseph Dougherty"
+      person_id: "59551"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -972,10 +976,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1207,7 +1211,6 @@ No guest appearances recorded.
 | Music | Stephen Flaherty |
 | Music Copying | Emily Grishman Music Preparation |
 | Produced in Association with | AT&amp;T OnStage ® |
-| bookwriter | Joseph Dougherty |
 | dance captain | Robert Ashford |
 | fight captain | Michael McGrath |
 | lct dramaturg | Anne Cattaneo |

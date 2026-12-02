@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Klein"
+      person_id: "94354"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Klein"
+      person_id: "94354"
     - department: "direction"
       role: "Artistic Director"
       name: "Theodore Mann"
@@ -190,10 +198,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Klein |
-| playwright | Robert Klein |
+No other credits credits recorded.
 
 ## Box Office
 

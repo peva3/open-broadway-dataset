@@ -202,6 +202,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Frederico Garcia Lorca"
+      person_id: "37109"
+    - department: "writing"
+      role: "Writer"
+      name: "Federico Garcia Lorca"
+      person_id: "33570"
+    - department: "writing"
+      role: "Setting Designed from Sketches by"
+      name: "Santiago Ontanon"
+      person_id: "pbp-santiagoontanon"
     - department: "direction"
       role: "director (staging)"
       name: "Irene Lewisohn"
@@ -387,10 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Setting Designed from Sketches by | Santiago Ontanon |
 | Translator | José A. Weissman |
-| Writer | Federico Garcia Lorca |
-| playwright | Frederico Garcia Lorca |
 
 ## Box Office
 

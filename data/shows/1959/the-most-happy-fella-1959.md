@@ -544,6 +544,14 @@ people:
       role: "Musical Director"
       name: "Abba Bogin"
       person_id: "513"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Sidney Howard"
+      person_id: "100109"
+    - department: "writing"
+      role: "Libretto"
+      name: "Frank Loesser"
+      person_id: "35685"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Arthur Partington"
@@ -861,11 +869,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Art Direction | Watson Barratt |
 | Entire production directed and supervised | Dania Krupska |
-| Libretto | Frank Loesser |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Technical Crew | Edward Flynn |
-| source material (based on film) | Sidney Howard |
 
 ## Box Office
 

@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Doty Hobart"
+      person_id: "25568"
+    - department: "writing"
+      role: "Writer"
+      name: "Doty Hobart"
+      person_id: "25568"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore J Hammerstein"
@@ -294,8 +302,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Painting | Joseph Teichner Studios |
-| Writer | Doty Hobart |
-| playwright | Doty Hobart |
 
 ## Box Office
 

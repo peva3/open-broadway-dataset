@@ -150,6 +150,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Osborne"
+      person_id: "58272"
+    - department: "writing"
+      role: "Writer"
+      name: "John Osborne"
+      person_id: "58272"
     - department: "direction"
       role: "director"
       name: "Anthony Page"
@@ -414,10 +422,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Osborne |
-| playwright | John Osborne |
+No other credits credits recorded.
 
 ## Box Office
 

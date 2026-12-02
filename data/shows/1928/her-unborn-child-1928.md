@@ -90,6 +90,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Grace Hayward"
+      person_id: "41552"
+    - department: "writing"
+      role: "Writer"
+      name: "Grace Hayward"
+      person_id: "41552"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard McKent Barnes"
+      person_id: "pbp-howardmckentbarnes"
     - department: "direction"
       role: "director (staging)"
       name: "Melville Burke"
@@ -246,10 +258,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Grace Hayward, Howard McKent Barnes |
-| playwright | Grace Hayward |
+No other credits credits recorded.
 
 ## Box Office
 

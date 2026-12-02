@@ -606,6 +606,10 @@ people:
       role: "Composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Justin Huntly McCarthy"
+      person_id: "61573"
     - department: "direction"
       role: "Director"
       name: "George Ermoloff"
@@ -853,7 +857,6 @@ No orchestra credits recorded.
 | Based on "If I Were King" | Justin Huntly McCarthy |
 | Book | Russell Janney |
 | Lyrics | Russell Janney |
-| source material (based on novel) | Justin Huntly McCarthy |
 
 ## Box Office
 

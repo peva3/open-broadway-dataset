@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Whoopi Goldberg"
+      person_id: "109812"
+    - department: "writing"
+      role: "Writer"
+      name: "Whoopi Goldberg"
+      person_id: "109812"
     - department: "design"
       role: "lighting designer"
       name: "Jennifer Tipton"
@@ -310,8 +318,6 @@ No orchestra credits recorded.
 | Literary Manager | Ginger Montel |
 | Production Supervisor | Mike Nichols |
 | Technical Supervisor | Theatrical Services, Inc. |
-| Writer | Whoopi Goldberg |
-| playwright | Whoopi Goldberg |
 | production supervisor | Mike Nichols |
 | technical supervisor | Inc. Theatrical Services |
 

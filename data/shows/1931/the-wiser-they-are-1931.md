@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sheridan Gibney"
+      person_id: "99767"
+    - department: "writing"
+      role: "Writer"
+      name: "Sheridan Gibney"
+      person_id: "99767"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -258,10 +266,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Sheridan Gibney |
-| playwright | Sheridan Gibney |
+No other credits credits recorded.
 
 ## Box Office
 

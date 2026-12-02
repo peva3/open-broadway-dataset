@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Augusta Gregory"
+      person_id: "64498"
     - department: "direction"
       role: "director"
       name: "David Elliott"
@@ -278,9 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| playwright | Augusta Gregory |
+No other credits credits recorded.
 
 ## Box Office
 

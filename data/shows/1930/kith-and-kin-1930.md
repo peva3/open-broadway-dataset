@@ -286,6 +286,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Wallace A Manheimer"
+      person_id: "108805"
+    - department: "writing"
+      role: "Writer"
+      name: "Wallace A Manheimer"
+      person_id: "108805"
     - department: "direction"
       role: "choreographer"
       name: "Esther Marofschick"
@@ -507,10 +515,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Wallace A Manheimer |
-| playwright | Wallace A Manheimer |
+No other credits credits recorded.
 
 ## Box Office
 

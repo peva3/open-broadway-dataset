@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "writing"
+      role: "Writer"
+      name: "Noel Taylor"
+      person_id: "85110"
     - department: "direction"
       role: "director (staging)"
       name: "Karl Nielson"
@@ -241,10 +249,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Noel Taylor |
-| playwright | Noel Taylor |
+No other credits credits recorded.
 
 ## Box Office
 

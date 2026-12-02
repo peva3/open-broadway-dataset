@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Everett Chantler"
+      person_id: "33057"
+    - department: "writing"
+      role: "Writer"
+      name: "Everett Chantler"
+      person_id: "33057"
     - department: "direction"
       role: "director"
       name: "Edward Broadley"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Everett Chantler |
-| playwright | Everett Chantler |
+No other credits credits recorded.
 
 ## Box Office
 

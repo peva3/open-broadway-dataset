@@ -382,6 +382,10 @@ people:
       role: "Vocal Arrangements"
       name: "David Friedman"
       person_id: "21746"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Jorge Amado"
+      person_id: "59278"
     - department: "direction"
       role: "assistant choreographer"
       name: "Joseph Pugliese"
@@ -752,7 +756,6 @@ No orchestra credits recorded.
 | Musical Coordinator | Martin Grupp |
 | dance captain | Frank Cruz |
 | musical coordinator | Marty Grupp |
-| source material (based on novel) | Jorge Amado |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

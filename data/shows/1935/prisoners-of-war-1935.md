@@ -111,6 +111,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "J R Ackerly"
+      person_id: "49700"
+    - department: "writing"
+      role: "Writer"
+      name: "J R Ackerly"
+      person_id: "49700"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
@@ -277,10 +285,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | J R Ackerly |
-| playwright | J R Ackerly |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -126,6 +126,14 @@ people:
       role: "Musical Director"
       name: "Henri Berchmann"
       person_id: "45892"
+    - department: "writing"
+      role: "playwright"
+      name: "Elswyth Thane"
+      person_id: "30462"
+    - department: "writing"
+      role: "Writer"
+      name: "Elswyth Thane"
+      person_id: "30462"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elswyth Thane |
-| playwright | Elswyth Thane |
+No other credits credits recorded.
 
 ## Box Office
 

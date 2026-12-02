@@ -300,6 +300,14 @@ people:
       role: "Incidental Music"
       name: "Jack Elliott"
       person_id: "50224"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe Masteroff"
+      person_id: "56412"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Miklos Laszlo"
+      person_id: "79675"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Carol Haney"
@@ -667,10 +675,8 @@ No orchestra credits recorded.
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Produced in Association with | Lawrence Kasha, Philip C McKenna |
-| bookwriter | Joe Masteroff |
 | dance captain | Jack Leigh |
 | settings/lighting | Jean Eckart |
-| source material (based on play) | Miklos Laszlo |
 
 ## Box Office
 

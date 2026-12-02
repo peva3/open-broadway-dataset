@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Grissmer"
+      person_id: "57598"
+    - department: "writing"
+      role: "Writer"
+      name: "John Grissmer"
+      person_id: "57598"
     - department: "direction"
       role: "director"
       name: "Stuart Bishop"
@@ -288,10 +296,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Grissmer |
-| playwright | John Grissmer |
+No other credits credits recorded.
 
 ## Box Office
 

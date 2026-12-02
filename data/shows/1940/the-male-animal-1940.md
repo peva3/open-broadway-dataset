@@ -125,6 +125,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "James Thurber"
+      person_id: "52219"
+    - department: "writing"
+      role: "Writer"
+      name: "James Thurber"
+      person_id: "52219"
+    - department: "writing"
+      role: "Writer"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "direction"
       role: "director (staging)"
       name: "Herman Shumlin"
@@ -301,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elliott Nugent, James Thurber |
-| playwright | James Thurber |
+No other credits credits recorded.
 
 ## Box Office
 

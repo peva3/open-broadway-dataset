@@ -358,6 +358,14 @@ people:
       role: "Musical Director"
       name: "William Daly"
       person_id: "110464"
+    - department: "writing"
+      role: "Source Material (\"Smilin' Through\")"
+      name: "Jane Cowl"
+      person_id: "52523"
+    - department: "writing"
+      role: "Source Material (\"Smilin' Though\")"
+      name: "Allan Langdon Martin"
+      person_id: "3687"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -594,8 +602,6 @@ No orchestra credits recorded.
 | Book | Brian Hooker |
 | Lyrics | Edward Heyman |
 | Music | Vincent Youmans |
-| Source Material ("Smilin' Though") | Allan Langdon Martin |
-| Source Material ("Smilin' Through") | Jane Cowl |
 
 ## Box Office
 

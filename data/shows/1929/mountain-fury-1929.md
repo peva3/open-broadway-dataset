@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "David Davidson Jr."
+      person_id: "21662"
+    - department: "writing"
+      role: "Writer"
+      name: "David Davidson Jr."
+      person_id: "21662"
     - department: "direction"
       role: "director (staging)"
       name: "E J Blunkall"
@@ -246,10 +254,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | David Davidson Jr. |
-| playwright | David Davidson Jr. |
+No other credits credits recorded.
 
 ## Box Office
 

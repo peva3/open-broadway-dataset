@@ -318,6 +318,14 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -584,10 +592,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -763,11 +771,9 @@ No orchestra credits recorded.
 | Music | Stephen Sondheim |
 | Photographer | Martha Swope |
 | Production Coordinator | Arthur Masella |
-| bookwriter | George Furth |
 | dance captain | Janie Gleason |
 | production coordinator | Arthur Masella |
 | production photographer | Martha Swope |
-| source material (based on play) | George S Kaufman |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

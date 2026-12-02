@@ -153,6 +153,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edwin Milton Royle"
+      person_id: "28550"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin Milton Royle"
+      person_id: "28550"
     - department: "direction"
       role: "director"
       name: "Calvin Thomas"
@@ -321,8 +329,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramatized from "Idyll" by | Alfred Lord Tennyson |
-| Writer | Edwin Milton Royle |
-| playwright | Edwin Milton Royle |
 
 ## Box Office
 

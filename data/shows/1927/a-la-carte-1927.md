@@ -468,6 +468,14 @@ people:
       role: "Orchestrator"
       name: "Charles Grant"
       person_id: "16369"
+    - department: "writing"
+      role: "bookwriter"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "writing"
+      role: "Sketch Staging"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "direction"
       role: "director (staging)"
       name: "George Kelly"
@@ -482,10 +490,6 @@ people:
       person_id: "104115"
     - department: "direction"
       role: "Staging"
-      name: "George Kelly"
-      person_id: "38959"
-    - department: "direction"
-      role: "Sketch Staging"
       name: "George Kelly"
       person_id: "38959"
     - department: "design"
@@ -678,7 +682,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Sketch Staging | George Kelly |
 | Staging | George Kelly |
 | ballet staging | Theodore Bekefi |
 | dance/ensemble staging | Sam Rose |
@@ -713,7 +716,6 @@ No orchestra credits recorded.
 | Book | George Kelly |
 | Lyrics | Creamer and Johnson, Henry Creamer, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
 | Music | Creamer and Johnson, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
-| bookwriter | George Kelly |
 | vocal harmony arrangements (giersdorf sisters) | Arthur Johnston |
 
 ## Box Office

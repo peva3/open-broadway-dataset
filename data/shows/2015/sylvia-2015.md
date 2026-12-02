@@ -81,6 +81,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "AR Gurney"
+      person_id: "429"
+    - department: "writing"
+      role: "Playwright"
+      name: "AR Gurney"
+      person_id: "429"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -545,11 +553,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Greg Pliska |
 | Physicality Consultant | Nathan Peck |
-| Playwright | AR Gurney |
 | Production Management | Hudson Theatrical Associates |
 | Production Photographer | Joan Marcus |
 | Technical Supervisor | Hudson Theatrical Associates |
-| playwright | AR Gurney |
 
 ## Box Office
 

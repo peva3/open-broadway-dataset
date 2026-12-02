@@ -83,6 +83,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Mary Parkington"
+      person_id: "76163"
+    - department: "writing"
+      role: "Writer"
+      name: "Mary Parkington"
+      person_id: "76163"
     - department: "direction"
       role: "director"
       name: "Charlton Barnes"
@@ -245,8 +253,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Mary Parkington |
-| playwright | Mary Parkington |
 
 ## Box Office
 

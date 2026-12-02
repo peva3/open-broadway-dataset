@@ -181,6 +181,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robertson Davies"
+      person_id: "95110"
+    - department: "writing"
+      role: "Writer"
+      name: "Robertson Davies"
+      person_id: "95110"
     - department: "direction"
       role: "director"
       name: "Tyrone Guthrie"
@@ -404,8 +412,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Canadian Theatre Exchange, Ltd. |
 | Produced in Association with | Don Herbert |
-| Writer | Robertson Davies |
-| playwright | Robertson Davies |
 
 ## Box Office
 

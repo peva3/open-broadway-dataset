@@ -250,6 +250,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lawton Campbell"
+      person_id: "65424"
+    - department: "writing"
+      role: "Writer"
+      name: "Lawton Campbell"
+      person_id: "65424"
     - department: "direction"
       role: "director"
       name: "Mabel Brownell"
@@ -428,10 +436,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lawton Campbell |
-| playwright | Lawton Campbell |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -286,6 +286,14 @@ people:
       role: "Incidental Music"
       name: "Lucia Hwong"
       person_id: "69760"
+    - department: "writing"
+      role: "playwright"
+      name: "David Henry Hwang"
+      person_id: "21838"
+    - department: "writing"
+      role: "Writer"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "director"
       name: "John Dexter"
@@ -1265,10 +1273,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1438,12 +1446,10 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | David Henry Hwang |
 | assistant to mr. dexter | Miguel Braganza Jr. |
 | assistant to ms. ishioka | Susan O'Donnell |
 | assistant to phillips | Brian Nason |
 | musical coordinator | John Miller |
-| playwright | David Henry Hwang |
 | production associate | June Reimer |
 | production photographer | Joan Marcus |
 | technical supervisor | Jeremiah Harris Associates |

@@ -69,6 +69,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Clare Kummer"
+      person_id: "18577"
+    - department: "writing"
+      role: "Writer"
+      name: "Clare Kummer"
+      person_id: "18577"
     - department: "direction"
       role: "director"
       name: "Blanche Talbot Kimball"
@@ -229,8 +237,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | The Manhattan Little Theatre Club, Inc. |
-| Writer | Clare Kummer |
-| playwright | Clare Kummer |
 
 ## Box Office
 

@@ -231,6 +231,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Playwright"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
@@ -643,10 +651,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -799,10 +807,8 @@ No orchestra credits recorded.
 | Dialect Coach | Elizabeth Smith |
 | Music Coordinator | Mark Vietor |
 | Photographer | Henry Grossman |
-| Playwright | Noel Coward |
 | Production Supervisor | Arthur P Siccardi |
 | dialect coach | Elizabeth Smith |
-| playwright | Noel Coward |
 | production photographer | Henry Grossman |
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

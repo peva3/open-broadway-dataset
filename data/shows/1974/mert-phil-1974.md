@@ -135,6 +135,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Anne Burr"
+      person_id: "5784"
+    - department: "writing"
+      role: "Writer"
+      name: "Anne Burr"
+      person_id: "5784"
     - department: "direction"
       role: "director"
       name: "Joseph Papp"
@@ -410,12 +418,10 @@ No orchestra credits recorded.
 | Assistant to Mrs. Aldredge | Hilary Rosenfeld |
 | Manager | Patricia Carney |
 | Music Consultant | Herbert Harris |
-| Writer | Anne Burr |
 | assistant to mr. allison | Kathy Jones |
 | assistant to mr. loquasto | Edward Pisoni |
 | assistant to mrs. aldredge | Hilary Rosenfeld |
 | associate to mr. aronstein | Lawrence Metzler |
-| playwright | Anne Burr |
 
 ## Box Office
 

@@ -153,6 +153,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "H J Lengsfelder"
+      person_id: "42628"
+    - department: "writing"
+      role: "Writer"
+      name: "H J Lengsfelder"
+      person_id: "42628"
+    - department: "writing"
+      role: "Writer"
+      name: "Ervin Drake"
+      person_id: "31689"
     - department: "direction"
       role: "director"
       name: "Edward F Cline"
@@ -352,10 +364,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Ervin Drake, H J Lengsfelder |
-| playwright | H J Lengsfelder |
+No other credits credits recorded.
 
 ## Box Office
 

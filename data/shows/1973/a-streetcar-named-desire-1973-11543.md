@@ -135,6 +135,14 @@ people:
       role: "composer (incidental music)"
       name: "Cathy MacDonald"
       person_id: "15523"
+    - department: "writing"
+      role: "playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -391,11 +399,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Alan Mandel, Lucille Lortel |
-| Writer | Tennessee Williams |
 | assistant to mr. schmidt | Paul Zalon |
 | assistant to ms. macdonald & lyrics for miss lenoire's songs | Barbara Bonfigli |
 | assistant to ms. potts | Steve Atha |
-| playwright | Tennessee Williams |
 | production assistant to mr. gleason | Judy Binus |
 | production photographer | Martha Swope |
 | speech consultant | Edith Skinner |

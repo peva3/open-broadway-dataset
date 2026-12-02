@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John McLiam"
+      person_id: "58127"
+    - department: "writing"
+      role: "Writer"
+      name: "John McLiam"
+      person_id: "58127"
     - department: "direction"
       role: "director"
       name: "Jack Garfein"
@@ -319,10 +327,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John McLiam |
-| playwright | John McLiam |
+No other credits credits recorded.
 
 ## Box Office
 

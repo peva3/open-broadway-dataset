@@ -29,6 +29,12 @@ _ORDERED_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
         "composer", "lyricist", "orchestrat", "arranger", "musical director",
         "music director", "music supervisor", "conductor", "incidental music",
         "dance music", "vocal arrangement", "choral", "musical supervisor",
+        "songwriter",
+    )),
+    ("writing", (
+        "playwright", "bookwriter", "book writer", "librettist", "libretto",
+        "book adaptation", "play adaptation", "adaptation", "original story",
+        "source material", "sketch writer", "sketch", "writer", "dramatist",
     )),
     ("direction", ("director", "choreograph", "staging")),
     ("design", (
@@ -47,8 +53,8 @@ _ORDERED_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
 )
 
 DEPARTMENTS = (
-    "cast", "understudies", "music", "direction", "design", "production", "crew",
-    "orchestra", "other",
+    "cast", "understudies", "music", "writing", "direction", "design", "production",
+    "crew", "orchestra", "other",
 )
 
 

@@ -316,6 +316,18 @@ people:
       role: "Musical Director"
       name: "Bernard Smith"
       person_id: "9688"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Gladys Unger"
+      person_id: "40882"
+    - department: "writing"
+      role: "Source Material (from the French farce)"
+      name: "Regis Gignoux"
+      person_id: "pbp-regisgignoux"
+    - department: "writing"
+      role: "Source Material (from the French farce)"
+      name: "Jacques Thery"
+      person_id: "pbp-jacquesthery"
     - department: "direction"
       role: "director"
       name: "Duane Nelson"
@@ -525,8 +537,6 @@ No orchestra credits recorded.
 | Book | Gertrude Purcell, Gladys Unger |
 | Lyrics | Clifford Grey |
 | Music | Maurice Rubens |
-| Source Material (from the French farce) | Jacques Thery, Regis Gignoux |
-| bookwriter | Gladys Unger |
 
 ## Box Office
 

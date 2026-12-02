@@ -265,6 +265,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Walter Hart"
+      person_id: "109097"
+    - department: "writing"
+      role: "Writer"
+      name: "John Boruff"
+      person_id: "56933"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Hart"
+      person_id: "109097"
     - department: "direction"
       role: "director (staging)"
       name: "Worthington Miner"
@@ -468,8 +480,6 @@ No orchestra credits recorded.
 | --- | --- |
 | From a Novel by | Dalton Trumbo |
 | Produced in Association with | The Actors Repertory Company |
-| Writer | John Boruff, Walter Hart |
-| playwright | Walter Hart |
 
 ## Box Office
 

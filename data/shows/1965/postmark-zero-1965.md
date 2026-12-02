@@ -110,6 +110,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
     - department: "direction"
       role: "director"
       name: "Peter Kass"
@@ -322,8 +330,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the book of "Last Letters from Stalingrad" translated by | Charles Gullans, Frank Schneider |
 | Produced in association with | Triangle Prods |
-| Writer | Robert Nemiroff |
-| playwright | Robert Nemiroff |
 
 ## Box Office
 

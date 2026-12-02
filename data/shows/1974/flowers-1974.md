@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lindsay Kemp"
+      person_id: "67856"
+    - department: "writing"
+      role: "Writer"
+      name: "Lindsay Kemp"
+      person_id: "67856"
     - department: "direction"
       role: "Director"
       name: "Lindsay Kemp"
@@ -301,8 +309,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Larry Parnes |
 | Suggested by "Our Lady of the Flowers" | Jean Genet |
-| Writer | Lindsay Kemp |
-| playwright | Lindsay Kemp |
 
 ## Box Office
 

@@ -468,6 +468,14 @@ people:
       role: "Vocal Arrangements"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Jeffrey Lane"
+      person_id: "54317"
+    - department: "writing"
+      role: "source material (based on film)"
+      name: "Stanley Shapiro"
+      person_id: "100950"
     - department: "direction"
       role: "assistant director"
       name: "Benjamin Endsley Klein"
@@ -1839,10 +1847,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2106,13 +2114,11 @@ No guest appearances recorded.
 | Synthesizer Programmer | Jim Abbott |
 | Technical Supervisor | Christopher C Smith |
 | World Premiere | The Old Globe Theatre |
-| bookwriter | Jeffrey Lane |
 | concert master | Antoine Silverman |
 | dance captain | Greg Graham |
 | moving lights programmer | Timothy F Rogers |
 | music copying | Emily Grishman Music Preparation |
 | production photographer | Carol Rosegg |
-| source material (based on film) | Stanley Shapiro |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

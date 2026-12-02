@@ -128,6 +128,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Bob Barry"
+      person_id: "11927"
+    - department: "writing"
+      role: "Writer"
+      name: "Bob Barry"
+      person_id: "11927"
     - department: "direction"
       role: "director"
       name: "Val May"
@@ -397,8 +405,6 @@ No orchestra credits recorded.
 | Poster Design | David Edward Byrd |
 | Produced in Association with | Barnard S Straus |
 | Production Supervisor | Pat Tolson |
-| Writer | Bob Barry |
-| playwright | Bob Barry |
 | production supervisor | Pat Tolson |
 | theatre owner / operator | David J Cogan |
 

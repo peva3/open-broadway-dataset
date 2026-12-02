@@ -260,6 +260,10 @@ people:
       role: "lyricist"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "assistant director"
       name: "John Cagan"
@@ -537,10 +541,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -702,7 +706,6 @@ No orchestra credits recorded.
 | UK Vocal Coach | Joan Washington |
 | US Production Photographer | Martha Swope |
 | US Vocal Coach | Tim Monich |
-| Writer | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach (u.k.) | Joan Washington |
 | vocal coach (u.s.) | Tim Monich |

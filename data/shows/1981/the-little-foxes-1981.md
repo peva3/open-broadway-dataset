@@ -194,6 +194,14 @@ people:
       role: "Incidental Music Adapted"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Austin Pendleton"
@@ -471,10 +479,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -619,8 +627,6 @@ No orchestra credits recorded.
 | Produced in Association with | Donald C Carter, Jon Cutler |
 | Speech Consultant | Edith Skinner |
 | Technical Supervisor | Jeremiah J Harris |
-| Writer | Lillian Hellman |
-| playwright | Lillian Hellman |
 | speech consultant | Edith Skinner |
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

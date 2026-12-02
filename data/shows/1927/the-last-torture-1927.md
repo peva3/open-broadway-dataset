@@ -33,7 +33,19 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jean Bideau"
+      person_id: "53442"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Bideau"
+      person_id: "53442"
+    - department: "writing"
+      role: "Adaptation"
+      name: "Georges Renavent"
+      person_id: "39664"
   producers:
     - role: "producer"
       name: "American Grand Guignol"
@@ -170,11 +182,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Adaptation | Georges Renavent |
-| Writer | Jean Bideau |
-| playwright | Jean Bideau |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -300,6 +300,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Leonid Andreyev"
+      person_id: "66496"
+    - department: "writing"
+      role: "Writer"
+      name: "Leonid Andreyev"
+      person_id: "66496"
     - department: "direction"
       role: "director"
       name: "Tyrone Guthrie"
@@ -529,8 +537,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Translation | Judith Guthrie |
-| Writer | Leonid Andreyev |
-| playwright | Leonid Andreyev |
 | production supervisor | Lawrence Langner |
 
 ## Box Office

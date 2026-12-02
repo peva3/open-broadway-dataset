@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Gardner Champlin"
+      person_id: "101272"
+    - department: "writing"
+      role: "Source Material (from a story)"
+      name: "Frederic S. Isham"
+      person_id: "pbp-fredericsisham"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCormack"
@@ -294,10 +302,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Source Material (from a story) | Frederic S. Isham |
-| Writer | Stephen Gardner Champlin |
+No other credits credits recorded.
 
 ## Box Office
 

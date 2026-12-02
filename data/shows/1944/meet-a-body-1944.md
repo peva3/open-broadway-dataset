@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jane Hinton"
+      person_id: "52616"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Hinton"
+      person_id: "52616"
     - department: "direction"
       role: "director"
       name: "William Castle"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Jane Hinton |
-| playwright | Jane Hinton |
+No other credits credits recorded.
 
 ## Box Office
 

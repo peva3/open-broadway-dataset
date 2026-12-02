@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Kathryn Grody"
+      person_id: "62625"
+    - department: "writing"
+      role: "Writer"
+      name: "Kathryn Grody"
+      person_id: "62625"
     - department: "direction"
       role: "Original Director"
       name: "Timothy Near"
@@ -217,9 +225,7 @@ No orchestra credits recorded.
 | Creative Consultant | Jack Hofsiss |
 | Lighting Consultant | Eric Cornwell |
 | Sound Consultant | Otts Munderloh |
-| Writer | Kathryn Grody |
 | creative consultant | Jack Hofsiss |
-| playwright | Kathryn Grody |
 | sound consultant | Otts Munderloh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

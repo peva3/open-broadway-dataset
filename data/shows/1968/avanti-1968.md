@@ -115,6 +115,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Taylor"
+      person_id: "98426"
     - department: "direction"
       role: "director"
       name: "Nigel Patrick"
@@ -335,9 +343,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Jerome Whyte, Richard Rodgers |
-| Writer | Samuel Taylor |
 | costume consultant | Geoffrey Beene |
-| playwright | Samuel Taylor |
 
 ## Box Office
 

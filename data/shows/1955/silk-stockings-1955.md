@@ -420,6 +420,10 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Melchior Lengyel"
+      person_id: "78068"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -894,7 +898,6 @@ No orchestra credits recorded.
 | music preparation | Mathilde Pincus |
 | musician | Leon Merian |
 | settings/lighting | Jo Mielziner |
-| source material (based on story) | Melchior Lengyel |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

@@ -443,6 +443,14 @@ people:
       role: "Assistant Conductor"
       name: "J Albert Hurley"
       person_id: "49240"
+    - department: "writing"
+      role: "librettist"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Lee Daly"
@@ -676,9 +684,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Libretto | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| librettist | W S Gilbert |
 
 ## Box Office
 

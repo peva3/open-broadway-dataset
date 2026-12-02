@@ -365,6 +365,14 @@ people:
       role: "Choral Arrangements and Musical Continuity"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "James Hilton"
+      person_id: "51651"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -664,11 +672,9 @@ No orchestra credits recorded.
 | Lyrics | James Hilton, Jerome Lawrence, Robert E Lee |
 | Music | Harry Warren |
 | Music Arrangements | Philip J Lang |
-| bookwriter | Robert E Lee |
 | costumes | Irene Sharaff |
 | dance arrangements (additional) | John Morris |
 | music arrangements | Philip J Lang |
-| source material (based on novel) | James Hilton |
 
 ## Box Office
 

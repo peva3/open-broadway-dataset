@@ -311,6 +311,14 @@ people:
       role: "Incidental Music"
       name: "Cathy MacDonald"
       person_id: "15523"
+    - department: "writing"
+      role: "playwright"
+      name: "Maxim Gorky"
+      person_id: "77452"
+    - department: "writing"
+      role: "Writer"
+      name: "Maxim Gorky"
+      person_id: "77452"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -613,10 +621,8 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Supervisor | Frank Bayer |
 | Translated by | Jeremy Brooks, Kitty Hunter-Blair |
-| Writer | Maxim Gorky |
 | assistant to miss roth | Robert Pusilo |
 | assistant to mr. schmidt | Paul Zalon |
-| playwright | Maxim Gorky |
 | production photographer | Martha Swope |
 | production supervisor | Frank Bayer |
 

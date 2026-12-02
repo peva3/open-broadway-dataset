@@ -133,6 +133,14 @@ people:
       role: "Incidental Music"
       name: "Marc Blitzstein"
       person_id: "71981"
+    - department: "writing"
+      role: "playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Lillian Hellman"
@@ -267,10 +275,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -374,10 +382,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lillian Hellman |
-| playwright | Lillian Hellman |
+No other credits credits recorded.
 
 ## Box Office
 

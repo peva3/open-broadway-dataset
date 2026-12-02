@@ -210,6 +210,10 @@ people:
       role: "Composer"
       name: "Adam Cork"
       person_id: "766"
+    - department: "writing"
+      role: "Playwright"
+      name: "Peter Morgan"
+      person_id: "89345"
     - department: "direction"
       role: "Director"
       name: "Rupert Goold"
@@ -642,10 +646,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -791,7 +795,6 @@ No orchestra credits recorded.
 | Design Supervisor | Edward Pierce |
 | Dialect Coach | Kate Wilson |
 | Movement | Polly Bennett |
-| Playwright | Peter Morgan |
 | Production Management | Aurora Productions |
 | Production Photographer | Matthew Murphy |
 | US General Management | TT Partners |

@@ -202,6 +202,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Louis Hoffman"
+      person_id: "69124"
+    - department: "writing"
+      role: "Writer"
+      name: "Walter Bernstein"
+      person_id: "pbp-walterbernstein"
+    - department: "writing"
+      role: "Writer"
+      name: "Don Hartman"
+      person_id: "pbp-donhartman"
+    - department: "writing"
+      role: "Writer"
+      name: "Louis Hoffman"
+      person_id: "69124"
     - department: "direction"
       role: "director"
       name: "Elliott Nugent"
@@ -387,10 +403,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Don Hartman, Louis Hoffman, Walter Bernstein |
-| playwright | Louis Hoffman |
+No other credits credits recorded.
 
 ## Box Office
 

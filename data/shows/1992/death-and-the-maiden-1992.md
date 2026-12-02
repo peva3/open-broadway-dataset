@@ -94,6 +94,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Ariel Dorfman"
+      person_id: "6534"
+    - department: "writing"
+      role: "Writer"
+      name: "Ariel Dorfman"
+      person_id: "6534"
     - department: "direction"
       role: "director"
       name: "Mike Nichols"
@@ -442,10 +450,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -570,8 +578,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Bonnie Timmermann, Thom Mount |
-| Writer | Ariel Dorfman |
-| playwright | Ariel Dorfman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

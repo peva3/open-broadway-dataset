@@ -356,6 +356,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Turney"
+      person_id: "94913"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Turney"
+      person_id: "94913"
     - department: "direction"
       role: "director (staging)"
       name: "Frederic McConnell"
@@ -571,10 +579,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Robert Turney |
-| playwright | Robert Turney |
+No other credits credits recorded.
 
 ## Box Office
 

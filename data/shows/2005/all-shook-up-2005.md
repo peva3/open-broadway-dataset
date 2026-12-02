@@ -455,6 +455,14 @@ people:
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "writing"
+      role: "source material (inspiration and featuring songs)"
+      name: "Elvis Presley"
+      person_id: "30497"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Joe DiPietro"
+      person_id: "56292"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -1467,13 +1475,11 @@ No guest appearances recorded.
 | Technical Supervisor | Juniper Street Productions |
 | assistant dance captain | Jenny Lynn Suckling |
 | automated lighting programmer | Richard Tyndall |
-| bookwriter | Joe DiPietro |
 | dance captain | Jennie Ford |
 | music department assistant | Alan Schmuckler |
 | music preparation | Kaye Houston Music |
 | musical coordinator | Michael Keller |
 | photographer | Joan Marcus |
-| source material (inspiration and featuring songs) | Elvis Presley |
 | synthesizer programmer | Andrew Barrett |
 | technical supervisor | Juniper Street Productions |
 | theatre owner / operator | James L Nederlander |

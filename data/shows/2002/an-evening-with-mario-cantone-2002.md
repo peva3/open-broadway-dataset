@@ -65,6 +65,14 @@ people:
       role: "Musical Supervisor"
       name: "Jerry Dixon"
       person_id: "54916"
+    - department: "writing"
+      role: "playwright"
+      name: "Mario Cantone"
+      person_id: "73918"
+    - department: "writing"
+      role: "Writer"
+      name: "Mario Cantone"
+      person_id: "73918"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -243,8 +251,6 @@ No orchestra credits recorded.
 | Live Music | The Tom Kitt Band |
 | Lyrics | Harold Lubin, Jerry Dixon, Mario Cantone |
 | Music | Jerry Dixon |
-| Writer | Mario Cantone |
-| playwright | Mario Cantone |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

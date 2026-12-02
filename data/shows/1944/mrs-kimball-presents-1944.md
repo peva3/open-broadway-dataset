@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Alonzo Price"
+      person_id: "4020"
+    - department: "writing"
+      role: "Writer"
+      name: "Alonzo Price"
+      person_id: "4020"
     - department: "direction"
       role: "director"
       name: "Alonzo Price"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Alonzo Price |
-| playwright | Alonzo Price |
+No other credits credits recorded.
 
 ## Box Office
 

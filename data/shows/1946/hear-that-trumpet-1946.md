@@ -104,6 +104,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Orin Jannings"
+      person_id: "86135"
+    - department: "writing"
+      role: "Writer"
+      name: "Orin Jannings"
+      person_id: "86135"
     - department: "direction"
       role: "director (staging)"
       name: "Arthur Hopkins"
@@ -293,10 +301,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Orin Jannings |
-| playwright | Orin Jannings |
+No other credits credits recorded.
 
 ## Box Office
 

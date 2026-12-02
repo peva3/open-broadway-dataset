@@ -108,6 +108,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Beau Willimon"
+      person_id: "8944"
+    - department: "writing"
+      role: "Playwright"
+      name: "Beau Willimon"
+      person_id: "8944"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -566,12 +574,10 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | FGTM, Joe Watson |
 | Inspired by La Parisienne, by | Henri Becque |
-| Playwright | Beau Willimon |
 | Produced in association with | Andy Okoskyn/Ivanna de Benito, Cecelia Joyce Johnson/Deep End Productions, Joe Watson, Lucille Werlinich, Marvin S. Rosen, Peggy Hill, Peter and Susan Crampton Davis, Terence and Lori Street, Thomas Kranz/Robert Shelley |
 | Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
 | Voice Coach | Kate Wilson |
-| playwright | Beau Willimon |
 
 ## Box Office
 

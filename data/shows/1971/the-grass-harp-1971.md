@@ -296,6 +296,10 @@ people:
       role: "Dance & incidental music"
       name: "John Berkman"
       person_id: "56897"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "Truman Capote"
+      person_id: "106272"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -573,7 +577,6 @@ No orchestra credits recorded.
 | Music Arrangements | J. |
 | Music arrangements | Claibe Richardson |
 | music arrangements | j Ver Planck |
-| source material (based on novel) | Truman Capote |
 
 ## Box Office
 

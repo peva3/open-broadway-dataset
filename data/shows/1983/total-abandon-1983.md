@@ -96,6 +96,14 @@ people:
       role: "Incidental Music"
       name: "Michael Dansicker"
       person_id: "78581"
+    - department: "writing"
+      role: "playwright"
+      name: "Larry Atlas"
+      person_id: "64639"
+    - department: "writing"
+      role: "Writer"
+      name: "Larry Atlas"
+      person_id: "64639"
     - department: "direction"
       role: "director"
       name: "Jack Hofsiss"
@@ -402,8 +410,6 @@ No orchestra credits recorded.
 | Poster Design | Frank Verlizzo |
 | Production Coordinator | Mary T Nealon |
 | Speech Consultant | Tim Monich |
-| Writer | Larry Atlas |
-| playwright | Larry Atlas |
 | production coordinator | Mary T Nealon |
 | production photographer | Martha Swope |
 | speech consultant | Timothy Monich |

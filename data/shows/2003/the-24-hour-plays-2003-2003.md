@@ -202,6 +202,38 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Diana Son"
+      person_id: "23322"
+    - department: "writing"
+      role: "Writer"
+      name: "Emily Genao"
+      person_id: "pbp-emilygenao"
+    - department: "writing"
+      role: "Writer"
+      name: "Matthew Barber"
+      person_id: "76659"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Shinn"
+      person_id: "18149"
+    - department: "writing"
+      role: "Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
+    - department: "writing"
+      role: "Writer"
+      name: "Nicole Burdette"
+      person_id: "pbp-nicoleburdette"
+    - department: "writing"
+      role: "Writer"
+      name: "Diana Son"
+      person_id: "23322"
+    - department: "writing"
+      role: "Writer"
+      name: "Warren Leight"
+      person_id: "109523"
     - department: "direction"
       role: "director (\"mars has never been this close\")"
       name: "Annie Dorsen"
@@ -428,10 +460,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Christopher Shinn, David Lindsay Abaire, Diana Son, Emily Genao, Matthew Barber, Nicole Burdette, Warren Leight |
-| playwright | Diana Son |
+No other credits credits recorded.
 
 ## Box Office
 

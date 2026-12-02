@@ -588,6 +588,14 @@ people:
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Eric Idle"
+      person_id: "31168"
+    - department: "writing"
+      role: "source material (based on screenplay)"
+      name: "Michael Palin"
+      person_id: "79044"
     - department: "direction"
       role: "choreographer"
       name: "Casey Nicholaw"
@@ -2775,10 +2783,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3091,7 +3099,6 @@ No guest appearances recorded.
 | Special Effects Design | Gregory Meeh |
 | Vocal Coach | Kate Wilson |
 | book, lyrics and music | Eric Idle |
-| bookwriter | Eric Idle |
 | concert master | Ann Labin |
 | costume associate | Ilona Somogy |
 | dance captain | Lee A Wilkins |
@@ -3103,7 +3110,6 @@ No guest appearances recorded.
 | production associate | Lisa Gilbar |
 | production photographer | Joan Marcus |
 | puppetry consultant | Michael Curry |
-| source material (based on screenplay) | Michael Palin |
 | vocal coach | Kate Wilson |
 
 ## Box Office

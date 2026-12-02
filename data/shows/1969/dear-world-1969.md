@@ -491,6 +491,22 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "source material (based on play)"
+      name: "Jean Giraudoux"
+      person_id: "53568"
+    - department: "writing"
+      role: "source material (from adapation)"
+      name: "Maurice Valency"
+      person_id: "77245"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "writing"
+      role: "Based on the adaptation of <i>The Madwoman of Chaillot</i> by"
+      name: "Maurice Valency"
+      person_id: "77245"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
@@ -898,7 +914,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant to Mr. Layton | Jay Norman |
 | Based on <i>The Madwoman of Chaillot</i> | Jean Giraudoux |
-| Based on the adaptation of <i>The Madwoman of Chaillot</i> by | Maurice Valency |
 | Book | Jerome Lawrence, Robert E Lee |
 | Dance Arrangements | John Morris |
 | Dance Captain | Nicole Barth |
@@ -913,15 +928,12 @@ No orchestra credits recorded.
 | assistant to miss rosenthal | William H Batchelder |
 | assistant to mr. layton | Wakefield Poole |
 | assistant to mr. wittop | Harry Curtis |
-| bookwriter | Robert E Lee |
 | dance captain | Nicole Barth |
 | music contractor | Morris Stonzek |
 | production assistant | Ann Levack |
 | production assistant to miss rosenthal | Marian Kinsella |
 | production assistant to mr. smith | David Guthrie |
 | production supervisor | Jerry Adler |
-| source material (based on play) | Jean Giraudoux |
-| source material (from adapation) | Maurice Valency |
 | theatre owner / operator | Max Stahl |
 
 ## Box Office

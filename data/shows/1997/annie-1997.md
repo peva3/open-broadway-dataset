@@ -422,6 +422,18 @@ people:
       role: "Musical Supervisor"
       name: "Keith Levenson"
       person_id: "62997"
+    - department: "writing"
+      role: "source material (based on the comic strip \"little orphan annie\")"
+      name: "Harold Gray"
+      person_id: "43293"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "source material (\"annie\" and \"little orphan annie\" rightsholder)"
+      name: "Tribune Media Services"
+      person_id: "106161"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jennifer L Neuland"
@@ -1139,11 +1151,8 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg |
 | Set Design | Kenneth Foy |
 | Synthesizer Programmer | Keith Levenson |
-| bookwriter | Thomas Meehan |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
-| source material ("annie" and "little orphan annie" rightsholder) | Tribune Media Services |
-| source material (based on the comic strip "little orphan annie") | Harold Gray |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

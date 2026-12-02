@@ -557,6 +557,10 @@ people:
       role: "Vocal Arrangements"
       name: "Cleavant Derricks"
       person_id: "18944"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Tom Eyen"
+      person_id: "105381"
     - department: "direction"
       role: "choreographer"
       name: "Michael Bennett"
@@ -834,10 +838,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1042,7 +1046,6 @@ No orchestra credits recorded.
 | Originally Produced on Broadway | David Geffen |
 | Production Supervisor | Bob Avian |
 | Technical Coordinator | Arthur P Siccardi |
-| bookwriter | Tom Eyen |
 | dance captain | Brenda Braxton |
 | musical coordinator | Yolanda Segovia |
 | production supervisor | Bob Avian |

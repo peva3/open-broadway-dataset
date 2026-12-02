@@ -216,6 +216,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henry Meyers"
+      person_id: "46278"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Donald Heywood"
@@ -411,7 +415,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Banks Winter, Cecil Mack, Chris Smith, Elmer Bowman, Ren Shields, Robert Cole, Theo A. Metz |
 | Material Selected and Edited by | Henry Meyers |
 | Technical Staff | Walter F Scott |
-| playwright | Henry Meyers |
 
 ## Box Office
 

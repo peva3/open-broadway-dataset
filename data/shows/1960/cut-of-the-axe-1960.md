@@ -216,6 +216,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Sheppard Kerman"
+      person_id: "99754"
+    - department: "writing"
+      role: "Writer"
+      name: "Sheppard Kerman"
+      person_id: "99754"
     - department: "direction"
       role: "director"
       name: "John O'Shaughnessy"
@@ -465,8 +473,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Delmar Jackson |
-| Writer | Sheppard Kerman |
-| playwright | Sheppard Kerman |
 
 ## Box Office
 

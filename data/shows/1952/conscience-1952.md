@@ -41,6 +41,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Pedro Bloch"
+      person_id: "88428"
+    - department: "writing"
+      role: "Writer"
+      name: "Pedro Bloch"
+      person_id: "88428"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "A.M. Klein"
+      person_id: "pbp-amklein"
     - department: "direction"
       role: "director (staging)"
       name: "Maurice Schwartz"
@@ -228,11 +240,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Book Adaptation | A.M. Klein |
 | Produced by arrangement with | Jack Small, Joseph Kipness |
 | Translator | Claude Vincent |
-| Writer | Pedro Bloch |
-| playwright | Pedro Bloch |
 
 ## Box Office
 

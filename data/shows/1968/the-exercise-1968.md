@@ -74,6 +74,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Lewis John Carlino"
+      person_id: "67034"
+    - department: "writing"
+      role: "Writer"
+      name: "Lewis John Carlino"
+      person_id: "67034"
     - department: "direction"
       role: "director"
       name: "Alfred Ryder"
@@ -281,10 +289,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Lewis John Carlino |
-| playwright | Lewis John Carlino |
+No other credits credits recorded.
 
 ## Box Office
 

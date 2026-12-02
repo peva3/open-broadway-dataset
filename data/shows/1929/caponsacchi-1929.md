@@ -202,6 +202,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Rose A Palmer"
+      person_id: "96039"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Goodrich"
+      person_id: "7022"
+    - department: "writing"
+      role: "Writer"
+      name: "Rose A Palmer"
+      person_id: "96039"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Hampden"
@@ -373,8 +385,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Poem "The Ring and the Book" by | Robert Browning |
-| Writer | Arthur Goodrich, Rose A Palmer |
-| playwright | Rose A Palmer |
 
 ## Box Office
 

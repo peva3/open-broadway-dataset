@@ -282,6 +282,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Howard Sackler"
+      person_id: "47527"
+    - department: "writing"
+      role: "Writer"
+      name: "Howard Sackler"
+      person_id: "47527"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -637,8 +645,6 @@ No orchestra credits recorded.
 | Photographer | Roger Greenawalt |
 | Produced in Association With | Allen Litke |
 | Produced in Association with | Sam Crothers |
-| Writer | Howard Sackler |
-| playwright | Howard Sackler |
 | production associate | Joel Brykman |
 | production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

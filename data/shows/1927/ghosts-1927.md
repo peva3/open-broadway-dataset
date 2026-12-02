@@ -76,6 +76,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director (staging)"
       name: "Harrison Grey Fiske"
@@ -254,8 +262,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Revisions | Harrison Grey Fiske |
 | Translator | William Archer |
-| Writer | Henrik Ibsen |
-| playwright | Henrik Ibsen |
 
 ## Box Office
 

@@ -90,6 +90,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Edmund Goulding"
+      person_id: "27305"
+    - department: "writing"
+      role: "Writer"
+      name: "Edmund Goulding"
+      person_id: "27305"
     - department: "direction"
       role: "director"
       name: "Edmund Goulding"
@@ -264,8 +272,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Albert De Courville |
-| Writer | Edmund Goulding |
-| playwright | Edmund Goulding |
 
 ## Box Office
 

@@ -622,6 +622,18 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "writing"
+      role: "bookwriter"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "writing"
+      role: "source material (based on story)"
+      name: "Mary Orr"
+      person_id: "76157"
+    - department: "writing"
+      role: "Based on the film \"All About Eve\" and the original story"
+      name: "Mary Orr"
+      person_id: "76157"
     - department: "direction"
       role: "choreographer"
       name: "Ron Field"
@@ -1131,10 +1143,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1355,7 +1367,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Based on the film "All About Eve" and the original story | Mary Orr |
 | Book | Adolph Green, Betty Comden |
 | Dance Arrangements | Mel Marvin |
 | Dance Captain | Bonnie Walker, Ed Nolfi |
@@ -1368,11 +1379,9 @@ No orchestra credits recorded.
 | assistant to miss musser | Ken Billington |
 | assistant to mr. aghayan | Harry Curtis |
 | assistant to mr. randolph | Tom Scott |
-| bookwriter | Adolph Green |
 | dance captain | Bonnie Walker |
 | music preparation | Thomas P Brown |
 | production associate | Phyllis Dukore |
-| source material (based on story) | Mary Orr |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

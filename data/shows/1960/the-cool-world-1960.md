@@ -265,6 +265,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Robert Rossen"
+      person_id: "94757"
+    - department: "writing"
+      role: "Writer"
+      name: "Warren Miller"
+      person_id: "109534"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Rossen"
+      person_id: "94757"
     - department: "direction"
       role: "director"
       name: "Robert Rossen"
@@ -507,8 +519,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Warren Miller |
-| Writer | Robert Rossen, Warren Miller |
-| playwright | Robert Rossen |
 
 ## Box Office
 

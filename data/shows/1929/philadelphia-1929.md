@@ -125,6 +125,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Samuel John Park"
+      person_id: "98360"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel John Park"
+      person_id: "98360"
     - department: "direction"
       role: "director"
       name: "S John Park"
@@ -286,10 +294,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Samuel John Park |
-| playwright | Samuel John Park |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -47,7 +47,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Martia Leonard"
+      person_id: "75199"
+    - department: "writing"
+      role: "Writer"
+      name: "Martia Leonard"
+      person_id: "75199"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
@@ -190,10 +198,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Martia Leonard |
-| playwright | Martia Leonard |
+No other credits credits recorded.
 
 ## Box Office
 

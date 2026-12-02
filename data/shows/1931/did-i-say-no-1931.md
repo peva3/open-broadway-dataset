@@ -160,6 +160,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Elizabeth Miele"
+      person_id: "29678"
+    - department: "writing"
+      role: "Writer"
+      name: "Elizabeth Miele"
+      person_id: "29678"
     - department: "direction"
       role: "director (staging)"
       name: "Priestly Morrison"
@@ -326,10 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Elizabeth Miele |
-| playwright | Elizabeth Miele |
+No other credits credits recorded.
 
 ## Box Office
 

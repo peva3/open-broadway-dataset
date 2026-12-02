@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Jacob Gordin"
+      person_id: "50871"
+    - department: "writing"
+      role: "Writer"
+      name: "Jacob Gordin"
+      person_id: "50871"
     - department: "direction"
       role: "director"
       name: "Ida Kaminska"
@@ -235,8 +243,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Ida Kaminska |
-| Writer | Jacob Gordin |
-| playwright | Jacob Gordin |
 
 ## Box Office
 

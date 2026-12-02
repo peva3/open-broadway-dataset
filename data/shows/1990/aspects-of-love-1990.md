@@ -442,6 +442,18 @@ people:
       role: "Music Orchestrations"
       name: "David Cullen"
       person_id: "21650"
+    - department: "writing"
+      role: "bookwriter (adaptation)"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "writing"
+      role: "source material (based on novel)"
+      name: "David Garnett"
+      person_id: "21760"
+    - department: "writing"
+      role: "Book Adaptation"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
     - department: "direction"
       role: "assistant director"
       name: "Andrew MacBean"
@@ -1243,10 +1255,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1473,17 +1485,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Design | Michael Smith |
 | Based on the novel | David Garnett |
-| Book Adaptation | Andrew Lloyd+Webber |
 | Dance Captain | Gregory Mitchell |
 | Lyrics | Charles Hart, Don Black |
 | Music | Andrew Lloyd+Webber |
 | Music Contractor | Mel Rodnon Music Management, Inc. |
 | Synthesizers | Nicholas Archer |
 | Technical Coordinator | Alexander Fraser |
-| bookwriter (adaptation) | Andrew Lloyd+Webber |
 | dance captain | Gregory Mitchell |
 | music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| source material (based on novel) | David Garnett |
 | synthesizers | Nick Archer |
 | technical coordinator | Alexander Fraser |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

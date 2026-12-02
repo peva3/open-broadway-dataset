@@ -132,6 +132,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "Francis Bosworth"
+      person_id: "34963"
+    - department: "writing"
+      role: "Writer"
+      name: "Francis Bosworth"
+      person_id: "34963"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Smith"
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | Francis Bosworth |
-| playwright | Francis Bosworth |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -97,6 +97,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "playwright"
+      name: "John Boruff"
+      person_id: "56933"
+    - department: "writing"
+      role: "Writer"
+      name: "John Boruff"
+      person_id: "56933"
     - department: "direction"
       role: "director (staging)"
       name: "J Edward Shugrue"
@@ -268,10 +276,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Writer | John Boruff |
-| playwright | John Boruff |
+No other credits credits recorded.
 
 ## Box Office
 
