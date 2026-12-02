@@ -238,7 +238,20 @@ carries one open licence.
   `/download/<id>/<id>_djvu.txt` path 404s for 27 of them, so the fetcher falls
   back to the item's own node (`server` + `dir` from `/metadata/<id>`). That
   recovered the last 27 and took the parse from 5,152 to **7,094 gross rows**;
-  94 issues carry no parseable row at all.
+  94 issues carry no per-show rows at all.
+- **The 94 empty issues are aggregate-only weeks, not a parser failure.** All 94
+  OCR texts were re-downloaded and scanned (113 KB – 2.1 MB each). The two row
+  shapes that would be needed (`"Title," House (2d wk)` and
+  `House (2d wk)—"Title"`) produce 196 and 339 regex hits across 92 of the
+  issues, but every hit is advertising or news copy — `"KATE SMITH SHOW,"
+  NBG-TV (4th Return Engagement) Hotel Warwick`, `"Stalag 17" Monday (13)`,
+  `Mayor Lawrence declared Monday (6) "Meet Your Neighbor Day"`. No gross row.
+  81 of the 94 print only `Broadway Grosses: Estimated Total Gross This week
+  ........$731,400 - (Based on 22 theatres)`; the other 13 have no
+  `Estimates for Last Week` string at all. Every issue names at least eight
+  Broadway houses (median 94 of the 210 known venue keys), but only in ads and
+  news columns. No column-aware parser can recover per-show figures that were
+  never printed, so the 7,094 rows are everything this collection contains.
 - **Identity:** the same heading also introduces road-city lists, and OCR
   breaks every phrase across lines, so no block detection is used. A row counts
   only when its title, its printed week number (which implies an opening date)
@@ -409,6 +422,9 @@ carries one open licence.
 | Elephind newspaper search | Same Cloudflare interstitial and **403** on `elephind.com` and `www.elephind.com`. No results were read. |
 | Google News Archive | `news.google.com/newspapers` serves a browse-only index (paper and date via `nid=` links); there is no keyword search endpoint, so a page mentioning a given production cannot be located without already knowing the date and paper. `google.com/search?tbm=nws` returns a JS shell. |
 | Scanned programmes as an orchestra or understudy source | Of 999 enumerated items, 616 have OCR text and 83 are Broadway-labelled Playbills. Only 9 of the 83 carry `(Understudy)`, `(Standby)`, `(Swing)`, an `UNDERSTUDIES` heading or a standalone instrument header; those resolve to a Kennedy Center programme, the 1995 *Show Boat* Playbill (whose production already has 33 understudy rows), an editorial "Waiting in the Wings" article, and a 1978 touring *Once Upon a Mattress* pit roster. A strict roster test (≥3 lines that are exactly an instrument name) fires on 2 of 616 texts, and its only corpus match is a false regional title hit. Yield: **0 orchestra rows, 0 understudy rows**. |
+| fultonhistory.com | The home page is a 429-byte frameset that returns **406** to repeated probes (also with a query string); `Fulton_New_form.html` → 406, `search.html` → 404, and the dtSearch endpoint `dtSearch/dtisapi6.dll?cmd=form` returns **200 with a zero-byte body**. There is no scriptable search route and no API, so the archive cannot be queried without driving its browser client. Blocked, not circumvented. |
+| UT Austin collections and DSpace API | `collections.lib.utexas.edu` serves an **Anubis "Making sure you're not a bot!"** challenge. The DSpace 7 API (`repositories.lib.utexas.edu/server/api/discover/search/objects?query=...`) returned 200 JSON once, then **403** on subsequent calls. Its index is metadata-only, so it could not full-text-match OCR credit blocks in any case. |
+| HathiTrust alternate full-text routes | `catalog.hathitrust.org/Search/Home?lookfor=…`, `babel.hathitrust.org/cgi/pt/search?q1=…` and `babel.hathitrust.org/cgi/ls?…` all return **403** with the Cloudflare "Just a moment..." interstitial, and `api.hathitrust.org` does not resolve (DNS `Name or service not known`). No full-text route is reachable. |
 | IBDB direct scrape | Cloudflare returns 403 for `ibdb.com` and `m.ibdb.com`, with or without a browser UA. Respect the block; do not work around it. |
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
@@ -449,7 +465,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
 | crew | 3,889 | 3,471 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
 | understudies | 2,422 | 4,938 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page. The 999 scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
-| orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. A strict instrument-roster test over the 999 scanned programmes fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. |
+| orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. A strict instrument-roster test over the 999 scanned programmes fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
 | people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |

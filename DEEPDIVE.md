@@ -193,6 +193,23 @@ all, and production-team lines only when the person/role pair is missing. Its
 old-show coverage is thin — 88 of 624 gap pages had data — so it is a supplement,
 never a primary source, and it never overwrites a Playbill credit.
 
+### 2026-12-02 — The 94 empty Variety issues printed no table to parse
+
+Ninety-four of the 730 stored issues produced no gross row, which looks like a
+column-reassembly failure: the listing is set as running prose and OCR often
+interleaves columns. It is not. Re-downloading all 94 OCR texts and testing both
+possible row shapes found 196 and 339 regex hits, all of them advertising or
+news copy — a television listing (`"KATE SMITH SHOW," NBG-TV`), a film booking,
+a mayor's proclamation. Eighty-one of the 94 print only the aggregate line
+`Broadway Grosses: Estimated Total Gross This week ........$731,400 (Based on 22
+theatres)`; the other thirteen have no `Estimates for Last Week` heading at all.
+The issues name plenty of Broadway houses, but in ads and columns.
+
+That distinction matters for how the gap is described: the remaining 5,686
+productions are not blocked by OCR, they are blocked by what Variety chose to
+print that week and by the collection ending in 1961. A column-aware parser
+would find nothing, so none was written.
+
 ### 2026-12-02 — Twenty-seven Varieties were never dark, just not at the download path
 
 The first grosses run stored 703 of 730 issues and reported 27 as missing. They
